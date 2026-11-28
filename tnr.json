@@ -1,13 +1,73 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-28T23:13:59+08:00",
-  "lastRunLocal": "2026-11-28 23:13",
+  "lastRun": "2026-11-29T07:08:06+08:00",
+  "lastRunLocal": "2026-11-29 07:08",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 1 則：其他 1（司法案件 1）"
  },
  "items": [
+  {
+   "id": "2026-11-23-tnr-mwaipaya-dci-amin-summoned",
+   "court": "OTHER",
+   "kind": "司法案件",
+   "caseId": "mwaipaya-kenya-abduction",
+   "jurisdiction": "肯亞",
+   "outlet": "Kenyans.co.ke",
+   "outletCode": "",
+   "date": "2026-11-23",
+   "eventDate": "2026-11-23",
+   "importance": 1,
+   "author": "",
+   "title": "肯亞高等法院傳喚刑事調查局局長 Amin，須於 12 月 1 日報告坦尚尼亞運動者 Mwaipaya 失蹤案調查進度",
+   "shortTitle": "肯亞法院傳喚刑事調查局長到庭",
+   "point": "Amin 須於 12 月 1 日提出 Mwaipaya 失蹤案最新調查報告；法官拒傳副警察總長",
+   "titleOriginal": "DCI Boss Mohamed Amin Summoned Over Disappearance of Tanzanian Activist Twaha Mwaipaya",
+   "caseRef": "",
+   "tldr": "坦尚尼亞反對派運動者 Mwaipaya 10 月底在肯亞遭人擄走後下落不明。肯亞高等法院 11 月 23 日要求刑事調查局局長本人 12 月 1 日到庭，說明調查進度。",
+   "memo": "依肯亞媒體 Kenyans.co.ke 及 Kenya Today 2026 年 11 月 23 日報導，肯亞高等法院 Alexander Muteti 法官於 Vocal Africa 為坦尚尼亞反對黨 Chadema 青年幹部 Twaha Mwaipaya 聲請之人身保護令案中，認定刑事調查局（DCI）局長 Mohamed Amin 為適格且得強制到庭之證人，命其於同年 12 月 1 日到庭提出最新調查報告，並援引肯亞憲法第 26 條及第 29 條，指國家負有迅速調查之義務；法官另駁回傳喚副警察總長之請求。警察總長先前已否認警方逮捕或羈押 Mwaipaya。",
+   "context": "Twaha Mwaipaya 為坦尚尼亞反對黨 Chadema 青年組織者，依特赦組織等指控，於 2026 年 10 月 25 日在肯亞奈洛比近郊遭三輛車上人員擄走，至今下落不明。人權團體將本案視為東非國家跨境合作打壓異議者的一環，並與 2025 年 1 月坦尚尼亞運動者 Maria Sarungi Tsehai 在奈洛比遭擄案相比。\n本站先前已收錄 Vocal Africa 聲請人身保護令、法院命警方「不論生死」交人，以及警察總長 Kanja 11 月 3 日到庭否認羈押等進展。",
+   "facts": [
+    "11 月 23 日，肯亞高等法院 Alexander Muteti 法官傳喚刑事調查局局長 Mohamed Amin，命其 12 月 1 日到庭並提出最新調查報告（依 Kenyans.co.ke、Kenya Today 報導）。",
+    "法官認定刑事調查局局長為適格且可強制到庭的證人，並援引憲法第 26 條（生命權）與第 29 條（人身自由與安全），指國家須迅速調查。",
+    "法官拒絕傳喚副警察總長 Eliud Lagat。",
+    "聲請人方面由資深律師 Martha Karua 代理；Kenya Today 稱部分證人受保護，將匿名作證，聲請人亦尋求調查人員及獨立警政監督局（IPOA）代表作證。",
+    "警察總長 Douglas Kanja 11 月 3 日到庭時否認警方逮捕或羈押 Mwaipaya，並稱由 Ruai 刑事調查單位組成專案小組調查。"
+   ],
+   "issues": [
+    "肯亞是否違反對強迫失蹤的調查義務及《禁止酷刑公約》等不遣返與人身保護義務。",
+    "法院透過人身保護令程序要求情治首長親自說明，能否有效追查跨境擄人。"
+   ],
+   "holding": "・法院認定刑事調查局局長為適格且得強制到庭之證人，命其 12 月 1 日到庭並提交最新報告\n・援引憲法第 26、29 條，強調國家迅速調查義務\n・駁回傳喚副警察總長之請求\n・警方立場：警察總長否認警方涉入，稱案件仍由專案小組偵辦；報導未載刑事調查局回應",
+   "significance": "在警察總長否認涉入後，法院把說明責任延伸至刑事調查局最高首長，12 月 1 日的庭期將顯示調查是否有實質進展、Mwaipaya 下落能否釐清。",
+   "editorNote": "本網頁助理 註：本則於 11 月 23 日發布，先前執行時未收錄，本次補入。各報導對擄人地點說法不一：Kenyans.co.ke 稱在奈洛比 Ruai，Kenya Today 稱在 Machakos 郡 Kamulu；刑事調查局局長姓名亦有 Mohamed／Mohammed 兩種拼法。",
+   "tags": [
+    "跨國鎮壓",
+    "坦尚尼亞",
+    "肯亞",
+    "Chadema",
+    "強迫失蹤",
+    "擄人",
+    "人身保護令"
+   ],
+   "related": [
+    "2026-11-03-tnr-mwaipaya-ig-kanja-denies"
+   ],
+   "sources": [
+    {
+     "label": "Kenyans.co.ke 報導",
+     "url": "https://www.kenyans.co.ke/news/129602-dci-boss-mohamed-amin-summoned-over-disappearance-tanzanian-activist-twaha-mwaipaya",
+     "official": false
+    },
+    {
+     "label": "Kenya Today 報導",
+     "url": "https://kenya-today.com/report-high-court-summons-dci-chief-mohammed-amin-to-update-probe-into-missing-tanzanian-activist-31762/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-11-29T07:08:06+08:00"
+  },
   {
    "id": "2026-11-25-tnr-wang-hai-stranded-south-korea",
    "court": "CN",
@@ -4172,7 +4232,8 @@
     "東非"
    ],
    "related": [
-    "2026-11-02-tnr-mwaipaya-court-summons-ig"
+    "2026-11-02-tnr-mwaipaya-court-summons-ig",
+    "2026-11-23-tnr-mwaipaya-dci-amin-summoned"
    ],
    "sources": [
     {
@@ -8938,6 +8999,16 @@
    "url": "https://nltimes.nl/2026/11/12/six-face-20-years-prison-attempted-assassination-iranian-activist",
    "relatedId": "2026-11-12-tnr-haarlem-tahmasbi-plot-sentences",
    "caseId": "haarlem-tahmasbi-plot"
+  },
+  {
+   "id": "2026-12-01-other-mwaipaya-dci-appearance",
+   "date": "2026-12-01",
+   "court": "OTHER",
+   "title": "刑事調查局局長 Amin 到庭報告 Mwaipaya 失蹤案調查（肯亞高等法院）",
+   "note": "奈洛比高等法院；報導未載時間，日期可能變動。",
+   "url": "https://www.kenyans.co.ke/news/129602-dci-boss-mohamed-amin-summoned-over-disappearance-tanzanian-activist-twaha-mwaipaya",
+   "relatedId": "2026-11-23-tnr-mwaipaya-dci-amin-summoned",
+   "caseId": "mwaipaya-kenya-abduction"
   }
  ],
  "archives": [],
@@ -9050,7 +9121,7 @@
    "nameOriginal": "Abduction of Twaha Mwaipaya in Kenya",
    "caseRef": "",
    "summary": "坦尚尼亞反對黨 Chadema 前青年幹部 Mwaipaya 於 2026 年 10 月 25 日在肯亞 Machakos 郡遭不明人士擄走，人權團體擔憂屬跨國鎮壓。",
-   "status": "仍下落不明；警察總長 Kanja 11 月 3 日到庭否認警方涉案或羈押，稱失蹤案調查中，報導未載續審日期。"
+   "status": "肯亞高等法院已傳喚刑事調查局局長 Amin 於 2026 年 12 月 1 日到庭報告調查進度；Mwaipaya 仍下落不明。"
   },
   {
    "id": "bai-zhaodong-thailand-extradition",
