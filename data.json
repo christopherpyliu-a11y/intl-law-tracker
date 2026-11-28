@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-28T22:59:56+08:00",
-  "lastRunLocal": "2026-11-28 22:59",
+  "lastRun": "2026-11-29T06:57:12+08:00",
+  "lastRunLocal": "2026-11-29 06:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 7 則：ITLOS 1、EJIL 評論 3、Opinio Juris 評論 3（ITLOS 新聞稿與命令原文未能直接讀取，依新聞報導撰寫）"
+  "lastRunNote": "本次未新增：網頁讀取工具本次無法使用，僅能以搜尋結果標題檢查各來源，未發現可確認的新動態"
  },
  "items": [
   {
