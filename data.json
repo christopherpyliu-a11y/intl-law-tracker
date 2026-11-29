@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-29T06:57:12+08:00",
-  "lastRunLocal": "2026-11-29 06:57",
+  "lastRun": "2026-11-29T22:58:59+08:00",
+  "lastRunLocal": "2026-11-29 22:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未新增：網頁讀取工具本次無法使用，僅能以搜尋結果標題檢查各來源，未發現可確認的新動態"
+  "lastRunNote": "新增 1 則：ICC 1（網頁讀取工具多數無法使用，ICJ、ICC、ECtHR、美洲、非洲法院官網及兩部落格首頁未能直接讀取，改以搜尋檢查）"
  },
  "items": [
   {
@@ -1075,7 +1075,8 @@
     "2026-09-04-oj-icc-prosecutor-removal",
     "2026-10-16-icc-judicial-ethics-code",
     "2026-10-27-icc-prosecutor-election-launched",
-    "2026-11-17-ejil-icc-prosecutor-election-process"
+    "2026-11-17-ejil-icc-prosecutor-election-process",
+    "2026-11-29-icc-judicial-vetting-ap-investigation"
    ],
    "sources": [
     {
@@ -8030,7 +8031,8 @@
     "2026-10-27-icc-prosecutor-election-launched",
     "2026-10-09-ejil-icc-judicial-vetting",
     "2026-09-04-oj-icc-prosecutor-removal",
-    "2026-11-27-oj-asp25-guide"
+    "2026-11-27-oj-asp25-guide",
+    "2026-11-29-icc-judicial-vetting-ap-investigation"
    ]
   },
   {
@@ -10549,9 +10551,78 @@
    ],
    "related": [
     "2026-11-16-oj-asp-regret-not-defence",
-    "2026-11-17-ejil-icc-prosecutor-election-process"
+    "2026-11-17-ejil-icc-prosecutor-election-process",
+    "2026-11-29-icc-judicial-vetting-ap-investigation"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
+  },
+  {
+   "id": "2026-11-29-icc-judicial-vetting-ap-investigation",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "icc-governance",
+   "date": "2026-11-29",
+   "eventDate": "",
+   "importance": 2,
+   "title": "美聯社調查：國際刑事法院法官選舉的品格審查不足，14 名被提名人中 7 人遭投訴",
+   "shortTitle": "美聯社揭 ICC 法官品格審查失靈",
+   "point": "7 名被提名人遭投訴，審查僅約兩週，結果未及送交提名諮詢委員會",
+   "titleOriginal": "The ICC came up short in vetting judicial candidates, AP reporting finds",
+   "caseRef": "",
+   "tldr": "國際刑事法院締約國大會即將改選法官，美聯社調查發現，首度採用的新品格審查程序明顯不足：14 名被提名人中有 7 人遭投訴，包括霸凌與性騷擾指控，但負責審查的內部監督機制只有約兩週時間，審查結果也來不及送到評估候選人的專家委員會。",
+   "memo": "美聯社於 2026 年 11 月 29 日報導，國際刑事法院 2026 年法官選舉首度適用之品格審查程序存有明顯缺失：14 名被提名人中 7 人遭投訴，指控涉及賄賂、不實陳述資歷及其他不當行為；獨立監督機制僅約兩週評估「崇高道德品格」要件，其審查完成時法官提名諮詢委員會已結束會議，致該委員會未能對任何候選人作成確定判斷。締約國大會表示正檢討相關程序，選舉將於第 25 屆會議中舉行。",
+   "context": "依《羅馬規約》第 36 條第 3 項第 a 款，法官應具崇高道德品格。2026 年法官選舉首度適用新的審查程序：任何人得於被提名人公布後 60 日內提出投訴，由法院內部的獨立監督機制（IOM）評估，再由締約國大會的法官提名諮詢委員會面談評估候選人。\n2026 年 7 月，締約國大會以嚴重不當行為為由罷免檢察官 Karim Khan（Khan 否認指控）。學者先前已指出，提名諮詢委員會報告對所有候選人的品格要件均未能作成結論（見本議題相關評論）。締約國大會第 25 屆會議自 11 月 30 日起於海牙舉行，將改選六名法官。",
+   "facts": [
+    "美聯社 11 月 29 日自海牙發出獨家調查報導。",
+    "提名於 1 月開始，截止日三度延後，投訴期限隨之順延；14 名被提名人中 3 人其後退出。",
+    "法院收到針對 7 名被提名人的投訴，內容包括賄賂、不實陳述專業資歷及其他不當行為；其中 4 人的問題先前已見諸媒體或經其他機構調查，2 人遭受的指控此前未曾公開。",
+    "其中一名被提名人遭三名女性指控長期斥責致其落淚，或以深夜邀約飲酒、出差令其不適；美聯社訪談 13 名曾與其共事者，其中數人表示有類似經驗或曾目睹，但均未經調查人員接觸。提名國表示查無實據，一名資深外交官表示未訪談現任或前任員工，因欠缺資源。",
+    "另一名被提名人遭一名女性指控於工作場合不當觸碰，並威脅其若檢舉將遭報復；獨立監督機制年度報告表示，因投訴人不願公開身分，其無法自行作成結論。",
+    "獨立監督機制約有兩週評估「崇高道德品格」要件，於面談開始前三天向提名諮詢委員會提出初步報告；其完成審查時委員會已結束會議，委員會公開報告表示無法就任何候選人的品格要件作成確定判斷。",
+    "本月稍早，締約國僅收到報告中有關 3 名經獨立監督機制認定指控可證實之候選人的摘錄。",
+    "美聯社表示知悉遭正式投訴的候選人姓名，但決定不予公開。"
+   ],
+   "issues": [
+    "《羅馬規約》第 36 條第 3 項第 a 款「崇高道德品格」要件應如何實質審查。",
+    "不接受匿名投訴、投訴人不願具名時，審查機制如何兼顧投訴人保護與候選人的正當程序。",
+    "審查結果未能及時送交提名諮詢委員會與締約國時，締約國如何履行選任把關責任。"
+   ],
+   "holding": "這是新聞調查報導，非法院或締約國大會的決定。\n法院發言人與提名諮詢委員會將美聯社轉介至締約國大會。締約國大會主席 Päivi Kaukoranta 在記者會上表示程序屬機密，目的在確保高階職位人選具崇高道德品格；締約國大會表示正檢討程序以求改善。獨立監督機制未回應採訪。",
+   "significance": "報導在締約國大會第 25 屆會議開幕前一天發布，法官選舉將於會期中進行。報導指出，法官選舉後緊接著要選出接替 Khan 的新檢察官，且將沿用同一套審查程序，因此程序能否改善備受關注。報導也提到，法院同時面臨美國對法院本身及十餘名現任與前任人員的制裁。",
+   "editorNote": "本網頁助理 註：本則依美聯社報導（La Nación 轉載版）撰寫；美聯社原始網頁及締約國大會相關文件本次未能讀取。報導未公布任何候選人或提名國名稱，本則亦不推測。美聯社稱「其餘 3 名」，本網頁助理理解為獨立監督機制認定指控可證實的 3 名候選人，非指候選人總數。",
+   "tags": [
+    "國際刑事法院",
+    "締約國大會",
+    "法官選舉",
+    "品格審查",
+    "崇高品德",
+    "羅馬規約第36條",
+    "司法治理",
+    "Karim Khan"
+   ],
+   "sources": [
+    {
+     "label": "美聯社報導（La Nación 轉載）",
+     "url": "https://www.lanacion.com.ar/usa/the-icc-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds-nid29112026/",
+     "official": false
+    },
+    {
+     "label": "美聯社報導（Washington Post 轉載）",
+     "url": "https://www.washingtonpost.com/world/2026/11/29/icc-judges-election-vetting/a1db3074-ebc2-11f1-8db0-6f1e3c389e7c_story.html",
+     "official": false
+    },
+    {
+     "label": "美聯社報導（CP24 轉載）",
+     "url": "https://www.cp24.com/news/world/2026/11/29/the-icc-didnt-properly-vet-judicial-candidates/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-11-29T22:58:59+08:00",
+   "related": [
+    "2026-10-09-ejil-icc-judicial-vetting",
+    "2026-11-17-ejil-icc-prosecutor-election-process",
+    "2026-11-27-oj-asp25-guide"
+   ]
   }
  ],
  "agenda": [
@@ -10950,7 +11021,7 @@
    "nameOriginal": "ICC Prosecutor removal and 2026 judicial elections",
    "caseRef": "",
    "summary": "締約國大會於 2026 年 7 月首度罷免檢察官 Karim Khan；同年 12 月改選六名法官，品格審查機制受到批評。",
-   "status": "締約國大會主席團已於 2026 年 10 月啟動第四任檢察官選舉程序（預定 2027 年 12 月選舉）；締約國大會第 25 屆會議（11 月 30 日至 12 月 7 日）將改選六名法官。"
+   "status": "締約國大會第 25 屆會議（11 月 30 日至 12 月 7 日）將改選六名法官，美聯社於會前報導品格審查程序缺失；第四任檢察官選舉預定 2027 年 12 月舉行。"
   },
   {
    "id": "ccw-laws",
