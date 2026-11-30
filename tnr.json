@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-30T23:08:29+08:00",
-  "lastRunLocal": "2026-11-30 23:08",
+  "lastRun": "2026-12-01T07:14:23+08:00",
+  "lastRunLocal": "2026-12-01 07:14",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 2 則：尼加拉瓜 1（政府措施 1）、伊朗 1（調查報導 1，補列 11 月 12 日報導）"
  },
  "items": [
   {
@@ -8949,6 +8949,133 @@
     }
    ],
    "addedAt": "2026-11-29T23:08:46+08:00"
+  },
+  {
+   "id": "2026-11-26-tnr-costa-rica-prosecutor-nicaragua-tnr",
+   "court": "NI",
+   "kind": "政府措施",
+   "caseId": "nicaragua-tnr-costa-rica",
+   "jurisdiction": "哥斯大黎加",
+   "outlet": "Infobae",
+   "outletCode": "Infobae",
+   "date": "2026-11-26",
+   "eventDate": "2026-11-16",
+   "importance": 2,
+   "author": "Jessica García（Infobae）",
+   "title": "哥斯大黎加檢察署首度承認尼加拉瓜流亡者在其境內遭受跨國鎮壓，稱正協調各機關保護受美洲人權委員會預防措施保障者",
+   "shortTitle": "哥斯大黎加檢方首認尼國跨國鎮壓",
+   "point": "書面回覆首次使用「跨國鎮壓」一詞，稱正與司法、安全、外交部門協調保護約 10 名流亡者",
+   "titleOriginal": "Costa Rica expone por primera vez la represión transnacional de Nicaragua: una lista de objetivos y una red que opera en su territorio",
+   "caseRef": "",
+   "tldr": "哥斯大黎加檢察署在回覆媒體 El Faro 的書面說明中，首次正式承認住在哥國的尼加拉瓜流亡者正遭受跨越國界的恐嚇、威脅與迫害，並說正和其他機關合作保護他們。過去哥國官方只說個別案件「可能有政治動機」；2025 年流亡退役少校 Samcam 在聖荷西家中遭槍殺，至今幕後主使仍未查明。",
+   "memo": "依 Infobae 2026 年 11 月 26 日報導，哥斯大黎加檢察署（Ministerio Público）新聞室於同年 11 月 16 日以書面回覆 El Faro 詢問，首度承認尼加拉瓜流亡者於哥國境內遭受跨國鎮壓，即跨越國界之恐嚇、威脅或迫害，並稱正與司法機關、公共安全部及外交部等協調，對 2026 年 9 月獲美洲人權委員會核予預防措施之約 10 名流亡者提供相應保護。報導另稱，2025 年 6 月 19 日於聖荷西遭殺害之尼國退役少校 Roberto Samcam 案已逮捕 5 名直接涉案嫌疑人中之 4 人，預計 2027 年審理；尼加拉瓜政府未見回應。",
+   "context": "哥斯大黎加是尼加拉瓜流亡者最主要的落腳地。2018 年尼國鎮壓抗議後，大批記者、反對派及前政治犯逃往哥國，人權團體多年來記錄流亡者在哥國遭跟監、威脅等情形。\n2025 年 6 月 19 日，曾公開指控尼國情報網絡在哥國活動的退役少校 Roberto Samcam 在聖荷西住處遭槍殺。\n2026 年 9 月，美洲人權委員會（CIDH）應人權組織「種族、平等與人權研究所」（Raza e Igualdad）請求，對在哥國的約 10 名尼加拉瓜流亡者核予預防措施，要求哥國評估其風險並予保護。",
+   "facts": [
+    "依 Infobae 報導，El Faro 蒐集指控，整理出 15 名旅居哥國、據稱被奧蒂嘉（Daniel Ortega）與穆麗優（Rosario Murillo）政府鎖定的尼加拉瓜人名單（報導未公開姓名），並就此詢問哥國檢察署。",
+    "檢察署新聞室主任 Tatiana Vargas 於 11 月 16 日回覆，將此現象描述為跨越國界的恐嚇、威脅或迫害，並稱正與司法機關、公共安全部、外交部等協調，提供符合預防措施受益人情況的回應；檢察署稱此現象雖複雜，但不能免除國家行動義務。",
+    "報導指出，哥國官方過去僅就個案提及「可能的政治動機」或與尼國的關聯，此次為首度正式承認跨國鎮壓。",
+    "依 Despacho 505 11 月 16 日報導，在 Raza e Igualdad 召開的後續會議上，哥國檢察署、司法調查局（OIJ）、公共安全部、移民總局及外交部同意採取即時保護措施、研訂持續性程序，並推動調查以查明威脅者；受益人包括 Darío Medios 負責人 Aníbal Toruño。",
+    "Samcam 案：依 Infobae 報導，檢方與 OIJ 已逮捕 5 名被認定的直接行為人中的 4 人，預計 2027 年審理；El Faro 曾報導對幕後主使的偵查已於 2026 年 10 月初歸檔，檢察署則稱卷宗並未結案，但未說明所指為哪一偵查方向。",
+    "受預防措施保障的記者、前政治犯 Hanssel Vásquez 稱，與外交部、OIJ 及檢察署的會議已討論此議題但未公開，官員坦承缺乏專責警力；Samcam 遺孀 Claudia Vargas 稱檢方的定性是「重要的第一步」，並促行政部門公開說明流亡社群面臨的風險。",
+    "相關報導均未見尼加拉瓜政府回應。"
+   ],
+   "issues": [
+    "地主國正式承認跨國鎮壓存在後，是否負有依美洲人權委員會預防措施及《美洲人權公約》提供個別化保護與有效調查的義務？",
+    "在缺乏專責警力與專門罪名的情況下，地主國如何查明並追訴外國政府指使的威脅與殺害行為？"
+   ],
+   "holding": "・檢察署首度在官方書面回覆中承認尼加拉瓜流亡者在哥國遭受跨國鎮壓。\n・檢察署稱正協調司法、安全、外交等機關，對獲美洲人權委員會預防措施保障的約 10 人提供保護。\n・依 Despacho 505 報導，相關機關已同意以即時保護、追查威脅者及建立長期機制三方面回應。\n・Samcam 遭殺害案直接行為人 5 人中已逮捕 4 人，預計 2027 年審理；幕後主使的偵查狀態說法不一。",
+   "significance": "哥斯大黎加是尼加拉瓜流亡者最集中的國家，檢方首度以「跨國鎮壓」定性，可能使後續保護與調查有較明確依據。後續可留意哥國是否成立專責單位、是否公開更多案件，以及 Samcam 案審理與幕後主使偵查的進展。",
+   "editorNote": "本網頁助理 註：El Faro 原始報導未能取得連結，本則依 Infobae 轉述並參酌 CRprensa 轉載及 Despacho 505 報導整理；「15 人名單」來自 El Faro 蒐集的指控，未經官方證實。",
+   "tags": [
+    "跨國鎮壓",
+    "尼加拉瓜",
+    "哥斯大黎加",
+    "流亡者",
+    "美洲人權委員會",
+    "預防措施",
+    "暗殺",
+    "Samcam"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Infobae 報導原文",
+     "url": "https://www.infobae.com/nicaragua/2026/11/27/costa-rica-expone-por-primera-vez-la-represion-transnacional-de-nicaragua-una-lista-de-objetivos-y-una-red-que-opera-en-su-territorio/",
+     "official": false
+    },
+    {
+     "label": "CRprensa 報導",
+     "url": "https://crprensa.com/2026/11/26/costa-rica-reconoce-represion-transnacional-contra-exiliados-nicaraguenses/",
+     "official": false
+    },
+    {
+     "label": "Despacho 505 報導（各機關保護方案）",
+     "url": "https://despacho505.com/nacionales/71147-costa-rica-activa-plan-proteger-exiliados-nicaraguenses/",
+     "official": false
+    },
+    {
+     "label": "Migration Brief 11 月 30 日摘要",
+     "url": "https://www.migrationbrief.com/p/americas-migration-brief-november-30-26",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T07:14:23+08:00"
+  },
+  {
+   "id": "2026-11-12-tnr-moradi-turkey-mit-rendition-iran",
+   "court": "IR",
+   "kind": "調查報導",
+   "caseId": "",
+   "jurisdiction": "土耳其",
+   "outlet": "Nordic Monitor",
+   "outletCode": "NM",
+   "date": "2026-11-12",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Abdullah Bozkurt（Nordic Monitor）",
+   "title": "Nordic Monitor 依土耳其憲法法院裁定報導：伊朗異議記者 Moradi 據指控 2022 年在安卡拉遭土耳其情報機關擄走、秘密關押後移交伊朗革命衛隊",
+   "shortTitle": "伊朗記者據指在土遭擄移交伊朗",
+   "point": "依其父控訴及律師說法，土耳其情報機關秘密關押約五個月後移交革命衛隊；土國憲法法院程序駁回",
+   "titleOriginal": "Turkish intelligence kidnapped, tortured Iranian journalist before handing him over to IRGC",
+   "caseRef": "",
+   "tldr": "伊朗異議記者 Mohammad Bagher Moradi 在土耳其取得有條件難民身分後不久，2022 年 5 月在安卡拉失蹤，後來出現在伊朗監獄。依其父親的刑事告訴與律師說法，他是被土耳其情報機關（MIT）擄走、刑求並秘密關押數月後交給伊朗革命衛隊；土耳其憲法法院 2026 年 7 月以程序理由駁回其父的申訴，土國政府未回應相關指控。",
+   "memo": "依 Nordic Monitor 2026 年 11 月 12 日報導，伊朗異議記者 Mohammad Bagher Moradi 於 2022 年 4 月 15 日獲土耳其核予有條件難民身分，同年 5 月 30 日於安卡拉失蹤，其後羈押於伊朗。其父 2022 年 12 月 22 日提出刑事告訴，指稱土耳其國家情報局（MIT）將其擄走、刑求並秘密關押數月後移交伊朗；律師稱關押約五個月。安卡拉移民管理局稱未作成任何驅逐處分，檢方 2023 年 9 月 13 日以證據不足對公務員不予追訴；土耳其憲法法院 2026 年 7 月 22 日以申訴人欠缺適格為由駁回，未審究 MIT 角色。土耳其政府未就指控公開回應。",
+   "context": "土耳其收容大量伊朗難民與異議人士，過去即有伊朗情報人員在土國綁架、殺害異議者的案例。人權團體亦記錄土耳其情報機關多次在境內外擄走與葛蘭運動有關人士。\nMoradi 為 Amad News 等伊朗流亡媒體撰稿的自由記者，2013 年曾在伊朗被判五年徒刑，2014 年 7 月移居土耳其。",
+   "facts": [
+    "依報導，Moradi 於 2022 年 5 月 30 日晚間駕車離開住處後失蹤，隔日其座車被尋獲；其父 5 月 31 日報案。",
+    "Moradi 2023 年 1 月 4 日自德黑蘭艾文監獄寫信稱，曾遭身穿警用背心者攔下、蒙眼帶往地下室關押並毆打，被迫作不實自白；法院摘要將擄人者描述為身分不明者。",
+    "其父 2022 年 12 月 22 日的刑事告訴明確指名 MIT，稱 Moradi 自伊朗來電表示遭 MIT 擄走、前三日遭刑求並秘密關押數月；律師 Salih Efe 向自由歐洲電台稱其被關押約五個月後移交伊朗，並懷疑另有伊朗難民遭秘密送回。",
+    "安卡拉省移民管理局向檢方表示未作成任何驅逐處分。",
+    "檢方 2023 年 9 月 13 日以證據不足對公務員不予追訴，2024 年 1 月 19 日對不明嫌犯發布非法剝奪自由罪的通緝。",
+    "土耳其憲法法院 2026 年 7 月 22 日以其父欠缺申訴適格為由駁回，未審查 MIT 角色；國會議員曾兩度提出書面質詢，內政部未答覆。",
+    "自由歐洲電台報導 Moradi 由革命衛隊情報部門羈押；各方所述其自伊朗來電日期不一（11 月 4 日或 8 日）。"
+   ],
+   "issues": [
+    "地主國情報機關若在無驅逐處分下將已獲難民身分者秘密移交迫害國，是否構成強迫失蹤並違反不遣返原則？",
+    "憲法法院以申訴人欠缺適格駁回，是否使失蹤者家屬無從取得有效救濟？"
+   ],
+   "holding": "・報導依土耳其憲法法院裁定、Moradi 獄中信件、其父刑事告訴及律師陳述，指控 MIT 擄走、刑求並將其移交伊朗。\n・官方紀錄顯示並無驅逐處分；檢方不予追訴公務員，僅對不明嫌犯發布通緝。\n・憲法法院以程序理由駁回，未審究實體。\n・土耳其政府未公開回應相關指控。",
+   "significance": "本案若屬實，代表伊朗跨國鎮壓可能透過地主國安全機關以非正式移交方式進行，繞過引渡與驅逐程序。後續可留意聯合國強迫失蹤工作組、歐洲人權法院或國際記者組織是否介入。",
+   "editorNote": "本網頁助理 註：本則報導發布於前次執行範圍前，因先前未收錄而補列。Nordic Monitor 及作者 Bozkurt 立場明顯批評土耳其政府，所述多為當事人家屬與律師指控，未經獨立查證；報導中對法院的定性屬該媒體觀點。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "土耳其",
+    "記者",
+    "強迫失蹤",
+    "非法移交",
+    "革命衛隊",
+    "難民"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Nordic Monitor 調查報導原文",
+     "url": "https://nordicmonitor.com/2026/11/turkish-intelligence-kidnapped-iranian-journalist-tortured-before-handing-over-to-irgc/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T07:14:23+08:00"
   }
  ],
  "agenda": [
@@ -9316,6 +9443,17 @@
    "caseRef": "",
    "summary": "2024 年 6 月有人在荷蘭哈倫企圖殺害伊朗流亡作家暨運動者 Siamak Tahmasbi，荷蘭情報機關認為可能由伊朗下令，6 人遭起訴。",
    "status": "檢方 2026 年 11 月 12 日求處最高 20 年徒刑（主嫌 Bounouare 在逃、缺席審理），判決預定 12 月 21 日宣示。"
+  },
+  {
+   "id": "nicaragua-tnr-costa-rica",
+   "type": "議題",
+   "court": "NI",
+   "forum": "哥斯大黎加檢察署、美洲人權委員會",
+   "name": "尼加拉瓜在哥斯大黎加的跨國鎮壓",
+   "nameOriginal": "Nicaragua's transnational repression of exiles in Costa Rica",
+   "caseRef": "",
+   "summary": "尼加拉瓜流亡者在哥斯大黎加遭跟監、威脅乃至殺害的指控，以及哥國與美洲人權委員會的回應。",
+   "status": "哥國檢察署 2026 年 11 月 16 日首度承認跨國鎮壓並協調保護約 10 名受預防措施保障者；Samcam 遭殺害案預計 2027 年審理。"
   }
  ]
 }
