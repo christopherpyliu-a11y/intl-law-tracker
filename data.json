@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-30T06:57:24+08:00",
-  "lastRunLocal": "2026-11-30 06:57",
+  "lastRun": "2026-11-30T22:59:23+08:00",
+  "lastRunLocal": "2026-11-30 22:59",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態（網頁讀取工具多數無法使用，各法院官網及兩部落格改以搜尋檢查）"
+  "lastRunNote": "新增 2 則：ICC 2（杜特蒂案開審、締約國大會開幕）；兩部落格本期無符合範圍之新文章"
  },
  "items": [
   {
@@ -9280,7 +9280,8 @@
    ],
    "addedAt": "2026-11-22T06:58:36+08:00",
    "related": [
-    "2026-11-06-icc-duterte-p0002-preserved-testimony"
+    "2026-11-06-icc-duterte-p0002-preserved-testimony",
+    "2026-11-30-icc-duterte-trial-opens"
    ]
   },
   {
@@ -9835,7 +9836,10 @@
      "official": false
     }
    ],
-   "addedAt": "2026-11-25T22:59:19+08:00"
+   "addedAt": "2026-11-25T22:59:19+08:00",
+   "related": [
+    "2026-11-30-icc-duterte-trial-opens"
+   ]
   },
   {
    "id": "2026-11-23-ejil-ga-acting-secretary-general",
@@ -10552,7 +10556,8 @@
    "related": [
     "2026-11-16-oj-asp-regret-not-defence",
     "2026-11-17-ejil-icc-prosecutor-election-process",
-    "2026-11-29-icc-judicial-vetting-ap-investigation"
+    "2026-11-29-icc-judicial-vetting-ap-investigation",
+    "2026-11-30-icc-asp25-opens"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -10621,6 +10626,150 @@
    "related": [
     "2026-10-09-ejil-icc-judicial-vetting",
     "2026-11-17-ejil-icc-prosecutor-election-process",
+    "2026-11-27-oj-asp25-guide",
+    "2026-11-30-icc-asp25-opens"
+   ]
+  },
+  {
+   "id": "2026-11-30-icc-duterte-trial-opens",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-11-30",
+   "eventDate": "2026-11-30",
+   "importance": 3,
+   "title": "杜特蒂危害人類罪審判在海牙開庭，杜特蒂當庭就三項罪名表示無罪",
+   "shortTitle": "杜特蒂案開審，被告否認三項罪名",
+   "point": "檢方稱掃毒是針對平民的蓄意屠殺，辯方主張殺害不構成危害人類罪",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Opening of the trial",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "菲律賓前總統杜特蒂在國際刑事法院的審判於 11 月 30 日開始。他親自出庭，說自己三項罪名都無罪。檢方說所謂的「掃毒戰爭」其實是有計畫地殺害平民，杜特蒂是主導者；辯方則認為這些殺害不構成危害人類罪。檢方預計傳喚大量證人，審判可能持續數年。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 11 月 30 日在檢察官訴杜特蒂案開始審判，被告杜特蒂到庭，就所涉三項危害人類罪（謀殺及謀殺未遂）均表示無罪。副檢察官 Nazhat Shameem Khan 及檢方律師於開審陳述中主張，被告為以殺害涉嫌犯罪者為目的之共同計畫之核心，所謂掃毒行動實為針對平民之蓄意大規模殺害；辯方則主張相關殺害不構成危害人類罪。審判將續行檢方舉證程序。",
+   "context": "杜特蒂於 2025 年 3 月在馬尼拉被捕並移送海牙，預審分庭確認三項危害人類罪指控後，案件移交第三審判分庭，審判日期定於 2026 年 11 月 30 日。\n開審前，辯方曾就證人先前證詞（如 P-0002）之採用及證人犯罪紀錄揭露提出書狀；菲律賓最高法院亦已駁回杜特蒂家屬的人身保護令聲請（見本站先前各則）。",
+   "facts": [
+    "2026 年 11 月 30 日上午，審判在海牙國際刑事法院開庭，由審判長 Joanna Korner 主持，杜特蒂本人到庭。",
+    "杜特蒂以英語表示對全部三項指控均不認罪。",
+    "據 GMA News 報導，指控涵蓋 2011 年 11 月 1 日至 2019 年 3 月 16 日：第一項為其任達沃市長期間據稱由「達沃死亡小隊」殺害之 19 名被害人；第二項為其總統任內（2016 年 7 月至 2017 年 8 月）殺害所謂「高價值目標」；第三項為 2016 年 7 月至 2018 年 9 月的村里清查行動（Tokhang）。",
+    "副檢察官 Nazhat Shameem Khan 及檢方律師 Julian Nicholls 進行開審陳述；Nicholls 播放 2015 年底杜特蒂受訪影片，稱其對殺害人數未否認、亦無悔意，並稱「這不是一場掃毒戰爭」。",
+    "辯護律師 Peter Haynes 主張相關殺害不構成危害人類罪，並稱檢方挑選個案；辯方另稱杜特蒂的健康狀況使其無法可靠回憶事件。",
+    "法新社報導檢方舉證可能涉及約 100 名證人、為期數月；美國廣播公司（澳洲）報導審判預計持續數年。"
+   ],
+   "issues": [
+    "羅馬規約第 7 條第 1 項 a 款：謀殺作為危害人類罪，是否存在針對平民之廣泛或有系統攻擊及國家或組織政策。",
+    "羅馬規約第 25 條第 3 項 a 款：被告作為間接共同正犯之責任。",
+    "謀殺未遂（第 25 條第 3 項 f 款）之可罰性。"
+   ],
+   "holding": "審判程序開始，被告表示無罪；檢方完成開審陳述，被害人法律代理人及辯方依序陳述，其後進入檢方舉證。\n審判分庭本日未作成實體裁定。",
+   "significance": "這是國際刑事法院首次審判亞洲前國家元首，也是菲律賓退出羅馬規約後，法院對其締約國期間犯罪行使管轄權的第一個審判。檢方須證明掃毒行動屬於有系統攻擊平民且杜特蒂為主導者；辯方則聚焦於危害人類罪構成要件及被告健康狀況。審判期間，締約國大會同日在海牙召開。",
+   "editorNote": "本網頁助理 註：未能讀取國際刑事法院就開審發布的新聞稿全文，本則依法新社（Free Malaysia Today 轉載）、美國廣播公司（澳洲）、GMA News 及人權觀察報導撰寫。法新社報導檢方選出 84 件謀殺作為例示，ABC（澳洲）則稱指控涉及逾 70 人遭謀殺或謀殺未遂，兩者數字不一致，本則不採任一數字。以下為本網頁助理補充，非來源內容：議題所列羅馬規約條文為本網頁助理整理；「首次審判亞洲前國家元首」為本網頁助理之觀察。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "掃毒戰爭",
+    "達沃死亡小隊",
+    "危害人類罪",
+    "審判"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院新聞稿：杜特蒂案開審",
+     "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+     "official": true
+    },
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "法新社報導（Free Malaysia Today 轉載）",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/11/30/duterte-pleads-not-guilty-as-landmark-icc-trial-opens",
+     "official": false
+    },
+    {
+     "label": "ABC（澳洲）報導",
+     "url": "https://abc.net.au/news/2026-11-30/rodrigo-duterte-icc-trial-begins/107444604",
+     "official": false
+    },
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011241/rodrigo-duterte-showed-no-remorse-no-denial-over-killings-icc-prosecutor/story/",
+     "official": false
+    },
+    {
+     "label": "人權觀察聲明",
+     "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-11-30T22:59:23+08:00",
+   "related": [
+    "2026-11-21-icc-duterte-defence-oppose-p0002",
+    "2026-11-25-other-ph-sc-duterte-habeas-moot"
+   ]
+  },
+  {
+   "id": "2026-11-30-icc-asp25-opens",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "icc-governance",
+   "date": "2026-11-30",
+   "eventDate": "2026-11-30",
+   "importance": 2,
+   "title": "國際刑事法院締約國大會第 25 屆會議在海牙開幕，美國全面制裁下的因應成為焦點",
+   "shortTitle": "ICC 締約國大會在制裁陰影下開幕",
+   "point": "會議改在海牙舉行，將審預算、改選法官，並討論如何回應 4 月生效的美國制裁",
+   "titleOriginal": "Twenty-fifth session of the Assembly of States Parties to the Rome Statute",
+   "caseRef": "",
+   "tldr": "國際刑事法院的會員國年會 11 月 30 日在海牙開幕。原本應在紐約開，但因美國制裁法院而臨時改地點。會議要通過預算、選出新法官，各國也在討論要對美國讓步還是設法反制，例如用央行帳戶付款或啟動歐盟阻斷法。",
+   "memo": "羅馬規約締約國大會第 25 屆會議於 2026 年 11 月 30 日在海牙開幕（預定至 12 月 7 日），因美國對國際刑事法院實施制裁而由紐約移至海牙舉行。議程包括通過法院預算、改選三分之一法官及選舉新任大會主席；各國並討論因應美國於 2026 年 10 月 9 日對法院整體實施之制裁，包括經由中央銀行維持法院金融往來及歐盟阻斷法令之適用，另有締約國據報主張限縮法院管轄或排除對現任元首之追訴以換取美方讓步。",
+   "context": "美國於 2026 年 10 月 9 日將制裁擴及國際刑事法院整體，並給予美國企業及個人約六個月的過渡期。法院原定於紐約聯合國總部召開的大會因此於 9 月 29 日宣布改在海牙舉行。\n大會於同年 7 月首度罷免檢察官 Karim Khan，本屆將改選法官；美聯社於會前報導法官被提名人品格審查程序有缺失（見本站 11 月 29 日一則）。",
+   "facts": [
+    "大會於 2026 年 11 月 30 日（週一）在海牙開幕，數百名外交官、律師及民間團體代表與會。",
+    "美聯社報導，至開幕時共有 13 名現任及前任法院職員遭美國制裁；制裁使法院無法使用美國金融服務、科技公司及美元，一項為被害人提供醫療服務的計畫因合作方退出而延誤逾一年。",
+    "Justice Info 報導，日本已預繳年度分攤款；各方正研議透過歐洲中央銀行的機制維持法院金融往來，目標在下月找出方案、2 月中旬前實施；美國第 14 號一般許可使電信、軟體與資訊服務得以繼續提供。",
+    "美聯社報導，部分外交官的談話要點包括限縮法院管轄權及排除追訴現任元首；荷蘭總理 Rob Jetten 表示荷蘭與其他締約國就可能方案保持全面聯繫。",
+    "美聯社報導過去一年有七國宣布退出，其中查德明確提及美國。"
+   ],
+   "issues": [
+    "締約國如何在不損及司法獨立下回應美國制裁（羅馬規約第 40 條、第 112 條）。",
+    "修正羅馬規約第 27 條（官方身分無關性）以換取美方讓步的可行性與程序（第 121 條）。",
+    "歐盟阻斷法令及中央銀行支付機制能否保障法院運作。"
+   ],
+   "holding": "大會開幕，議程進行中；預算、法官選舉及大會主席選舉結果尚待會期內產生。",
+   "significance": "本屆會議是美國全面制裁後締約國首次集體表態，將決定法院能否在 2027 年 4 月制裁全面生效後維持金融與行政運作，以及締約國是否以修改元首豁免等規定換取美方讓步。法官改選亦受品格審查爭議影響。",
+   "editorNote": "本網頁助理 註：本則依美聯社（ABC News 轉載）及 Justice Info 開幕前後報導撰寫，未能讀取大會官方文件或開幕致詞；會期結束日（12 月 7 日）依本站先前資料。Justice Info 所引 FIDH 代表稱今年有七國通知退出，與美聯社「過去一年七國宣布退出」大致相符。以下為本網頁助理補充，非來源內容：議題所列羅馬規約條文為本網頁助理整理。",
+   "tags": [
+    "國際刑事法院",
+    "締約國大會",
+    "美國制裁",
+    "法官選舉",
+    "歐盟阻斷法令",
+    "日本",
+    "荷蘭",
+    "美國"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院新聞稿：第 25 屆締約國大會改在海牙舉行",
+     "url": "https://www.icc-cpi.int/news/twenty-fifth-session-assembly-states-parties-be-held-hague",
+     "official": true
+    },
+    {
+     "label": "美聯社報導（ABC News 轉載）",
+     "url": "https://abcnews.com/International/wireStory/sanctions-washington-international-criminal-court-holds-annual-meeting-138524474",
+     "official": false
+    },
+    {
+     "label": "Justice Info 分析",
+     "url": "https://www.justiceinfo.net/en/169376-us-sanctions-how-will-the-states-parties-to-the-icc-respond.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-11-30T22:59:23+08:00",
+   "related": [
+    "2026-11-29-icc-judicial-vetting-ap-investigation",
     "2026-11-27-oj-asp25-guide"
    ]
   }
@@ -10661,7 +10810,7 @@
    "title": "杜特蒂危害人類罪審判開庭",
    "note": "第三審判分庭；海牙時間上午 10 時於第一法庭開庭，檢方開場陳述 6 小時、被害人代理人 3 小時，網站延遲 30 分鐘直播。",
    "url": "https://icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information",
-   "relatedId": "2026-10-08-icc-duterte-fitness",
+   "relatedId": "2026-11-30-icc-duterte-trial-opens",
    "caseId": "icc-duterte"
   },
   {
@@ -10776,7 +10925,7 @@
    "title": "國際刑事法院締約國大會第 25 屆會議（至 12 月 7 日）",
    "note": "因美國簽證限制，由紐約改在海牙舉行；將改選六名法官並審議預算",
    "url": "https://asp.icc-cpi.int/",
-   "relatedId": "2026-10-16-icc-judicial-ethics-code",
+   "relatedId": "2026-11-30-icc-asp25-opens",
    "caseId": "icc-governance"
   },
   {
@@ -10988,7 +11137,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "菲律賓最高法院據報於 11 月 11 日以 9 比 4 駁回杜特蒂子女的人身保護令聲請；第三審判分庭預定於 2026 年 11 月 30 日開始審判。"
+   "status": "第三審判分庭於 2026 年 11 月 30 日開始審判，杜特蒂到庭就三項危害人類罪表示無罪，現進入檢方舉證階段。"
   },
   {
    "id": "icc-afghanistan",
@@ -11010,7 +11159,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "美國紐約南區聯邦地院 11 月 23 日永久禁止對言論形式的服務執行制裁命令；塔吉克據報通知退出、日本預繳分攤款，締約國大會將於 11 月 30 日開幕。"
+   "status": "美國紐約南區聯邦地院 11 月 23 日永久禁止對言論形式的服務執行制裁命令；締約國大會 11 月 30 日在海牙開幕，研議以央行機制及歐盟阻斷法令因應 2027 年 4 月全面生效的制裁。"
   },
   {
    "id": "icc-governance",
@@ -11021,7 +11170,7 @@
    "nameOriginal": "ICC Prosecutor removal and 2026 judicial elections",
    "caseRef": "",
    "summary": "締約國大會於 2026 年 7 月首度罷免檢察官 Karim Khan；同年 12 月改選六名法官，品格審查機制受到批評。",
-   "status": "締約國大會第 25 屆會議（11 月 30 日至 12 月 7 日）將改選六名法官，美聯社於會前報導品格審查程序缺失；第四任檢察官選舉預定 2027 年 12 月舉行。"
+   "status": "締約國大會第 25 屆會議於 11 月 30 日在海牙開幕（至 12 月 7 日），將改選法官並審議預算，品格審查程序缺失受關注；第四任檢察官選舉預定 2027 年 12 月舉行。"
   },
   {
    "id": "ccw-laws",
