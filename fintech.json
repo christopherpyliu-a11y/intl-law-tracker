@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-30T07:23:50+08:00",
-  "lastRunLocal": "2026-11-30 07:23",
+  "lastRun": "2026-11-30T23:31:08+08:00",
+  "lastRunLocal": "2026-11-30 23:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：亞太與其他 1（實務評論 1）"
+  "lastRunNote": "新增 3 則：美國 2（政策動態 1、執法案件 1）、國際組織 1（政策動態 1）"
  },
  "items": [
   {
@@ -8715,7 +8715,8 @@
    "related": [
     "2026-10-31-fin-fbi-binance-tradertraitor-blocklist",
     "2026-11-05-fin-fed-occ-query-banks-binance-hack",
-    "2026-11-18-fin-binance-adgm-worldwide-freezing-order"
+    "2026-11-18-fin-binance-adgm-worldwide-freezing-order",
+    "2026-11-30-fin-doj-binance-hack-usdc-forfeiture-complaint"
    ],
    "sources": [
     {
@@ -13710,6 +13711,191 @@
     }
    ],
    "addedAt": "2026-11-30T07:23:50+08:00"
+  },
+  {
+   "id": "2026-11-30-fin-nydfs-fed-genius-state-return",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國；美國紐約州",
+   "outlet": "TokenPost；InfiniteBrief",
+   "outletCode": "TP",
+   "date": "2026-11-30",
+   "eventDate": "2026-11-24",
+   "importance": 1,
+   "author": "",
+   "title": "紐約州金融服務署就聯準會 GENIUS Act 施行規則草案提出意見，請求允許發行量降至 100 億美元以下之穩定幣發行人回歸州單獨監理",
+   "shortTitle": "紐約州促聯準會許穩定幣發行人回歸州監理",
+   "point": "依報導主張發行量低於 100 億美元即可回歸，草案意見期限 11 月 30 日屆滿",
+   "titleOriginal": "New York Seeks Fed Path for Stablecoin Issuers to Return to State Oversight",
+   "caseRef": "Docket No. R-1899；RIN 7100-AH29；91 FR 61580",
+   "tldr": "美國 GENIUS Act 規定，州監理的穩定幣發行人規模超過 100 億美元時要轉入聯邦監理。紐約州金融服務署依報導寫信給聯準會，希望發行量之後降回 100 億美元以下的發行人，可以再回到只受州監理；聯準會這份規則草案的意見期限是 11 月 30 日。",
+   "memo": "依 TokenPost 及 InfiniteBrief 2026 年 11 月 30 日報導，紐約州金融服務署（NYDFS）於 2026 年 11 月 24 日就聯準會「GENIUS Act 下聯準會職責施行規則」草案（Docket No. R-1899，91 FR 61580）提出意見，請求於規則中明定，未投保之州特許存款機構轉入聯準會監理架構後，如流通發行量降至 100 億美元以下，得回歸州單獨監理；並請聯準會考量就超過門檻者行使豁免權時，以發行人資本、營運及檢查紀錄、州監理機關經驗及州監理架構三項因素為限。該草案意見徵詢期間於 2026 年 11 月 30 日屆滿。",
+   "context": "GENIUS Act（Pub. L. No. 119-27）於 2025 年 7 月 18 日簽署，允許流通發行量不超過 100 億美元之發行人選擇州監理，超過門檻者原則上須轉入聯邦監理，但得申請豁免（第 4(d) 條）。\n聯準會於 2026 年 9 月 24 日公布兩項草案，其一為「Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act」（Docket No. R-1899，2026 年 9 月 29 日刊登聯邦公報），內容涵蓋準備資產、資本、風險管理及未投保州特許存款機構之轉換與豁免程序（擬議第 247.51 條），意見期限為 2026 年 11 月 30 日。\nNYDFS 先於 2026 年 11 月 10 日就聯準會另一項子公司發行穩定幣申請程序草案提出意見，要求強化州監理機關參與。OCC 已於 2026 年 10 月發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效。",
+   "facts": [
+    "依報導，NYDFS 於 2026 年 11 月 24 日向聯準會提交意見。",
+    "依報導，NYDFS 請求允許已進入聯邦架構之發行人，於流通發行量低於 100 億美元時回歸州單獨監理。",
+    "依報導，NYDFS 並請聯準會考量就超過門檻者之豁免，限以發行人資本、營運與檢查紀錄、州監理機關經驗、州監理架構三項因素判斷。",
+    "依報導，聯準會亦考量防止發行人為規避即將到來之監理行動而刻意縮減發行量之機制。",
+    "聯準會 R-1899 草案之意見期限為 2026 年 11 月 30 日。",
+    "InfiniteBrief 稱州銀行監理官協會（CSBS）支持類似之回歸機制。"
+   ],
+   "issues": [
+    "GENIUS Act 第 4(d) 條是否容許跨越 100 億美元門檻後再回歸州監理？",
+    "如何防止發行人為選擇監理機關而操縱發行量（監理套利）？",
+    "聯邦與州在穩定幣監理上之分工，是否會因各聯邦機關規則不一而產生差異？"
+   ],
+   "holding": "・請求：聯準會規則應容許發行量降至 100 億美元以下之發行人回歸州單獨監理。\n・豁免：建議聯準會就超過門檻者之豁免審查，限於發行人紀錄、州監理經驗與州監理架構三項因素。\n・背景：聯準會亦在考量防止刻意縮減發行量以規避監理之安排。",
+   "significance": "本件反映州監理機關爭取在 GENIUS Act 架構下保留監理權之立場，與先前六名參議員促財政部給予州發行人安全港之動向一致。應留意聯準會最終規則是否納入回歸機制，以及 FDIC、財政部規則之相應處理。",
+   "editorNote": "本網頁助理 註：本則依 TokenPost 及 InfiniteBrief 報導撰寫；NYDFS 11 月 24 日意見書原文本網頁助理未能於聯準會或 NYDFS 網站找到並核對，所稱「100 億美元」及三項豁免因素均出自報導。報導未載明所評論之聯準會草案文號，本網頁助理依意見期限及草案內容（未投保州特許存款機構轉換及豁免程序）判斷係 R-1899 草案；eventDate 依報導所稱提交日期。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "聯準會",
+    "紐約州金融服務署",
+    "州監理",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "聯準會新聞稿（2026 年 9 月 24 日 GENIUS Act 規則草案）",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
+     "official": true
+    },
+    {
+     "label": "聯邦公報 R-1899 草案全文",
+     "url": "https://govinfo.gov/content/pkg/FR-2026-09-29/html/2026-19860.htm",
+     "official": true
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/64899",
+     "official": false
+    },
+    {
+     "label": "InfiniteBrief 報導",
+     "url": "https://infinitebrief.com/blog/new-york-seeks-fed-approval-state-oversight-stablecoins",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-11-30T23:31:08+08:00"
+  },
+  {
+   "id": "2026-11-30-fin-doj-binance-hack-usdc-forfeiture-complaint",
+   "court": "US",
+   "kind": "執法案件",
+   "caseId": "binance-2026-hack-response",
+   "jurisdiction": "美國",
+   "outlet": "Bitcoin.com（Kelman Law 專欄）",
+   "outletCode": "BTC",
+   "date": "2026-11-30",
+   "eventDate": "2026-11-23",
+   "importance": 2,
+   "author": "",
+   "title": "美國司法部就幣安駭案提起民事沒收訴訟，請求沒收逾 11 億美元遭凍結之 USDC",
+   "shortTitle": "美司法部對幣安駭案 11 億 USDC 提沒收訴訟",
+   "point": "11 月 23 日於華府起訴，涉 18 條鏈 36 個地址；Circle 將於沒收令後發行替代 USDC",
+   "titleOriginal": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Related to North Korean Hack (DOJ release, as linked)",
+   "caseRef": "",
+   "tldr": "美國司法部在華府聯邦檢察署提起民事沒收訴訟，要把幣安駭案中被凍結、超過 11 億美元的 USDC 收歸國有，以便後續返還。依報導，Circle 已凍結這些幣，並同意法院下沒收令後發行替代的 USDC。",
+   "memo": "依 Bitcoin.com 刊載之 Kelman Law「This Week in Crypto Law」專欄 2026 年 11 月 30 日報導，美國司法部（哥倫比亞特區聯邦檢察署）於 2026 年 11 月 23 日提出經宣誓之民事沒收起訴狀，請求沒收與 2026 年 10 月 29 日幣安遭竊案相關、分布於 18 條區塊鏈 36 個地址之逾 11 億美元 USDC，主張該等資產為北韓不法所得；Circle 依報導已限制該等地址存取，並同意於法院核發沒收令後發行替代 USDC。上開內容均屬政府主張，尚待法院認定。",
+   "context": "幣安於 2026 年 10 月 29 日前後遭竊逾 60 億美元虛擬資產，FBI 認定北韓 TraderTraitor 為主謀。\n司法部 11 月 12 日宣布已取得法院授權，扣押或限制處分逾 12 億美元遭竊資產；本件民事沒收訴訟為取得終局沒收、進而返還受害人之正式程序。\n美國對北韓竊取之加密資產，向來以民事沒收（civil forfeiture）程序處理。",
+   "facts": [
+    "依報導，起訴狀日期為 2026 年 11 月 23 日，由哥倫比亞特區聯邦檢察署提出。",
+    "依報導，標的為分布於 18 條區塊鏈、36 個地址之逾 11 億美元 USDC。",
+    "依報導，Circle 已拒絕該等地址存取，並同意於沒收令核發後發行替代 USDC。",
+    "依報導，司法部新聞稿稱駭案發生後已凍結、扣押或返還之資產合計近 30 億美元。"
+   ],
+   "issues": [
+    "穩定幣發行人凍結並「重新發行」替代代幣之作法，在沒收程序中的法律定性為何？",
+    "遭竊資產沒收後，如何在幣安、其用戶與政府之間分配返還？"
+   ],
+   "holding": "・程序：民事沒收（in rem）起訴，被告為遭凍結之 USDC 資產。\n・主張：資產為北韓 TraderTraitor 駭入幣安之不法所得及其洗錢收益。\n・配合：Circle 已凍結並承諾於沒收令後發行替代 USDC。\n・現況：屬政府指控，尚待法院審理。",
+   "significance": "本件把 11 月 12 日之扣押推進到終局沒收程序，也是穩定幣發行人凍結機制配合執法之重要實例。應留意第三人（含幣安）是否主張權利、法院沒收判決及返還程序，以及 OFAC 是否另為制裁指定。",
+   "editorNote": "本網頁助理 註：本則依 Bitcoin.com 刊載之 Kelman Law 律師專欄撰寫；該專欄所附司法部新聞稿及起訴狀連結，本網頁助理未能開啟核對全文，數額及 Circle 配合事項均出自專欄轉述。",
+   "tags": [
+    "洗錢防制",
+    "穩定幣",
+    "USDC",
+    "北韓",
+    "幣安",
+    "司法部",
+    "沒收",
+    "美國"
+   ],
+   "related": [
+    "2026-11-13-fin-doj-binance-hack-seizure-facestealer"
+   ],
+   "sources": [
+    {
+     "label": "美國司法部新聞稿（哥倫比亞特區聯邦檢察署）",
+     "url": "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north",
+     "official": true
+    },
+    {
+     "label": "民事沒收起訴狀全文（PDF）",
+     "url": "https://www.justice.gov/usao-dc/media/1473936/dl",
+     "official": true
+    },
+    {
+     "label": "Bitcoin.com「This Week in Crypto Law」專欄",
+     "url": "https://news.bitcoin.com/regulation-and-legal/this-week-in-crypto-law-november-29-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-11-30T23:31:08+08:00"
+  },
+  {
+   "id": "2026-11-17-fin-fsb-2027-priorities-stablecoins-ai",
+   "court": "FSB",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "金融穩定委員會（FSB）",
+   "outletCode": "FSB",
+   "date": "2026-11-17",
+   "eventDate": "2026-11-17",
+   "importance": 1,
+   "author": "",
+   "title": "金融穩定委員會全會公布 2027 年工作重點，將人工智慧與全球穩定幣列為優先事項",
+   "shortTitle": "FSB 將 AI、全球穩定幣列 2027 重點",
+   "point": "擬盤點各國穩定幣監理跨境互動，並研議 AI 與詐欺之關聯，工作計畫明年初公布",
+   "titleOriginal": "FSB sets out its priorities for 2027",
+   "caseRef": "Press release 17/2026",
+   "tldr": "負責協調各國金融監理的 FSB 開完年度全會，宣布 2027 年重點包括人工智慧和全球穩定幣。穩定幣方面，要盤點各國規範跨境怎麼互相作用；AI 方面，認為先進 AI 模型提高了金融體系風險，要研究營運韌性和 AI 詐欺。",
+   "memo": "金融穩定委員會（FSB）於 2026 年 11 月 16 日至 17 日在巴塞爾舉行全會，並於 11 月 17 日公布 2027 年工作重點，包括人工智慧、全球穩定幣、非銀行金融中介及 G20 強化跨境支付路線圖。全會討論 FSB 穩定幣工作成果及 2027 年後續步驟，包括盤點各法域監理架構之跨境互動；另指出先進 AI 模型增加金融體系風險，並研議營運韌性及 AI 與詐欺之關聯等工作。完整 2027 年工作計畫預定於 2027 年初公布。",
+   "context": "FSB 於 2023 年發布加密資產活動及全球穩定幣安排之高階建議，並於 2025 年 10 月公布落實情形之主題同儕檢視；2026 年 10 月另發布全球穩定幣跨境脆弱性報告及金融機構負責任採用 AI 之健全實務最終報告。",
+   "facts": [
+    "全會於 2026 年 11 月 16 日至 17 日在巴塞爾舉行，新聞稿編號 17/2026。",
+    "2027 年重點包括 AI、全球穩定幣、非銀行金融中介及 G20 跨境支付路線圖。",
+    "穩定幣後續工作包括盤點各法域監理架構之跨境互動。",
+    "AI 方面擬研議營運韌性及 AI 與詐欺之關聯。",
+    "完整工作計畫預定 2027 年初公布。"
+   ],
+   "issues": [
+    "各國穩定幣規範不一致時，跨境發行與流通如何協調監理？",
+    "先進 AI 模型帶來之營運韌性與詐欺風險，是否需新的國際標準？"
+   ],
+   "holding": "・優先事項：AI、全球穩定幣、非銀行金融中介、跨境支付。\n・穩定幣：2027 年盤點跨境監理架構之互動。\n・AI：先進 AI 模型增加金融體系風險，研議營運韌性及 AI 與詐欺。",
+   "significance": "FSB 工作重點將影響 G20 及各國 2027 年穩定幣與 AI 監理議程；應留意 2027 年初公布之完整工作計畫及跨境穩定幣盤點之範圍。",
+   "editorNote": "本網頁助理 註：本則於 11 月 30 日補錄（FSB 新聞稿發布於 11 月 17 日，先前各次未收錄）。",
+   "tags": [
+    "穩定幣",
+    "人工智慧",
+    "跨境支付",
+    "FSB",
+    "國際"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "FSB 新聞稿（17/2026）",
+     "url": "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-11-30T23:31:08+08:00"
   }
  ],
  "agenda": [
@@ -14432,6 +14618,26 @@
    "url": "https://www.ctee.com.tw/news/20261128700044-439901",
    "relatedId": "2026-11-28-fin-tw-fsc-cyber-resilience-blueprint",
    "caseId": ""
+  },
+  {
+   "id": "2026-11-30-fed-r1899-genius-comment-deadline",
+   "date": "2026-11-30",
+   "court": "FED",
+   "title": "聯準會 GENIUS Act 施行規則草案（R-1899）意見徵詢截止",
+   "note": "美東時間；草案涵蓋準備資產、資本及未投保州特許機構轉換與豁免程序",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
+   "relatedId": "2026-11-30-fin-nydfs-fed-genius-state-return",
+   "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "2026-12-07-us-kalshi-nj-cert-reply",
+   "date": "2026-12-07",
+   "court": "US",
+   "title": "美國最高法院紐澤西州訴 Kalshi 案（No. 26-299）：Kalshi 對調卷聲請之答辯期限",
+   "note": "依 CoinDesk 報導；是否受理之決定或於 2027 年 1 月前後作成",
+   "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "relatedId": "",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -14444,7 +14650,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；依報導 FDIC 與 FinCEN 最終規則已於 11 月 16 日、18 日送白宮 OIRA 審查；財政部其他施行規則仍在訂定，六名參議員 11 月 18 日促其給予州發行人安全港。"
+   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；依報導 FDIC 與 FinCEN 最終規則已送白宮 OIRA 審查；聯準會 R-1899 草案意見期限 11 月 30 日屆滿，紐約州金融服務署依報導請求容許發行量降至 100 億美元以下者回歸州監理；財政部其他施行規則仍在訂定。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -14609,7 +14815,7 @@
    "nameOriginal": "Binance October 2026 hack – regulatory and enforcement response",
    "caseRef": "",
    "summary": "幣安於 2026 年 10 月 29 日前後遭竊約 63 億美元虛擬資產，引發各國執法機關追查洗錢及監理機關對境外交易所、保管與穩定幣凍結機制之檢討。",
-   "status": "FBI 10 月 31 日認定北韓 TraderTraitor 為主謀；依報導司法部 11 月 12 日取得法院授權扣押或限制處分逾 12 億美元遭竊資產；幣安 11 月 18 日宣布取得 ADGM 法院全球凍結令及交付令，以追回已遭凍結之資產；尚未見 OFAC 制裁指定。"
+   "status": "FBI 10 月 31 日認定北韓 TraderTraitor 為主謀；司法部 11 月 12 日取得法院授權扣押或限制處分逾 12 億美元遭竊資產，並依報導於 11 月 23 日就逾 11 億美元遭凍結 USDC 提起民事沒收訴訟；幣安 11 月 18 日取得 ADGM 法院全球凍結令；尚未見 OFAC 制裁指定。"
   },
   {
    "id": "us-perpetual-futures-jurisdiction",
