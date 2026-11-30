@@ -1,11 +1,228 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-23T08:12:45+08:00",
-  "lastRunLocal": "2026-11-23 08:12",
-  "lastRunNote": "新增每週重點（11 月 16 日至 22 日）：國際公法 25 則、國際仲裁法 17 則、跨國鎮壓 23 則、Fintech Law 39 則"
+  "lastRun": "2026-11-30T08:12:34+08:00",
+  "lastRunLocal": "2026-11-30 08:12",
+  "lastRunNote": "新增每週重點（11 月 23 日至 29 日）：國際公法 19 則、國際仲裁法 6 則、跨國鎮壓 15 則、Fintech Law 34 則"
  },
  "issues": [
+  {
+   "id": "2026-11-23",
+   "from": "2026-11-23",
+   "to": "2026-11-29",
+   "published": "2026-11-30",
+   "title": "本週重點｜11 月 23 日至 29 日",
+   "lead": "本週國際公法以歐洲人權法院大法庭就白俄羅斯邊境推回宣判、國際海洋法法庭駁回阿根廷油田臨時措施聲請為主，國際刑事法院則在締約國大會前面對塔吉克退約；國際仲裁法方面，美國法院支持執行 Stabil 對俄羅斯的克里米亞判斷，YPF 案依報導轉向 ICSID。跨國鎮壓方面，新北地檢署起訴受境外委託恐嚇「習唯呢」賣家者，聯合國專家促越南說明越新黨成員遭擄案；Fintech Law 方面，南韓公布並提出數位資產基本法，CFTC 通過預測市場資料申報規則。",
+   "sections": [
+    {
+     "section": "pil",
+     "count": 19,
+     "summary": "本週國際公法以歐洲人權法院大法庭就白俄羅斯邊境推回三案宣判，以及國際海洋法法庭駁回阿根廷的福克蘭油田臨時措施聲請為主。緬甸種族滅絕判決的後續持續發酵：英國承認並制裁緬甸將領，緬甸總統稱不會全部履行，多篇評論檢視防止義務、人道法與賠償問題。國際刑事法院方面，締約國大會前有塔吉克退約、日本預繳分攤款、美國法院永久禁止以制裁限制言論，以及美聯社對法官品格審查的調查。",
+     "highlights": [
+      {
+       "itemId": "2026-11-24-ecthr-belarus-pushbacks-gc-judgments",
+       "note": "首度以大法庭處理「移民工具化」下的推回：遣返本身不當然違法，但須事前辨識脆弱與高風險者。"
+      },
+      {
+       "itemId": "2026-11-28-itlos-argentina-uk-pm-rejected",
+       "note": "法庭認請求須先決定群島主權，仲裁庭初步欠缺管轄權；油田得續推進，案件轉入仲裁庭組成階段。"
+      },
+      {
+       "itemId": "2026-11-23-other-tajikistan-icc-withdrawal",
+       "note": "依路透社為美國施壓以來第四個退約國，一年後生效；同週日本宣布預繳分攤款，均為締約國大會背景。"
+      },
+      {
+       "itemId": "2026-11-23-other-uk-sanctions-myanmar-genocide",
+       "note": "英國以承認與制裁回應國際法院判決；同週緬甸總統稱不履行判決中「不適當」要求，落實前景不明。"
+      },
+      {
+       "itemId": "2026-11-24-other-sdny-icc-sanctions-permanent-injunction",
+       "note": "禁制令不限於原告，以言論協助 ICC 者在美免受服務禁止條款執行；既有制裁指定不受影響。"
+      },
+      {
+       "itemId": "2026-11-25-other-ph-sc-duterte-habeas-moot",
+       "note": "法院以杜特蒂已由 ICC 羈押認聲請無實益，未就逮捕移送合法性表態；海牙審判 11 月 30 日開庭。"
+      }
+     ]
+    },
+    {
+     "section": "arb",
+     "count": 6,
+     "summary": "本週國際仲裁法收錄較少，以俄羅斯與阿根廷相關爭端為主：美國聯邦地院支持執行 Stabil 對俄羅斯的克里米亞判斷，YPF 前股東則依報導轉向 ICSID 求償約 144 億美元。另有 Tullow 與迦納和解稅務仲裁、Sarama 訴布吉納法索進入最後書狀階段，以及北京仲裁委員會揭露指引草案與 ICSID 契約型仲裁數據兩篇實務評論。",
+     "highlights": [
+      {
+       "itemId": "2026-11-25-arb-ddc-stabil-v-russia-crimea-award-enforced",
+       "note": "法院承認瑞士法院判決具爭點排除效力，俄方難在各執行地重複爭執條約適用；俄方仍可上訴。"
+      },
+      {
+       "itemId": "2026-11-25-arb-burford-argentina-ypf-icsid",
+       "note": "美國判決遭推翻後，股東改循投資仲裁；依阿根廷媒體報導，是否登記、案號與所依條約仍待確認。"
+      },
+      {
+       "itemId": "2026-11-24-arb-tullow-ghana-tax-settlement",
+       "note": "ICC 仲裁敗訴後的履行安排，並了結另一件稅務仲裁，部分以未來天然氣收益抵稅；尚待迦納國會核准。"
+      },
+      {
+       "itemId": "2026-11-26-arb-sarama-v-burkina-faso-update",
+       "note": "依公司公告，求償更新為約 2.45 億美元，政府最後書狀 12 月 1 日到期，判斷最快 2027 年下半年。"
+      },
+      {
+       "itemId": "2026-11-23-arb-kab-bac-arbitrator-disclosure-guidelines",
+       "note": "作者肯定草案較 IBA 指引貼近情境，建議由當事人分擔揭露資助者等關係，並防範策略性迴避。"
+      },
+      {
+       "itemId": "2026-11-24-arb-kab-icsid-contract-based-data",
+       "note": "ICSID 人員指契約型案件申請人勝訴 66%、高於整體 49%，審理也較快，但結果仍取決於個別契約。"
+      }
+     ]
+    },
+    {
+     "section": "tnr",
+     "count": 15,
+     "summary": "本週跨國鎮壓以台灣新北地檢署起訴受境外委託恐嚇「習唯呢」賣家的幫派成員、聯合國專家要求越南說明越新黨成員遭擄經過為主，陸委會諮詢委員並建議研議反制跨境鎮壓專法。國際刑警組織香港大會前，報告指中港濫用紅色通緝；伊朗相關有 IISS 報告稱其在歐行動升高，聯合國大會第三委員會則首度就跨國鎮壓舉辦專題邊會。",
+     "highlights": [
+      {
+       "itemId": "2026-11-26-tnr-winnie-xi-vendor-threats-indictment",
+       "note": "檢方指幫派成員受境外不明人士委託恐嚇賣家下架；為台灣近月第四起檢方明指受境外委託的恐嚇案。"
+      },
+      {
+       "itemId": "2026-11-26-tnr-un-experts-viet-tan-transboundary-abduction",
+       "note": "聯合國特別程序首度就本案表態，認可能屬跨境擄人與強迫失蹤；越南則稱三人係非法入境被捕。"
+      },
+      {
+       "itemId": "2026-11-25-tnr-red-notice-trap-report",
+       "note": "報告指中國以紅色通緝追捕海外批評者，香港亦循同一管道；選在國際刑警組織香港大會前發布。"
+      },
+      {
+       "itemId": "2026-11-26-tnr-iiss-iran-external-ops-europe",
+       "note": "報告稱伊朗在歐行動 2 月後大增、目標轉向猶太社群；同週希臘媒體引情報稱該國案潛在目標多達 50 個。"
+      },
+      {
+       "itemId": "2026-11-23-tnr-mwaipaya-dci-amin-summoned",
+       "note": "警察總長否認警方涉入後，法院命刑事調查局局長 12 月 1 日到庭說明，將檢驗調查有無進展。"
+      },
+      {
+       "itemId": "2026-11-25-tnr-wang-hai-stranded-south-korea",
+       "note": "王海稱護照遭註銷、帳戶遭凍結，南韓駁回其難民申請、上訴中；中國外交部稱不知情。"
+      }
+     ]
+    },
+    {
+     "section": "fin",
+     "count": 34,
+     "summary": "本週 Fintech Law 以南韓公布並提出《數位資產基本法》最受矚目；美國預測市場方面，CFTC 通過事件合約資料申報最終規則，Kalshi 在新墨西哥遭原住民族取得禁制令，紐約州法院則駁回州政府限制令、猶他州撤回刑事指控。立法上烏克蘭通過虛擬資產市場法、西班牙賦予金融情報中心凍結加密帳戶權限；台灣央行預告穩定幣準備金繳存辦法草案，歐洲央行亦將 DLT 平台資產納入合格擔保品。",
+     "highlights": [
+      {
+       "itemId": "2026-11-24-fin-korea-daba-government-bill",
+       "note": "政府版草案開放境內 ICO、韓元穩定幣初期限銀行過半聯盟發行；11 月 26 日送入國會，尚待審議。"
+      },
+      {
+       "itemId": "2026-11-24-fin-dnm-tribes-kalshi-injunction",
+       "note": "依評論為法院首度依 IGRA 限制運動合約；同週紐約州法院駁回限制令，猶他州撤回刑事指控。"
+      },
+      {
+       "itemId": "2026-11-25-fin-cftc-event-contract-reporting-rule",
+       "note": "首部專門針對預測市場的資料申報規則，以正式規範取代長期依賴的不採取行動函個案豁免。"
+      },
+      {
+       "itemId": "2026-11-25-fin-ukraine-rada-adopts-virtual-assets-law",
+       "note": "業者須向證券委員會申請執照，個人獲利課稅，依報導 2027 年 7 月上路；尚待總統簽署公布。"
+      },
+      {
+       "itemId": "2026-11-25-fin-spain-sepblac-crypto-suspension",
+       "note": "金融情報中心得不經法院短期暫停銀行、支付及加密資產帳戶，2027 年 1 月 25 日生效，尚待眾議院確認。"
+      },
+      {
+       "itemId": "2026-11-25-fin-cbc-stablecoin-reserve-draft",
+       "note": "仍為預告草案：穩定幣流通逾門檻部分須按月存入央行專戶、不計息，與金管會子法共構發行規範。"
+      }
+     ]
+    }
+   ],
+   "ahead": [
+    {
+     "date": "2026-11-30",
+     "section": "pil",
+     "court": "ICC",
+     "title": "杜特蒂危害人類罪審判開庭",
+     "note": "第三審判分庭；海牙時間上午 10 時於第一法庭開庭，檢方開場陳述 6 小時、被害人代理人 3 小時，網站延遲 30 分鐘直播。",
+     "url": "https://icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
+    },
+    {
+     "date": "2026-11-30",
+     "section": "pil",
+     "court": "ICC",
+     "title": "國際刑事法院締約國大會第 25 屆會議（至 12 月 7 日）",
+     "note": "因美國簽證限制，由紐約改在海牙舉行；將改選六名法官並審議預算",
+     "url": "https://asp.icc-cpi.int/"
+    },
+    {
+     "date": "2026-11-30",
+     "section": "tnr",
+     "court": "CN",
+     "title": "第 94 屆國際刑警組織（INTERPOL）大會在香港舉行",
+     "note": "11 月 30 日至 12 月 3 日，香港會議展覽中心；首次在香港舉辦。人權團體關注政治性紅色通緝與對海外港人懸紅議題。",
+     "url": "https://www.interpol.int/News-and-Events/Events/2026/94th-INTERPOL-General-Assembly"
+    },
+    {
+     "date": "2026-12-01",
+     "section": "pil",
+     "court": "ECtHR",
+     "title": "烏克蘭赫爾辛基人權聯盟代表十名烏克蘭兒童訴俄羅斯：小法庭宣判",
+     "note": "歐洲人權法院 11 月 23 日公告，史特拉斯堡",
+     "url": "https://www.echr.coe.int/w/ukrainian-helsinki-human-rights-union-on-behalf-of-ten-ukrainian-children-v.-russia-2"
+    },
+    {
+     "date": "2026-12-01",
+     "section": "arb",
+     "court": "NEWS",
+     "title": "Sarama 訴布吉納法索：被申請國再答辯書提出期限",
+     "note": "ICSID 程序；依申請人公告",
+     "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/sarama-provides-update-on-arbitration-and-riedel-exploration-1297723"
+    },
+    {
+     "date": "2026-12-01",
+     "section": "tnr",
+     "court": "OTHER",
+     "title": "刑事調查局局長 Amin 到庭報告 Mwaipaya 失蹤案調查（肯亞高等法院）",
+     "note": "奈洛比高等法院；報導未載時間，日期可能變動。",
+     "url": "https://www.kenyans.co.ke/news/129602-dci-boss-mohamed-amin-summoned-over-disappearance-tanzanian-activist-twaha-mwaipaya"
+    },
+    {
+     "date": "2026-12-03",
+     "section": "fin",
+     "court": "KR",
+     "title": "南韓國會政務委員會《數位資產基本法》公聽會",
+     "note": "首爾時間上午 10 時（依報導）",
+     "url": "https://crypto.news/south-korea-sets-dec-3-hearing-for-landmark-digital-asset-bill/"
+    },
+    {
+     "date": "2026-12-14",
+     "section": "arb",
+     "court": "LAW",
+     "title": "UNCITRAL 第二工作組第 84 屆會議：研議將投資爭端補充規定納入 UNCITRAL 仲裁規則",
+     "note": "維也納，2026 年 12 月 14–16 日及 18 日（17 日休會），14 日上午 10 時開幕",
+     "url": "https://uncitral.un.org/sites/default/files/2026-10/wp-245_advance_copy.pdf"
+    },
+    {
+     "date": "2026-12-16",
+     "section": "fin",
+     "court": "TW",
+     "title": "《虛擬資產服務法》虛擬資產服務商子法草案預告期間屆滿",
+     "note": "依蕃新聞轉載報導，證期局所列預告期間為 11 月 6 日至 12 月 16 日；以金管會公告為準",
+     "url": "https://n.yam.com/Article/20261107597260"
+    },
+    {
+     "date": "2027-01-07",
+     "section": "fin",
+     "court": "US",
+     "title": "紐約州訴 Kalshi 案初步禁制令聽審",
+     "note": "依 Forbes 報導法官提出 1 月 7 日或 8 日，日期以排程命令為準，可能變動。",
+     "url": ""
+    }
+   ],
+   "note": "本期由本網頁助理依本站 2026 年 11 月 23 日至 29 日收錄的動態整理；各則下方的短評是本網頁助理的觀察，非來源內容。完整內容與出處請點入各則。"
+  },
   {
    "id": "2026-11-16",
    "from": "2026-11-16",
