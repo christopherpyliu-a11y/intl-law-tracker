@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-30T23:31:08+08:00",
-  "lastRunLocal": "2026-11-30 23:31",
+  "lastRun": "2026-12-01T07:28:39+08:00",
+  "lastRunLocal": "2026-12-01 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（政策動態 1、執法案件 1）、國際組織 1（政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 1（司法案件 1）、亞太與其他 1（法規發布 1）"
  },
  "items": [
   {
@@ -1491,7 +1491,8 @@
     "美國"
    ],
    "related": [
-    "2026-10-27-fin-cftc-sues-utah-prediction-markets"
+    "2026-10-27-fin-cftc-sues-utah-prediction-markets",
+    "2026-11-30-fin-states-amicus-ct-kalshi-coinbase-cftc-swap-letters"
    ],
    "sources": [
     {
@@ -4956,7 +4957,8 @@
     "2026-11-02-fin-illinois-prediction-markets-injunction-appeal",
     "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
     "2026-11-05-fin-cftc-impartial-access-geofencing",
-    "2026-11-20-fin-sdny-remands-ny-v-kalshi"
+    "2026-11-20-fin-sdny-remands-ny-v-kalshi",
+    "2026-11-30-fin-states-amicus-ct-kalshi-coinbase-cftc-swap-letters"
    ],
    "sources": [
     {
@@ -6546,7 +6548,8 @@
     "俄羅斯"
    ],
    "related": [
-    "2026-11-13-fin-bank-of-russia-organised-crypto-trading"
+    "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
+    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban"
    ],
    "sources": [
     {
@@ -11366,7 +11369,8 @@
     "俄羅斯"
    ],
    "related": [
-    "2026-11-06-fin-bank-of-russia-retail-crypto-access"
+    "2026-11-06-fin-bank-of-russia-retail-crypto-access",
+    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban"
    ],
    "sources": [
     {
@@ -13896,6 +13900,146 @@
     }
    ],
    "addedAt": "2026-11-30T23:31:08+08:00"
+  },
+  {
+   "id": "2026-11-30-fin-states-amicus-ct-kalshi-coinbase-cftc-swap-letters",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國；美國加州；美國康乃狄克州",
+   "outlet": "美國加州檢察總長辦公室",
+   "outletCode": "CA-AG",
+   "date": "2026-11-30",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "加州檢察總長加入跨黨派多州聯盟，就康乃狄克州對 Kalshi、Coinbase 執行博弈法之訴訟提出兩份法院之友書狀，並就 CFTC「交換」定義規則草案及暫行最終規則提出意見函",
+   "shortTitle": "多州聯盟挺康州對 Kalshi、Coinbase 執法",
+   "point": "加州第 12、13 度加入法院之友書狀，並致函 CFTC 指博弈排除暫行規則越權",
+   "titleOriginal": "Predictably, Attorney General Bonta Defends State Gambling Laws Once Again",
+   "caseRef": "",
+   "tldr": "加州檢察總長宣布和其他州的檢察長一起，支持康乃狄克州用州賭博法管 Kalshi 和 Coinbase 的預測市場，主張聯邦法不能排除州法。另外也寫信給 CFTC，反對它把運動投注等事件合約界定為受聯邦監理的「交換」，並批評其排除賭場型博弈的暫行規則程序有瑕疵、超越權限。",
+   "memo": "依美國加州檢察總長辦公室 2026 年 11 月 30 日新聞稿，加州檢察總長 Rob Bonta 加入兩個跨黨派多州檢察長聯盟，分別就康乃狄克州對預測市場業者 Kalshi 及 Coinbase 執行州運動博弈及賭博法之訴訟提出法院之友書狀，主張以聯邦法優先排除州賭博法於預測市場業者並不適當；並就美國商品期貨交易委員會（CFTC）擬擴張《商品交易法》「交換」定義以涵蓋運動投注之規則草案，及「進一步定義交換以排除賭場型博弈產品」之暫行最終規則提出意見函，主張該暫行最終規則恣意專斷、程序有瑕疵且逾越 CFTC 法定權限。",
+   "context": "Kalshi、Coinbase 等業者主張其經 CFTC 指定契約市場上市之事件合約屬《商品交易法》下之「交換」，由 CFTC 專屬管轄並優先排除州博弈法；多州則以州賭博法執法或起訴。康乃狄克州於 2026 年 8 月起訴 Kalshi，Kalshi 與 Coinbase 亦分別對康州主管機關提起訴訟。\n聯邦第二巡迴上訴法院於 2026 年 11 月 3 日駁回 Kalshi 與 Coinbase 對紐約州及康州之上訴期間禁制令聲請，上訴實體仍待審理。\nCFTC 於 2026 年 10 月 9 日發布暫行最終規則，將州許可之運動投注及賭場遊戲等博弈產品排除於「交換」之外，同日提出規則草案擬明文將以運動、政治等事件為標的之合約納入「交換」定義（91 FR 65969 等）。",
+   "facts": [
+    "加州檢察總長辦公室於 2026 年 11 月 30 日發布新聞稿。",
+    "加州加入兩個跨黨派多州聯盟，分別就康乃狄克州對 Kalshi 及對 Coinbase 之案件提出法院之友書狀，支持康州執行州運動博弈及賭博法。",
+    "新聞稿稱此為加州第 12 及第 13 次加入多州法院之友書狀對抗 Kalshi 及類似業者。",
+    "加州另提出兩份致 CFTC 之意見函：一就擴張「交換」定義以涵蓋運動投注之規則草案，一就「進一步定義交換以排除賭場型博弈產品」之暫行最終規則。",
+    "新聞稿所列參與州包括阿拉巴馬、亞利桑那、伊利諾、路易斯安那、麻薩諸塞、密西根、內華達、紐澤西、紐約、俄亥俄、華盛頓等州。"
+   ],
+   "issues": [
+    "《商品交易法》是否優先排除州博弈法對預測市場業者之適用？",
+    "CFTC 以暫行最終規則（未經事前意見徵詢）界定「交換」範圍是否符合《行政程序法》並在其法定權限內？",
+    "運動事件合約應定性為交換或運動博弈？"
+   ],
+   "holding": "・法院之友書狀：支持康州執行州運動博弈及賭博法，主張聯邦法優先排除州賭博法於預測市場業者並不適當。\n・對規則草案之意見：反對將運動投注納入《商品交易法》之「交換」定義。\n・對暫行最終規則之意見：主張該規則恣意專斷、程序有瑕疵，且逾越 CFTC 法定權限。",
+   "significance": "各州持續以法院之友書狀及行政程序意見集體對抗 CFTC 與預測市場業者之聯邦優先主張；州方對 CFTC 暫行最終規則之程序與權限質疑，可能成為日後就該規則提起司法審查之基礎。應留意第二巡迴上訴法院就康州、紐約州案之實體判決，以及 CFTC 是否修正或確定「交換」定義規則。",
+   "editorNote": "本網頁助理 註：本則依加州檢察總長辦公室新聞稿撰寫；新聞稿所附兩份法院之友書狀及兩份意見函（PDF）本網頁助理未能開啟核對，故書狀提出之法院、案號、聯署州數及意見函日期均未載明。以下為本網頁助理補充，非來源內容：康州相關案件之上訴目前繫屬聯邦第二巡迴上訴法院，書狀可能係於該等上訴案提出，惟新聞稿未明示。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "交換定義",
+    "州博弈法",
+    "聯邦優先",
+    "CFTC",
+    "Kalshi",
+    "Coinbase",
+    "加州",
+    "康乃狄克州",
+    "美國"
+   ],
+   "related": [
+    "2026-10-09-fin-cftc-event-contracts-swap-definition",
+    "2026-11-03-fin-second-circuit-denies-kalshi-coinbase-injunction"
+   ],
+   "sources": [
+    {
+     "label": "加州檢察總長新聞稿",
+     "url": "https://oag.ca.gov/news/press-releases/predictably-attorney-general-bonta-defends-state-gambling-laws-once-again",
+     "official": true
+    },
+    {
+     "label": "多州法院之友書狀全文（康州訴 Kalshi 案，PDF）",
+     "url": "https://oag.ca.gov/system/files/attachments/press-docs/kalshi-state-amicus.pdf",
+     "official": true
+    },
+    {
+     "label": "多州法院之友書狀全文（康州與 Coinbase 案，PDF）",
+     "url": "https://oag.ca.gov/system/files/attachments/press-docs/coinbase-state-amicus.pdf",
+     "official": true
+    },
+    {
+     "label": "各州就 CFTC 暫行最終規則之意見函全文（PDF）",
+     "url": "https://oag.ca.gov/system/files/attachments/press-docs/states-cftc-ifr-comment-letter-final.pdf",
+     "official": true
+    },
+    {
+     "label": "各州就交換定義規則草案之意見函全文（PDF）",
+     "url": "https://oag.ca.gov/system/files/attachments/press-docs/swaps-comment-letter-111826.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-01T07:28:39+08:00"
+  },
+  {
+   "id": "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
+   "court": "OTHER",
+   "kind": "法規發布",
+   "caseId": "",
+   "jurisdiction": "俄羅斯",
+   "outlet": "TokenPost；Tron Weekly",
+   "outletCode": "TP",
+   "date": "2026-11-30",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯央行暫停「不友好國家」非居民經俄國中介購買加密資產及境外移轉數位權利，期間六個月",
+   "shortTitle": "俄央行禁不友好國家非居民購買加密資產",
+   "point": "依報導自 12 月 1 日起為期六個月，在俄工作者以薪資額度內為例外",
+   "titleOriginal": "Russia's Central Bank Suspends Crypto Purchases for Some Nonresidents",
+   "caseRef": "",
+   "tldr": "俄羅斯央行依報導宣布，從 12 月 1 日起六個月內，來自美國、英國、歐盟等「不友好國家」的外國人，不能再透過俄國業者買加密資產或外國數位金融工具，也不能把數位權利移轉到國外。在俄國工作、薪資存入俄國銀行的人，可在薪資金額內購買。",
+   "memo": "依 TokenPost 及 Tron Weekly 2026 年 11 月 30 日報導，俄羅斯中央銀行宣布自 2026 年 12 月 1 日起六個月內，暫停「不友好國家」之非居民透過俄羅斯中介機構購買加密資產及外國數位金融工具，並禁止其將數位金融資產或其他數位權利移轉至境外（包括經由外國持有人帳戶），另暫停透過俄羅斯法域外資訊系統對該等國家首次購買者發行數位金融資產；於俄羅斯工作且薪資存入俄國信用機構帳戶者，得於薪資金額範圍內購買。依報導，其目的在防止規避既有之資金移轉出境限制。",
+   "context": "俄羅斯數位貨幣及數位權利相關立法主要條文於 2026 年 9 月 1 日施行；俄羅斯央行其後核發數位存管機構及加密資產交易所營運者執照，11 月 17 日起開放非專業投資人購買比特幣、以太幣及 USDT，並訂定交易所有組織加密資產交易規範（11 月 22 日起得開辦）。\n俄羅斯對「不友好國家」之非居民早已實施資金跨境移轉限制，並定期延長。",
+   "facts": [
+    "依報導，俄羅斯央行於 2026 年 11 月 30 日宣布本措施。",
+    "依報導，措施自 2026 年 12 月 1 日起實施，為期六個月；Tron Weekly 引述《莫斯科時報》稱至 2027 年 5 月 31 日。",
+    "依報導，受限對象為不友好國家之非居民個人及法人，報導舉美國、英國、歐盟成員國及烏克蘭為例。",
+    "依報導，限制內容包括：經俄羅斯中介購買加密資產及外國數位金融工具；將數位金融資產或其他數位權利移轉至境外；經俄羅斯法域外之資訊系統對該等國家首次購買者發行數位金融資產。",
+    "依報導，在俄工作且薪資存入俄國信用機構帳戶之外國人，得於薪資金額內購買加密資產，但此例外不及於數位權利之移轉。"
+   ],
+   "issues": [
+    "以加密資產規避資本管制與制裁之防堵範圍及執行可能性。",
+    "俄羅斯新設之合法加密資產交易市場對外國投資人之開放程度。"
+   ],
+   "holding": "・暫停不友好國家非居民經俄羅斯中介購買加密資產及外國數位金融工具。\n・禁止該等非居民將數位金融資產或其他數位權利移轉至境外，包括經外國持有人帳戶。\n・暫停經俄羅斯法域外資訊系統對該等國家首次購買者發行數位金融資產。\n・例外：在俄工作者得於存入俄國銀行之薪資金額內購買加密資產。",
+   "significance": "本措施顯示俄羅斯在建立國內合法加密資產市場之同時，將其納入既有資本管制架構，防止外國投資人藉加密資產移出資金。應留意 2027 年 5 月底是否延長，以及歐盟第 22 輪制裁套案與加密資產制裁工作小組對俄羅斯加密平台之因應。",
+   "editorNote": "本網頁助理 註：本則依 TokenPost 及 Tron Weekly 報導撰寫；俄羅斯央行原始公告本網頁助理未能找到並核對（Tron Weekly 所附央行連結經查為 2025 年 12 月之另一則資金移轉公告），亦未見報導載明法律依據或文號，故 eventDate 留空。TokenPost 未載明結束日，2027 年 5 月 31 日係 Tron Weekly 引述《莫斯科時報》之說法。",
+   "tags": [
+    "加密資產",
+    "資本管制",
+    "制裁",
+    "俄羅斯央行",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-11-06-fin-bank-of-russia-retail-crypto-access",
+    "2026-11-13-fin-bank-of-russia-organised-crypto-trading"
+   ],
+   "sources": [
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/65125",
+     "official": false
+    },
+    {
+     "label": "Tron Weekly 報導",
+     "url": "https://www.tronweekly.com/russia-imposes-six-month-crypto-restrictions/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T07:28:39+08:00"
   }
  ],
  "agenda": [
@@ -14638,6 +14782,16 @@
    "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
    "relatedId": "",
    "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "2027-05-31-other-russia-nonresident-crypto-ban-ends",
+   "date": "2027-05-31",
+   "court": "OTHER",
+   "title": "俄羅斯央行對不友好國家非居民購買加密資產之暫停措施屆期",
+   "note": "依報導之期間；俄羅斯央行可能延長",
+   "url": "https://www.tokenpost.com/news/regulation/65125",
+   "relatedId": "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -14782,7 +14936,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "猶他州檢察總長依報導於 Kalshi 暫停該州營運後撤回 14 項刑事指控（不具確定效力）；加州北區聯邦地院 11 月 25 日駁回 Robinhood 運動合約集體訴訟移付仲裁聲請，Gemini 同日於紐約南區聯邦地院遭提集體訴訟；紐約州初步禁制令依報導預定 2027 年 1 月審理。"
+   "status": "猶他州檢察總長依報導於 Kalshi 暫停該州營運後撤回 14 項刑事指控（不具確定效力）；加州北區聯邦地院 11 月 25 日駁回 Robinhood 運動合約集體訴訟移付仲裁聲請，Gemini 同日於紐約南區聯邦地院遭提集體訴訟；紐約州初步禁制令依報導預定 2027 年 1 月審理。多州跨黨派聯盟 11 月 30 日（加州新聞稿）就康乃狄克州對 Kalshi、Coinbase 之案件提出法院之友書狀支持州執法，並致函 CFTC 反對其交換定義規則草案及博弈排除暫行最終規則。"
   },
   {
    "id": "kr-tokenised-securities",
