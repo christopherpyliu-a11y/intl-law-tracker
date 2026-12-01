@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-01T23:09:47+08:00",
-  "lastRunLocal": "2026-12-01 23:09",
+  "lastRun": "2026-12-02T07:14:15+08:00",
+  "lastRunLocal": "2026-12-02 07:14",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：中國 1（國際組織 1）、塔吉克 1（倡議 1）"
+  "lastRunNote": "新增 1 則：中國 1（政府措施 1）；本次多數來源網站無法直接讀取，僅以搜尋結果查核"
  },
  "items": [
   {
@@ -9217,6 +9217,80 @@
     }
    ],
    "addedAt": "2026-12-01T23:09:47+08:00"
+  },
+  {
+   "id": "2026-12-01-tnr-uk-summons-china-envoy-stun-batons",
+   "court": "CN",
+   "kind": "政府措施",
+   "caseId": "london-embassy-stun-batons",
+   "jurisdiction": "英國",
+   "outlet": "美聯社",
+   "outletCode": "AP",
+   "date": "2026-12-01",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "英國召見中國駐英大使，就使館警衛被控持非法電擊警棍威嚇抗議者表達抗議，並禁止涉事警衛返英；藏人媒體稱中方阻擋警方調查",
+   "shortTitle": "英國召見中國大使抗議電擊棍事件",
+   "point": "報導稱涉事使館警衛不得再返英；藏人媒體指中方阻擋英國警方調查",
+   "titleOriginal": "UK summons China's ambassador over alleged use of stun weapon by embassy guards during protests",
+   "caseRef": "",
+   "tldr": "英國政府 12 月 1 日前後召見中國駐英大使，因為中國駐倫敦使館的警衛被指控在抗議活動中拿出英國法律禁止的電擊警棍威嚇抗議者。多家英國媒體報導，涉事警衛今後不得再回到英國；藏人媒體則稱中方阻擋了英國警方對此事的調查。",
+   "memo": "依美聯社及英國媒體 2026 年 12 月 1 日報導，英國政府就中國駐倫敦使館警衛被控於抗議活動中持英國法律禁止之電擊警棍威嚇抗議者一事，召見中國駐英大使表達抗議，並據報禁止涉事警衛再返回英國。依西藏流亡媒體 Phayul 報導，中方阻擋英國警方就該事件對藏人抗議者之調查。英國警方曾於 2026 年 7 月就使館人員持電擊警棍威嚇藏人抗議者之指控展開調查。中方回應尚待查證。",
+   "context": "2026 年 7 月，英國警方就藏人抗議者指控中國駐倫敦使館人員持電擊警棍威嚇一事展開調查（ANI、Phayul 報導）。英國法律將電擊類武器列為禁止持有之武器。\n使館館舍及外交人員依《維也納外交關係公約》享有不可侵犯權與豁免，地主國警方調查使館人員須視其豁免地位及派遣國是否放棄豁免而定。\n2022 年 10 月中國駐曼徹斯特總領事館人員毆打香港抗議者後，英國亦曾召見中國外交官，中方其後撤回 6 名外交人員。",
+   "facts": [
+    "依美聯社 12 月 1 日報導標題，英國召見中國駐英大使，起因是中國使館警衛被指控在抗議活動中使用電擊武器。",
+    "依 Yahoo News UK、Brit Brief 等報導標題，抗議者稱在倫敦中國使館館舍遭電擊武器威嚇；英國政府稱相關行為「不可接受」。",
+    "依 London Business News 與 London Crime News 報導標題，涉事使館警衛被禁止返回英國；GB News 報導標題稱由 Ed Miliband 出面召見。",
+    "依 Phayul 報導標題，中國阻擋英國警方就電擊警棍威嚇藏人抗議者一事的調查。",
+    "英國警方 2026 年 7 月曾就中國使館人員持電擊警棍威嚇藏人抗議者的指控展開調查（ANI 2026 年 7 月 18 日報導）。"
+   ],
+   "issues": [
+    "外國使館警衛在地主國持禁用武器威嚇抗議者，地主國在外交豁免下可採取哪些法律與外交措施（召見、宣布不受歡迎人物、拒發簽證）？",
+    "派遣國拒絕配合或放棄豁免時，受害抗議者能否獲得任何司法救濟？"
+   ],
+   "holding": "・英國政府召見中國駐英大使，就使館警衛被控持電擊武器威嚇抗議者表達抗議。\n・多家英國媒體報導，涉事警衛不得再返回英國。\n・藏人媒體 Phayul 稱中方阻擋英國警方調查。\n・截至本則撰寫時，未能查得中國使館或外交部回應的具體內容。",
+   "significance": "此事件發生在英國 2026 年 1 月批准中國在倫敦皇家鑄幣局舊址興建大型新使館之後，可留意英國是否進一步採取宣布不受歡迎人物等措施、中方是否反制，以及倫敦警察廳調查能否推進。",
+   "editorNote": "本網頁助理 註：本次執行無法開啟各報導全文，本則僅依美聯社、Phayul、GB News 等多家媒體的標題與摘要撰寫，召見的確切日期、抗議活動的時間地點與參與群體（藏人或其他群體）、出面官員職銜及中方回應均待查證，已將事件日期留空；後續將依全文補正。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "英國",
+    "西藏",
+    "使館",
+    "電擊警棍",
+    "召見大使",
+    "外交豁免"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "美聯社報導（Washington Times 轉載）",
+     "url": "https://www.washingtontimes.com/news/2026/dec/1/britain-summons-chinas-ambassador-alleged-use-stun-weapon-embassy/",
+     "official": false
+    },
+    {
+     "label": "Phayul 報導（中方阻擋警方調查）",
+     "url": "https://phayul.com/2026/12/china-blocks-uk-police-probe-into-alleged-use-of-stun-batons-against-tibetan-protesters/",
+     "official": false
+    },
+    {
+     "label": "London Business News 報導（警衛禁止返英）",
+     "url": "https://londonlovesbusiness.com/chinese-embassy-guards-barred-from-returning-after-alleged-threats-against-protesters-with-stun-batons/",
+     "official": false
+    },
+    {
+     "label": "GB News 報導",
+     "url": "https://gbnews.com/politics/chinese-ambassador-summoned-ed-miliband-unacceptable-use-illegal-stun-weapons",
+     "official": false
+    },
+    {
+     "label": "ANI 報導（2026 年 7 月警方調查）",
+     "url": "https://www.aninews.in/news/world/asia/uk-police-investigate-claims-chinese-embassy-staff-used-stun-batons-on-tibetan-protesters20260718132041/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-02T07:14:15+08:00"
   }
  ],
  "agenda": [
@@ -9595,6 +9669,17 @@
    "caseRef": "",
    "summary": "尼加拉瓜流亡者在哥斯大黎加遭跟監、威脅乃至殺害的指控，以及哥國與美洲人權委員會的回應。",
    "status": "哥國檢察署 2026 年 11 月 16 日首度承認跨國鎮壓並協調保護約 10 名受預防措施保障者；Samcam 遭殺害案預計 2027 年審理。"
+  },
+  {
+   "id": "london-embassy-stun-batons",
+   "type": "案件",
+   "court": "CN",
+   "forum": "英國外交部、倫敦警察廳",
+   "name": "中國駐英使館警衛電擊警棍威嚇抗議者案",
+   "nameOriginal": "Chinese embassy guards' alleged use of stun batons against protesters (London)",
+   "caseRef": "",
+   "summary": "中國駐倫敦使館警衛被控持英國禁用的電擊警棍威嚇抗議者（包括藏人），英國警方 2026 年 7 月起調查。",
+   "status": "英國 2026 年 12 月 1 日前後召見中國駐英大使並據報禁止涉事警衛返英；藏人媒體稱中方阻擋警方調查，中方回應待查。"
   }
  ]
 }
