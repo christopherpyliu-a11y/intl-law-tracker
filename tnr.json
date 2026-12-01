@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-01T07:14:23+08:00",
-  "lastRunLocal": "2026-12-01 07:14",
+  "lastRun": "2026-12-01T23:09:47+08:00",
+  "lastRunLocal": "2026-12-01 23:09",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：尼加拉瓜 1（政府措施 1）、伊朗 1（調查報導 1，補列 11 月 12 日報導）"
+  "lastRunNote": "新增 2 則：中國 1（國際組織 1）、塔吉克 1（倡議 1）"
  },
  "items": [
   {
@@ -568,7 +568,9 @@
     "維吾爾",
     "引渡"
    ],
-   "related": [],
+   "related": [
+    "2026-12-01-tnr-interpol-ga-hong-kong-opens"
+   ],
    "sources": [
     {
      "label": "香港監察新聞稿（報告原文連結）",
@@ -4176,7 +4178,8 @@
     "政治庇護"
    ],
    "related": [
-    "2026-11-10-tnr-hrw-tajikistan-upr"
+    "2026-11-10-tnr-hrw-tajikistan-upr",
+    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings"
    ],
    "sources": [
     {
@@ -6864,7 +6867,8 @@
     "政治犯"
    ],
    "related": [
-    "2026-11-10-tnr-hrw-tajikistan-upr"
+    "2026-11-10-tnr-hrw-tajikistan-upr",
+    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings"
    ],
    "sources": [
     {
@@ -9076,6 +9080,143 @@
     }
    ],
    "addedAt": "2026-12-01T07:14:23+08:00"
+  },
+  {
+   "id": "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings",
+   "court": "TJ",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "德國",
+   "outlet": "人權觀察",
+   "outletCode": "HRW",
+   "date": "2026-11-30",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Hugh Williamson（人權觀察歐洲及中亞部主任）",
+   "title": "人權觀察：德國法院認定塔吉克運動者 Ergashev 遭違法遣返、聯邦移民局解除 Saidmamudov 遣返拘押，籲德國停止將異議人士送回塔吉克",
+   "shortTitle": "德國法院認塔吉克運動者遭違法遣返",
+   "point": "杜塞道夫法院認聯邦移民局無權指定遣返目的地；另一名帕米爾運動者獲解除遣返拘押",
+   "titleOriginal": "Rights of Tajik Activists Reinforced in Germany",
+   "caseRef": "8 K 6453/24 A（杜塞道夫行政法院）",
+   "tldr": "人權觀察指出，德國杜塞道夫的法院認定塔吉克運動者 Dilmurod Ergashev 2024 年被德國遣返是違法的，他回國後已被判刑 8 年；另一名在德國待遣返的帕米爾族運動者 Saidtaib Saidmamudov 則已獲聯邦移民局解除遣返拘押。人權觀察要求德國設法讓 Ergashev 獲釋返德，並停止把異議人士送回會遭迫害的塔吉克。",
+   "memo": "依人權觀察 2026 年 11 月 30 日發表之評析，德國杜塞道夫行政法院（案號依判決連結為 8 K 6453/24 A）認定塔吉克運動者 Dilmurod Ergashev 於 2024 年遭德國遣返係屬違法，理由為聯邦移民及難民署（BAMF）無權指定遣返目的地；Ergashev 返國後已遭以政治性罪名判處有期徒刑 8 年。另依自由歐洲電台塔吉克語部報導，BAMF 於同年 11 月 18 日解除帕米爾族運動者 Saidtaib Saidmamudov 之遣返拘押。人權觀察呼籲德國尋求 Ergashev 獲釋並使其返德，並要求 BAMF 及法院審酌遣返後遭受酷刑之風險。",
+   "context": "塔吉克政府長期以「極端主義」等罪名追訴流亡海外的反對派人士，並向其在國內的親屬施壓。德國近年將多名塔吉克異議人士遣返，其中 Asadullo Boboev 2026 年 6 月遭遣返後被判 17 年徒刑。\nSaidmamudov 為 51 歲帕米爾族運動者，曾參與 2023 年在柏林抗議塔吉克總統拉赫蒙訪德的活動，10 月 19 日在德國遭拘押待遣返。",
+   "facts": [
+    "人權觀察稱，杜塞道夫的法院於 11 月 23 日作成裁判（文中所附判決連結日期標示為 2026 年 11 月 9 日），認定 Ergashev 2024 年遭遣返違法，理由為聯邦移民及難民署無權指定遣返目的地。",
+    "Ergashev 遭遣返後在塔吉克以政治性罪名被判 8 年徒刑；人權觀察曾於 2024 年 10 月警告其返國將遭監禁。",
+    "依人權觀察引述自由歐洲電台塔吉克語部報導，聯邦移民及難民署 11 月 18 日下令解除 Saidmamudov 的遣返拘押。",
+    "德國政府在聯合國審議中表示仍關切塔吉克對公民社會的壓制。",
+    "依德國聯邦議院資料，2026 年 1 月至 8 月德國共將 27 人遣返塔吉克，其中逾半自北萊茵－西發利亞邦出境；左翼黨曾於 10 月就此向政府提出質詢，北威邦社民黨議員 Lisa Kapteinat 要求檢討。"
+   ],
+   "issues": [
+    "移民機關在遣返處分中指定迫害國為目的地的權限界線為何？",
+    "德國如何在遣返審查中落實不遣返原則，防止遣返成為迫害國跨國鎮壓的一環？",
+    "對已遭違法遣返並在母國服刑者，遣返國負有何種補救義務？"
+   ],
+   "holding": "・人權觀察指出，近期兩項決定強化了在德塔吉克運動者的權利保障：法院認定 Ergashev 遭違法遣返；聯邦移民及難民署解除 Saidmamudov 的遣返拘押。\n・人權觀察稱，多名遭遣返者在塔吉克被以政治性罪名判處長期徒刑，德國不得將人遣返至有遭受酷刑風險之地。\n・人權觀察要求德國尋求 Ergashev 獲釋並使其返德，並促聯邦移民及難民署與法院在個案中審酌上述風險。",
+   "significance": "本案顯示地主國的遣返程序可能被迫害國利用，而國內行政法院的審查可成為阻斷管道。後續可留意德國是否就 Ergashev 案採取外交行動、Saidmamudov 庇護程序結果，以及北威邦是否調整對塔吉克的遣返實務。",
+   "editorNote": "本網頁助理 註：人權觀察文中稱法院裁判日期為 11 月 23 日，但所附判決連結之日期標示為 2026 年 11 月 9 日，兩者不一致，故「裁判／事件日期」留空；案號取自判決連結網址，未經另行查證。本則所涉 Saidmamudov 遭拘押一事見本站 11 月 4 日條目。",
+   "tags": [
+    "跨國鎮壓",
+    "塔吉克",
+    "德國",
+    "帕米爾",
+    "遣返",
+    "不遣返原則",
+    "政治庇護"
+   ],
+   "related": [
+    "2026-11-04-tnr-saidmamudov-germany-deportation",
+    "2026-10-22-tnr-hrw-tajik-boboev-sentenced"
+   ],
+   "sources": [
+    {
+     "label": "杜塞道夫行政法院判決（北威邦司法資料庫）",
+     "url": "https://nrwe.justiz.nrw.de/ovgs/vg_duesseldorf/j2026/8_K_6453_24_A_Urteil_20261109.html",
+     "official": true
+    },
+    {
+     "label": "人權觀察評析原文",
+     "url": "https://www.hrw.org/news/2026/11/30/rights-of-tajik-activists-reinforced-in-germany",
+     "official": false
+    },
+    {
+     "label": "自由歐洲電台塔吉克語部報導",
+     "url": "https://www.ozodi.org/a/olmon-yak-ishtirokdori-hamoishi-e-tiroziro-ba-tojikiston-nadod/33901842.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:09:47+08:00"
+  },
+  {
+   "id": "2026-12-01-tnr-interpol-ga-hong-kong-opens",
+   "court": "CN",
+   "kind": "國際組織",
+   "caseId": "china-hk-interpol-red-notices",
+   "jurisdiction": "香港",
+   "outlet": "美聯社",
+   "outletCode": "AP",
+   "date": "2026-12-01",
+   "eventDate": "2026-11-30",
+   "importance": 2,
+   "author": "",
+   "title": "國際刑警組織第 94 屆大會在香港開幕、一致通過銀色通告常設化；人權團體與律師指中港濫用紅色通緝追捕異議者",
+   "shortTitle": "國際刑警大會香港開幕",
+   "point": "開幕日一致通過銀色通告常設化；大會未見回應人權團體對紅色通緝濫用的指控",
+   "titleOriginal": "Interpol adds Silver Notice to track criminal assets across borders",
+   "caseRef": "",
+   "tldr": "國際刑警組織 11 月 30 日在香港首度召開年度大會，香港特首李家超與中國公安部長王小洪出席開幕，會員國當天一致通過把追查犯罪資產的「銀色通告」改為常設工具。會前人權團體與律師指控中國與香港濫用紅色通緝追捕海外批評者，但目前未見國際刑警組織或港府在會上回應。",
+   "memo": "依美聯社 2026 年 12 月 1 日報導及國際刑警組織官網，國際刑警組織第 94 屆全體大會於 2026 年 11 月 30 日至 12 月 3 日在香港舉行，為香港首度主辦；會員國於 11 月 30 日一致表決將試行中之銀色通告（追查跨境犯罪資產）改為常設通報。香港特首李家超及中國公安部長王小洪出席開幕。會前 IHR Advisors、香港監察等團體指控中國及香港濫用紅色通緝追捕海外異議人士並要求強化獨立監督；迄未見國際刑警組織或香港政府就該指控公開回應。",
+   "context": "國際刑警組織紅色通緝是請求各國尋找並暫時逮捕待引渡者的通報，並非國際逮捕令；其章程第 3 條禁止介入政治、軍事、宗教或種族性質的事務。人權團體長期指控中國、俄羅斯等國濫用紅色通緝與擴散通報追捕海外異議者。\n香港國安警察已對 19 名海外民主派人士發出通緝與懸紅。本次大會為國際刑警組織繼 2017 年北京大會後再度在中國境內舉行。",
+   "facts": [
+    "依國際刑警組織官網，大會於 2026 年 11 月 30 日至 12 月 3 日在香港舉行，議程包括跨國組織犯罪、逃犯調查、銀色通告試行計畫、保護兒童受害者及 AI 犯罪等。",
+    "依美聯社，會員國 11 月 30 日一致表決將 2025 年 1 月起試行的銀色通告常設化，試行期間追查或識別資產逾 5,500 萬美元；秘書長 Valdecy Urquiza 稱 99% 犯罪資產未被追回。",
+    "依點心日報，李家超在開幕式稱香港首度主辦屬「歷史性」，並介紹香港警方主導的反詐騙平台與 AI 工具；香港目前有 10 張公開紅色通緝，涉 JPEX 詐騙、廉署案件等。",
+    "依美聯社，部分人權倡議者指控中國濫用紅色通緝打壓批評者；英國律師 Ben Keith 警告人權捍衛者、記者與異議者可能遭威權政權追捕。",
+    "依看中國報導，會前三個團體發表聯合聲明，要求國際刑警組織建立獨立監督、提高透明度並公布資料；報導未見港府回應。",
+    "各報導對與會規模說法不一：點心日報稱逾千名執法首長、來自 196 個會員國；看中國稱約 160 個國家與地區、740 名代表。"
+   ],
+   "issues": [
+    "國際刑警組織在被指控濫用紅色通緝的國家召開大會，是否影響外界對其中立性與章程第 3 條執行的信任？",
+    "新增的銀色通告是否可能被用於凍結或追查海外異議者資產，應如何設計審查機制？"
+   ],
+   "holding": "・國際刑警組織第 94 屆大會 11 月 30 日在香港開幕，開幕日一致通過銀色通告常設化。\n・港府與中國官員在開幕致詞中強調跨境執法合作與反詐騙成果。\n・人權團體與律師在會前及會期間持續指控中港濫用紅色通緝追捕海外異議人士，並要求強化獨立監督；截至目前未見國際刑警組織或港府在大會上公開回應。",
+   "significance": "大會將持續至 12 月 3 日，可留意是否改選檔案監督委員會（CCF）成員、是否通過涉及通報審查的決議，以及各國代表團是否在會上提出紅色通緝濫用問題。",
+   "editorNote": "本網頁助理 註：看中國為立場批評中共的媒體；各報導對與會人數、王小洪職銜及銀色通告試行狀態說法不一，本則以美聯社與國際刑警組織官網為準。本則與 11 月 25 日紅色通緝報告條目相關。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "香港",
+    "國際刑警組織",
+    "紅色通緝",
+    "銀色通告"
+   ],
+   "related": [
+    "2026-11-25-tnr-red-notice-trap-report"
+   ],
+   "sources": [
+    {
+     "label": "國際刑警組織第 94 屆大會官方頁面",
+     "url": "https://www.interpol.int/en/News-and-Events/Events/2026/94th-INTERPOL-General-Assembly",
+     "official": true
+    },
+    {
+     "label": "美聯社報導（Click2Houston 轉載）",
+     "url": "https://www.click2houston.com/business/2026/12/01/interpol-adds-silver-notice-to-track-criminal-assets-across-borders/",
+     "official": false
+    },
+    {
+     "label": "點心日報報導",
+     "url": "https://www.dimsumdaily.hk/hong-kong-hosts-94th-interpol-general-assembly-as-citys-ten-public-red-notices-draw-spotlight/",
+     "official": false
+    },
+    {
+     "label": "看中國報導",
+     "url": "https://www.secretchina.com/news/b5/2026/12/01/1108237.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:09:47+08:00"
   }
  ],
  "agenda": [
@@ -9431,7 +9572,7 @@
    "nameOriginal": "China and Hong Kong use of Interpol Red Notices against people abroad",
    "caseRef": "",
    "summary": "人權團體與律師指控中國（及經北京提出請求之香港）濫用國際刑警組織紅色通緝與擴散通報，追捕海外異見者、少數民族及外逃人員。",
-   "status": "2026 年 11 月 25 日 IHR Advisors 與香港監察發表報告，國際刑警組織第 94 屆大會 11 月 30 日至 12 月 3 日於香港舉行並改選檔案控制委員會。"
+   "status": "國際刑警組織第 94 屆大會 2026 年 11 月 30 日於香港開幕（至 12 月 3 日），開幕日一致通過銀色通告常設化；人權團體 11 月 25 日報告指中港濫用紅色通緝，迄未見國際刑警組織或港府公開回應。"
   },
   {
    "id": "haarlem-tahmasbi-plot",
