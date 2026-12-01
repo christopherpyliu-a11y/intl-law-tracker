@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-01T07:28:39+08:00",
-  "lastRunLocal": "2026-12-01 07:28",
+  "lastRun": "2026-12-01T23:29:41+08:00",
+  "lastRunLocal": "2026-12-01 23:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 1（司法案件 1）、亞太與其他 1（法規發布 1）"
+  "lastRunNote": "新增 5 則：美國 2（立法動態 1、政策動態 1）、英國 2（監理指引 1、實務評論 1）、亞太與其他 1（政策動態 1）"
  },
  "items": [
   {
@@ -4683,7 +4683,8 @@
    ],
    "related": [
     "2026-10-15-fin-fsb-ai-sound-practices-final",
-    "2026-10-15-fin-hkma-art-responsible-ai"
+    "2026-10-15-fin-hkma-art-responsible-ai",
+    "2026-12-01-fin-fca-personal-ai-agents-practice"
    ],
    "sources": [
     {
@@ -8442,7 +8443,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-19-fin-senate-banking-sec-nominees-hearing"
+    "2026-11-19-fin-senate-banking-sec-nominees-hearing",
+    "2026-11-30-fin-senate-ag-advances-cftc-nominees"
    ],
    "sources": [
     {
@@ -8576,7 +8578,8 @@
    ],
    "related": [
     "2026-10-30-fin-sec-woodcock-prediction-markets",
-    "2026-11-20-fin-senate-passes-death-bets-act"
+    "2026-11-20-fin-senate-passes-death-bets-act",
+    "2026-12-01-fin-house-dems-protect-democracy-prediction-markets"
    ],
    "sources": [
     {
@@ -11119,7 +11122,8 @@
     "英國"
    ],
    "related": [
-    "2026-11-15-fin-uk-crypto-misc-amendments-lords"
+    "2026-11-15-fin-uk-crypto-misc-amendments-lords",
+    "2026-12-01-fin-mayer-brown-uk-stablecoin-payments-perimeter"
    ],
    "sources": [
     {
@@ -11370,7 +11374,8 @@
    ],
    "related": [
     "2026-11-06-fin-bank-of-russia-retail-crypto-access",
-    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban"
+    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
+    "2026-12-01-fin-russia-exchanges-start-crypto-trading"
    ],
    "sources": [
     {
@@ -14025,7 +14030,8 @@
    ],
    "related": [
     "2026-11-06-fin-bank-of-russia-retail-crypto-access",
-    "2026-11-13-fin-bank-of-russia-organised-crypto-trading"
+    "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
+    "2026-12-01-fin-russia-exchanges-start-crypto-trading"
    ],
    "sources": [
     {
@@ -14040,6 +14046,294 @@
     }
    ],
    "addedAt": "2026-12-01T07:28:39+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-house-dems-protect-democracy-prediction-markets",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-01",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "美國眾議員 Crow、Levin 將提出 PROTECT Our Democracy Act，禁止總統、國會議員、大法官等高層官員交易預測市場合約",
+   "shortTitle": "眾院民主黨擬禁高層官員交易預測市場",
+   "point": "涵蓋總統、閣員、國會議員及大法官，並須公開揭露全部預測市場交易",
+   "titleOriginal": "House Democrats seek broader prediction market ban for top officials",
+   "caseRef": "",
+   "tldr": "兩位美國民主黨眾議員準備提出法案，禁止總統、副總統、內閣成員、國會議員和最高法院大法官在預測市場下注，包括押注政治、立法、監理或地緣政治事件的合約；聯邦公務員也不得利用內線消息交易，或押注戰爭、恐攻、暗殺等事件。",
+   "memo": "依 The Block 2026 年 12 月 1 日報導，美國聯邦眾議員 Jason Crow（科羅拉多州）將提出「PROTECT Our Democracy Act」，由眾議員 Mike Levin（加州）共同提案，擬禁止總統、副總統、內閣成員、國會議員及最高法院大法官交易預測市場合約（含以政治、立法、監理或地緣政治事件為標的者），並要求公開揭露所有預測市場交易及出具未從事禁止交易之證明；另擬禁止聯邦公務員利用內線資訊交易，或交易以恐怖攻擊、戰爭、暗殺等高風險事件為標的之合約。報導未載明法案編號。",
+   "context": "美國預測市場近年快速成長，陸續傳出政府內部人員疑利用非公開資訊獲利之事件，國會已有多項限制官員交易事件合約之提案。\n參議院已於 2026 年 4 月修改議事規則，禁止參議員、參議院職員交易預測市場；眾議院另有 Steil 之 Stop Lawmakers From Predicting Act、Torres 之 Public Integrity in Financial Prediction Markets Act 及兩黨共同之 PREDICT Act 等提案。眾議院監督委員會亦曾於 11 月建議限制官員押注預測市場。",
+   "facts": [
+    "Crow 與 Levin 共同擔任「終結貪腐黨團」（End Corruption Caucus）共同主席。",
+    "法案名稱為 Prohibiting Representatives and Officials from Trading Events Contracts Threatening Our Democracy Act，報導發布時尚未載明法案編號。",
+    "報導舉例：前白宮提詞機操作員 Gabriel Perez 於 Kalshi 獲利逾 10 萬美元；陸軍士官長 Gannon Ken Van Dyke 於 Maduro 被捕前在 Polymarket 獲利逾 40 萬美元。",
+    "Crow 辦公室發布新聞稿說明將提出法案。"
+   ],
+   "issues": [
+    "禁止特定官員交易事件合約，與現行 STOCK Act 等利益衝突規範之關係？",
+    "以法律禁止聯邦公務員交易戰爭、恐攻、暗殺等事件合約，是否影響 CFTC 對事件合約之監理分工？",
+    "揭露與證明義務之執行機關與罰則為何？"
+   ],
+   "holding": "・禁止對象：總統、副總統、內閣成員、國會議員及最高法院大法官。\n・禁止範圍：所有預測市場合約，明列以政治、立法、監理或地緣政治事件為標的者。\n・透明義務：公開揭露全部預測市場交易，並證明未從事禁止交易。\n・聯邦公務員：訂定準則禁止內線交易，及交易恐攻、戰爭、暗殺等高風險事件合約。",
+   "significance": "本案為眾議院一系列限制官員交易預測市場提案中涵蓋範圍最廣者之一，惟民主黨提案能否於本屆國會推進仍有待觀察。後續應注意正式提案編號、委員會分派，以及與 PREDICT Act 等兩黨提案之整併。",
+   "editorNote": "本網頁助理 註：內容依 The Block 報導；Crow 辦公室新聞稿頁面本網頁助理未能直接開啟，法案條文尚未公布，具體內容以正式提出之法案為準。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "內線交易",
+    "美國國會",
+    "眾議院",
+    "Kalshi",
+    "Polymarket",
+    "美國"
+   ],
+   "related": [
+    "2026-11-13-fin-house-oversight-prediction-markets-insider-memo"
+   ],
+   "sources": [
+    {
+     "label": "Crow 眾議員新聞稿",
+     "url": "https://crow.house.gov/media/press-releases/crow-to-introduce-legislation-to-ban-trading-on-prediction-markets-by-elected-leaders-senior-federal-officials",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:29:41+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-fca-personal-ai-agents-practice",
+   "court": "FCA",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "Global Regulation Tomorrow（Norton Rose Fulbright）",
+   "outletCode": "RT",
+   "date": "2026-12-01",
+   "eventDate": "2026-11-30",
+   "importance": 2,
+   "author": "",
+   "title": "英國 FCA 發布「個人 AI 代理」良好做法與待改進事項，規範代理提供者及與代理互動之金融機構",
+   "shortTitle": "FCA 發布個人 AI 代理良好與不良做法",
+   "point": "11 月 30 日發布，提醒機構不得以 AI 代理為由轉嫁責任或讓代理取得客戶安全憑證",
+   "titleOriginal": "Personal AI agents: good practice and areas for improvement",
+   "caseRef": "",
+   "tldr": "英國金融行為監理總署（FCA）針對替消費者自主操作的「個人 AI 代理」，列出提供這類代理的業者與金融機構應有的好做法與常見缺失，例如代理不可在未獲許可下替人付款或從事受監理業務，銀行也不能因為是代理下單就認為自己不必負責。",
+   "memo": "英國金融行為監理總署（FCA）於 2026 年 11 月 30 日發布「個人 AI 代理」（代表消費者自主行事之 AI 代理）良好做法與待改進事項，係以其 2026 年 10 月金融服務業 AI 指引為基礎並與 FCA AI Lab 共同研擬，屬非窮盡例示。對代理提供者，良好做法包括及早與 FCA 溝通並分析是否落入監理範圍、可撤回之同意與交易限額、評估金融推介規範、揭露 FOS／FSCS 保障及限制資料存取；待改進者包括未經溝通即推出、未經授權由代理付款或從事受監理業務。對金融機構，應查核代理授權與消費者同意並評估資安及詐欺風險，不得認為代理介入即移轉其責任，亦不得允許代理取得客戶安全憑證。",
+   "context": "FCA 於 2026 年 10 月發布金融業運用 AI 之良好與不良做法，並設有 AI Lab 與業界合作；11 月 24 日另設代理型 AI 專頁。\n隨 AI 代理可代消費者比價、轉帳、申辦金融商品，其是否構成受監理活動（如支付服務、投資顧問）以及與金融機構之責任分配，成為各國監理焦點；香港金管局、新加坡金管局亦已推動代理型 AI 相關計畫。",
+   "facts": [
+    "發布日期：2026 年 11 月 30 日（依 Global Regulation Tomorrow 2026 年 12 月 1 日整理）。",
+    "以 FCA 2026 年 10 月金融服務業 AI 指引為基礎，與 FCA AI Lab 共同研擬。",
+    "例示分為「代理提供者」與「與代理互動之機構」兩類，均為非窮盡列舉。",
+    "FCA 表示將持續補充例示。"
+   ],
+   "issues": [
+    "個人 AI 代理何時構成支付服務、投資顧問等受監理活動而須取得授權？",
+    "代理介入交易時，消費者責任（Consumer Duty）之歸屬如何分配？",
+    "金融機構如何驗證代理之授權範圍與消費者同意？"
+   ],
+   "holding": "・代理提供者良好做法：及早與 FCA 溝通並進行監理範圍分析；消費者可撤回同意並設定交易限額；評估金融推介規範；揭露 FOS／FSCS 保障是否適用；限制資料存取並持續監控。\n・代理提供者待改進：未與監理機關溝通即推出產品；代理在未獲授權下付款或從事受監理活動。\n・金融機構良好做法：查核代理授權與消費者同意；評估資安與詐欺風險。\n・金融機構待改進：誤認代理介入即移轉機構責任；允許代理取得客戶之安全憑證。",
+   "significance": "此為主要監理機關少見針對消費者端 AI 代理之具體監理期待，對開發代理型金融服務之業者與銀行之介接政策具參考價值。後續應注意 FCA 補充例示，以及是否就代理型 AI 之監理範圍發布正式指引。",
+   "editorNote": "本網頁助理 註：FCA 官方頁面本網頁助理未能直接開啟，內容依 Global Regulation Tomorrow 之整理，發布日期依該整理所載。",
+   "tags": [
+    "人工智慧",
+    "代理型 AI",
+    "消費者責任",
+    "支付服務",
+    "FCA",
+    "英國"
+   ],
+   "related": [
+    "2026-10-19-fin-fca-ai-good-poor-practice"
+   ],
+   "sources": [
+    {
+     "label": "FCA 個人 AI 代理良好與不良做法頁面",
+     "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 整理",
+     "url": "https://regulationtomorrow.com/2026/12/fca-good-and-poor-practice-guide-on-personal-ai-agents",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:29:41+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-mayer-brown-uk-stablecoin-payments-perimeter",
+   "court": "HMT",
+   "kind": "實務評論",
+   "caseId": "uk-cryptoasset-regime",
+   "jurisdiction": "英國",
+   "outlet": "Mayer Brown",
+   "outletCode": "MB",
+   "date": "2026-12-01",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Chris Chapman、Kam Dhillon、Oliver Williams、Oliver Yaros、Marcel Hörauf、Joseph A. Castelluccio（Mayer Brown）",
+   "title": "Mayer Brown 評析英國加密資產規則修正案對穩定幣支付監理範圍之影響",
+   "shortTitle": "評論：Mayer Brown 析英國穩定幣支付範圍",
+   "point": "新設「英國合格穩定幣」並將其轉移與兌換排除於交易、安排業務之外",
+   "titleOriginal": "Stablecoin Payments and the UK Crypto Perimeter: What Has Changed?",
+   "caseRef": "SI 2026/1219",
+   "tldr": "律師事務所 Mayer Brown 分析英國 11 月制定的加密資產規則修正案：由英國持牌業者發行的穩定幣，單純轉帳或換成現金等用途原則上不再被當成加密資產交易業務，使穩定幣支付較容易推展，但借貸或換成其他加密資產仍受規範。",
+   "memo": "Mayer Brown 律師 Chris Chapman 等人於 2026 年 12 月 1 日評析英國 2026 年 11 月 18 日制定之《2000 年金融服務與市場法（加密資產）（雜項修正）規則 2026》（SI 2026/1219）。作者指出，該規則新設「英國合格穩定幣」概念（指取得 Part 4A 許可者依新增第 9M 條發行之穩定幣），並以新增第 9Z10A 條將此類穩定幣之移轉及兌換為其他資產（含金錢）排除於交易與安排業務之外，惟不及於穩定幣借貸及兌換為其他合格加密資產；另以第 9QA 條、第 9QB 條增訂保管業務除外，並有造市及技術服務提供者之除外。新制預定 2027 年 10 月 25 日全面施行。",
+   "context": "英國加密資產新制預定 2027 年 10 月 25 日全面施行，FCA 授權申請期間為 2026 年 9 月 30 日至 2027 年 2 月 28 日。\n財政部提出之雜項修正規則（SI 2026/1219）於 2026 年 11 月 18 日制定，本站已另有報導；FCA 並以 CP26/36 徵詢監理範圍指引，最終指引預計 2027 年初發布。",
+   "facts": [
+    "評論發布日期：2026 年 12 月 1 日。",
+    "所評析之規則：SI 2026/1219，2026 年 11 月 18 日制定。",
+    "新制全面施行日：2027 年 10 月 25 日。",
+    "FCA 監理範圍指引諮詢（CP26/36）之最終指引預計 2027 年初發布。"
+   ],
+   "issues": [
+    "以穩定幣進行支付之各環節，何者仍落入加密資產受監理活動？",
+    "非英國發行之穩定幣是否享有相同除外？",
+    "保管除外之範圍與支付交易「暫時持有」之界定？"
+   ],
+   "holding": "・新概念：「英國合格穩定幣」，由取得 Part 4A 許可者依新增第 9M 條發行。\n・交易與安排業務除外（第 9Z10A 條）：英國合格穩定幣之移轉及兌換為其他資產（含金錢）不構成交易或安排業務；但穩定幣借貸及兌換為其他合格加密資產不適用。\n・保管除外：第 9QA 條（與支付交易相關之暫時持有）、第 9QB 條（第 88G(2)(b) 條所定發行人安排）。\n・其他：第 9UA 條（合格加密資產交易平台造市者除外）、第 9Z2A 條（技術服務提供者）。\n・作者觀點：修正使以英國合格穩定幣進行之支付活動較少落入加密資產許可範圍，但業者仍應逐項檢視其業務模式。",
+   "significance": "本評論有助釐清英國穩定幣支付業務之監理界線，對規劃以英國發行穩定幣提供支付服務之業者具參考價值。後續應注意 FCA 依 CP26/36 發布之最終監理範圍指引，以及財政部支付法制改革對穩定幣支付之另行規範。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。",
+   "tags": [
+    "穩定幣",
+    "支付服務",
+    "加密資產",
+    "英國加密資產新制",
+    "英國財政部",
+    "英國"
+   ],
+   "related": [
+    "2026-11-20-fin-uk-crypto-misc-amendments-made"
+   ],
+   "sources": [
+    {
+     "label": "規則頁面（SI 2026/1219）",
+     "url": "https://www.legislation.gov.uk/uksi/2026/1219/contents/made",
+     "official": true
+    },
+    {
+     "label": "Mayer Brown 分析",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/stablecoin-payments-and-the-uk-crypto-perimeter-what-has-changed",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:29:41+08:00"
+  },
+  {
+   "id": "2026-11-30-fin-senate-ag-advances-cftc-nominees",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "CoinDesk",
+   "outletCode": "CD",
+   "date": "2026-11-30",
+   "eventDate": "2026-11-30",
+   "importance": 1,
+   "author": "",
+   "title": "美國參議院農業委員會一致通過 CFTC 委員被提名人 Rowland、Anonick，送交院會表決",
+   "shortTitle": "參院農委會通過兩名 CFTC 委員提名",
+   "point": "11 月 30 日一致表決通過 Rowland、Anonick，待參院院會確認",
+   "titleOriginal": "U.S. Senate committee advances CFTC nominees to final vote",
+   "caseRef": "",
+   "tldr": "美國商品期貨交易委員會（CFTC）過去一年只有主席一人，參議院農業委員會已一致通過兩名委員提名人（民主黨、共和黨各一），接下來只差參議院全院表決確認。",
+   "memo": "依 CoinDesk 2026 年 11 月 30 日報導，美國參議院農業委員會於同日一致表決通過商品期貨交易委員會（CFTC）委員被提名人 Matthew Rowland（民主黨）及 Nathan Anonick（共和黨），送交參議院院會進行確認表決。兩人係川普總統於 2026 年 11 月 12 日提名，若獲確認，將與過去一年唯一在任之主席 Mike Selig 共同組成委員會。報導並指參議院銀行委員會將於同週就 SEC 被提名人 Kristin Johnson 及 Steven Levine 進行表決。",
+   "context": "CFTC 依法應由五名委員組成，惟過去一年僅主席 Selig 一人在任，期間 CFTC 推動事件合約、永續期貨及加密資產相關規則，外界質疑缺乏兩黨委員之正當性。\n白宮 11 月 12 日提名 SEC 與 CFTC 共四名委員（兩黨各二），參議院農業委員會 11 月 17 日舉行 Rowland 之提名聽證。",
+   "facts": [
+    "表決日期：2026 年 11 月 30 日，依委員會發言人表示為一致通過。",
+    "Anonick 曾任委員會共和黨幕僚；Rowland 曾任前 CFTC 委員 Kristin Johnson 之幕僚。",
+    "委員會主席 John Boozman 對提名迅速推進表示欣慰。",
+    "SEC 被提名人 Johnson、Levine 預定於同週由參議院銀行委員會表決。"
+   ],
+   "issues": [
+    "CFTC 恢復多名委員後，事件合約及加密資產規則之推進是否受影響？",
+    "兩黨委員加入對單一委員期間已通過規則之後續審查？"
+   ],
+   "holding": "・委員會表決：參議院農業委員會一致通過 Rowland、Anonick 兩名 CFTC 委員提名。\n・後續程序：待參議院院會確認表決。\n・組成：若獲確認，CFTC 將由主席 Selig 及兩名新委員組成。",
+   "significance": "CFTC 若恢復多名委員，將降低單一委員決策之正當性爭議，並影響 Regulation CTX／CAM、預測市場規則等程序之推進。後續應注意參議院院會確認時程，以及參議院銀行委員會對 SEC 被提名人之表決。",
+   "editorNote": "本網頁助理 註：內容依 CoinDesk 報導，該報導未連結參議院或 CFTC 官方文件，本網頁助理未取得官方表決紀錄。",
+   "tags": [
+    "CFTC",
+    "人事提名",
+    "美國國會",
+    "參議院農業委員會",
+    "加密資產",
+    "預測市場",
+    "美國"
+   ],
+   "related": [
+    "2026-11-12-fin-white-house-sec-cftc-nominations"
+   ],
+   "sources": [
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:29:41+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-russia-exchanges-start-crypto-trading",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Blockhead",
+   "outletCode": "BH",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 1,
+   "author": "",
+   "title": "莫斯科交易所與聖彼得堡交易所開始交易比特幣、以太幣及 USDT，俄羅斯首個有組織加密資產市場上線",
+   "shortTitle": "俄羅斯交易所開辦加密資產交易",
+   "point": "依報導 12 月 1 日起交易 BTC、ETH、USDT，散戶每年經單一券商上限 30 萬盧布",
+   "titleOriginal": "Russian Exchanges Open Crypto Trading, but Big Brokers Aren't Ready",
+   "caseRef": "",
+   "tldr": "俄羅斯兩大交易所 12 月 1 日起依新法開始交易比特幣、以太幣和 USDT，這是俄國第一個受監理的加密資產市場；不過多家大型券商表示還來不及開放客戶交易，買進的幣也不能轉到個人錢包。",
+   "memo": "依 Blockhead 2026 年 12 月 1 日報導，莫斯科交易所及聖彼得堡交易所於同日開始交易比特幣、以太幣及 USDT，為俄羅斯首個有組織之加密資產市場，其法律基礎為俄羅斯數位貨幣及數位權利相關法律（主要條文 2026 年 9 月 1 日施行）及俄羅斯央行之交易規範。散戶通過測驗後，每年經單一券商購買上限為 30 萬盧布；所購資產存放於數位存管帳戶，依央行說明不得移轉至個人錢包。報導指 T-Investments、BCS、Sovcombank 等券商尚未於首日提供交易。",
+   "context": "俄羅斯 2026 年修法建立加密資產有組織交易制度，主要條文自 9 月 1 日施行；俄羅斯央行 11 月訂定交易所加密資產交易規範，經司法部登記後自 11 月 22 日起交易所得於交易規則獲核准後開辦。\n俄羅斯央行另自 12 月 1 日起禁止「不友好國家」非居民購買加密資產，為期六個月。",
+   "facts": [
+    "2026 年 12 月 1 日起，莫斯科交易所及聖彼得堡交易所交易比特幣、以太幣、USDT。",
+    "交易時間：莫斯科交易所莫斯科時間 6:50 至 23:50；聖彼得堡交易所 9:00 至 16:00，當日以盧布交割。",
+    "散戶須通過測驗，每年經單一券商購買上限 30 萬盧布。",
+    "T-Investments、BCS、Sovcombank、Rikom-Trust 表示首日不提供交易；Sberbank 計畫 12 月 1 日起於其 App 開放，VTB 預定 12 月。",
+    "依報導，Sberbank 預估首年受監理交易量約 4 兆盧布，財政部估計目前俄羅斯加密資產年交易量約 18 兆盧布。"
+   ],
+   "issues": [
+    "受監理市場能否吸納現行場外及境外交易？",
+    "禁止移轉至個人錢包之限制對投資人權益與流動性之影響？",
+    "USDT 納入交易標的與國際制裁及洗錢防制之關係？"
+   ],
+   "holding": "・交易場所：莫斯科交易所、聖彼得堡交易所。\n・交易標的：比特幣、以太幣、USDT。\n・投資人限制：散戶須通過測驗，每年經單一券商購買上限 30 萬盧布。\n・保管：資產存放於數位存管帳戶，不得移轉至個人錢包。",
+   "significance": "俄羅斯由全面限制轉向在交易所內受監理之加密資產交易，為受制裁經濟體建立國內加密市場之案例。後續應注意大型券商開放時程、交易量，以及不友好國家非居民禁令之執行。",
+   "editorNote": "本網頁助理 註：內容依 Blockhead 報導，該報導彙整俄羅斯媒體（RIA Novosti、Vedomosti、RBC 等）資訊，未連結俄羅斯央行或交易所官方文件；相關數據為報導所引述之估計。",
+   "tags": [
+    "加密資產",
+    "交易所",
+    "俄羅斯央行",
+    "USDT",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
+    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban"
+   ],
+   "sources": [
+    {
+     "label": "Blockhead 報導",
+     "url": "https://www.blockhead.co/2026/12/01/russian-exchanges-open-crypto-trading-but-big-brokers-arent-ready",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T23:29:41+08:00"
   }
  ],
  "agenda": [
@@ -14815,7 +15109,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。"
   },
   {
    "id": "icba-v-occ-trust-charters",
