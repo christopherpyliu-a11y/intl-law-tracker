@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-01T23:29:41+08:00",
-  "lastRunLocal": "2026-12-01 23:29",
+  "lastRun": "2026-12-02T07:31:46+08:00",
+  "lastRunLocal": "2026-12-02 07:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：美國 2（立法動態 1、政策動態 1）、英國 2（監理指引 1、實務評論 1）、亞太與其他 1（政策動態 1）"
+  "lastRunNote": "新增 8 則：美國 2（政策動態 2）、歐盟 2（政策動態 2）、亞太與其他 4（法規發布 1、立法動態 1、政策動態 1、司法案件 1）"
  },
  "items": [
   {
@@ -10138,7 +10138,8 @@
     "阿拉伯聯合大公國"
    ],
    "related": [
-    "2026-11-13-fin-doj-binance-hack-seizure-facestealer"
+    "2026-11-13-fin-doj-binance-hack-seizure-facestealer",
+    "2026-12-01-fin-binance-adgm-orders-onchain-service"
    ],
    "sources": [
     {
@@ -11006,7 +11007,8 @@
    ],
    "related": [
     "2026-11-12-fin-white-house-sec-cftc-nominations",
-    "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml"
+    "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml",
+    "2026-12-01-fin-senate-banking-advances-sec-nominees"
    ],
    "sources": [
     {
@@ -13765,7 +13767,9 @@
     "州監理",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius"
+   ],
    "sources": [
     {
      "label": "聯準會新聞稿（2026 年 9 月 24 日 GENIUS Act 規則草案）",
@@ -14269,7 +14273,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-12-fin-white-house-sec-cftc-nominations"
+    "2026-11-12-fin-white-house-sec-cftc-nominations",
+    "2026-12-01-fin-senate-banking-advances-sec-nominees"
    ],
    "sources": [
     {
@@ -14334,6 +14339,505 @@
     }
    ],
    "addedAt": "2026-12-01T23:29:41+08:00"
+  },
+  {
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "author": "",
+   "eventDate": "2026-12-01",
+   "caseRef": "HHRG-119-BA00",
+   "editorNote": "本網頁助理 註：Hill 與 Gould 部分依眾議院網站所載書面證詞；Bowman 發言內容依 Cointelegraph 報導，本網頁助理未核對聽證逐字紀錄。",
+   "related": [
+    "2026-11-30-fin-nydfs-fed-genius-state-return"
+   ],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 2,
+   "id": "2026-12-01-fin-house-fsc-prudential-regulators-genius",
+   "court": "FDIC",
+   "kind": "政策動態",
+   "outlet": "美國眾議院金融服務委員會",
+   "outletCode": "US",
+   "date": "2026-12-01",
+   "title": "眾議院金融服務委員會舉行審慎監理機關監督聽證，FDIC 主席說明 GENIUS Act 規則進度並請國會修正無保險發行人清理規定",
+   "shortTitle": "FDIC 請國會修 GENIUS Act 清理規定",
+   "point": "FDIC 預計 2027 年 1 月前完成兩項最終規則；依報導聯準會恐趕不上生效日",
+   "titleOriginal": "Oversight of Prudential Regulators (Hearing, House Committee on Financial Services, December 1, 2026)",
+   "tldr": "美國眾議院 12 月 1 日找來聯準會、OCC、FDIC 等銀行監理首長聽證。FDIC 主席表示，穩定幣法（GENIUS Act）相關規則中，審慎標準與申請程序可望在明年 1 月法律生效前定案；但法律似乎要 FDIC 負責處理倒閉的無存保發行人，他認為不該由存款保險基金買單，請國會修法。",
+   "memo": "美國眾議院金融服務委員會於 2026 年 12 月 1 日舉行「審慎監理機關監督」聽證會，聯準會監理副主席 Bowman、通貨監理局（OCC）局長 Gould 及聯邦存款保險公司（FDIC）主席 Travis Hill 等出席。依 Hill 書面證詞，FDIC 已就 GENIUS Act 發布子公司發行申請、審慎標準、洗錢防制與制裁遵循及客戶身分辨識等四項規則草案，預計於 2027 年 1 月該法生效前完成審慎標準及申請程序最終規則；穩定幣準備資產之存款不享轉保（pass-through）保障，代幣化存款則與一般存款同等對待；GENIUS Act 第 11(g) 條似使 FDIC 負責清理無存款保險之國家銀行發行人，FDIC 認為不應由存款保險基金負擔相關成本，請求國會為技術性修正。Gould 書面證詞則請求國會明確 OCC 於聯邦地區法院提起執法訴訟之權限並通過 FIRM Act。另依 Cointelegraph 報導，Bowman 表示聯準會兩項穩定幣規則草案可能無法於 2027 年 1 月 18 日前定案。",
+   "context": "GENIUS Act（Pub. L. No. 119-27）於 2025 年 7 月 18 日簽署，依 OCC 最終規則所示將於 2027 年 1 月 18 日生效。OCC 於 2026 年 10 月 21 日發布施行最終規則；FDIC 自 2025 年 12 月起陸續提出四項草案；聯準會於 2026 年 9 月 24 日提出兩項草案，意見期限 11 月 30 日屆滿。\n本次聽證為眾議院金融服務委員會對聯邦銀行監理機關之例行監督聽證。",
+   "facts": [
+    "聽證會於 2026 年 12 月 1 日上午 10 時於 Rayburn 大樓 2128 室舉行，證人為聯準會監理副主席 Michelle Bowman、OCC 局長 Jonathan Gould、FDIC 主席 Travis Hill 及 NCUA 主席 John Crews。",
+    "Hill 書面證詞列出 FDIC 之 GENIUS Act 草案：子公司發行申請（2025 年 12 月 19 日，90 FR 59409）、審慎標準（2026 年 4 月 10 日，91 FR 18534）、洗錢防制與制裁遵循（2026 年 6 月 5 日，91 FR 34171）、聯合客戶身分辨識（2026 年 6 月 22 日，91 FR 37234），並於 2026 年 7 月提出申報表格草案。",
+    "Hill 表示預計於 2027 年 1 月該法生效前完成審慎標準及申請程序之最終規則。",
+    "Hill 表示，穩定幣準備資產存放於銀行者不享轉保保障；代幣化存款與其他存款同等對待。",
+    "Hill 指出第 11(g) 條似使 FDIC 負責清理無存保之國家銀行發行人，FDIC 正考慮訂定清理程序規則，並請國會為技術性修正，使存款保險基金不負擔該成本。",
+    "Gould 書面證詞請國會明確 OCC 於聯邦地區法院提起執法訴訟之權限、確認其依銀行服務公司法監理核心系統服務商之權限，並通過 FIRM Act。",
+    "依 Cointelegraph 報導，Bowman 表示聯準會兩項穩定幣草案意見期限剛於前一日截止，可能無法於 2027 年 1 月 18 日前定案。"
+   ],
+   "issues": [
+    "GENIUS Act 第 11(g) 條所定清理機制之成本由誰負擔？",
+    "聯準會規則若未能於法律生效前完成，州特許及聯準會監理之發行人將適用何種規範？",
+    "穩定幣準備資產存款與代幣化存款在存款保險上之區別待遇。"
+   ],
+   "holding": "・FDIC：四項 GENIUS Act 草案中，審慎標準與申請程序預計於 2027 年 1 月前定案。\n・FDIC：準備資產存款不享轉保；代幣化存款視同一般存款。\n・FDIC：請國會修正第 11(g) 條，避免由存款保險基金負擔無存保發行人清理成本，並考慮訂定清理規則。\n・OCC：請國會明確其於聯邦地院提起執法訴訟之權限並通過 FIRM Act。\n・聯準會：依報導，兩項穩定幣規則恐無法於生效日前完成。",
+   "significance": "本次聽證顯示 GENIUS Act 生效前，各聯邦機關規則進度不一：OCC 已定案、FDIC 預計趕在生效前、聯準會可能延後。應留意 FDIC 最終規則發布、聯準會規則時程，以及國會是否於新會期處理清理條款技術修正。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "FDIC",
+    "OCC",
+    "聯準會",
+    "代幣化存款",
+    "國會",
+    "美國"
+   ],
+   "sources": [
+    {
+     "label": "眾議院金融服務委員會聽證會頁面",
+     "url": "https://financialservices.house.gov/calendar/eventsingle.aspx?EventID=411254",
+     "official": true
+    },
+    {
+     "label": "FDIC 主席 Hill 書面證詞全文（PDF）",
+     "url": "https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-HillT-20261201.pdf",
+     "official": true
+    },
+    {
+     "label": "OCC 局長 Gould 書面證詞全文（PDF）",
+     "url": "https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-GouldJ-20261201.pdf",
+     "official": true
+    },
+    {
+     "label": "聯準會 Bowman 書面證詞（PDF）",
+     "url": "https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-BowmanM-20261201.pdf",
+     "official": true
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+     "official": false
+    },
+    {
+     "label": "The Crypto Times 報導",
+     "url": "https://www.cryptotimes.io/2026/12/01/fdic-seeks-genius-act-changes-for-failed-stablecoin-banks/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "author": "",
+   "eventDate": "2026-12-01",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：本則依 The Block 及 CoinDesk 報導，本網頁助理未找到參議院銀行委員會之官方表決紀錄。",
+   "related": [
+    "2026-11-19-fin-senate-banking-sec-nominees-hearing",
+    "2026-11-30-fin-senate-ag-advances-cftc-nominees"
+   ],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 1,
+   "id": "2026-12-01-fin-senate-banking-advances-sec-nominees",
+   "court": "US",
+   "kind": "政策動態",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-01",
+   "title": "參議院銀行委員會表決通過 SEC 委員被提名人 Kristin Johnson 與 Steven Levine，送交院會確認",
+   "shortTitle": "參院銀行委員會通過兩名 SEC 委員提名",
+   "point": "依報導 12 月 1 日以 24 比 0 通過 Johnson、Levine，待參院院會確認",
+   "titleOriginal": "Senate panel advances Trump SEC nominees Johnson, Levine to full Senate vote",
+   "tldr": "美國參議院銀行委員會 12 月 1 日通過兩位 SEC 委員人選，接下來要由參議院全體表決。SEC 目前只有兩位委員，兩人若獲確認，仍缺一席。",
+   "memo": "依 The Block 及 CoinDesk 2026 年 12 月 1 日報導，美國參議院銀行、住宅及都市事務委員會於同日表決通過總統提名之證券交易委員會（SEC）委員被提名人 Kristin Johnson 及 Steven Levine，送交參議院院會確認；The Block 引述參院幕僚稱表決結果為 24 比 0。SEC 現僅有委員二人，二人如獲確認仍有一席懸缺；本屆國會閉會時尚未確認之提名，原則上須於新國會重新提出。",
+   "context": "白宮於 2026 年 11 月 12 日提名 SEC 與 CFTC 各兩名委員；參議院銀行委員會於 11 月 19 日舉行 SEC 被提名人聽證，參議院農業委員會已於 11 月 30 日通過 CFTC 被提名人。\nSEC 目前僅主席 Atkins 及委員 Uyeda 在任。",
+   "facts": [
+    "參議院銀行委員會於 2026 年 12 月 1 日表決通過 Kristin Johnson 與 Steven Levine 之提名。",
+    "依 The Block 引述參院幕僚，表決結果為 24 比 0；CoinDesk 未載票數。",
+    "依報導，Johnson 為民主黨籍、曾任 CFTC 委員；Levine 為共和黨籍、曾任 Uyeda 委員副幕僚長。",
+    "依報導，Johnson 於聽證會同意 SEC 代幣化政策應經通知及評論程序訂定。"
+   ],
+   "issues": [
+    "兩人確認前後 SEC 委員會組成對加密資產與代幣化規則之影響。",
+    "提名若未於本屆國會結束前確認，須於新國會重新提出。"
+   ],
+   "holding": "・委員會通過兩名 SEC 委員提名，送院會確認。\n・依報導，Johnson 支持以正式規則制定程序處理代幣化政策。",
+   "significance": "SEC 加密資產規則（如保管規則、Regulation Crypto Assets、代幣化股票創新豁免）之推進與正當性受委員會組成影響。應留意院會能否於本屆會期結束前確認。",
+   "tags": [
+    "SEC",
+    "人事任命",
+    "國會",
+    "加密資產",
+    "代幣化",
+    "美國"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+     "official": false
+    },
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "author": "",
+   "eventDate": "2026-12-01",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：本則依 ESMA 網站公告及 Global Regulation Tomorrow 摘要撰寫；公告未引用 MiFID II 具體條號。",
+   "related": [],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 2,
+   "id": "2026-12-01-fin-esma-csa-ai-investment-services",
+   "court": "ESMA",
+   "kind": "政策動態",
+   "outlet": "歐洲證券及市場管理局（ESMA）",
+   "outletCode": "ESMA",
+   "date": "2026-12-01",
+   "title": "ESMA 與各國主管機關將於 2027 年就投資服務使用人工智慧展開共同監理行動（CSA）",
+   "shortTitle": "ESMA 啟動投資服務 AI 共同監理行動",
+   "point": "2027 年檢視 AI 客戶工具、治理及錯誤輸出風險是否符合 MiFID II",
+   "titleOriginal": "ESMA and national authorities to examine use of AI in investment services",
+   "tldr": "歐盟證券監理機關 ESMA 宣布，明年會和各國監理機關一起檢查投資公司怎麼用 AI，例如聊天機器人和投資建議工具，看公司有沒有好的治理、監督，以及防止 AI 給出錯誤或誤導資訊的措施。",
+   "memo": "歐洲證券及市場管理局（ESMA）於 2026 年 12 月 1 日宣布，將與各會員國主管機關於 2027 年就投資公司於提供投資服務時運用人工智慧及其他創新技術之情形進行共同監理行動（Common Supervisory Action），檢視範圍包括面向客戶及決策支援之 AI 工具、治理與監督（含責任歸屬、新用途核准與監控、員工訓練及第三方或公開 AI 工具之監督），以及就錯誤或誤導輸出、偏誤與人工監督不足之風險控管，以評估是否符合 MiFID II 有關治理、內控及保障措施之要求。",
+   "context": "ESMA 已將創新（AI 與代幣化）列為 2027 年起之歐盟監理策略優先事項。共同監理行動為 ESMA 協調各國主管機關以一致方法檢查特定議題之工具，過去曾據以發布良好實務。\n歐盟 AI 法亦對金融業高風險 AI 系統設有規範，與 MiFID II 之組織要求並行。",
+   "facts": [
+    "ESMA 於 2026 年 12 月 1 日宣布與各國主管機關於 2027 年進行共同監理行動。",
+    "檢視範圍一：客戶端與決策支援 AI 工具（如聊天機器人、虛擬助理、投資組合或投資決策支援）。",
+    "檢視範圍二：治理與監督，包括責任、新用途之核准與監控、員工訓練、第三方或公開 AI 工具之監督。",
+    "檢視範圍三：不正確或誤導輸出、偏誤及人工監督不足之風險與保障措施。",
+    "依據為 MiFID II 有關治理、內控與保障措施之規定。"
+   ],
+   "issues": [
+    "投資公司使用通用或第三方 AI 工具時，MiFID II 組織與行為義務如何適用？",
+    "AI 輸出錯誤造成投資人損害時之責任歸屬與人工監督要求。"
+   ],
+   "holding": "・2027 年 ESMA 與各國主管機關共同檢查投資服務之 AI 運用。\n・重點：客戶端工具、治理與監督、錯誤輸出及偏誤之控管。\n・目的：監理趨同、一致適用歐盟規範並保護投資人。",
+   "significance": "此為歐盟層級首次就投資服務 AI 運用協調檢查，結果可能形成監理期待或良好實務指引，並與英國 FCA 個人 AI 代理指引等形成對照。在歐盟營運之投資公司宜盤點 AI 使用與治理文件。",
+   "tags": [
+    "人工智慧",
+    "MiFID II",
+    "共同監理行動",
+    "ESMA",
+    "投資服務",
+    "歐盟"
+   ],
+   "sources": [
+    {
+     "label": "ESMA 公告",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 摘要",
+     "url": "https://www.regulationtomorrow.com/2026/12/esma-and-ncas-to-conduct-csa-into-ai-use-in-investment-services/",
+     "official": false
+    },
+    {
+     "label": "Finance Magnates 報導",
+     "url": "https://www.financemagnates.com/fintech/eu-regulators-to-check-what-ai-told-retail-investors/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "eurosystem-digital-euro-tokenisation",
+   "jurisdiction": "歐盟",
+   "author": "",
+   "eventDate": "2026-11-30",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：The Asian Banker 專訪依 ECB 網站全文；The Banker 專訪部分本網頁助理未能開啟 ECB 頁面，內容依 Cointelegraph 報導。",
+   "related": [],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 1,
+   "id": "2026-11-30-fin-ecb-cipollone-digital-euro-tokenisation-interviews",
+   "court": "ECB",
+   "kind": "政策動態",
+   "outlet": "歐洲中央銀行（ECB）",
+   "outletCode": "ECB",
+   "date": "2026-11-30",
+   "title": "歐洲央行執行委員 Cipollone 受訪說明數位歐元試行、Pontes 與 Appia 代幣化結算及穩定幣風險",
+   "shortTitle": "ECB Cipollone 談數位歐元與代幣化結算",
+   "point": "數位歐元 2027 年試行已選 36 家支付業者；TIPS 與印度 UPI 擬 2027 上半年試連",
+   "titleOriginal": "Interview with The Asian Banker (Piero Cipollone); Interview with The Banker",
+   "tldr": "歐洲央行負責數位歐元的執行委員 Cipollone 接受兩家媒體專訪，說明數位歐元試行已選出 36 家支付業者、央行貨幣的區塊鏈結算平台 Pontes 已上線，並提醒穩定幣不宜成為唯一結算工具。",
+   "memo": "歐洲中央銀行於 2026 年 11 月 30 日公布執行委員 Piero Cipollone 接受 The Asian Banker 專訪內容，表示數位歐元將經由銀行發行，並以不計息、線上支付無須預存及持有上限三項設計防止存款外流，2027 年試行已選定 36 家支付服務業者；Pontes 已上線並完成歐洲穩定機制 10 億歐元數位原生債券之結算；Appia 須各成員國法規調和以免分裂；穩定幣不宜作為唯一結算資產；並規劃於 2027 年上半年試行 TIPS 與印度 UPI 連結。另依 Cointelegraph 報導，其 12 月 1 日接受 The Banker 專訪稱數位歐元創新計畫已獲約 130 家機構表達參與意願。",
+   "context": "數位歐元規則案仍在歐盟三方協商中；歐元體系另推動以央行貨幣結算 DLT 交易之 Pontes（短期）及 Appia（長期）計畫，並已核准 DLT 平台發行資產作為合格擔保品。",
+   "facts": [
+    "ECB 於 2026 年 11 月 30 日公布 The Asian Banker 專訪（訪談日 11 月 20 日）。",
+    "數位歐元三項防止存款外流設計：不計息、線上支付無須預存、持有上限。",
+    "2027 年試行已選定 36 家支付服務業者。",
+    "Pontes 已上線，完成歐洲穩定機制 10 億歐元數位原生債券結算。",
+    "Cipollone 表示穩定幣不宜作為唯一結算資產，零售存款移轉至穩定幣可能提高銀行融資成本。",
+    "TIPS 與印度 UPI 連結擬於 2027 年上半年試行，並研議與 Nexus 連結。",
+    "依 Cointelegraph 報導，12 月 1 日 The Banker 專訪稱數位歐元創新計畫約 130 家銀行、金融科技業者及大學表達意願，並規劃 2027 年 9 月起以約 4 萬名歐元體系員工試行。"
+   ],
+   "issues": [
+    "數位歐元持有上限等設計能否兼顧金融穩定與使用誘因？",
+    "Appia 代幣化結算之成員國法規調和。"
+   ],
+   "holding": "・數位歐元：經銀行發行，三項防止存款外流設計；36 家支付業者參與 2027 年試行。\n・代幣化：Pontes 已上線；Appia 需法規調和。\n・穩定幣：不宜作為唯一結算資產。\n・跨境支付：TIPS–UPI 試連。",
+   "significance": "專訪非法律文件，但揭示歐元體系數位歐元試行與代幣化結算時程。應留意 12 月三方協商進展及 Pontes 擴大使用。",
+   "tags": [
+    "數位歐元",
+    "代幣化",
+    "CBDC",
+    "穩定幣",
+    "Pontes",
+    "歐洲央行",
+    "歐盟"
+   ],
+   "sources": [
+    {
+     "label": "ECB 專訪全文（The Asian Banker）",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+     "official": true
+    },
+    {
+     "label": "ECB 專訪頁面（The Banker）",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+     "official": true
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "中國",
+   "author": "",
+   "eventDate": "",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：本網頁助理未取得條例全文及國務院令號，內容依新華社轉載報導；簽署日期報導僅稱「日前」，故未填事件日期。",
+   "related": [],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 1,
+   "id": "2026-11-30-fin-china-cross-border-gambling-regulation",
+   "court": "OTHER",
+   "kind": "法規發布",
+   "outlet": "中國新聞網",
+   "outletCode": "CNS",
+   "date": "2026-11-30",
+   "title": "中國國務院公布《跨境賭博防治條例》，將利用虛擬貨幣為跨境賭博轉移資金納入資金治理規範，2027 年 1 月 1 日施行",
+   "shortTitle": "中國公布跨境賭博防治條例涵蓋虛擬貨幣",
+   "point": "2027 年 1 月 1 日施行，銀行與支付機構須監測異常帳戶及可疑交易",
+   "titleOriginal": "《跨境赌博防治条例》",
+   "tldr": "中國國務院公布防治跨境賭博的行政法規，其中把「用虛擬貨幣幫賭博轉移資金」明列為管制對象，並要求銀行和支付機構加強監測可疑帳戶與交易，明年 1 月 1 日施行。",
+   "memo": "依中國新聞網及澎湃新聞 2026 年 11 月 30 日引述新華社報導，中國國務院總理李強日前簽署國務院令，公布《跨境賭博防治條例》，全文 7 章 34 條，自 2027 年 1 月 1 日起施行。依報導，該條例資金治理部分明定加強對利用虛擬貨幣轉移資金等為跨境賭博提供資金服務行為之監管，要求銀行業金融機構及非銀行支付機構建立健全異常帳戶及可疑交易監測機制並履行監測、報告及處置義務，對異常開立單位帳戶採取風險控制措施，並由主管機關建置單位帳戶資訊核實共享系統。",
+   "context": "中國自 2021 年起全面禁止虛擬貨幣相關業務活動，並持續打擊以虛擬貨幣進行之跨境賭博與洗錢。本條例為國務院行政法規層級規範。",
+   "facts": [
+    "依報導，條例共 7 章 34 條，自 2027 年 1 月 1 日施行。",
+    "依報導，資金治理部分明列利用虛擬貨幣轉移資金為跨境賭博提供資金服務之監管。",
+    "依報導，銀行及非銀行支付機構須建立異常帳戶與可疑交易監測機制並履行報告、處置義務。",
+    "依報導，主管機關將建置單位帳戶資訊核實共享系統。"
+   ],
+   "issues": [
+    "虛擬貨幣資金服務之監管範圍及與既有禁令之關係。",
+    "支付機構監測義務之具體標準。"
+   ],
+   "holding": "・明列利用虛擬貨幣為跨境賭博轉移資金之行為為監管對象。\n・銀行、支付機構負異常帳戶與可疑交易之監測、報告與處置義務。\n・異常開立單位帳戶須採風險控制，建置帳戶資訊核實共享系統。",
+   "significance": "以行政法規層級明文涵蓋虛擬貨幣資金通道，強化中國對加密資產相關洗錢之防制。應留意配套規定及執法實務。",
+   "tags": [
+    "洗錢防制",
+    "虛擬貨幣",
+    "跨境賭博",
+    "支付服務",
+    "國務院",
+    "中國"
+   ],
+   "sources": [
+    {
+     "label": "中國新聞網報導",
+     "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
+     "official": false
+    },
+    {
+     "label": "澎湃新聞報導",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34593752",
+     "official": false
+    },
+    {
+     "label": "澎湃新聞解讀",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34601319",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "南韓",
+   "author": "",
+   "eventDate": "2026-11-30",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：本則依 TokenPost 及南韓媒體報導，未見國會官方文件與議案編號；院會表決結果本網頁助理尚未確認。",
+   "related": [],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 1,
+   "id": "2026-11-30-fin-kr-crypto-tax-delay-committee",
+   "court": "KR",
+   "kind": "立法動態",
+   "outlet": "TokenPost",
+   "outletCode": "TP",
+   "date": "2026-11-30",
+   "title": "南韓國會財政經濟企劃委員會通過所得稅法修正，虛擬資產所得課稅延至 2029 年",
+   "shortTitle": "南韓國會委員會通過加密課稅延至 2029",
+   "point": "11 月 30 日委員會通過，增訂三年虧損扣抵，待院會表決",
+   "titleOriginal": "Korea parliamentary committee passes Income Tax Act amendment delaying crypto tax to 2029",
+   "tldr": "南韓國會委員會通過修法，把原本 2027 年要開始的虛擬資產所得稅再延兩年到 2029 年，並允許虧損往後扣抵三年，還要等國會院會表決。",
+   "memo": "依 TokenPost 及南韓媒體 2026 年 11 月 30 日報導，南韓國會財政經濟企劃委員會租稅小組於同日上午通過所得稅法修正案，全體委員會於同日下午通過稅法修正套案，將虛擬資產所得課稅自 2027 年延至 2029 年施行，新增三年虧損結轉扣除，並維持 250 萬韓元基本扣除額；國民力量黨委員批評程序倉促。依報導，因預算附屬法案審查期限已於 11 月 30 日屆滿，該案預定提請 12 月 2 日院會表決。",
+   "context": "南韓原定 2022 年起對虛擬資產所得課稅，已多次延後，前次延至 2027 年 1 月。",
+   "facts": [
+    "依報導，租稅小組 11 月 30 日上午通過，全體委員會同日下午通過。",
+    "依報導，課稅延至 2029 年，新增三年虧損結轉扣除，維持 250 萬韓元基本扣除。",
+    "依報導，國民力量黨委員反對程序倉促，委員長否認強行通過。",
+    "依報導，預定 12 月 2 日院會表決。"
+   ],
+   "issues": [
+    "再度延後課稅對稅制公平與虛擬資產市場之影響。"
+   ],
+   "holding": "・虛擬資產所得課稅延至 2029 年。\n・新增三年虧損結轉扣除；基本扣除 250 萬韓元不變。",
+   "significance": "若院會通過，南韓加密課稅將第四度延後；應留意 12 月 2 日院會結果，以及與《數位資產基本法》立法之配套。",
+   "tags": [
+    "加密資產",
+    "稅制",
+    "所得稅法",
+    "國會",
+    "南韓"
+   ],
+   "sources": [
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/64939",
+     "official": false
+    },
+    {
+     "label": "Digital Asset Works 報導",
+     "url": "https://www.digitalasset.works/news/articleView.html?idxno=44678",
+     "official": false
+    },
+    {
+     "label": "이투데이報導",
+     "url": "https://www.etoday.co.kr/news/view/2654931",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "俄羅斯",
+   "author": "",
+   "eventDate": "",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：本則依媒體報導，本網頁助理未核對克里姆林宮官方紀錄，普丁發言確切日期未經確認。",
+   "related": [],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 1,
+   "id": "2026-12-01-fin-russia-putin-crypto-tax-rules",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "outlet": "Bitcoin Magazine",
+   "outletCode": "BM",
+   "date": "2026-12-01",
+   "title": "依報導，俄羅斯總統普丁要求於 2027 年初前完成加密資產課稅及市場參與者規則立法；財政部長稱不將加密資產納入外匯準備",
+   "shortTitle": "普丁促年底前完成加密課稅立法",
+   "point": "依報導稅法草案擬按 13%–22% 課稅，非居民 30%，盼 2027 年初施行",
+   "titleOriginal": "Putin Orders Crypto Tax Rules By New Year",
+   "tldr": "依媒體報導，俄羅斯總統普丁要求政府和國會盡快通過加密資產課稅與市場參與者規則，最好明年初生效；財政部長則表示不會把加密資產放進國家外匯準備。",
+   "memo": "依 Bitcoin Magazine 及 crypto.news 2026 年 12 月 1 日報導，俄羅斯總統普丁於 VTB「Russia Calling!」論壇要求政府與聯邦會議儘速制定加密資產課稅及市場參與者相關規範，使其於 2027 年初生效。依報導，相關稅法草案（第 1222105-8 號）已於 2026 年 6 月 9 日通過國家杜馬一讀，擬於稅法典增訂第 214.12 條，居民所得稅率 13% 至 22%、非居民 30%；另財政部長 Siluanov 表示不將加密資產納入國家黃金及外匯準備。",
+   "context": "俄羅斯自 2026 年起逐步開放加密資產合法交易：非專業投資人得購買特定加密資產，莫斯科交易所及聖彼得堡交易所於 12 月 1 日開辦交易；俄央行並暫停不友好國家非居民購買加密資產。",
+   "facts": [
+    "依報導，普丁要求加密資產課稅與市場參與者規則於 2027 年初生效，並稱國民持有加密資產約 3.7 兆盧布。",
+    "依報導，第 1222105-8 號法案於 2026 年 6 月 9 日以 314 比 0 通過一讀。",
+    "依報導，草案採先進先出成本、幣幣交換課稅、不許虧損結轉，居民稅率 13%–22%、非居民 30%。",
+    "依報導，財政部長 Siluanov 表示不將加密資產納入準備。"
+   ],
+   "issues": [
+    "俄羅斯加密資產課稅與交易所交易制度之銜接。"
+   ],
+   "holding": "・總統要求儘速完成加密課稅及市場參與者規則。\n・依報導稅法草案課稅架構如上。\n・財政部不將加密資產納入外匯準備。",
+   "significance": "俄羅斯正快速建立加密資產合法交易與課稅框架；應留意杜馬二讀、三讀及施行日期。",
+   "tags": [
+    "加密資產",
+    "稅制",
+    "俄羅斯"
+   ],
+   "sources": [
+    {
+     "label": "Bitcoin Magazine 報導",
+     "url": "https://bitcoinmagazine.com/news/putin-crypto-tax-rules-new-year",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/russia-bitcoin-reserves-crypto-trading-launch/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "binance-2026-hack-response",
+   "jurisdiction": "阿聯（阿布達比全球市場）",
+   "author": "",
+   "eventDate": "",
+   "caseRef": "",
+   "editorNote": "本網頁助理 註：本則依 The Block 報導；幣安公布之法院文件本網頁助理未開啟核對；送達日期報導未明確載明。",
+   "related": [
+    "2026-11-18-fin-binance-adgm-worldwide-freezing-order"
+   ],
+   "addedAt": "2026-12-02T07:31:46+08:00",
+   "importance": 1,
+   "id": "2026-12-01-fin-binance-adgm-orders-onchain-service",
+   "court": "OTHER",
+   "kind": "司法案件",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-01",
+   "title": "依報導，幣安以鏈上小額轉帳方式向逾 2.3 萬個比特幣地址送達 ADGM 法院全球凍結令及交出令",
+   "shortTitle": "幣安以鏈上轉帳送達 ADGM 凍結令",
+   "point": "依報導對逾 2.3 萬地址附 OP_RETURN 訊息送達，涉約 2.15 萬枚比特幣",
+   "titleOriginal": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+   "tldr": "幣安被駭後在阿布達比法院取得全球凍結令。依報導，幣安把法院命令的連結寫進比特幣小額轉帳，傳到兩萬多個疑似收贓地址，等於用區塊鏈「送達」法院文書。",
+   "memo": "依 The Block 2026 年 12 月 1 日報導，申請人 Nest Clearing and Custody Limited 就幣安遭駭案於 2026 年 11 月 18 日取得阿布達比全球市場（ADGM）法院之全球凍結令及交出令後，以對逾 2.3 萬個比特幣地址進行小額轉帳並於 OP_RETURN 欄位附載命令連結之方式送達，相關地址合計持有約 21,543 枚比特幣，其中約 85% 位於 FBI 先前標記之 19 個地址；法院原訂 12 月 1 日續行審理以訂定返還期限。",
+   "context": "幣安 2026 年 10 月遭駭，FBI 認定北韓 TraderTraitor 為主謀；ADGM 法院 11 月 18 日核發全球凍結令，美國司法部亦提起民事沒收訴訟。",
+   "facts": [
+    "依報導，送達對象為逾 2.3 萬個比特幣地址，以小額轉帳附 OP_RETURN 訊息連結法院文件。",
+    "依報導，該等地址持有約 21,543 枚比特幣（約 16 億美元），約 85% 位於 FBI 標記之 19 個地址。",
+    "依報導，申請人由 Gibson Dunn 代理；法院原訂 12 月 1 日續審。"
+   ],
+   "issues": [
+    "以區塊鏈交易送達法院命令之效力與跨境承認。",
+    "對匿名地址持有人核發凍結令之程序保障。"
+   ],
+   "holding": "・申請人以鏈上小額轉帳方式送達 ADGM 法院凍結令及交出令。\n・12 月 1 日續審結果尚未見報導。",
+   "significance": "鏈上送達為加密資產追贓訴訟之新興程序實務，可能影響其他法域法院對匿名被告送達之接受度。應留意 ADGM 法院續審結果。",
+   "tags": [
+    "司法程序",
+    "凍結令",
+    "加密資產",
+    "幣安",
+    "ADGM",
+    "阿聯"
+   ],
+   "sources": [
+    {
+     "label": "幣安公布之法院命令及起訴文件（PDF）",
+     "url": "https://public.bnbstatic.com/static/pdf/Combined_Service_Orders_and_Claim.pdf",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+     "official": false
+    }
+   ]
   }
  ],
  "agenda": [
@@ -15086,6 +15590,16 @@
    "url": "https://www.tokenpost.com/news/regulation/65125",
    "relatedId": "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
    "caseId": ""
+  },
+  {
+   "id": "2027-01-01-other-china-cross-border-gambling-regulation",
+   "date": "2027-01-01",
+   "court": "OTHER",
+   "title": "中國《跨境賭博防治條例》施行（涵蓋虛擬貨幣資金服務）",
+   "note": "依新華社轉載報導",
+   "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
+   "relatedId": "2026-11-30-fin-china-cross-border-gambling-regulation",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -15098,7 +15612,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；依報導 FDIC 與 FinCEN 最終規則已送白宮 OIRA 審查；聯準會 R-1899 草案意見期限 11 月 30 日屆滿，紐約州金融服務署依報導請求容許發行量降至 100 億美元以下者回歸州監理；財政部其他施行規則仍在訂定。"
+   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 主席 12 月 1 日國會證詞稱審慎標準及申請程序最終規則預計於生效前完成，並請國會修正無存保發行人清理規定；聯準會 R-1899 草案意見期限 11 月 30 日屆滿，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -15109,7 +15623,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -15263,7 +15777,7 @@
    "nameOriginal": "Binance October 2026 hack – regulatory and enforcement response",
    "caseRef": "",
    "summary": "幣安於 2026 年 10 月 29 日前後遭竊約 63 億美元虛擬資產，引發各國執法機關追查洗錢及監理機關對境外交易所、保管與穩定幣凍結機制之檢討。",
-   "status": "FBI 10 月 31 日認定北韓 TraderTraitor 為主謀；司法部 11 月 12 日取得法院授權扣押或限制處分逾 12 億美元遭竊資產，並依報導於 11 月 23 日就逾 11 億美元遭凍結 USDC 提起民事沒收訴訟；幣安 11 月 18 日取得 ADGM 法院全球凍結令；尚未見 OFAC 制裁指定。"
+   "status": "FBI 10 月 31 日認定北韓 TraderTraitor 為主謀；司法部 11 月 12 日取得法院授權扣押或限制處分逾 12 億美元遭竊資產，並依報導於 11 月 23 日就逾 11 億美元遭凍結 USDC 提起民事沒收訴訟；幣安 11 月 18 日取得 ADGM 法院全球凍結令，依報導並以鏈上轉帳向逾 2.3 萬個地址送達；尚未見 OFAC 制裁指定。"
   },
   {
    "id": "us-perpetual-futures-jurisdiction",
