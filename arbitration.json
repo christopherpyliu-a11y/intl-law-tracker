@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-01T06:57:56+08:00",
-  "lastRunLocal": "2026-12-01 06:57",
+  "lastRun": "2026-12-01T22:59:24+08:00",
+  "lastRunLocal": "2026-12-01 22:59",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未發現可查證的新動態；多數來源網站本次無法直接讀取，以搜尋引擎及 Kluwer Arbitration Blog 首頁檢查",
+  "lastRunNote": "新增 1 則：投資仲裁 1（案件動態 1）；本次多數來源網站無法直接讀取，以搜尋引擎檢查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -10342,6 +10342,98 @@
     }
    ],
    "addedAt": "2026-11-28T06:58:51+08:00"
+  },
+  {
+   "id": "2026-11-27-arb-legacy-vulcan-v-mexico-annulment-second-claim",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "legacy-vulcan-v-mexico",
+   "jurisdiction": "",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-11-27",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "Vulcan 不滿 Calica 採石場案判賠金額，向 ICSID 聲請部分撤銷判斷，並另依荷蘭—墨西哥投資協定對墨西哥提起第二件仲裁",
+   "shortTitle": "Vulcan 聲請撤銷 Calica 案判斷並再告墨西哥",
+   "point": "原判斷僅判賠不到求償額 1%；第二件仲裁改以旗下另兩家公司依荷蘭條約提出",
+   "titleOriginal": "Legacy Vulcan, LLC v. United Mexican States (ICSID Case No. ARB/19/1) — request for partial annulment and new claim under the Mexico–Netherlands BIT (reported 27 November 2026)",
+   "caseRef": "ICSID Case No. ARB/19/1",
+   "tldr": "美國建材公司 Vulcan Materials 在墨西哥坎昆附近經營的 Calica 石灰岩採石場遭墨西哥政府關閉，它依 NAFTA 在 ICSID 求償，2026 年 7 月的判斷雖認定墨西哥違約，但只判賠約 1,600 萬美元，不到請求金額的 1%。墨西哥媒體 11 月 27 日報導，Vulcan 已聲請部分撤銷這份判斷，並以集團內另外兩家公司為申請人，依荷蘭與墨西哥的投資協定再提一件仲裁。",
+   "memo": "依墨西哥媒體 2026 年 11 月 27 日報導，Legacy Vulcan, LLC 已就其依北美自由貿易協定對墨西哥提起之 ICSID 仲裁（ICSID Case No. ARB/19/1）於 2026 年 7 月作成之判斷聲請部分撤銷；該判斷認定墨西哥違反最低待遇標準，惟僅判賠約 1,600 萬美元，不及請求金額之百分之一。墨西哥經濟部並表示，Vulcan 另以集團內兩家公司為申請人，依荷蘭—墨西哥雙邊投資協定就 Calica 採石場遭關閉一事提起第二件仲裁。",
+   "context": "Vulcan Materials 透過墨西哥子公司 Calica 在金塔納羅奧州（Quintana Roo）卡門海灘（Playa del Carmen）一帶開採石灰岩並輸往美國。墨西哥前總統羅培茲．歐布拉多（AMLO）政府自 2022 年起以環境為由停止其開採作業，雙方爭議延燒多年。\nVulcan 美國實體 Legacy Vulcan, LLC 於 2019 年依北美自由貿易協定（NAFTA）第 11 章在 ICSID 提起仲裁，其後增列對 2022 年停工措施的附帶請求。依 italaw 公開之判斷遮蔽版（日期為 2026 年 7 月 27 日），仲裁庭已作成判斷；美國國際法學會（ASIL）報導指仲裁庭認定墨西哥違反 NAFTA 最低待遇標準，但墨西哥媒體與墨方官員強調判賠金額極低，將結果描述為對墨西哥有利。",
+   "facts": [
+    "ICSID 仲裁庭在 Legacy Vulcan 訴墨西哥案作成判斷，判賠金額約 1,600 萬美元（Mealey's 報導為 1,580 萬美元，且仲裁庭意見分歧），據報導不及 Vulcan 請求金額的 1%。",
+    "依 2026 年 11 月 27 日 La Jornada、El Diario de Chihuahua 等墨西哥媒體報導，Vulcan 已向 ICSID 聲請部分撤銷該判斷。",
+    "同日報導並指出，Vulcan 透過集團內另外兩家公司，依荷蘭與墨西哥間之雙邊投資協定，就同一採石場爭議對墨西哥提起第二件仲裁；墨西哥經濟部公開說明此事。"
+   ],
+   "issues": [
+    "ICSID 公約第 52 條之撤銷事由（如仲裁庭顯然逾越權限、未敘明理由）是否足以推翻判斷中有關損害賠償的部分。",
+    "同一投資爭議在 NAFTA 判斷作成後，再由同集團其他實體依另一投資協定提起仲裁，是否構成濫用程序或受既判力、重複求償等限制。"
+   ],
+   "holding": "本則為程序動態，撤銷委員會尚未組成，第二件仲裁的仲裁庭亦未就任何爭點作成決定。\n依報導，Vulcan 僅就原判斷的部分內容聲請撤銷，而非全面推翻；墨西哥方面則表示將在兩個程序中抗辯。",
+   "significance": "Vulcan 在 NAFTA 程序中勝訴卻僅獲極低賠償，轉而一方面循 ICSID 撤銷程序挑戰判斷，另一方面以荷蘭條約另闢求償途徑，可能引發「條約選購」與重複求償的爭論，也是美墨加協定時代下 NAFTA 遺留請求的重要後續。撤銷程序一般需時一至兩年；第二件仲裁的進行則可能受墨方以既判力或濫用程序提出的管轄權異議影響。",
+   "editorNote": "本網頁助理 註：本則依 La Jornada、El Diario de Chihuahua、Mexico News Daily、Global Arbitration Review 等報導之標題與摘要撰寫，本次無法開啟各報導全文、ICSID 案件頁面及撤銷聲請書，撤銷聲請提出日期、第二件仲裁之申請人名稱、仲裁機構與案號均待查證。判賠金額依 Mealey's 報導標題（1,580 萬美元）及墨西哥媒體（約 1,600 萬美元）；判斷日期依 italaw 判斷遮蔽版檔名所載 2026 年 7 月 27 日。",
+   "tags": [
+    "ICSID",
+    "墨西哥",
+    "美國",
+    "荷蘭",
+    "NAFTA",
+    "雙邊投資協定",
+    "最低待遇標準",
+    "撤銷（annulment）",
+    "第52條",
+    "採礦",
+    "環境",
+    "重複求償"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Legacy Vulcan 訴墨西哥案仲裁判斷遮蔽版（italaw，PDF）",
+     "url": "https://www.italaw.com/sites/default/files/case-documents/icsid/ARB-19-1/italaw19401940%20-%20Legacy%20Vulcan%20v.%20Mexico%20-%20Award%20%28Redacted%29%20-%20July%2027%2C%202026.pdf",
+     "official": false
+    },
+    {
+     "label": "La Jornada 報導（西班牙文）",
+     "url": "https://www.jornada.com.mx/noticia/2026/11/27/economia/vulcan-pide-anular-parcialmente-el-laudo-del-ciadi-e-inicia-un-segundo-arbitraje-contra-mexico",
+     "official": false
+    },
+    {
+     "label": "El Diario de Chihuahua 報導（西班牙文）",
+     "url": "https://www.eldiariodechihuahua.mx/nacional/2026/nov/27/reactiva-vulcan-litigio-contra-mexico-861404.html",
+     "official": false
+    },
+    {
+     "label": "Mexico News Daily 報導",
+     "url": "https://mexiconewsdaily.com/business/vulcan-mexico-arbitration/",
+     "official": false
+    },
+    {
+     "label": "Global Arbitration Review 報導（訂閱制）",
+     "url": "https://globalarbitrationreview.com/article/mexico-faces-second-claim-over-limestone-quarry",
+     "official": false
+    },
+    {
+     "label": "Mexico Solidarity Media 報導（引述墨西哥經濟部）",
+     "url": "https://mexicosolidarity.com/vulcan-mexico-new-arbitration/",
+     "official": false
+    },
+    {
+     "label": "Mealey's 報導：分歧仲裁庭判賠 1,580 萬美元",
+     "url": "https://www.mealeys.com/mealeys/articles/2523869",
+     "official": false
+    },
+    {
+     "label": "ASIL 報導：仲裁庭認定墨西哥違反最低待遇標準",
+     "url": "https://asil.org/ilib/icsid-tribunal-finds-mexico-violated-naftas-minimum-standard-of-treatment-in-legacy-vulcan-dispute/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-01T22:59:24+08:00"
   }
  ],
  "agenda": [
@@ -11248,6 +11340,18 @@
    "caseRef": "",
    "summary": "加拿大探礦公司 Sarama 主張布吉納法索收回其 Tankoro 2 探勘許可構成徵收，依加拿大－布吉納法索投資協定在 ICSID 求償約 2.45 億美元另加利息。",
    "status": "書狀交換即將完成，政府再答辯書 2026 年 12 月 1 日到期，實體審理訂於 2027 年 2 月 22 日至 26 日。"
+  },
+  {
+   "id": "legacy-vulcan-v-mexico",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Legacy Vulcan 訴墨西哥（Calica 採石場案）",
+   "nameOriginal": "Legacy Vulcan, LLC v. United Mexican States",
+   "caseRef": "ICSID Case No. ARB/19/1",
+   "summary": "美國建材公司 Vulcan Materials 就其在金塔納羅奧州的 Calica 石灰岩採石場遭墨西哥停工、關閉，依 NAFTA 在 ICSID 求償。",
+   "status": "2026 年 7 月判斷認定墨西哥違約但僅判賠約 1,600 萬美元；Vulcan 已聲請部分撤銷，並以集團其他公司依荷蘭—墨西哥投資協定另提仲裁。"
   }
  ]
 }
