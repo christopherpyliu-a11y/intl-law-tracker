@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-02T23:29:53+08:00",
-  "lastRunLocal": "2026-12-02 23:29",
+  "lastRun": "2026-12-03T07:24:33+08:00",
+  "lastRunLocal": "2026-12-03 07:24",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（司法案件 1、政策動態 1）、歐盟 1（研究報告 1）"
+  "lastRunNote": "新增 2 則：美國 2（司法案件 1、草案諮詢 1）"
  },
  "items": [
   {
@@ -5280,7 +5280,8 @@
     "2026-11-03-fin-second-circuit-denies-kalshi-coinbase-injunction",
     "2026-11-04-fin-arkansas-ag-sues-kalshi",
     "2026-11-05-fin-cftc-impartial-access-geofencing",
-    "2026-11-06-fin-blue-lake-rancheria-kalshi-injunction"
+    "2026-11-06-fin-blue-lake-rancheria-kalshi-injunction",
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee"
    ],
    "sources": [
     {
@@ -9638,7 +9639,8 @@
    "related": [
     "2026-11-13-fin-cftc-doj-sue-louisiana",
     "2026-11-02-fin-illinois-prediction-markets-injunction-appeal",
-    "2026-11-05-fin-cftc-impartial-access-geofencing"
+    "2026-11-05-fin-cftc-impartial-access-geofencing",
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee"
    ],
    "sources": [
     {
@@ -13769,7 +13771,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-01-fin-house-fsc-prudential-regulators-genius"
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius",
+    "2026-12-02-fin-fed-genius-proposal-comments-close"
    ],
    "sources": [
     {
@@ -14350,7 +14353,8 @@
    "editorNote": "本網頁助理 註：Hill 與 Gould 部分依眾議院網站所載書面證詞；Bowman 發言內容依 Cointelegraph 報導，本網頁助理未核對聽證逐字紀錄。",
    "related": [
     "2026-11-30-fin-nydfs-fed-genius-state-return",
-    "2026-12-02-fin-occ-gould-usd1-issuer-review"
+    "2026-12-02-fin-occ-gould-usd1-issuer-review",
+    "2026-12-02-fin-fed-genius-proposal-comments-close"
    ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 2,
@@ -15018,6 +15022,141 @@
     }
    ],
    "addedAt": "2026-12-02T23:29:53+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "Gambling.com",
+   "outletCode": "GBC",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "author": "",
+   "title": "美國第六巡迴上訴法院駁回 Kalshi 就俄亥俄州、田納西州案聲請全院重審，維持州得管制其運動事件合約之判決",
+   "shortTitle": "第六巡迴駁回 Kalshi 全院重審聲請",
+   "point": "12 月 1 日裁定無法官要求表決，9 月合議庭判決維持，州得續執法",
+   "titleOriginal": "Sixth Circuit Denies Kalshi Rehearing In Ohio And Tennessee Cases",
+   "caseRef": "",
+   "tldr": "Kalshi 想推翻第六巡迴上訴法院 9 月的不利判決，請求全體法官重審，但法院 12 月 1 日拒絕。結果是俄亥俄州、田納西州仍可依州賭博法管制 Kalshi 的運動事件合約，下一步可能是向聯邦最高法院上訴。",
+   "memo": "依 Gambling.com 2026 年 12 月 2 日報導，美國聯邦第六巡迴上訴法院於 2026 年 12 月 1 日裁定駁回 Kalshi 就其與俄亥俄州、田納西州間案件聲請全院重審（en banc），裁定載明無法官要求就重審進行表決。原合議庭於 2026 年 9 月 25 日認定 Kalshi 未能證明其運動事件合約屬 CFTC 專屬管轄之交換，且縱屬交換，《商品交易法》亦未優先排除州賭博法，爰維持拒絕禁止俄亥俄州執法之裁定，並廢棄田納西州案之初步禁制令後發回。",
+   "context": "Kalshi 為 CFTC 指定之契約市場，於全美提供運動事件合約，多州以違反州賭博法對其採取行動，Kalshi 則對各州提起訴訟，主張《商品交易法》賦予 CFTC 專屬管轄而優先排除州法。\n各巡迴上訴法院見解分歧：第三巡迴支持 Kalshi（新澤西州案，該州已聲請最高法院審查），第四巡迴（馬里蘭州案）、第六巡迴（俄亥俄州、田納西州案）及第九巡迴（內華達州案）則作成不利 Kalshi 之判決，第九巡迴已於 11 月駁回 Kalshi 重審聲請。",
+   "facts": [
+    "第六巡迴合議庭於 2026 年 9 月 25 日作成判決，維持地院拒絕禁止俄亥俄州執法之裁定，廢棄田納西州案初步禁制令並發回。",
+    "Kalshi 由 Neal Katyal 代理聲請全院重審；俄亥俄州 11 月 12 日提出答辯，Kalshi 之再答辯狀於 11 月 25 日獲准提出（依 Gambling.com 報導）。",
+    "2026 年 12 月 1 日之兩頁裁定載明無法官要求就重審表決；Hermandorfer、Flowers 兩名法官迴避。",
+    "依同報導，俄亥俄州賭場管制委員會已命 10 家預測市場及經紀商停止提供運動事件合約。"
+   ],
+   "issues": [
+    "運動事件合約是否屬《商品交易法》之「交換」而受 CFTC 專屬管轄？",
+    "縱屬交換，《商品交易法》是否優先排除州賭博法？",
+    "巡迴法院間見解分歧是否促使聯邦最高法院受理。"
+   ],
+   "holding": "・程序：第六巡迴駁回全院重審聲請，無法官要求表決，9 月 25 日合議庭判決維持有效。\n・合議庭見解（9 月 25 日）：Kalshi 未證明其運動事件合約屬交換；縱屬交換，《商品交易法》亦不優先排除州賭博法。\n・結果：俄亥俄州得續行執法；田納西州案初步禁制令遭廢棄，兩案發回地院續審。",
+   "significance": "第六巡迴與第四、第九巡迴同採不利 Kalshi 之立場，與第三巡迴之見解形成明確分歧，提高聯邦最高法院介入之可能。應留意 Kalshi 是否聲請移審令，以及最高法院對新澤西州聲請之處理；俄亥俄、田納西兩州之執法亦可能加速。",
+   "editorNote": "本網頁助理 註：本則依 Gambling.com 報導，並參考 Bloomberg Law 報導標題；本網頁助理未能取得第六巡迴法院裁定原文，案號未列。",
+   "tags": [
+    "預測市場",
+    "運動事件合約",
+    "Kalshi",
+    "商品交易法",
+    "聯邦優先",
+    "第六巡迴上訴法院",
+    "俄亥俄州",
+    "田納西州",
+    "美國"
+   ],
+   "related": [
+    "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
+    "2026-11-17-fin-ca4-kalshi-maryland-affirmed"
+   ],
+   "sources": [
+    {
+     "label": "Gambling.com 報導",
+     "url": "https://www.gambling.com/us/news/sixth-circuit-denies-kalshi-rehearing-in-ohio-and-tennessee-cases",
+     "official": false
+    },
+    {
+     "label": "Bloomberg Law 報導",
+     "url": "https://news.bloomberglaw.com/securities-law/kalshi-subject-to-ohio-tennessee-enforcement-after-new-ruling",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T07:24:33+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-fed-genius-proposal-comments-close",
+   "court": "FED",
+   "kind": "草案諮詢",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "PYMNTS",
+   "outletCode": "PYM",
+   "date": "2026-12-02",
+   "eventDate": "2026-11-30",
+   "importance": 1,
+   "author": "",
+   "title": "聯準會 GENIUS Act 施行規則草案意見期屆滿，銀行公會要求共同發行與資本「穿透」處理，Coinbase 與 ABA 就穩定幣持有回饋立場對立",
+   "shortTitle": "聯準會穩定幣規則意見期屆滿",
+   "point": "11 月 30 日截止；銀行業求共同發行與穿透計算，回饋推定成爭點",
+   "titleOriginal": "Banks Ask the Fed to Let Them Share a Stablecoin Issuer",
+   "caseRef": "R-1899；R-1900",
+   "tldr": "聯準會為施行 GENIUS Act 提出的穩定幣規則草案，公開意見期在 11 月 30 日結束。銀行團體希望多家銀行能合資成立同一個穩定幣發行人、並讓銀行持有穩定幣時依發行人的準備資產計算資本；對於交易所能否付錢給穩定幣持有人，Coinbase 與美國銀行家協會意見相反。",
+   "memo": "依 PYMNTS、crypto.news 及 Cointelegraph 2026 年 12 月 2 日報導，聯準會於 2026 年 9 月 29 日刊登之 GENIUS Act 施行規則草案，公開意見期於 2026 年 11 月 30 日屆滿。ICBA 請求就多家銀行共同設立之發行人採單一窗口與時程，ABA 請求就共同發行人訂定單一跨機關規則；BPI 及 SIFMA、ISDA、FIA 主張銀行持有合格穩定幣時得依發行人準備資產穿透計算風險權數。Coinbase 請求確認交易所得就持有穩定幣給付回饋，ABA 則請求維持並擴大草案對關係企業給付收益之間接利息推定。",
+   "context": "GENIUS Act 禁止支付穩定幣發行人僅因持有而向持有人支付利息或收益，並由各聯邦監理機關訂定施行規則；GENIUS Act 將於 2027 年 1 月 18 日生效。\n聯準會草案於 2026 年 9 月 29 日刊登聯邦公報，其中申請程序草案（R-1900）規定僅於例外情形接受共同申請；草案並推定經關係企業給付之收益屬間接利息，除非發行人另行舉證。OCC 已於 10 月發布最終規則，依報導並未採相同推定。",
+   "facts": [
+    "意見期於 2026 年 11 月 30 日屆滿（依 crypto.news 報導，為最後一日）。",
+    "ICBA 指出，10 家銀行平均持股之合資發行人，各行均未達草案 25% 控制門檻，請求採聯盟模式並設單一窗口與時程（依 PYMNTS 報導）。",
+    "ABA 請求就共同發行人訂定單一跨機關規則；BNY 請求各機關協調發行人存款之流動性處理（依 PYMNTS 報導）。",
+    "BPI 與 SIFMA、ISDA、FIA 聯名意見書均支持依發行人準備資產「穿透」計算銀行持有穩定幣之風險權數（依 crypto.news 報導）。",
+    "Coinbase 11 月 30 日致函聯準會，請求確認交易所得僅就持有穩定幣給付回饋，並援引 OCC 10 月刪除類似推定；依 Cointelegraph 報導，Coinbase 2026 年第三季支付 USDC 持有回饋 1.29 億美元。",
+    "ABA 同日致函請求維持間接利息推定並擴及通路合作夥伴；BPI 亦主張禁止發行人直接或間接給予持有人經濟利益。"
+   ],
+   "issues": [
+    "多家銀行共同設立之穩定幣發行人應如何申請及受監理？",
+    "銀行持有支付穩定幣之資本處理是否得穿透至準備資產？",
+    "交易所或通路商就持有穩定幣給付回饋，是否構成 GENIUS Act 所禁止之間接利息？",
+    "聯準會能否於 2027 年 1 月 18 日生效日前完成最終規則。"
+   ],
+   "holding": "・共同發行：ICBA、ABA 請求為銀行共同設立之發行人建立單一申請窗口及跨機關一致規則。\n・資本處理：BPI 及 SIFMA、ISDA、FIA 主張採穿透法，依發行人準備資產決定風險權數；BPI 並請釐清穩定幣是否屬金融擔保品、發行人存款是否屬營運性存款，以及銀行控股公司可否非控制性持股。\n・收益與回饋：Coinbase 請求准許交易所支付持有回饋並比照 OCC 刪除推定；ABA、BPI 則要求維持或擴大禁止範圍。",
+   "significance": "意見顯示銀行業與加密業者就穩定幣收益禁止之範圍仍有根本分歧，聯準會若與 OCC 採不同標準，將形成依發行人監理機關而異之規範落差。應留意聯準會最終規則是否趕上 2027 年 1 月 18 日生效日，以及對共同發行與資本處理之回應。",
+   "editorNote": "本網頁助理 註：本則依 PYMNTS、crypto.news 及 Cointelegraph 報導整理，本網頁助理未逐一核對各意見書原文；R-1899 案號依本站先前條目，R-1900 依 PYMNTS 報導。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "聯準會",
+    "收益禁止",
+    "資本規範",
+    "Coinbase",
+    "ABA",
+    "BPI",
+    "ICBA",
+    "美國"
+   ],
+   "related": [
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius",
+    "2026-11-30-fin-nydfs-fed-genius-state-return"
+   ],
+   "sources": [
+    {
+     "label": "PYMNTS 報導",
+     "url": "https://www.pymnts.com/news/banking/2026/banks-ask-the-fed-to-let-them-share-a-stablecoin-issuer/",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/bank-groups-fed-stablecoin-capital-rules",
+     "official": false
+    },
+    {
+     "label": "Cointelegraph 分析",
+     "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T07:24:33+08:00"
   }
  ],
  "agenda": [
@@ -15802,7 +15941,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 主席 12 月 1 日國會證詞稱審慎標準及申請程序最終規則預計於生效前完成，並請國會修正無存保發行人清理規定；聯準會 R-1899 草案意見期限 11 月 30 日屆滿，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。"
+   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -15934,7 +16073,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "紐約州最高法院 12 月 1 日核發部分暫時限制令，禁止 Kalshi 向紐約州境內未滿 21 歲用戶提供運動事件合約，初步禁制令依報導 2027 年 1 月 8 日審理；猶他州檢察總長依報導撤回對 Kalshi 之刑事指控（不具確定效力）；多州跨黨派聯盟 11 月 30 日就康乃狄克州案提出法院之友書狀支持州執法，並致函 CFTC 反對其交換定義規則草案及博弈排除暫行最終規則。"
+   "status": "第六巡迴上訴法院 12 月 1 日駁回 Kalshi 就俄亥俄州、田納西州案之全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；紐約州最高法院 12 月 1 日核發部分暫時限制令，禁止 Kalshi 向紐約州境內未滿 21 歲用戶提供運動事件合約，初步禁制令依報導 2027 年 1 月 8 日審理。"
   },
   {
    "id": "kr-tokenised-securities",
