@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-02T07:31:46+08:00",
-  "lastRunLocal": "2026-12-02 07:31",
+  "lastRun": "2026-12-02T23:29:53+08:00",
+  "lastRunLocal": "2026-12-02 23:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 8 則：美國 2（政策動態 2）、歐盟 2（政策動態 2）、亞太與其他 4（法規發布 1、立法動態 1、政策動態 1、司法案件 1）"
+  "lastRunNote": "新增 3 則：美國 2（司法案件 1、政策動態 1）、歐盟 1（研究報告 1）"
  },
  "items": [
   {
@@ -11792,7 +11792,8 @@
    "related": [
     "2026-11-21-fin-ny-kalshi-tro-hearing-set",
     "2026-11-20-fin-sdny-remands-ny-v-kalshi",
-    "2026-11-24-fin-ny-futures-act-event-contracts"
+    "2026-11-24-fin-ny-futures-act-event-contracts",
+    "2026-12-02-fin-ny-court-kalshi-under21-partial-tro"
    ],
    "sources": [
     {
@@ -14348,7 +14349,8 @@
    "caseRef": "HHRG-119-BA00",
    "editorNote": "本網頁助理 註：Hill 與 Gould 部分依眾議院網站所載書面證詞；Bowman 發言內容依 Cointelegraph 報導，本網頁助理未核對聽證逐字紀錄。",
    "related": [
-    "2026-11-30-fin-nydfs-fed-genius-state-return"
+    "2026-11-30-fin-nydfs-fed-genius-state-return",
+    "2026-12-02-fin-occ-gould-usd1-issuer-review"
    ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 2,
@@ -14838,6 +14840,184 @@
      "official": false
     }
    ]
+  },
+  {
+   "id": "2026-12-02-fin-ny-court-kalshi-under21-partial-tro",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國紐約州",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "author": "",
+   "title": "紐約州法院核發部分暫時限制令，採納 Kalshi 提案禁止紐約州境內未滿 21 歲用戶交易運動事件合約",
+   "shortTitle": "紐約法院禁 Kalshi 對未滿 21 歲提供運動合約",
+   "point": "12 月 1 日部分限制令僅向後適用於紐約州境內用戶，初步禁制令依報導 1 月 8 日審理",
+   "titleOriginal": "New York court adopts Kalshi's proposal limiting sports prediction markets to users 21 and older",
+   "caseRef": "",
+   "tldr": "紐約州檢察總長控告 Kalshi 經營非法賭博。法官先前不准立即全面禁止，而是要雙方商量如何保護 18 到 20 歲的年輕用戶。12 月 1 日法官採用 Kalshi 自己提出的方案：在紐約州的未滿 21 歲用戶不能再交易運動事件合約。範圍更大的爭點留待之後審理。",
+   "memo": "依 The Block 及 crypto.news 2026 年 12 月 2 日報導，紐約州最高法院法官 Melissa A. Crane 於 2026 年 12 月 1 日在紐約州訴 Kalshi 案核發部分暫時限制令，採納 Kalshi 所提方案，禁止 Kalshi 向位於紐約州之未滿 21 歲用戶提供運動相關事件合約。該命令僅向後適用、不強制了結既有部位，且不妨礙州檢察總長另請求較廣泛之救濟，亦不構成 Kalshi 放棄其未經營非法賭博之主張；非紐約州用戶間交易及經券商轉介交易之爭點留待後續處理。初步禁制令依報導訂於 2027 年 1 月 8 日審理。",
+   "context": "紐約州檢察總長與州長於 2026 年 7 月起訴 Kalshi，主張其事件合約屬未經許可之賭博。案件經移轉聯邦法院後於 11 月 20 日發回州法院；11 月 23 日 Crane 法官駁回州檢方之暫時限制令聲請，但命雙方就 18 至 20 歲用戶參與運動合約之防護措施協商並回報。\n紐約州運動博彩之法定年齡為 21 歲；Kalshi 則主張其合約屬受 CFTC 監理之衍生性商品，州法因聯邦法優先而不適用。",
+   "facts": [
+    "2026 年 12 月 1 日（週二），Crane 法官核發部分暫時限制令（依 The Block、crypto.news 報導）。",
+    "命令禁止 Kalshi 向位於紐約州之未滿 21 歲用戶提供運動相關事件合約，僅向後適用。",
+    "雙方對非位於紐約州用戶間之交易，以及經 Robinhood、Coinbase 等券商轉介之交易未能達成合意，法院延後處理該等爭點（依 crypto.news 報導）。",
+    "命令不影響州檢察總長請求更廣泛救濟，亦不視為 Kalshi 放棄其未從事未經許可賭博之主張（依 The Block 報導）。",
+    "依 crypto.news 報導，紐約市議會 11 月 24 日資料稱 Kalshi 約有 48.4 萬個紐約市地址帳戶，其中 18 至 20 歲約 5.1 萬個；初步禁制令聽審訂於 2027 年 1 月 8 日，市議會並訂 12 月 14 日舉行監督聽證。",
+    "Kalshi 法務長 Yaakov Roth 表示公司提議於訴訟終結前實施年齡限制（依 The Block 報導）。"
+   ],
+   "issues": [
+    "州法院可否在聯邦優先適用爭議未決前，就受 CFTC 監理之事件合約設定年齡限制？",
+    "限制令之地域範圍可否及於非位於紐約州之用戶及券商轉介交易？"
+   ],
+   "holding": "・聲請：州檢察總長請求限制 Kalshi 之事件合約業務。\n・裁定：核發部分暫時限制令，採納 Kalshi 方案，禁止向紐約州境內未滿 21 歲用戶提供運動事件合約。\n・範圍：僅向後適用，不強制了結既有合約；地域範圍及券商轉介交易留待雙方續行陳述。\n・保留：不妨礙州檢方請求較廣泛救濟，亦不影響 Kalshi 之實體抗辯。\n・理由（依報導）：法院特別關切年輕用戶虧損比例偏高。",
+   "significance": "此為州法院首度在紐約州對 Kalshi 之運動合約設下實質限制，雖範圍有限且出於業者自提方案，但顯示法院傾向以分層、局部方式處理預測市場之消費者保護問題。應留意 2027 年 1 月 8 日初步禁制令聽審、地域範圍與券商轉介交易之後續裁定，以及 12 月 14 日紐約市議會聽證。",
+   "editorNote": "本網頁助理 註：本則依 The Block 及 crypto.news 報導，尚未取得法院命令原文；兩者對裁定日期、法官及範圍之描述一致。先前報導（Forbes）稱初步禁制令擬於 1 月 7 日或 8 日審理，crypto.news 本次稱 1 月 8 日。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "Kalshi",
+    "賭博",
+    "消費者保護",
+    "紐約州",
+    "美國"
+   ],
+   "related": [
+    "2026-11-23-fin-ny-court-denies-kalshi-tro"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/kalshi-new-york-court-under-21-sports-contract-ban/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-02T23:29:53+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-eba-stablecoin-market-developments-report",
+   "court": "EBA",
+   "kind": "研究報告",
+   "caseId": "mica-stablecoin-supervision",
+   "jurisdiction": "歐盟",
+   "outlet": "歐洲銀行管理局（EBA）",
+   "outletCode": "EBA",
+   "date": "2026-12-02",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "EBA 發布穩定幣市場發展報告：歐盟 45 種電子貨幣代幣中 USDC 占可觀察市值逾 95%，建議強化多重發行安排規範",
+   "shortTitle": "EBA 發布穩定幣市場發展報告",
+   "point": "歐盟 45 種 EMT 中 USDC 占可觀察市值逾 95%，尚無 ART 發行；促強化多重發行規範",
+   "titleOriginal": "Report on Stablecoin Market Developments (EBA/REP/2026/24)",
+   "caseRef": "EBA/REP/2026/24",
+   "tldr": "歐洲銀行管理局整理了全球與歐盟穩定幣市場的最新數據：歐盟依 MiCA 發行的電子貨幣代幣有 45 種，但市值幾乎集中在 USDC，歐元穩定幣只占約 1%。報告提醒，同一穩定幣由歐盟內外不同發行人共同發行，可能把境外擠兌壓力傳進歐盟，建議強化規範。",
+   "memo": "歐洲銀行管理局（EBA）於 2026 年 12 月發布「穩定幣市場發展報告」（EBA/REP/2026/24），資料截至 2026 年 9 月 30 日。報告指出，全球穩定幣市值已逾 3,050 億美元；歐盟依 MiCA 計有 21 家電子貨幣機構及 4 家信用機構發行 45 種電子貨幣代幣（EMT），其中 USDC 占可觀察市值逾 95%，歐元計價 EMT 約占 1%，截至同年 12 月 1 日尚無資產參考代幣（ART）發行。EBA 指出市場集中、多重發行安排之流動性傳染及對區塊鏈與保管之營運依賴等風險，重申應強化 MiCA 對多重發行之規範，並促請改善白皮書、ESMA 名冊資訊正確性及準備資產揭露之一致性。",
+   "context": "MiCA 自 2024 年 6 月 30 日起適用於 ART 與 EMT。EBA 負責監理重大 ART 與 EMT，並於 2026 年 11 月 12 日起與法國主管機關共同監理經列為重大 EMT 之 USDC。\nEBA 於 2026 年 9 月回應執委會 MiCA 檢討諮詢時，已建議強化多重發行（同一代幣由歐盟及第三國發行人共同發行）之規範；ESMA 則要求 CASP 於 2027 年 1 月 8 日前處理不合規穩定幣曝險。",
+   "facts": [
+    "報告編號 EBA/REP/2026/24，標示日期為 2026 年 12 月；資料截至 2026 年 9 月 30 日。",
+    "全球穩定幣市值由 2024 年底約 2,000 億美元增至 2026 年 9 月逾 3,050 億美元，約占加密資產市場 11%。",
+    "歐盟 45 種 EMT 由 21 家電子貨幣機構及 4 家信用機構發行：歐元 24 種、美元 13 種、英鎊 3 種，捷克克朗、瑞士法郎、羅馬尼亞列伊、波蘭茲羅提、瑞典克朗各 1 種。",
+    "USDC 占可觀察 EMT 市值逾 95%；45 種中僅 16 種可觀察市值；歐元 EMT 約占 1%。",
+    "截至 2026 年 12 月 1 日，歐盟尚無 ART 發行。",
+    "交易量由 2026 年第一季約 7.9 兆美元降至第三季約 5.7 兆美元；零售支付估計每年約 4,000 億美元。"
+   ],
+   "issues": [
+    "多重發行安排下，第三國持有人之贖回請求是否會集中於歐盟發行人？",
+    "市場高度集中於單一美元 EMT，對歐盟貨幣主權與金融穩定之影響？",
+    "多數 EMT 缺乏可觀察市場資料，監理機關應如何補足資訊缺口？"
+   ],
+   "holding": "・市場集中：少數穩定幣、交易平台及區塊鏈（以太坊與 Tron 約占 75–80% 活動）占主導。\n・銀行參與：歐元 EMT 之銀行參與增加。\n・多重發行風險：境外流動性壓力可能傳入歐盟，第三國流通代幣可能對歐盟發行人產生贖回請求；EBA 建議強化 MiCA 多重發行規範。\n・資訊缺口：監理機關應注意市場資料缺口及 MiCA 第 48(6) 條，確保白皮書及 ESMA 名冊正確。\n・揭露：準備資產揭露應更一致、細緻。\n・EBA 將持續監測並促進主管機關間資訊分享。",
+   "significance": "報告以數據呈現 MiCA 施行後歐盟穩定幣市場高度集中於 USDC 之現況，並為執委會 MiCA 檢討中多重發行議題提供依據。應留意執委會 MiCA 修正提案是否納入多重發行規範，以及 2027 年 1 月 8 日 ESMA 不合規穩定幣期限屆至後之市場變化。",
+   "editorNote": "本網頁助理 註：報告 PDF 僅標示「December 2026」，未載明具體日期；本則來源發布日期以本網頁助理於 2026 年 12 月 2 日發現該檔案為準，報告內容載有 12 月 1 日之資料點。EBA 新聞稿頁面本次未能開啟。",
+   "tags": [
+    "穩定幣",
+    "電子貨幣代幣",
+    "MiCA",
+    "多重發行",
+    "USDC",
+    "EBA",
+    "歐盟"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "EBA 穩定幣市場發展報告全文（PDF）",
+     "url": "https://www.eba.europa.eu/sites/default/files/2026-12/2b8940fd-27d2-435d-9623-a2624ab5f0a7/Report%20on%20stablecoin%20market%20developments.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-02T23:29:53+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-occ-gould-usd1-issuer-review",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-01",
+   "importance": 1,
+   "author": "",
+   "title": "OCC 局長 Gould 於眾議院聽證表示將檢視 World Liberty Financial 之 USD1 穩定幣發行安排",
+   "shortTitle": "OCC 將檢視 USD1 穩定幣發行安排",
+   "point": "USD1 依報導週末一度跌至約 0.94 美元；Gould 稱其白牌發行人受 OCC 監理",
+   "titleOriginal": "US OCC will examine World Liberty's USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+   "caseRef": "",
+   "tldr": "與川普家族有關的 World Liberty Financial 所推出的美元穩定幣 USD1，上週末一度跌破 1 美元。OCC 局長 Gould 在眾議院聽證時表示，USD1 是由另一家受 OCC 監理的機構以「白牌」方式發行，OCC 打算調查了解。",
+   "memo": "依 The Block 2026 年 12 月 2 日報導，美國通貨監理局（OCC）局長 Jonathan Gould 於 2026 年 12 月 1 日眾議院金融服務委員會聽證會答詢時表示，World Liberty Financial 之 USD1 穩定幣係以白牌安排由另一受 OCC 監理之機構發行，OCC 計畫對此進行了解。就 World Liberty 之國家信託銀行執照，Gould 表示 OCC 僅給予附條件初步核准，已進行標準審查，且法律並未禁止外國人持有銀行。依同報導，USD1 於前一週末在部分平台一度跌至約 0.94 美元。",
+   "context": "World Liberty Financial 與川普家族有關，發行美元穩定幣 USD1，並已向 OCC 申請國家信託銀行執照，獲附條件初步核准。GENIUS Act 將於 2027 年 1 月 18 日生效，OCC 已發布施行最終規則，對其監理之支付穩定幣發行人訂定準備資產與贖回要求。\n本則所涉聽證會為 12 月 1 日眾議院對審慎監理機關之監督聽證。",
+   "facts": [
+    "2026 年 12 月 1 日聽證會上，眾議員 Sam Liccardo 詢及 USD1 脫鉤，眾議員 Sean Casten 詢及 World Liberty 信託銀行執照（依 The Block 報導）。",
+    "Gould 表示 USD1 涉及白牌安排，由另一家受 OCC 監理之機構發行，OCC 計畫進行了解；其未指名發行機構。",
+    "依 The Block 報導，USD1 之發行、鑄造、贖回及準備資產由 BitGo Bank & Trust 處理（此為報導所述，非 Gould 發言）。",
+    "依 The Block 報導，USD1 週末一度跌至約 0.94 美元，WLFI 代幣下跌逾 50%，涉及 Dolomite 借貸平台以 WLFI 擔保之借款。",
+    "Gould 表示 World Liberty 執照仍屬初步核准，法律未禁止外國人持有銀行。"
+   ],
+   "issues": [
+    "白牌穩定幣安排下，品牌方與受監理發行人之責任如何劃分？",
+    "穩定幣脫鉤事件是否觸發 OCC 對準備資產與贖回能力之監理檢查？",
+    "與政治人物有關之業者申請銀行執照時，監理機關之審查標準與利益衝突疑慮。"
+   ],
+   "holding": "・OCC 表態：將檢視 USD1 之白牌發行安排及其受 OCC 監理之發行機構。\n・執照：World Liberty 信託銀行執照仍屬附條件初步核准，OCC 稱已依標準程序審查。\n・外資持股：Gould 表示法律並未禁止外國人持有銀行。",
+   "significance": "此為 GENIUS Act 生效前，聯邦監理機關首度公開表示將就穩定幣脫鉤事件檢視其受監理之發行機構，亦觸及白牌發行模式之監理責任。應留意 OCC 是否採取正式監理行動，以及 World Liberty 信託銀行執照之最終核准進度。",
+   "editorNote": "本網頁助理 註：本則依 The Block 報導，本網頁助理未核對聽證逐字紀錄；同場聽證之其他內容見相關條目。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "OCC",
+    "USD1",
+    "World Liberty Financial",
+    "信託執照",
+    "國會",
+    "美國"
+   ],
+   "related": [
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+     "official": false
+    },
+    {
+     "label": "眾議院金融服務委員會聽證會頁面",
+     "url": "https://financialservices.house.gov/calendar/eventsingle.aspx?EventID=411254",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-02T23:29:53+08:00"
   }
  ],
  "agenda": [
@@ -15436,9 +15616,9 @@
    "date": "2027-01-07",
    "court": "US",
    "title": "紐約州訴 Kalshi 案初步禁制令聽審",
-   "note": "依 Forbes 報導法官提出 1 月 7 日或 8 日，日期以排程命令為準，可能變動。",
+   "note": "依 Forbes 報導法官提出 1 月 7 日或 8 日；crypto.news 12 月 2 日報導稱 1 月 8 日。以排程命令為準，可能變動。",
    "url": "",
-   "relatedId": "2026-11-23-fin-ny-court-denies-kalshi-tro",
+   "relatedId": "2026-12-02-fin-ny-court-kalshi-under21-partial-tro",
    "caseId": "us-prediction-markets-preemption"
   },
   {
@@ -15600,6 +15780,16 @@
    "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
    "relatedId": "2026-11-30-fin-china-cross-border-gambling-regulation",
    "caseId": ""
+  },
+  {
+   "id": "2026-12-14-us-nyc-council-prediction-markets-hearing",
+   "date": "2026-12-14",
+   "court": "US",
+   "title": "紐約市議會預測市場監督聽證",
+   "note": "依 crypto.news 報導，議長 Julie Menin 要求 Kalshi、Polymarket、Coinbase 等業者到場作證；時間未詳，可能變動。",
+   "url": "",
+   "relatedId": "2026-12-02-fin-ny-court-kalshi-under21-partial-tro",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -15744,7 +15934,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "猶他州檢察總長依報導於 Kalshi 暫停該州營運後撤回 14 項刑事指控（不具確定效力）；加州北區聯邦地院 11 月 25 日駁回 Robinhood 運動合約集體訴訟移付仲裁聲請，Gemini 同日於紐約南區聯邦地院遭提集體訴訟；紐約州初步禁制令依報導預定 2027 年 1 月審理。多州跨黨派聯盟 11 月 30 日（加州新聞稿）就康乃狄克州對 Kalshi、Coinbase 之案件提出法院之友書狀支持州執法，並致函 CFTC 反對其交換定義規則草案及博弈排除暫行最終規則。"
+   "status": "紐約州最高法院 12 月 1 日核發部分暫時限制令，禁止 Kalshi 向紐約州境內未滿 21 歲用戶提供運動事件合約，初步禁制令依報導 2027 年 1 月 8 日審理；猶他州檢察總長依報導撤回對 Kalshi 之刑事指控（不具確定效力）；多州跨黨派聯盟 11 月 30 日就康乃狄克州案提出法院之友書狀支持州執法，並致函 CFTC 反對其交換定義規則草案及博弈排除暫行最終規則。"
   },
   {
    "id": "kr-tokenised-securities",
