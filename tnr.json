@@ -1,13 +1,195 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-02T23:13:06+08:00",
-  "lastRunLocal": "2026-12-02 23:13",
+  "lastRun": "2026-12-03T07:13:19+08:00",
+  "lastRunLocal": "2026-12-03 07:13",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：中國 1（政府措施 1）；多數來源網站無法直接讀取，以搜尋結果查核"
+  "lastRunNote": "新增 3 則：中國 1（調查報導 1）、其他與綜合 2（司法案件 1、倡議 1）"
  },
  "items": [
+  {
+   "id": "2026-12-01-tnr-mwaipaya-amin-show-cause",
+   "court": "OTHER",
+   "kind": "司法案件",
+   "caseId": "mwaipaya-kenya-abduction",
+   "jurisdiction": "肯亞",
+   "outlet": "Uzalendo News；Daily Nation",
+   "outletCode": "",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "author": "",
+   "title": "肯亞高等法院因刑事調查局局長 Amin 未到庭，命其 12 月 15 日親自到庭說明何以不應以藐視法庭論處（坦尚尼亞運動者 Mwaipaya 失蹤案）",
+   "shortTitle": "Mwaipaya 案法院令調查局長說明藐視",
+   "point": "法官拒發逮捕令，改命 Amin 於 12 月 15 日親自到庭說明缺席並作證",
+   "titleOriginal": "High Court Orders DCI Boss Mohamed Amin to Explain Why He Should Not Be Cited for Contempt After Failing to Testify on Missing Tanzanian Activist Twaha Mwaipaya; Court declines to order arrest of DCI Amin over missing Tanzanian activist",
+   "caseRef": "",
+   "tldr": "坦尚尼亞反對派運動者 Twaha Mwaipaya 10 月在肯亞遭擄失蹤，家屬方聲請人身保護令。法院原要肯亞刑事調查局局長 Amin 12 月 1 日親自到庭報告調查，但他沒來。法官沒有下令逮捕他，而是要他 12 月 15 日親自到庭，說明為何缺席、為何不應以藐視法庭論處，並出庭作證。",
+   "memo": "依肯亞 Uzalendo News 及 Daily Nation 2026 年 12 月 1 日報導，肯亞高等法院（米利馬尼法院）法官 Alexander Muteti 於同日審理坦尚尼亞運動者 Twaha Mwaipaya 人身保護令案時，因刑事調查局局長 Mohammed Amin 未依 11 月 23 日命令親自到庭，經聲請人律師請求核發逮捕令，法官未予准許，改發說明理由通知，命 Amin 於 2026 年 12 月 15 日親自到庭說明缺席原因、何以不應以藐視法庭論處，並出庭作證。國家律師稱 Amin 因公出國。Mwaipaya 仍下落不明。",
+   "context": "Twaha Mwaipaya 為坦尚尼亞反對黨 Chadema 前青年幹部，據聲請書所述於 2026 年 10 月 25 日在肯亞 Machakos 郡 Kamulu 遭武裝人士擄走。人權團體 Vocal Africa 聲請人身保護令，由前司法部長 Martha Karua 等律師代理。\n警察總長 Kanja 11 月 3 日到庭稱無警員逮捕或拘禁 Mwaipaya，亦否認將其移交坦尚尼亞當局，並表示由 Ruai 一帶隸屬刑事調查局的警員偵辦。法官據此於 11 月 23 日認定 Amin 為適格且得強制到庭的證人，命其 12 月 1 日親自到庭。\n東非近年多次發生反對派人士在鄰國遭擄後出現在本國羈押的案例，人權團體擔憂本案屬跨國鎮壓。",
+   "facts": [
+    "12 月 1 日 Amin 未親自到庭；依 Uzalendo News，國家律師 Christopher Marwa 稱其因公出國並聲請延期；Daily Nation 報導的國家律師姓名為 Barasa，並引述其稱 Amin「會到庭」。",
+    "聲請人律師 Ndegwa Njiru 與 Martha Karua 反對延期，Njiru 請求核發由警察總長 Kanja 執行的逮捕令，並指 Amin 缺席屬惡意。",
+    "法官 Alexander Muteti 未核發逮捕令，改發說明理由通知，命 Amin 於 12 月 15 日上午 11 時親自到庭，說明缺席原因及何以不應以藐視法庭論處，並出庭作證。",
+    "依 Daily Nation 報導，法官指出法院未獲告知 Amin 身在何處、何時出國。",
+    "Mwaipaya 仍下落不明。"
+   ],
+   "issues": [
+    "執法首長拒不到庭時，人身保護令程序能否有效促使國家說明失蹤者下落？",
+    "若涉及外國安全人員在肯亞境內擄人，肯亞是否負有調查與防止強迫失蹤的義務？"
+   ],
+   "holding": "・法官 Muteti 駁回對 Amin 核發逮捕令的請求。\n・改發說明理由通知，命 Amin 12 月 15 日親自到庭，說明缺席原因、何以不應以藐視法庭論處，並作證。\n・國家律師稱 Amin 因公出國；聲請人律師指其惡意規避。\n・Mwaipaya 仍下落不明。",
+   "significance": "肯亞法院連續傳喚警察總長與刑事調查局局長，使本案成為東非跨境擄人案中司法審查最積極的案例之一。12 月 15 日 Amin 是否到庭、法院是否啟動藐視程序，以及調查局能否交代 Mwaipaya 下落，為後續觀察重點。",
+   "editorNote": "本網頁助理 註：本則依 Uzalendo News（12 月 1 日）與 Daily Nation 報導撰寫；兩者所載國家律師姓名不同（Christopher Marwa／Barasa），並列之。坦尚尼亞 Mwananchi 報同日摘要亦載法院命 Amin 12 月 15 日到庭。",
+   "tags": [
+    "跨國鎮壓",
+    "坦尚尼亞",
+    "肯亞",
+    "Chadema",
+    "強迫失蹤",
+    "擄人",
+    "人身保護令",
+    "藐視法庭",
+    "東非"
+   ],
+   "related": [
+    "2026-11-23-tnr-mwaipaya-dci-amin-summoned"
+   ],
+   "sources": [
+    {
+     "label": "Uzalendo News 報導",
+     "url": "https://uzalendonews.co.ke/high-court-orders-dci-boss-mohamed-amin-to-explain-why-he-should-not-be-cited-for-contempt-after-failing-to-testify-on-missing-tanzanian-activist-twaha-mwaipaya",
+     "official": false
+    },
+    {
+     "label": "Daily Nation 報導",
+     "url": "https://nation.africa/kenya/news/court-declines-to-order-arrest-of-dci-amin-over-missing-tanzanian-activist-5690944",
+     "official": false
+    },
+    {
+     "label": "Mwananchi 報導（斯瓦希里文）",
+     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/dci-kenya-matatani-kesi-ya-mwaipaya-5691398",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T07:13:19+08:00"
+  },
+  {
+   "id": "2026-12-02-tnr-citizenlab-wechat-melbourne-vigil",
+   "court": "CN",
+   "kind": "調查報導",
+   "caseId": "",
+   "jurisdiction": "澳洲",
+   "outlet": "公民實驗室（引述《衛報》報導）",
+   "outletCode": "CL",
+   "date": "2026-12-02",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Anna Mackay（公民實驗室）",
+   "title": "公民實驗室：墨爾本外送員在微信群組討論命案悼念活動後遭中國警方聯繫，研究員指微信可能自動標記群組並通報",
+   "shortTitle": "討論墨爾本悼念的微信群遭中國警方聯繫",
+   "point": "研究員 Knockel 稱微信可能自動標記群組，由中國機關追查成員後交地方警方聯繫",
+   "titleOriginal": "Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil",
+   "caseRef": "",
+   "tldr": "墨爾本一批 HungryPanda 外送員在一名據稱遭殺害的人死後，建了微信群組討論悼念活動和外送員待遇，之後群組成員被中國警方聯繫。公民實驗室研究員接受《衛報》訪問時表示，可能是微信自動把群組標記給中國政府機關，再由機關查出成員身分、交給地方警察聯繫。",
+   "memo": "依公民實驗室（Citizen Lab）2026 年 12 月 2 日刊出之媒體摘要，該所資深研究員 Jeffrey Knockel 就《衛報》報導受訪，該報導指澳洲墨爾本 HungryPanda 外送員為一名據稱遭殺害之死者籌辦悼念活動所設之微信群組，其成員事後遭中國警方聯繫。Knockel 認為微信可能將該群組自動標記予中國政府機關，由該機關追查成員資料並指示地方警方聯繫；並指群組中只要有一名成員以中國門號註冊，中國當局即可能監看整個群組。微信稱境外用戶資料存放於新加坡。",
+   "context": "HungryPanda 是以華人用戶為主的外送平台。2026 年 2 月雪梨外送員曾指稱，其討論罷工後在中國的家人遭中國警方施壓（本站收錄期間前）。\n公民實驗室長期研究微信的自動審查與監控，2016 年 Knockel 等人的報告曾發現微信審查有關江蘇罷工的討論。",
+   "facts": [
+    "依公民實驗室轉述，墨爾本 HungryPanda 外送員在一名據稱遭殺害者死亡後建立微信群組，討論悼念活動及外送員待遇問題。",
+    "群組成員其後遭中國警方聯繫；公民實驗室頁面未載明聯繫內容及人數。",
+    "Knockel 稱微信可能將群組標記給中國政府機關，該機關追查外送員資料後指示地方警方聯繫。",
+    "微信稱境外用戶資料存於新加坡；Knockel 指只要有一名成員以中國門號註冊，中國當局即可監看整個群組。",
+    "公民實驗室頁面未載中國政府或警方的回應。"
+   ],
+   "issues": [
+    "境外用戶在中國平台上的私人群組對話，是否實際受中國監控並被用於聯繫、施壓當事人？",
+    "地主國應如何保護使用中國通訊軟體的僑民社群免受跨境監控？"
+   ],
+   "holding": "・公民實驗室研究員 Knockel 就《衛報》報導受訪，說明微信自動標記機制可能導致中國警方聯繫墨爾本外送員群組成員。\n・Knockel 指出群組內只要有一個中國門號，整個群組即可能受監看。\n・微信稱境外用戶資料存於新加坡；中國當局回應未見報導。",
+   "significance": "本案顯示跨國鎮壓不僅針對異議人士，也可能波及討論勞動或社區議題的一般海外華人；平台層面的自動監控是數位跨國鎮壓的重要管道。可留意澳洲政府或警方是否回應。",
+   "editorNote": "本網頁助理 註：本則依公民實驗室網站摘要撰寫，該摘要轉述《衛報》2026 年 11 月 25 日報導；本網頁助理未能讀取《衛報》原文，死者姓名、遭聯繫人數及各方回應未能查證，故未列入。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "澳洲",
+    "微信",
+    "數位跨國鎮壓",
+    "監控",
+    "外送員",
+    "HungryPanda"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "公民實驗室媒體摘要原文",
+     "url": "https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/",
+     "official": false
+    },
+    {
+     "label": "《衛報》報導",
+     "url": "https://www.theguardian.com/business/2026/nov/25/chinese-police-wechat-group-hungrypanda-delivery-rider-alleged-murder-melbourne-ntwnfb",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T07:13:19+08:00"
+  },
+  {
+   "id": "2026-12-02-tnr-seoul-conference-north-korea-tnr",
+   "court": "OTHER",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "中國、俄羅斯",
+   "outlet": "SBS（南韓）",
+   "outletCode": "",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-02",
+   "importance": 1,
+   "author": "",
+   "title": "首爾國際研討會聚焦北韓跨國鎮壓：人權團體稱北韓在中、俄擄人並以使領館拘禁脫北者",
+   "shortTitle": "首爾研討會揭北韓在中俄跨國鎮壓",
+   "point": "轉型正義工作小組稱北韓以駐北京使館、瀋陽領館作秘密拘禁處所",
+   "titleOriginal": "Amid Closer N. Korea-China-Russia Ties, Calls Mount for Global Action Against Rights Abuses in China and Russia",
+   "caseRef": "",
+   "tldr": "南韓人權團體「轉型正義工作小組」和海牙的 Global Rights Compliance 12 月 2 日在首爾延世大學辦了一場研討會，專談北韓在中國和俄羅斯追捕脫北者的情形。研究人員指控北韓追蹤、誘騙、擄走並強制遣返脫北者等人，還把使領館當成秘密拘禁處所；未見北韓、中國或俄羅斯回應。",
+   "memo": "依南韓 SBS 2026 年 12 月 2 日報導，轉型正義工作小組（TJWG）與海牙 Global Rights Compliance（GRC）同日於首爾延世大學舉辦「北韓跨國鎮壓實況與因應」國際研討會。TJWG 研究員稱北韓當局在中國追蹤、誘騙、擄走並強制遣返脫北者、記者、協助脫北者及海外勞工，並以駐北京使館及駐瀋陽總領館為秘密拘禁處所，且與中國警方合作以虛構槍械或毒品罪名陷害對象；GRC 法律顧問稱北韓人員在俄羅斯擄走脫北者並拘禁於駐海參崴總領館。報導未載北韓、中國或俄羅斯之回應。",
+   "context": "中國將越境脫北者視為非法移民並予遣返，聯合國人權機制多次批評此舉違反不遣返原則。中國為《禁止酷刑公約》締約國。\n北韓與俄羅斯近年軍事合作加深，人權團體擔憂在俄北韓勞工及脫北者風險上升。",
+   "facts": [
+    "研討會由 TJWG 與 GRC 於 12 月 2 日在首爾延世大學合辦，報導稱為首場專談北韓跨國鎮壓的國際會議。",
+    "TJWG 研究員Kim So-won稱北韓在中國追蹤、誘騙、擄走並強制遣返脫北者、記者、協助脫北者及海外勞工，並以駐北京使館與駐瀋陽總領館為秘密拘禁處所。",
+    "她並稱北韓與中國警方合作，以虛構的槍械或毒品罪名陷害對象，主張中國作為《禁止酷刑公約》締約國應受國際檢視、並調查北韓駐華外交處所。",
+    "GRC 法律顧問 Elizabeth Atkinson 介紹俄羅斯案例，稱北韓人員擄走脫北者並拘禁於駐海參崴總領館地下設施。",
+    "與會的德國駐韓副館長提及德國調查發現土耳其情報機關在德國打壓庫德人；歐盟代表團副團長承諾提供政治與財務支持。",
+    "報導未載北韓、中國或俄羅斯政府回應。"
+   ],
+   "issues": [
+    "北韓在第三國使領館內拘禁人員，涉及《維也納外交關係公約》下館舍不可侵犯與地主國保護義務的衝突。",
+    "中國、俄羅斯配合遣返脫北者，是否違反《禁止酷刑公約》不遣返原則？"
+   ],
+   "holding": "・TJWG 指控北韓在中國追蹤、擄走並強制遣返脫北者等人，以使領館為秘密拘禁處所，並與中國警方合作羅織罪名。\n・GRC 指控北韓人員在俄羅斯擄人並拘禁於駐海參崴總領館。\n・與會者討論數位跨國鎮壓；德國與歐盟代表表態支持因應。",
+   "significance": "北韓的跨國鎮壓較少受國際關注；本次研討會將其置於跨國鎮壓框架下，並點名中、俄的配合責任。可留意聯合國北韓人權特別報告員或相關國家是否後續回應。",
+   "editorNote": "本網頁助理 註：本則依 SBS 英文報導撰寫，該報導註明由 AI 翻譯、可能有誤；所述均為研討會發言者之指控，未經獨立查證。北韓不在本站國別代碼清單內，歸入「其他」。",
+   "tags": [
+    "跨國鎮壓",
+    "北韓",
+    "中國",
+    "俄羅斯",
+    "南韓",
+    "脫北者",
+    "強制遣返",
+    "擄人",
+    "使領館"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "SBS 報導",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873983",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T07:13:19+08:00"
+  },
   {
    "id": "2026-11-23-tnr-mwaipaya-dci-amin-summoned",
    "court": "OTHER",
@@ -52,7 +234,8 @@
     "人身保護令"
    ],
    "related": [
-    "2026-11-03-tnr-mwaipaya-ig-kanja-denies"
+    "2026-11-03-tnr-mwaipaya-ig-kanja-denies",
+    "2026-12-01-tnr-mwaipaya-amin-show-cause"
    ],
    "sources": [
     {
@@ -9476,6 +9659,16 @@
    "url": "https://www.kenyans.co.ke/news/129602-dci-boss-mohamed-amin-summoned-over-disappearance-tanzanian-activist-twaha-mwaipaya",
    "relatedId": "2026-11-23-tnr-mwaipaya-dci-amin-summoned",
    "caseId": "mwaipaya-kenya-abduction"
+  },
+  {
+   "id": "2026-12-15-other-mwaipaya-amin-contempt",
+   "date": "2026-12-15",
+   "court": "OTHER",
+   "title": "刑事調查局局長 Amin 到庭說明缺席及藐視法庭事由並作證（Mwaipaya 案，肯亞高等法院）",
+   "note": "上午 11 時，奈洛比米利馬尼法院，法官 Alexander Muteti；日期可能變動",
+   "url": "https://nation.africa/kenya/news/court-declines-to-order-arrest-of-dci-amin-over-missing-tanzanian-activist-5690944",
+   "relatedId": "2026-12-01-tnr-mwaipaya-amin-show-cause",
+   "caseId": "mwaipaya-kenya-abduction"
   }
  ],
  "archives": [],
@@ -9588,7 +9781,7 @@
    "nameOriginal": "Abduction of Twaha Mwaipaya in Kenya",
    "caseRef": "",
    "summary": "坦尚尼亞反對黨 Chadema 前青年幹部 Mwaipaya 於 2026 年 10 月 25 日在肯亞 Machakos 郡遭不明人士擄走，人權團體擔憂屬跨國鎮壓。",
-   "status": "肯亞高等法院已傳喚刑事調查局局長 Amin 於 2026 年 12 月 1 日到庭報告調查進度；Mwaipaya 仍下落不明。"
+   "status": "刑事調查局局長 Amin 未依令於 2026 年 12 月 1 日到庭，法院拒發逮捕令，改命其 12 月 15 日親自到庭說明何以不應以藐視法庭論處並作證；Mwaipaya 仍下落不明。"
   },
   {
    "id": "bai-zhaodong-thailand-extradition",
