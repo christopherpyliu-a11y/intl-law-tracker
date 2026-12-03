@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-03T23:33:12+08:00",
-  "lastRunLocal": "2026-12-03 23:33",
+  "lastRun": "2026-12-04T07:28:46+08:00",
+  "lastRunLocal": "2026-12-04 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：歐盟 1（政策動態 1）、亞太與其他 2（立法動態 2：香港 1、南韓 1）"
+  "lastRunNote": "新增 4 則：美國 3（草案諮詢 1、司法案件 1、政策動態 1）、台灣 1（草案諮詢 1）"
  },
  "items": [
   {
@@ -9149,7 +9149,8 @@
    ],
    "related": [
     "2026-11-03-fin-taiwan-fsc-stablecoin-issuance-draft",
-    "2026-11-17-fin-ly-twd-stablecoin-interpellation"
+    "2026-11-17-fin-ly-twd-stablecoin-interpellation",
+    "2026-12-03-fin-taiwan-fsc-vasp-financial-consumer-protection"
    ],
    "sources": [
     {
@@ -11868,7 +11869,8 @@
     "2026-11-11-fin-okxice-tsv-launch-date",
     "2026-10-26-fin-okxice-issuer-objections",
     "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml",
-    "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions"
+    "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
+    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking"
    ],
    "sources": [
     {
@@ -13002,7 +13004,8 @@
    "caseRef": "依報導連結推定為 CFTC Release No. 9330-26",
    "editorNote": "本網頁助理 註：本網頁助理未能開啟 CFTC 網站新聞稿；表決日期依 Gambling.com 報導及規則檔名，Release 編號係依報導中連結網址推定。Gambling.com 頁面部分內容本網頁助理僅能取得摘要。",
    "related": [
-    "2026-11-17-fin-cftc-stays-kalshi-trump-mention-markets"
+    "2026-11-17-fin-cftc-stays-kalshi-trump-mention-markets",
+    "2026-12-03-fin-cftc-dco-customer-protection-nprm"
    ],
    "importance": 2,
    "addedAt": "2026-11-26T23:45:23+08:00",
@@ -13066,7 +13069,8 @@
    "caseRef": "",
    "editorNote": "本網頁助理 註：本網頁助理未能開啟參議院銀行委員會網站或信函原文，內容依 crypto.news、TFTC 及 Wise Voter 報導整理；各報導所列連署人不完全一致。",
    "related": [
-    "2026-11-23-fin-okxice-tsv-launches"
+    "2026-11-23-fin-okxice-tsv-launches",
+    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking"
    ],
    "importance": 1,
    "addedAt": "2026-11-26T23:45:23+08:00",
@@ -15077,7 +15081,8 @@
    ],
    "related": [
     "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
-    "2026-11-17-fin-ca4-kalshi-maryland-affirmed"
+    "2026-11-17-fin-ca4-kalshi-maryland-affirmed",
+    "2026-12-03-fin-california-ag-sues-kalshi"
    ],
    "sources": [
     {
@@ -15367,6 +15372,264 @@
     }
    ],
    "addedAt": "2026-12-03T23:33:12+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-cftc-dco-customer-protection-nprm",
+   "court": "CFTC",
+   "kind": "草案諮詢",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "CoinDesk",
+   "outletCode": "CD",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 3,
+   "author": "",
+   "title": "CFTC 提出預測市場等直接結算業務之客戶保護規則草案，限制行銷、網紅推廣與獎勵活動並要求經期貨商開戶",
+   "shortTitle": "CFTC 提案強化預測市場散戶保護",
+   "point": "禁針對未成年廣告與博弈式促銷，促銷活動須逐案申報，意見期 60 日",
+   "titleOriginal": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+   "caseRef": "CFTC Release No. 9333-26（依新聞稿網址）；RIN 3038-AF65（依 The Block 報導）",
+   "tldr": "預測市場散戶激增，CFTC 12 月 3 日提出一份 226 頁的規則草案，要求直接對散戶結算的平台建立行銷合規制度、不得用賭場式的獎勵與網紅行銷吸引客戶，且散戶要透過登記的期貨商或介紹經紀商開戶。草案公告後有 60 天可以提意見。",
+   "memo": "美國商品期貨交易委員會（CFTC）於 2026 年 12 月 3 日提出客戶保護與身分識別規則草案，適用於不經期貨商而直接為客戶結算之衍生性商品結算機構（含預測市場）。依 CoinDesk、The Block 及 Legal Sports Report 同日報導，草案要求建立行銷合規計畫，禁止暗示交易適合所有人、針對未成年人之廣告及高壓銷售，結算機構須就代其行銷之網紅及第三人負責；抽獎式獎勵、選擇性留客獎金及部分「無風險交易」優惠原則上違法，各促銷活動須事先向 CFTC 申報；直接結算客戶原則上須經登記之期貨商或介紹經紀商開戶，且不得以信用卡或簽帳卡繳交保證金。意見期間自聯邦公報刊登起 60 日，最終規則原則上於公布後六個月生效。",
+   "context": "Kalshi、Polymarket 等預測市場以 CFTC 指定契約市場及衍生性商品結算機構身分，直接向散戶提供事件合約，並與二十餘州就運動事件合約是否屬州賭博法管轄進行訴訟。\nCFTC 現行對結算機構招攬客戶之規定，依 CoinDesk 引述 CFTC 之說法，明顯不如期貨商規範詳盡。CFTC 已於 11 月 25 日訂定事件合約資料申報最終規則，並曾於 8 月發布指引，反對以運動博彩賠率形式呈現合約價格。",
+   "facts": [
+    "草案於 2026 年 12 月 3 日發布，全文 226 頁（The Block、Legal Sports Report）。",
+    "依 The Block 報導，白宮資訊及法規事務辦公室於 12 月 2 日將本案（RIN 3038-AF65）標示為審查完成。",
+    "意見期間 60 日，依 Legal Sports Report 自聯邦公報刊登起算；各報導均未載明確切截止日。",
+    "依 Legal Sports Report，最終規則原則上於公布後六個月生效，CFTC 考慮使行銷及促銷限制提前適用。",
+    "依 Legal Sports Report，NFA 對此類事件合約交易之規費擬於 2027 年由每口每邊 1 美分提高至 2 美分。",
+    "CoinDesk 指出，草案係在參院確認新任委員（含一名民主黨籍被提名人）前，由主席 Michael Selig 主導發布。"
+   ],
+   "issues": [
+    "CFTC 以客戶保護規範回應各州將預測市場定性為賭博之主張，是否影響聯邦優先爭議？",
+    "要求直接結算客戶經期貨商或介紹經紀商開戶，對預測市場流動性與商業模式之衝擊。",
+    "結算機構就網紅等第三人行銷行為負責之範圍。"
+   ],
+   "holding": "・行銷：結算機構須建立行銷合規計畫，防止欺罔或濫用性行銷；禁止暗示衍生性商品交易適合所有人、針對未成年人之廣告及高壓銷售。\n・網紅與第三人：結算機構就代其行銷之網紅及第三人負責；未揭露合作關係之網紅推廣及未附虧損風險揭露之推薦見證不得使用；部分有償招攬者可能須登記為介紹經紀商。\n・介面：於同一介面提供衍生性商品與州管博彩產品而未充分區隔及揭露者，原則上視為欺罔。\n・促銷：抽獎式獎勵、轉盤、選擇性留客獎金及部分無風險交易優惠可能違法；依交易量給予之獎勵及造市者獲利保證列為可能構成虛偽交易之風險；每項促銷活動須於推出前向 CFTC 申報，符合條件者可一個營業日快速審查。\n・開戶與資金：直接結算客戶須透過登記期貨商或介紹經紀商辦理開戶、風險揭露及洗錢防制；不得以信用卡、簽帳卡繳交保證金；客戶資金須與結算機構自有資金分離。",
+   "significance": "本案為 CFTC 首度針對預測市場散戶行為訂定全面性行為規範，與其在州法訴訟中主張專屬管轄之立場相互呼應。應留意聯邦公報刊登日及意見截止日、行銷限制是否提前適用，以及新任委員就任後之立場。",
+   "editorNote": "本網頁助理 註：本則依 CoinDesk、The Block 及 Legal Sports Report 報導；CFTC 新聞稿（Release 9333-26）網址取自報導連結，本網頁助理未能開啟該頁面核對，聯邦公報刊登日與意見截止日尚待確認。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "客戶保護",
+    "行銷規範",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-25-fin-cftc-event-contract-reporting-rule",
+    "2026-12-03-fin-california-ag-sues-kalshi"
+   ],
+   "sources": [
+    {
+     "label": "CFTC 新聞稿（Release 9333-26）",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+     "official": true
+    },
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+     "official": false
+    },
+    {
+     "label": "Legal Sports Report 報導",
+     "url": "https://www.legalsportsreport.com/289781/cftc-proposes-sportsbook-style-restrictions-on-ads-bonuses-for-prediction-markets/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T07:28:46+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-california-ag-sues-kalshi",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國加州",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-02",
+   "importance": 2,
+   "author": "",
+   "title": "加州檢察總長 Bonta 於沙加緬度郡高等法院起訴 Kalshi，主張其運動事件合約構成非法運動博弈及簿記",
+   "shortTitle": "加州檢察總長起訴 Kalshi",
+   "point": "12 月 2 日於沙加緬度郡高等法院起訴，求禁制令並每次違規罰 2,500 美元",
+   "titleOriginal": "California AG sues Kalshi, accusing the prediction market of putting 'a casino inside consumers' pockets'",
+   "caseRef": "",
+   "tldr": "加州檢察總長認為 Kalshi 的運動事件合約其實就是賭博，12 月 2 日在州法院提告，要求禁止它在加州提供這類合約，並請求罰款、返還消費者及交出獲利。Kalshi 則主張自己是聯邦監理的衍生性商品交易所，州無權管。",
+   "memo": "依 The Block 及 Gambling.com 報導，美國加州檢察總長 Rob Bonta 於 2026 年 12 月 2 日向沙加緬度郡高等法院起訴 Kalshi，主張其就運動賽事接受下注，構成非法運動博弈、簿記及販售賭池份額，並指摘其組合合約類似串關投注及向 18 至 20 歲族群行銷。加州請求禁止 Kalshi 於加州提供運動事件合約、返還消費者、每次違規 2,500 美元民事罰款及沒收不法獲利。Kalshi 法務長主張其為受 CFTC 專屬管轄之衍生性商品交易所，非運動博彩業者。",
+   "context": "Kalshi 為 CFTC 指定之契約市場，多州（紐約、康乃狄克、阿肯色、路易斯安那等）已以違反州賭博法對預測市場業者提起訴訟或採取執法，加州此前多次以法院之友身分支持他州。\n加州選民於 2022 年否決兩項運動博彩合法化公投案，訴狀援引此一背景。",
+   "facts": [
+    "2026 年 12 月 2 日由加州檢察總長於沙加緬度郡高等法院提起，訴狀 19 頁（The Block）。",
+    "依報導請求：禁制令、消費者返還、每次違規 2,500 美元民事罰款及沒收獲利。",
+    "依 Gambling.com 報導，Kalshi 稱加州約有 300 萬名用戶，並表示仍於 50 州提供服務。"
+   ],
+   "issues": [
+    "運動事件合約是否構成加州法下之非法賭博及簿記？",
+    "《商品交易法》是否優先排除加州賭博法？"
+   ],
+   "holding": "・加州主張：Kalshi 明知而經營非法運動博弈及簿記，組合合約類似串關投注，並以 18 至 20 歲族群為行銷對象。\n・請求：禁止於加州提供運動事件合約、返還消費者、民事罰款、沒收獲利。\n・Kalshi 主張（依 Gambling.com）：其為聯邦監理之衍生性商品交易所，州對衍生性商品交易無管轄權。",
+   "significance": "加州為美國人口最多之州，其加入起訴使預測市場州法訴訟再擴大。應留意 Kalshi 是否將案件移轉聯邦法院、加州是否聲請暫時禁制令，以及最高法院對新澤西州案移審聲請之處理。",
+   "editorNote": "本網頁助理 註：本則依 The Block 及 Gambling.com 報導；加州檢察總長新聞稿及訴狀網址取自 The Block 報導連結，本網頁助理未能開啟核對，案號未列。The Block 稱本案為部落訴訟以外首件州級訴訟，然紐約、康乃狄克等州先前已起訴，故不採該說法。",
+   "tags": [
+    "預測市場",
+    "運動事件合約",
+    "Kalshi",
+    "州賭博法",
+    "聯邦優先",
+    "加州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-cftc-dco-customer-protection-nprm",
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee"
+   ],
+   "sources": [
+    {
+     "label": "加州檢察總長新聞稿",
+     "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+     "official": true
+    },
+    {
+     "label": "加州起訴狀全文（PDF）",
+     "url": "https://oag.ca.gov/system/files/attachments/press-docs/kalshi.pdf",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+     "official": false
+    },
+    {
+     "label": "Gambling.com 報導",
+     "url": "https://www.gambling.com/us/news/california-sues-kalshi-over-illegal-sports-betting",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T07:28:46+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-taiwan-fsc-vasp-financial-consumer-protection",
+   "court": "TW",
+   "kind": "草案諮詢",
+   "caseId": "taiwan-vasp-act",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 2,
+   "author": "",
+   "title": "金管會預告將虛擬資產服務商及穩定幣發行人納入《金融消費者保護法》適用，並修正廣告招攬辦法等子法",
+   "shortTitle": "金管會擬將 VASP、穩定幣發行人納金保法",
+   "point": "評議額度投資型 120 萬元、非投資型 12 萬元，預告 30 日，配合專法施行",
+   "titleOriginal": "VASP、穩定幣發行人納金保法 廣告有償合作須善盡管理義務",
+   "caseRef": "",
+   "tldr": "金管會 12 月 3 日預告，未來取得許可的虛擬資產業者和穩定幣發行人都要適用金融消費者保護法，消費者發生糾紛可以申訴、申請評議，金額在一定額度以下業者必須接受評議結果。業者找網紅做有償廣告也要負管理責任。",
+   "memo": "依中央社 2026 年 12 月 3 日報導，金融監督管理委員會於同日預告，擬將依《虛擬資產服務法》許可之虛擬資產服務商及穩定幣發行人公告為《金融消費者保護法》第 3 條第 1 項之金融服務業，並修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」等子法。穩定幣以外虛擬資產之交換或承銷及虛擬資產借貸屬投資型，業者應評估適合度並揭露風險；評議決定在投資型新臺幣 120 萬元、非投資型 12 萬元以下者，業者應接受。業者與廣告薦證者有償合作者應善盡管理義務。預告期間為公告翌日起 30 日，並配合專法施行日生效。",
+   "context": "《虛擬資產服務法》於 2026 年 7 月 22 日公布，將虛擬資產服務商由登記制改為許可制，並建立穩定幣發行許可制度。金管會已於 11 月預告虛擬資產服務商子法及穩定幣發行許可及管理辦法草案，並於 11 月 24 日召開穩定幣子法公聽會。\n依工商時報報導，目前採登記制之業者已有 11 家完成登記，須待專法施行並取得許可後，始適用金保法申訴及評議機制。",
+   "facts": [
+    "2026 年 12 月 3 日預告，草案共 5 項（依工商時報）。",
+    "預告期間為公告翌日起 30 日，經由主管法規查詢系統草案預告網頁提供意見。",
+    "投資型服務：穩定幣以外之虛擬資產交換或承銷、虛擬資產借貸。",
+    "評議額度：投資型新臺幣 120 萬元、非投資型 12 萬元。",
+    "生效時程配合《虛擬資產服務法》施行日期，各報導未載具體日期。"
+   ],
+   "issues": [
+    "穩定幣發行、移轉及保管歸類為非投資型之範圍。",
+    "業者對網紅等廣告薦證者之管理義務界限。"
+   ],
+   "holding": "・適用對象：許可之虛擬資產服務商及穩定幣發行人公告為金保法金融服務業。\n・適合度與揭露：提供投資型服務前應充分了解消費者並評估適合度，揭露風險。\n・評議：評議決定在投資型 120 萬元、非投資型 12 萬元以下者，業者應接受。\n・廣告：業者與廣告薦證者（如網紅、KOL、Podcast 主持人）有僱傭、報酬或贈予等有償關係而為廣告者，應善盡管理義務；單純自行分享者不適用。",
+   "significance": "消費者與虛擬資產業者之爭議將可循金融評議中心處理，免先提起訴訟，為專法配套之重要一環。應留意預告期滿後之定案內容及《虛擬資產服務法》施行日之公布。",
+   "editorNote": "本網頁助理 註：本則依中央社、工商時報及太報報導；本網頁助理未取得金管會新聞稿或預告條文原文。各報導對穩定幣發行之分類描述略有差異（中央社稱穩定幣發行屬非投資型，太報列移轉與保管為非投資型），工商時報另稱非投資型業者須簽切結書，均待官方條文確認。",
+   "tags": [
+    "虛擬資產服務法",
+    "金融消費者保護法",
+    "穩定幣",
+    "金融評議",
+    "廣告規範",
+    "金管會",
+    "台灣"
+   ],
+   "related": [
+    "2026-11-16-fin-taiwan-stablecoin-public-hearing"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/afe/202612030307.aspx",
+     "official": false
+    },
+    {
+     "label": "工商時報報導",
+     "url": "https://www.ctee.com.tw/news/20261203702149-430301",
+     "official": false
+    },
+    {
+     "label": "太報報導",
+     "url": "https://www.taisounds.com/news/content/75/313362",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T07:28:46+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
+   "court": "SEC",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 主席 Atkins 於投資人諮詢委員會表示，數月內將考慮就代幣化證券擴大適用進行通知評論程序之規則訂定",
+   "shortTitle": "Atkins：數月內研擬代幣化證券規則",
+   "point": "12 月 3 日稱鏈上金融為首要任務，將擴及更多證券與交易模式",
+   "titleOriginal": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+   "caseRef": "",
+   "tldr": "SEC 主席 Atkins 12 月 3 日說，把證券搬到區塊鏈上交易是他最優先的工作，未來幾個月 SEC 幕僚會研議正式規則，讓更多種類的證券和交易方式能大規模上鏈；目前的代幣化股票創新豁免是未經公開徵詢就生效的。",
+   "memo": "依 The Block 2026 年 12 月 3 日報導，美國證券交易委員會（SEC）主席 Paul Atkins 於同日投資人諮詢委員會會議表示，鏈上金融監理為其首要任務，交易及市場部門將持續與市場參與者及發行人溝通，並預期幕僚於未來數月內儘速研議通知評論程序之規則訂定，將鏈上金融以更大規模納入更廣泛證券及交易模式之市場結構。SEC 於 2026 年 9 月以未經通知評論程序方式發布代幣化股票創新豁免，為期五年。",
+   "context": "SEC 2026 年 9 月發布代幣化股票創新豁免，允許代幣化美國上市公司股票，交易場所須事先通知發行人，發行人有 30 日得選擇退出；OKXICE 已於 11 月 23 日上線，數十家發行人選擇退出。參院民主黨議員曾致函要求撤回豁免。",
+   "facts": [
+    "2026 年 12 月 3 日 SEC 投資人諮詢委員會會議。",
+    "Atkins 未提出具體提案名稱或時程。",
+    "依 The Block 報導，Better Markets 之 Amanda Fischer 於會中主張應經通知評論程序以凝聚共識。"
+   ],
+   "issues": [
+    "以豁免先行、再補正式規則之監理路徑之正當性。",
+    "代幣化證券擴及更多證券類型與交易模式之投資人保護。"
+   ],
+   "holding": "・Atkins 表示鏈上金融為首要任務，交易及市場部門將持續與業者及發行人溝通。\n・預期幕僚於未來數月內考慮通知評論程序之規則訂定，擴大代幣化證券適用範圍。",
+   "significance": "顯示 SEC 擬將現行以豁免方式運作之代幣化證券制度正式化，回應程序正當性批評。應留意規則草案提出時點及內容。",
+   "editorNote": "本網頁助理 註：本則依 The Block 報導，本網頁助理未取得 Atkins 致詞原文。",
+   "tags": [
+    "代幣化",
+    "代幣化股票",
+    "創新豁免",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-23-fin-okxice-tsv-launches",
+    "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T07:28:46+08:00"
   }
  ],
  "agenda": [
@@ -16139,6 +16402,16 @@
    "url": "",
    "relatedId": "2026-12-02-fin-ny-court-kalshi-under21-partial-tro",
    "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "tbd-tw-fsc-vasp-fcpa-comment",
+   "date": "",
+   "court": "TW",
+   "title": "金管會虛擬資產服務商納入金保法相關草案預告期間屆滿（公告翌日起 30 日）",
+   "note": "依報導預告期間為公告翌日起 30 日，確切截止日待官方公告確認",
+   "url": "",
+   "relatedId": "2026-12-03-fin-taiwan-fsc-vasp-financial-consumer-protection",
+   "caseId": "taiwan-vasp-act"
   }
  ],
  "cases": [
@@ -16162,7 +16435,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -16250,7 +16523,7 @@
    "nameOriginal": "Taiwan Virtual Asset Service Act and subsidiary regulations",
    "caseRef": "",
    "summary": "《虛擬資產服務法》2026 年 6 月 30 日三讀、7 月 22 日公布，金管會研訂九項子法，包括穩定幣發行許可與管理。",
-   "status": "金管會 11 月 3 日預告虛擬資產服務商子法及「穩定幣發行許可及管理辦法」草案，將於 11 月 24 日召開穩定幣子法公聽會；主委彭金隆 11 月 17 日於立法院表示九項子法預計 2027 年第一季完成後開放申請，目前尚無銀行正式遞件。 中央銀行依報導於 11 月 24 日預告「穩定幣發行準備金繳存及查核辦法」草案，發行餘額逾門檻部分須按 10.775% 繳存央行，徵詢 30 日。"
+   "status": "金管會 11 月預告虛擬資產服務商子法及穩定幣發行許可管理辦法草案並於 11 月 24 日召開公聽會；12 月 3 日再預告將許可業者及穩定幣發行人納入《金融消費者保護法》，配合專法施行生效。"
   },
   {
    "id": "au-digital-assets-framework",
@@ -16283,7 +16556,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "第六巡迴上訴法院 12 月 1 日駁回 Kalshi 就俄亥俄州、田納西州案之全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；紐約州最高法院 12 月 1 日核發部分暫時限制令，禁止 Kalshi 向紐約州境內未滿 21 歲用戶提供運動事件合約，初步禁制令依報導 2027 年 1 月 8 日審理。"
+   "status": "第六巡迴上訴法院 12 月 1 日駁回 Kalshi 就俄亥俄州、田納西州案之全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；紐約州最高法院 12 月 1 日核發部分暫時限制令，禁止 Kalshi 向紐約州境內未滿 21 歲用戶提供運動事件合約，初步禁制令依報導 2027 年 1 月 8 日審理。；加州檢察總長 12 月 2 日於州法院起訴 Kalshi，CFTC 12 月 3 日提出預測市場客戶保護規則草案。"
   },
   {
    "id": "kr-tokenised-securities",
