@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-03T06:57:05+08:00",
-  "lastRunLocal": "2026-12-03 06:57",
+  "lastRun": "2026-12-03T23:05:45+08:00",
+  "lastRunLocal": "2026-12-03 23:05",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未新增：各來源網站本次仍無法直接讀取（擷取權限遭拒），搜尋引擎僅回傳標題、無法開啟查證，故未新增",
+  "lastRunNote": "新增 12 則：商務仲裁 10（法院裁判 2、評論 8）、投資仲裁 2（評論 2）；補收 11 月 20 日以來因來源網站無法讀取而未收錄之文章",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -10434,6 +10434,665 @@
     }
    ],
    "addedAt": "2026-12-01T22:59:24+08:00"
+  },
+  {
+   "caseId": "icc-rules-2026",
+   "jurisdiction": "",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Yulia Levashova（Nyenrode University）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-03-arb-kab-icc-art-37-3-sanctions-scrutiny",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "學術評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-03",
+   "title": "學者認為 2026 年 ICC 規則第 37 條第 3 項雖未提及制裁，實際上把制裁合規納入 ICC 仲裁院的判斷書稿核閱",
+   "shortTitle": "ICC 新規則讓仲裁院核閱制裁問題？",
+   "point": "作者認為第37條第3項要求核閱可執行性與仲裁地強制規定，使制裁風險進入核閱範圍",
+   "titleOriginal": "From Compliance to Scrutiny: Sanctions-Related Awards Under Article 37(3) of the 2026 ICC Rules",
+   "tldr": "ICC 仲裁院在仲裁判斷發出前會先「核閱」書稿。2026 年新規則第 37 條第 3 項要求仲裁院在可行範圍內考量判斷的有效性、可執行性與仲裁地強制規定。作者認為這條雖沒有寫到「制裁」，但在歐盟等仲裁地，制裁法規屬強制規定，因此制裁問題會被納入核閱。",
+   "memo": "Yulia Levashova 於 Kluwer Arbitration Blog 撰文指出，2026 年 ICC 仲裁規則雖無明文制裁條款，惟新增第 37 條第 3 項要求 ICC 國際仲裁院核閱判斷書稿時，於可行範圍內考量判斷之有效性、可執行性及仲裁地強制規定，實係將既有實務明文化；於歐盟仲裁地，第 833/2014 號制裁規則等強制規定將因而進入核閱範圍，但作成可執行判斷之義務仍在仲裁庭，仲裁院依第 37 條第 2 項僅能就形式修改並提示實體問題，必要時得促請仲裁庭依第 28 條重開程序。作者並認為此一規定凸顯仲裁地選擇之策略意義。",
+   "context": "制裁措施已深刻影響仲裁機構的案件管理：受理立案、選任仲裁人、款項移轉以及一方受制裁時的程序處理均受牽動。依 ICC 秘書長 2024 年巴黎仲裁週發言，2024 年初以來登記的 ICC 案件約有四分之一涉及制裁問題；ICC 2026 年關於爭議解決服務合規的說明並列出聯合國、歐盟與美國制裁框架，指出 ICC 可能在立案、組庭、判斷及付款各階段進行合規檢查。\n2026 年 ICC 仲裁規則自 2026 年 6 月 1 日施行，並無專門的制裁條款，但新增第 37 條第 3 項，就仲裁院核閱判斷書稿的考量事項加以明文化；2021 年規則僅於附件二第 7 條提及仲裁地強制法。",
+   "facts": [
+    "2026 年 ICC 仲裁規則第 37 條第 3 項規定，仲裁院核閱判斷書稿時，於可行範圍內考量判斷之有效性與可執行性，以及仲裁地之強制規定。",
+    "2021 年 ICC 規則僅於附件二第 7 條要求考量仲裁地強制法。",
+    "ICC 2026 年合規說明指出，制裁合規檢查可能於立案、組庭、判斷及付款等階段進行。"
+   ],
+   "issues": [
+    "ICC 規則第 37 條第 3 項是否賦予仲裁院就制裁問題進行實質審查之權限。",
+    "仲裁院依第 37 條第 2 項僅得修改形式、提示實體問題，在制裁案件中形式與實體如何區分。",
+    "仲裁庭依第 46 條作成可執行判斷之一般義務與仲裁院核閱之關係。"
+   ],
+   "holding": "・作者認為第 37 條第 3 項屬新規定，但宜理解為將既有核閱實務明文化（並由第 46 條強化），而非創設新的仲裁院權限。\n・於歐盟仲裁地，歐盟第 833/2014 號規則等制裁法規屬強制規定，判斷若牴觸可能構成違反公共政策，故制裁問題將進入核閱。\n・處理制裁問題的主要責任仍在仲裁庭；第 37 條第 3 項係針對仲裁院，且以「可行範圍」為限。\n・制裁案件中形式與實體界線難以劃分；仲裁院可要求仲裁庭補充理由，若出現當事人未曾辯論的新制裁問題，可依第 28 條促請重開程序，並與第 23 條第 4 項相協調。\n・作者並援引歐盟法院佐審官 Biondi 於 Reibel 案（C-802/24）的意見，該意見將仲裁人定位為歐盟法的「守護者」。",
+   "significance": "作者結論認為，第 37 條第 3 項雖未提及制裁，卻把制裁合規帶入 ICC 判斷核閱，增加一層機構控管，也再次說明選擇仲裁地（尤其是否位於歐盟）對涉制裁爭議的影響。",
+   "tags": [
+    "ICC",
+    "2026年ICC仲裁規則",
+    "制裁",
+    "仲裁地",
+    "公共政策",
+    "歐盟法"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/from-compliance-to-scrutiny-sanctions-related-awards-under-article-373-of-the-2026-icc-rules/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "菲律賓",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Thea Elyssa Vega（WongPartnership LLP）",
+   "caseRef": "G.R. No. 270295",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本案為菲律賓國內營建仲裁管轄之判決，因涉及法院對仲裁管轄主張之審查標準而收錄；本則依評論文章撰寫，尚未取得判決原文。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-02-arb-kab-lotrim-ciac-estoppel",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-02",
+   "title": "菲律賓最高法院全院庭認定營建業者以訴訟行為放棄營建仲裁委員會（CIAC）管轄，作者分析其與 Hutama 案之調和",
+   "shortTitle": "菲律賓營建仲裁管轄可因行為而喪失",
+   "point": "作者指出 Lotrim 案以禁反言排除遲至特別救濟才主張 CIAC 管轄，與 Hutama 案可以調和",
+   "titleOriginal": "Estoppel, Laches, and the Philippines' Construction Industry Arbitration Commission: Lotrim Construction V Commission on Audit",
+   "tldr": "菲律賓法律規定，營建契約有仲裁條款時，爭議專屬營建仲裁委員會（CIAC）管轄，過去最高法院也說這種管轄不能因當事人行為放棄。但 2026 年 4 月的 Lotrim 案中，營建商在審計委員會程序走了多年才首次主張 CIAC 管轄，最高法院認定它已因禁反言不得主張。作者認為兩件判決其實可以並存。",
+   "memo": "Thea Elyssa Vega 於 Kluwer Arbitration Blog 撰文指出，菲律賓最高法院全院庭於 2026 年 4 月 29 日就 Lotrim Construction Inc. v. Commission on Audit 案（G.R. No. 270295）駁回營建商之特別救濟聲請，雖承認依契約仲裁條款 CIAC 或有管轄權，但認定營建商長期參與審計委員會程序而遲至聲請特別救濟始主張 CIAC 管轄，依禁反言及懈怠原則不得再行主張，並表示 CIAC 管轄並非絕對。作者主張，Hutama 案處理的是爭議前之契約先決條件，本案則係爭議發生後之訴訟行為，且本案為全院庭判決，二者可以調和，均服膺第 1008 號行政命令迅速解決營建爭議之政策。",
+   "context": "依菲律賓 1985 年第 1008 號行政命令第 4 條，營建仲裁委員會（CIAC）對營建爭議有「原始且專屬」的管轄權。最高法院於 Hutama-RSEA Joint Operations v. Citra Metro Manila Tollways Corp.（2009）認定，營建契約訂有仲裁條款即當然使 CIAC 取得管轄，且此管轄不因當事人行為而放棄或縮減；作者另提及最高法院第三庭曾在一件 FIDIC 型公路工程案中，於未經爭議審議委員會程序時推翻上訴法院的禁制令。\n本案涉及政府工程契約遭審計委員會（COA）剔除付款的情形，屬菲律賓國內營建爭議。",
+   "facts": [
+    "2012 年菲律賓海關將達沃（Davao）港口建物擴建工程發包予 Lotrim。",
+    "審計委員會於 2013、2014 年發出剔除通知，Lotrim 被命停工；其後審計委員會分區主任撤銷剔除並准以按工計酬（quantum meruit）付款。",
+    "2018 年審計委員會全體會議恢復剔除，宣告契約無效，認定溢付 408,859.16 披索並命返還；2022 年駁回再議。",
+    "Lotrim 直到向最高法院聲請特別救濟（certiorari）時，才首次主張爭議應由 CIAC 管轄。",
+    "最高法院全院庭於 2026 年 4 月 29 日駁回聲請，部分理由為逾期，並以禁反言認定 Lotrim 不得主張 CIAC 管轄。"
+   ],
+   "issues": [
+    "依第 1008 號行政命令第 4 條，CIAC 之專屬管轄可否因當事人訴訟行為而放棄。",
+    "Tijam v. Sibonghanoy 案之禁反言（懈怠）原則能否適用於仲裁管轄之主張。"
+   ],
+   "holding": "・最高法院援引 Tijam v. Sibonghanoy（1968）及 Megan Sugar Corp.（2011），並適用 Amoguis v. Ballado（2018）的六項因素，認定 Lotrim 長期參與審計程序、追求按工計酬，遲至特別救濟才主張管轄，構成禁反言；法院表示 CIAC 管轄「並非絕對」。\n・作者認為本案表面上與 Hutama 案衝突，但可以調和：其一，Hutama 處理的是爭議前的契約先決條件，本案處理的是爭議發生後、審查階段的訴訟行為；其二，本案當事人始終未提 CIAC，並追求按工計酬；其三，兩案均服膺迅速解決營建爭議的政策；其四，本案為全院庭判決，Hutama 則為分庭判決。\n・作者並指出，實務上有人主張「先提起者優先」規則，或主張一方向其他約定機構提起仲裁即構成禁反言，本案均未處理；CIAC 判斷在約定其他仲裁機構時的執行問題也未經最高法院檢驗，南韓法院曾拒絕承認一件仲裁協議約定 ICC 仲裁的 CIAC 判斷。",
+   "significance": "作者認為 Lotrim 案確立 CIAC 管轄可因訴訟行為而喪失，提醒在菲律賓從事營建工程的當事人須及早主張仲裁管轄，並留意約定其他仲裁機構時 CIAC 判斷可能面臨的跨境執行風險。",
+   "tags": [
+    "菲律賓",
+    "營建仲裁",
+    "默示放棄",
+    "管轄權",
+    "禁反言",
+    "國家當事人"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/estoppel-laches-and-the-philippines-construction-industry-arbitration-commission-lotrim-construction-v-commission-on-audit/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "法國",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Antoine Cottin（Africa Global Logistics）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-01-arb-kab-french-reform-decree-2026-741",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-01",
+   "title": "評法國第 2026-741 號仲裁法修正命令：強化判斷實效，但遺漏多項共識建議，只是不完美的第一步",
+   "shortTitle": "法國仲裁法修正：不完美的第一步",
+   "point": "作者肯定暫時性措施與判斷承認等改革，但批評多契約合併過於保守、簡化書面要件等建議被遺漏",
+   "titleOriginal": "Reform of French Arbitration Law: A First and Imperfect Step Towards More Effectiveness",
+   "tldr": "法國 2026 年 8 月 6 日公布仲裁法修正命令，2027 年 1 月 1 日施行。作者認為這次修法著重讓仲裁判斷和暫時性措施更容易落實，例如法院可宣告仲裁庭的暫時性措施得先行執行，但有幾項原本有共識的改革沒有納入，所以只是第一步。",
+   "memo": "Antoine Cottin 於 Kluwer Arbitration Blog 撰文指出，法國 2026 年 8 月 6 日第 2026-741 號命令（2027 年 1 月 1 日施行）為司法部三階段仲裁法改革之第一步，重點在強化仲裁判斷之實效：修正民事訴訟法第 1448 條管轄權自決之消極效力並容許當事人明示排除、新增第 1462-1 條多契約臨時仲裁、第 1468 條由支援法官賦予暫時性措施假執行、第 1468-1 條仲裁庭得結算強制金、第 1487-1 條及第 1488 條區分承認與執行許可，並取消國內判斷撤銷之停止執行效力。作者批評多契約合併得由一方異議過於保守、暫時性措施限於巴黎仲裁地且似不及於緊急仲裁人，且仲裁協議書面要件簡化等共識建議均未納入。",
+   "context": "法國司法部長於 2025 年巴黎仲裁週宣布三階段仲裁法改革：先以命令落實 Ancel／Clay 報告中具共識的措施，再就爭議性建議徵詢意見，最終制定獨立的仲裁法典。2026 年 8 月 6 日公布的第 2026-741 號命令即為第一步，自 2027 年 1 月 1 日施行。",
+   "facts": [
+    "第 2026-741 號命令於 2026 年 8 月 6 日公布，2027 年 1 月 1 日施行。",
+    "修正民事訴訟法第 1448 條，「尚未繫屬仲裁庭」以法院受理之日判斷，並允許當事人以明確無疑義之約定排除管轄權自決之消極效力（僅適用於 2027 年 1 月 1 日以後之仲裁協議）。",
+    "新增第 1462-1 條（多契約臨時仲裁）、第 1468 條（暫時性措施之假執行）、第 1468-1 條（仲裁庭結算強制金）、第 1487-1 條與第 1488 條（承認與執行許可分離）。",
+    "國內判斷撤銷之訴依第 1496 條不再停止執行，第 1497 條容許上訴法院院長停止執行。",
+    "2026 年 10 月 13 日另有法案提出，但未推動結構性改革建議。"
+   ],
+   "issues": [
+    "修正後民事訴訟法第 1448 條管轄權自決消極效力及其排除約定。",
+    "第 1468 條暫時性措施假執行之要件與適用範圍。",
+    "未納入之建議：仲裁協議書面要件簡化、巴黎仲裁庭人數須為奇數、國內判斷上訴、形式瑕疵撤銷等。"
+   ],
+   "holding": "・管轄權自決：第 1448 條改以法院受理日判斷仲裁庭是否已受理，當事人並得明示排除消極效力，將最高法院 2022 年 Allianz Global 案見解延伸至國內仲裁。\n・多契約仲裁：第 1462-1 條允許多份契約下的請求合併於同一臨時仲裁，但任一方可提出異議，作者認為過於保守。\n・暫時性措施：第 1468 條讓支援法官得宣告仲裁庭的暫時性措施得先行執行，除非嚴重損害一方或違反公共政策；作者認為這是實務上最重要的改變，但僅限巴黎仲裁地，且緊急仲裁人命令似不在其內。\n・強制金與判斷承認：仲裁庭可依第 1468-1 條以判斷結算強制金；第 1487-1 條及第 1488 條將承認與執行許可分開。\n・國內判斷救濟：撤銷之訴不再停止執行，改由上訴法院院長依與第 1526 條相同之標準決定是否停止。\n・遺漏部分：簡化仲裁協議書面要件（建議 11）、巴黎仲裁庭奇數人數規則（建議 16）、國內判斷上訴（建議 31）、形式瑕疵撤銷（建議 37）均未納入。",
+   "significance": "作者認為本次改革全面提升仲裁判斷的實效，但只是不完美的第一步；結構性建議仍待後續階段，而 2026 年 10 月 13 日提出的法案並未推動這些建議。法國仲裁地使用者應留意 2027 年 1 月 1 日施行後的新規定，尤其管轄權自決排除約定僅適用於新訂仲裁協議。",
+   "tags": [
+    "法國",
+    "仲裁法修正",
+    "管轄權自決",
+    "暫時性措施",
+    "合併審理",
+    "巴黎",
+    "承認與執行"
+   ],
+   "sources": [
+    {
+     "label": "法國司法部施行通函（PDF）",
+     "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf",
+     "official": true
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/reform-of-french-arbitration-law-a-first-and-imperfect-step-towards-more-effectiveness/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "孟加拉",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Sanjida Sohana、Syed Tahmeed Hossain",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：原文未載明作者所屬機構。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-11-27-arb-kab-bangladesh-section-7a-foreign-seat",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-11-27",
+   "title": "孟加拉法院可否為外國仲裁地之仲裁核發暫時性救濟？作者主張仲裁法第 7A 條應及於外國仲裁地",
+   "shortTitle": "孟加拉法院能幫外國仲裁下暫時處分嗎？",
+   "point": "作者批評 Accom 案限縮過度，主張第7A條不受仲裁地限制，並呼籲立法明定",
+   "titleOriginal": "Does Section 7A Reach Beyond the Seat? Interim Reliefs under Bangladesh's Arbitration Act 2001",
+   "tldr": "孟加拉高等法院 2022 年在 Accom 案以多數意見認定，仲裁地在國外時，孟加拉法院不能依仲裁法第 7A 條核發暫時性救濟。作者認為這太狹隘，連最高法院上訴庭 2024 年都曾在 SIAC 仲裁組庭前下令維持現狀，主張法院應容許，立法也應寫清楚。",
+   "memo": "Sanjida Sohana 與 Syed Tahmeed Hossain 於 Kluwer Arbitration Blog 撰文指出，孟加拉高等法院全院庭於 Accom Travels and Tours Ltd v. Oman Air S.A.O.C 案（27 BLC [2022] 596）以二比一認定，依 2001 年仲裁法第 3 條，外國仲裁地之仲裁僅適用第 45 至 47 條，法院不得依第 7A 條核發暫時性救濟；惟最高法院上訴庭 2024 年 5 月 16 日於 Italian-Thai Development v. Export-Import Bank of China 案命當事人維持現狀至 SIAC 仲裁庭首次開庭。作者主張第 7A 條係 2004 年為填補組庭前空窗而增訂，未受第 3 條限制，法院應認其及於外國仲裁地，並建議立法明文規定。",
+   "context": "孟加拉 2001 年仲裁法第 3 條第 1 項規定該法適用於仲裁地在孟加拉之仲裁，第 3 條第 2 項規定外國仲裁地之仲裁僅適用第 45 至 47 條（外國判斷之承認與執行）。第 7A 條係 2004 年增訂，授權法院核發暫時性救濟。\n過去判決見解分歧：HRC Shipping（2007）准許暫時性救濟，STX Corp. v. Meghna Group（2012）則否，Southern Solar Power（2019）據報追隨 HRC。",
+   "facts": [
+    "Accom 案：Oman Air 終止代理契約，契約約定阿曼仲裁及阿曼法；高等法院合議庭依 1973 年高等法院規則將問題移由全院庭審理，全院庭以二比一認定第 7、7A、10 條不適用於外國仲裁地。",
+    "Italian-Thai Development 案：申請人在提起 SIAC 仲裁的同時，聲請依第 7A 條禁止股份移轉；高等法院於 2024 年 5 月 12 日依 Accom 案撤銷禁制令，最高法院上訴庭八名法官於 2024 年 5 月 16 日命維持現狀至 SIAC 仲裁庭首次開庭，但未決定第 7A 條是否及於外國仲裁地。"
+   ],
+   "issues": [
+    "孟加拉 2001 年仲裁法第 7A 條是否適用於外國仲裁地之仲裁。",
+    "第 3 條第 2 項之適用範圍限制與第 7A 條「不受第 7 條影響」文字之關係。"
+   ],
+   "holding": "・作者認為 Accom 案見解過於狹隘。\n・第 7A 條係 2004 年為填補仲裁庭組成前或仲裁庭無法執行時的空窗而增訂，條文未提及第 3 條。\n・第 7A 條「不受第 7 條影響」的文字處理的是程序競合，而非地域適用範圍。\n・最高法院上訴庭在 Italian-Thai 案的命令難以與 Accom 案相容。\n・印度在 BALCO 案（2012）及 2015 年修正第 2 條第 2 項、英國在 1996 年仲裁法第 2 條第 3 項及 Econet Wireless v. Vee Networks（2006）均已明文處理此問題。",
+   "significance": "作者結論認為，在修法前法院應將第 7A 條解為及於外國仲裁地，立法者則應修正第 7A 條明定之。對以孟加拉為資產所在地、約定新加坡等外國仲裁地的交易，暫時性救濟能否取得仍有不確定性。",
+   "tags": [
+    "孟加拉",
+    "暫時性措施",
+    "法院協助仲裁",
+    "仲裁地",
+    "SIAC",
+    "印度",
+    "英國"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/does-section-7a-reach-beyond-the-seat-interim-reliefs-under-bangladeshs-arbitration-act-2001/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "德國",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Oguzhan Samanci（Humboldt University of Berlin）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-11-26-arb-kab-german-reform-restitution-application",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "學術評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-11-26",
+   "title": "德國仲裁法修正草案擬增訂「回復原狀聲請」，作為撤銷期限屆滿後對抗詐欺等重大瑕疵判斷的例外救濟",
+   "shortTitle": "德國擬增訂仲裁判斷「回復原狀聲請」",
+   "point": "草案第1059a條列六款事由、一個月與五年期限，作者肯定兼顧終局性與防範不法",
+   "titleOriginal": "The Reform of German Arbitration Law: Introducing the \"Application for Restitution\" as an Exceptional Remedy against Arbitral Awards",
+   "tldr": "德國現行法下，仲裁判斷只能在收受後三個月內聲請撤銷；之後才發現判斷是靠偽證或犯罪取得，幾乎沒有救濟。2026 年 6 月的修法草案擬新增「回復原狀聲請」，在符合嚴格條件時由法院撤銷判斷。作者比較瑞士、荷蘭、法國後表示支持。",
+   "memo": "Oguzhan Samanci 於 Kluwer Arbitration Blog 撰文指出，德國政府 2026 年 6 月 10 日公布之仲裁法修正草案擬於民事訴訟法增訂第 1059a 條「回復原狀聲請」，於三個月撤銷期限屆滿後，就偽造文書、虛偽證言或鑑定、當事人或代理人取得判斷之犯罪、仲裁人涉及程序之犯罪、判斷所依據之裁判嗣經廢棄及發現先前確定裁判等六款事由，由國家法院撤銷判斷；前四款原則上須有刑事確定判決，並採補充性及一個月相對、五年絕對期限。作者比較瑞士、荷蘭及法國制度後，肯定其兼顧終局性與防範不法，惟指出名稱易生誤解，刑事判決要件亦可能引發爭議。",
+   "context": "德國民事訴訟法第十編規範仲裁程序，現行法下撤銷之訴為對仲裁判斷的唯一救濟，且須於收受判斷後三個月內提起；事後才發現的詐欺，當事人往往只能在承認與執行階段抗辯。\n德國先前已有仲裁法現代化草案，但因 2025 年提前大選未能完成立法；政府於 2026 年 6 月 10 日再度公布草案。",
+   "facts": [
+    "草案第 1059a 條第 1 項列六款事由，以民事訴訟法第 580 條再審事由為藍本但範圍較窄。",
+    "第 2 項設證明要件，第 1 至 4 款原則上須有刑事確定判決。",
+    "第 3 項規定補充性；第 4 項規定一個月相對期限及確定後五年絕對期限。",
+    "第 5 項規定撤銷執行宣告；第 6 項準用第 1059 條第 4 項（發回仲裁庭）及第 5 項（仲裁協議回復效力）。",
+    "先前草案曾納入「發現新證據」事由，新草案已刪除。"
+   ],
+   "issues": [
+    "撤銷期限屆滿後，對以犯罪或偽證取得之仲裁判斷應否提供例外救濟。",
+    "應由國家法院或仲裁庭處理此類救濟，以及事由與期限之設計。"
+   ],
+   "holding": "・作者說明現行法僅有三個月撤銷期限，事後發現的詐欺缺乏有效救濟。\n・草案由國家法院管轄回復原狀聲請，與瑞士、荷蘭相同；法國則將判斷再審交由仲裁庭。\n・事由與法國、荷蘭、瑞士大致重疊，但瑞士範圍更廣，包括事後發現的仲裁人迴避事由及新證據；德國先前草案曾納入新證據，新草案已刪除。\n・期限與瑞士（90 日、10 年）相近，但瑞士就涉及犯罪的判斷不適用絕對期限。\n・效果方面，德國沿用瑞士、荷蘭的撤銷模式，並容許撤銷後發回仲裁庭。",
+   "significance": "作者歡迎此一有利仲裁的制度設計，認為能嚇阻不當行為而不損及終局性，但指出「回復原狀」之名稱在國際上可能造成混淆，刑事確定判決要件也可能受到質疑，並期待這次能完成立法。",
+   "tags": [
+    "德國",
+    "仲裁法修正",
+    "撤銷仲裁判斷",
+    "撤銷期限",
+    "詐欺",
+    "瑞士",
+    "荷蘭",
+    "法國"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/the-reform-of-german-arbitration-law-introducing-the-application-for-restitution-as-an-exceptional-remedy-against-arbitral-awards/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "英國",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Caroline Croft、Anna Riquetti（Enyo Law LLP）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-02-arb-dj-arbitrators-ai-award-at-risk",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-02",
+   "title": "仲裁人使用 AI，何時會使判斷面臨撤銷？作者依英國仲裁法第 68 條分析可能的挑戰途徑",
+   "shortTitle": "仲裁人用 AI，判斷會被撤銷嗎？",
+   "point": "作者認為使用 AI 本身不構成撤銷事由，但不當委託、未給陳述機會等可能構成重大不規則",
+   "titleOriginal": "Arbitrators and AI: When Is the Award at Risk?",
+   "tldr": "加拿大魁北克法院 2026 年 4 月因仲裁人實質上把部分判斷交給 AI、還引用不存在的判決，撤銷了一份判斷。英國尚無判決，作者依英國仲裁法第 68 條分析哪些 AI 使用方式可能讓判斷被撤銷，並建議當事人一開始就約定 AI 使用規則。",
+   "memo": "Caroline Croft 與 Anna Riquetti 於 Daily Jus 撰文指出，魁北克高等法院於 ARIHQ v. Santé Québec 案（2026 QCCS 1360）以仲裁人實質將判斷委由 AI 且援引不存在之判決為由撤銷判斷；英國尚無判決，惟依 1996 年仲裁法第 68 條，仲裁人使用 AI 本身並非撤銷事由，可能之挑戰途徑包括依賴未經當事人表示意見之資料而違反第 33 條、不當委託而逾越權限、違反約定程序及未處理全部爭點，AI 虛構之判決原則上屬第 69 條法律錯誤，且仍須證明重大不公。作者建議當事人於第一號程序命令約定分級 AI 使用規範、驗證及揭露義務，並可藉第 73 條限縮事後挑戰。",
+   "context": "仲裁人使用生成式 AI 撰寫或輔助判斷已引發撤銷風險的討論。魁北克高等法院於 2026 年 4 月 22 日在 ARIHQ v. Santé Québec 案（2026 QCCS 1360）撤銷一份判斷，理由是仲裁人實際上將部分判斷委由 AI 並依賴不存在的法律依據。\n英國 1996 年仲裁法第 68 條容許以重大不規則並致重大不公為由挑戰判斷；第 69 條為法律問題上訴；第 33 條規定仲裁庭的一般義務；第 73 條規定未及時異議者喪失異議權。軟法方面有 SVAMC 指引（2024）及 CIArb 指引（2025）。",
+   "facts": [
+    "魁北克高等法院於 2026 年 4 月 22 日撤銷 ARIHQ v. Santé Québec 案仲裁判斷。",
+    "英國法院尚無針對仲裁人使用 AI 而撤銷判斷的判決。"
+   ],
+   "issues": [
+    "仲裁人使用 AI 是否構成英國仲裁法第 68 條第 2 項之重大不規則。",
+    "AI 虛構判決屬第 68 條程序問題或第 69 條法律錯誤。",
+    "重大不公要件之證明。"
+   ],
+   "holding": "・作者認為使用 AI 本身不是撤銷事由。\n・第 68 條第 2 項可能途徑之一為違反第 33 條：仲裁庭依賴未經當事人檢驗的資料而未給予回應機會（以 Fleetwood Wanderers、Norbrook 案類比，並援引 Stonegate Farmers v. Chucks Farm [2026] EWHC 742 (Comm)）。\n・途徑之二為不當委託而逾越權限（P v Q [2017] EWHC 194 (Comm)；Sonatrach v. Statoil [2014] EWHC 875 (Comm)）；之三為違反約定程序；之四為未處理全部爭點。\n・AI 虛構的判決原則上屬法律錯誤，應循第 69 條處理（Lesotho Highlands [2005] UKHL 43），除非是當事人未曾引用或反映不當委託。\n・重大不公須證明仲裁庭很可能作成不同決定（Terna Bahrain [2012] EWHC 3283 (Comm)）。\n・作者並檢視 SVAMC 指引、CIArb 指引的第一號程序命令範本及實務界提出的標準 AI 條款。",
+   "significance": "作者建議當事人約定分級的 AI 使用規範（容許、禁止、須通知的用途），要求驗證輸出、保留紀錄並向當事人揭露；在程序之初即約定規範，也可依第 73 條限制事後挑戰。",
+   "tags": [
+    "人工智慧",
+    "英國仲裁法第68條",
+    "英國仲裁法第69條",
+    "撤銷仲裁判斷",
+    "CIArb",
+    "SVAMC",
+    "魁北克",
+    "加拿大"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/legal-tech/2026/12/arbitrators-and-ai-when-is-the-award-at-risk",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "法國",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Tekla Giguashvili（Baker McKenzie 瑞典辦公室；斯德哥爾摩大學法學碩士生）",
+   "caseRef": "PCA Case No. 2019-34",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：巴黎上訴法院判決作成於本站收錄期間之前，本則依評論文章撰寫，尚未取得判決原文。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-01-arb-dj-akhmetov-russia-social-media-bias",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-01",
+   "title": "仲裁人社群媒體「按讚」與偏頗外觀：評巴黎上訴法院撤銷 Akhmetov 訴俄羅斯案管轄權判斷",
+   "shortTitle": "仲裁人按讚會構成偏頗嗎？",
+   "point": "作者指出巴黎上訴法院並非僅因按讚撤銷判斷，而是結合事務所聲明等情事綜合判斷",
+   "titleOriginal": "The Arbitrator's Digital Footprint: What Akhmetov v. Russia Reveals about Social Media and Apparent Bias",
+   "tldr": "烏克蘭富商 Akhmetov 等人對俄羅斯提起克里米亞投資仲裁，巴黎上訴法院 2026 年 1 月撤銷仲裁庭的管轄權判斷，因為主任仲裁人所屬事務所公開譴責俄國入侵，他本人又在社群媒體對批評俄國的貼文按讚。作者強調，法院不是說「按讚」本身就是偏頗，而是與其他情事合併觀察。",
+   "memo": "Tekla Giguashvili 於 Daily Jus 撰文指出，巴黎上訴法院於 2026 年 1 月 15 日依法國民事訴訟法第 1520 條第 2 款，撤銷 Akhmetov 與 Investio 訴俄羅斯案（PCA Case No. 2019-34）2022 年 8 月 16 日之部分管轄權判斷，認定主任仲裁人之選任程序偏離當事人書面約定，且其所屬 Orrick 事務所 2022 年 3 月譴責俄國入侵並停止承接俄國國家相關客戶，加上其本人對批評俄國及其總統之貼文按讚，綜合足以使人合理懷疑其獨立性。作者強調法院並未認定按讚本身即構成偏頗，並提出內容、與爭議之關聯、時點、反覆性及涉及對象等審酌因素，另指出依第 1466 條，當事人遲延主張已知瑕疵可能喪失異議權。",
+   "context": "Akhmetov 與 Investio 就其在克里米亞的投資，依投資協定對俄羅斯提起仲裁（PCA Case No. 2019-34），仲裁地在巴黎。仲裁庭於 2022 年 8 月 16 日作成部分管轄權判斷，俄羅斯向巴黎上訴法院聲請撤銷。\n偏頗外觀採客觀標準（UNCITRAL 模範法第 12 條；2024 年 IBA 利益衝突指引一般標準 2）。法國民事訴訟法第 1520 條第 2 款規定仲裁庭組成不合法為撤銷事由；第 1466 條（經第 1506 條適用於國際仲裁）規定當事人知悉瑕疵而未及時主張者視為放棄。",
+   "facts": [
+    "主任仲裁人為 Siegfried Elsing 教授。",
+    "其所屬 Orrick 事務所於 2022 年 3 月發表聲明，譴責俄國入侵烏克蘭，並停止承接與俄國國家有關的新案件。",
+    "Elsing 教授其後在社群媒體對批評俄國及其總統、以及一名烏克蘭外交官言論的貼文按讚。",
+    "巴黎上訴法院於 2026 年 1 月 15 日撤銷部分管轄權判斷，認定選任程序偏離當事人書面約定，且綜合情事使人合理懷疑其獨立性。"
+   ],
+   "issues": [
+    "仲裁人社群媒體活動能否構成偏頗外觀而成為撤銷仲裁判斷之事由。",
+    "法國民事訴訟法第 1520 條第 2 款及第 1466 條之適用。"
+   ],
+   "holding": "・作者說明偏頗外觀之客觀判斷標準。\n・作者強調巴黎上訴法院並未認定「按讚」本身即為偏頗證據，按讚僅在與事務所聲明結合時才具意義。\n・作者提出評估線上行為的因素：內容、與爭議的關聯、時點、反覆程度及涉及對象。\n・作者並區分仲裁進行中聲請迴避與事後撤銷，指出依第 1466 條，當事人遲延主張已知瑕疵可能遭排除。",
+   "significance": "作者結論認為，社群媒體活動並非當然構成偏頗，但與其他情事結合時可能具有法律意義；仲裁人應審慎管理數位足跡並適時揭露，當事人則應及早提出異議。本案也顯示涉俄投資仲裁在仲裁人獨立性上受到更嚴格檢驗。",
+   "tags": [
+    "偏頗外觀",
+    "仲裁人迴避",
+    "仲裁人揭露義務",
+    "撤銷仲裁判斷",
+    "俄羅斯",
+    "克里米亞",
+    "烏克蘭",
+    "PCA",
+    "巴黎",
+    "法國",
+    "IBA 利益衝突指引"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/12/the-arbitrators-digital-footprint-what-akhmetov-v-russia-reveals-about-social-media-and-apparent-bias",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "亞塞拜然",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Elchin Mammadov（Azerbaijan International Mining Company）",
+   "caseRef": "Baku Court of Appeal Case No. 2-2(103)-632/2025",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依評論文章撰寫，尚未取得巴庫上訴法院判決原文。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-11-27-arb-dj-azerbaijan-foreign-seat-domestic-dispute",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-11-27",
+   "title": "兩家亞塞拜然公司約定杜拜為仲裁地是否有效？作者以巴庫上訴法院 2025 年判決分析外國仲裁地與國內爭議",
+   "shortTitle": "純國內爭議可約定外國仲裁地嗎？",
+   "point": "作者指出巴庫上訴法院已尊重杜拜仲裁地，但外國仲裁地只使仲裁國際化，不改變爭議本身",
+   "titleOriginal": "Can a Foreign Seat Internationalise a Domestic Dispute? The View from Azerbaijan",
+   "tldr": "兩家亞塞拜然公司在巴庫簽供貨契約，卻約定在杜拜仲裁，這樣可以嗎？作者分析 2023 年亞塞拜然仲裁法和巴庫上訴法院 2025 年 5 月的判決，認為法院已尊重這種約定，但爭議本身仍受亞塞拜然強制法規範，將來判斷屬外國判斷。",
+   "memo": "Elchin Mammadov 於 Daily Jus 撰文指出，亞塞拜然 2023 年 12 月 26 日仲裁法第 4.3.2.1 條採 UNCITRAL 模範法第 1 條第 3 項第 b 款第 i 目之國際性標準，第 13.3 條僅就運送人請求及境內不動產租賃兩類爭議要求以境內為仲裁地，故無一般性本地仲裁地要求；巴庫上訴法院於 2025 年 5 月 29 日（Case No. 2-2(103)-632/2025）維持第一審依民事訴訟法第 259.0.5 條對兩家亞塞拜然公司間約定杜拜仲裁之供貨爭議不予審理之裁定。作者主張外國仲裁地僅使仲裁國際化而非使爭議國際化，契約仍受亞塞拜然強制法拘束，判斷屬紐約公約之外國判斷，公共政策審查尚待實務檢驗。",
+   "context": "UNCITRAL 模範法第 1 條第 3 項第 b 款第 i 目規定，仲裁地位於當事人營業地國以外者，該仲裁即屬國際仲裁；1985 年起草時曾有代表反對將純國內法律關係視為國際仲裁。\n亞塞拜然 2023 年 12 月 26 日仲裁法第 4.3.2.1 條採相同標準；第 13.2 條列不可仲裁事項；第 13.3 條僅就兩類爭議要求境內仲裁地；第 17.1 條要求法院將當事人移付仲裁；第 55 至 56 條規範外國判斷之承認與執行。",
+   "facts": [
+    "兩家亞塞拜然公司於 2024 年 7 月 18 日簽訂框架供貨契約，約定獨任仲裁人、杜拜仲裁地、英文進行。",
+    "申請人仍向巴庫商事法院起訴請求約 73.6 萬馬納特；該院於 2025 年 4 月 24 日依民事訴訟法第 259.0.5 條不予審理。",
+    "巴庫上訴法院於 2025 年 5 月 29 日駁回上訴，未明確回應「無涉外因素」的主張，但結果等於不採。",
+    "最高法院 2019 年兩件判決（土耳其及明斯克仲裁地）亦終止訴訟程序，但當事人並非均為亞塞拜然公司。"
+   ],
+   "issues": [
+    "純國內當事人可否約定外國仲裁地。",
+    "外國仲裁地是否使爭議本身國際化，以及對準據法、可仲裁性與判斷性質之影響。"
+   ],
+   "holding": "・作者區分兩個問題：本國法是否容許外國仲裁地，以及仲裁地法如何定性該仲裁。\n・依亞塞拜然仲裁法第 13.3 條的反面解釋，除兩類特定爭議外，並無一般性的本地仲裁地要求。\n・巴庫上訴法院 2025 年判決雖未闡述理由，但實際上尊重了杜拜仲裁地約定；作者也指出該判決僅以民事訴訟法為依據。\n・作者比較印度最高法院 PASL Wind Solutions v. GE Power Conversion（2021）及南非最高上訴法院 Tee Que Trading v. Oracle（2022）。",
+   "significance": "作者結論認為，外國仲裁地使仲裁國際化，但不使爭議本身國際化：亞塞拜然強制法仍適用於契約，可仲裁性於執行時依亞塞拜然法判斷，判斷屬第 55 至 56 條及紐約公約下的外國判斷；此類判斷的公共政策審查尚未經實務檢驗。",
+   "tags": [
+    "亞塞拜然",
+    "仲裁地",
+    "杜拜",
+    "可仲裁性",
+    "紐約公約",
+    "印度",
+    "南非"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/11/can-a-foreign-seat-internationalise-a-domestic-dispute-the-view-from-azerbaijan",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Kamyar S. Oladi（Rezvanian International）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-11-26-arb-dj-multi-contract-mother-agreement",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-11-26",
+   "title": "沒有「母契約」就不能合併仲裁嗎？作者評印度 Amitech 案並提出多契約仲裁的四步驟檢驗",
+   "shortTitle": "多契約仲裁不必有「母契約」",
+   "point": "作者主張應依爭議範圍、涵蓋條款、條款相容性及法律容許的程序形式四步判斷",
+   "titleOriginal": "Beyond the Mother Agreement: A Four-Part Inquiry for Multi-Contract Arbitration",
+   "tldr": "印度旁遮普與哈里亞納高等法院 2026 年 2 月以「沒有母契約」為由，駁回把四張工作單的爭議合併為一件仲裁的聲請。作者認為「母契約」不是關鍵，真正要問的是各仲裁條款是否相容，並參考 ICC、HKIAC 規則與香港判決提出四步驟檢驗。",
+   "memo": "Kamyar S. Oladi 於 Daily Jus 撰文指出，印度旁遮普與哈里亞納高等法院於 2026 年 2 月 18 日 Amitech Projects v. Blackberry Realcon 案（ARB-746-2025）以欠缺母契約為由，駁回依 1996 年仲裁及調解法第 11 條第 6 項就四份各含仲裁條款之工作單合併選任仲裁人之聲請；作者主張 Duro Felguera 案（2017）並未建立普遍之母契約要件，ICC 規則與 HKIAC 規則均以條款相容性為多契約仲裁、合併及協調程序之要件，香港原訟法庭 SYL and LBL v. GIF 案（[2024] HKCFI 1324）亦以條款不相容致選任權受損而撤銷判斷，故應依爭議範圍、涵蓋之仲裁協議、條款相容性及法律與合意容許之程序形式四步驟判斷。",
+   "context": "同一當事人間多份契約各有仲裁條款時，能否以單一仲裁處理，取決於各國法律、機構規則與當事人合意。印度最高法院 Duro Felguera SA v. Gangavaram Port Ltd（2017）就多份契約各有不同條款的情形，要求分別組成仲裁庭（Kurian Joseph 法官協同意見要求六份契約六個仲裁庭），但主要意見容許同一批仲裁人分別組庭。\nICC 規則（2021 年第 6 條第 4 項第 ii 款、第 9、10 條；2026 年第 7 條第 2 項第 b 款、第 10、11 條）與 HKIAC 規則（2024 年第 28 至 30 條）區分多契約單一仲裁、合併與程序協調，均以相容性為要件；HKIAC 2025 年實務指引表示條款無須完全相同，但差異須可克服。",
+   "facts": [
+    "Amitech 案：同一當事人間四張工作單各含仲裁條款，申請人聲請合併選任；法院於 2026 年 2 月 18 日駁回合併聲請，但准許就每張工作單分別聲請。",
+    "法院依據 Duro Felguera 案；公開的裁定未比較各條款的仲裁地、規則或選任方式，也未判斷請求究為一件或四件。",
+    "SYL and LBL v. GIF 案：香港原訟法庭於 2024 年 5 月 19 日撤銷一份管轄權中間判斷，因三份文件將貸款契約爭議條款適用於不同當事人組合，單一組庭損害選任權，契約位階關係無法補救。"
+   ],
+   "issues": [
+    "多契約仲裁是否以存在母契約為前提。",
+    "多份仲裁條款之相容性如何判斷。"
+   ],
+   "holding": "・作者認為 Duro Felguera 案的結論取決於不同契約各有不同條款，並未建立普遍的母契約規則。\n・ICC 與 HKIAC 規則均將相容性作為多契約仲裁、合併及協調的條件；HKIAC 2024 年規則第 29.2 條雖修正選任權放棄機制，但相容性仍是要件。\n・SYL and LBL v. GIF 案顯示，條款不相容時強行單一組庭可能使判斷遭撤銷。\n・作者提出四步驟：（一）爭議是什麼；（二）哪些仲裁協議涵蓋該爭議；（三）各條款是否相容；（四）法律與合意容許何種程序形式。",
+   "significance": "作者認為 Amitech 案的結果或許正確，但理由未說明為何欠缺母契約即足以回答上述問題；起草多份相關契約時，宜使仲裁條款的機構、仲裁地與選任方式一致，以利日後合併。",
+   "tags": [
+    "合併審理",
+    "多契約仲裁",
+    "印度",
+    "香港",
+    "HKIAC",
+    "ICC",
+    "仲裁人選任"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/11/beyond-the-mother-agreement-a-four-part-inquiry-for-multi-contract-arbitration",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "okuashvili-v-georgia",
+   "jurisdiction": "瑞典",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Tekla Giguashvili（Baker McKenzie 瑞典辦公室；斯德哥爾摩大學法學碩士生）",
+   "caseRef": "Swedish Supreme Court Case No. T 9380-24",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：瑞典最高法院判決作成於本站收錄期間之前，本則依評論文章撰寫，尚未取得判決原文；文中對 Svea 上訴法院先前判決之描述前後用語不一，本則依其整體脈絡理解為該院撤銷仲裁庭管轄權判斷。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-11-20-arb-dj-okuashvili-georgia-swedish-sc-mfn",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-11-20",
+   "title": "最惠國待遇條款可作為仲裁管轄的入口：評瑞典最高法院 2026 年 Okuashvili 訴喬治亞案判決",
+   "shortTitle": "瑞典最高法院：MFN 可引進 SCC 仲裁",
+   "point": "雙重國籍投資人無法進入 ICSID，最高法院認可援引比利時盧森堡條約的 SCC 仲裁，發回審查程序要件",
+   "titleOriginal": "MFN Clauses as a Gateway to Arbitration: The Swedish Supreme Court's 2026 Ruling in a Georgia-Related Investment Dispute",
+   "tldr": "具英國與喬治亞雙重國籍的投資人 Okuashvili 依英喬投資協定告喬治亞，但因 ICSID 公約不讓投資人告自己的國籍國，改用最惠國待遇條款援引喬治亞與比利時盧森堡協定中的 SCC 仲裁。瑞典最高法院 2026 年 6 月認為可以，但須符合該協定的通知與六個月協商要件，發回上訴法院審查。",
+   "memo": "Tekla Giguashvili 於 Daily Jus 撰文指出，瑞典最高法院於 2026 年 6 月 26 日就 Okuashvili 訴喬治亞案（Case No. T 9380-24）廢棄 Svea 上訴法院 2024 年 11 月撤銷仲裁庭管轄權判斷之判決，認定英國—喬治亞雙邊投資協定第 3 條第 3 項之最惠國待遇明文及於第 8 條爭端解決條款，結合喬治亞—比盧經濟聯盟投資協定第 10 條，得作為 SCC 仲裁之合意基礎，惟比較須整體為之且應適用該條約之通知及六個月友好協商要件，爰發回 Svea 上訴法院審查。作者認為本判決並非容許以最惠國待遇條款任意改寫爭端解決機制。",
+   "context": "Zaza Okuashvili 具英國與喬治亞雙重國籍，依 1995 年英國—喬治亞雙邊投資協定對喬治亞求償。該協定第 8 條規定 ICSID 仲裁，但 ICSID 公約第 25 條第 2 項第 a 款排除具地主國國籍的自然人。Okuashvili 遂援引該協定第 3 條第 3 項最惠國待遇（明文及於第 1 至 11 條，包括第 8 條），結合喬治亞—比利時盧森堡經濟聯盟（BLEU）投資協定第 10 條所提供的 SCC 仲裁選項，提起斯德哥爾摩仲裁。\n仲裁庭認定有管轄權，並認為通知要件已滿足、六個月等待期間屬徒勞；喬治亞向瑞典法院挑戰。背景爭論包括 Maffezini v. Spain 與 Plama v. Bulgaria 兩種對立見解。",
+   "facts": [
+    "Svea 上訴法院於 2024 年 11 月撤銷仲裁庭的管轄權判斷。",
+    "瑞典最高法院於 2026 年 6 月 26 日廢棄 Svea 上訴法院判決，認定最惠國待遇條款結合 BLEU 協定第 10 條可作為 SCC 仲裁管轄基礎。",
+    "最高法院未終局決定管轄權，發回 Svea 上訴法院審查 BLEU 協定第 10 條的通知及六個月友好協商要件是否滿足。"
+   ],
+   "issues": [
+    "最惠國待遇條款能否將他條約之爭端解決機制（含不同仲裁機構）引入基礎條約，作為仲裁合意基礎。",
+    "援引他條約爭端解決條款時，是否須一併適用其程序要件。",
+    "ICSID 公約第 25 條第 2 項第 a 款對雙重國籍投資人之限制。"
+   ],
+   "holding": "・依作者整理，最高法院依維也納條約法公約第 31、32 條解釋，認為最惠國條款明文提及第 8 條，有利投資人。\n・同類規則（ejusdem generis）不構成障礙，因兩條約均涉及投資保護與爭端解決。\n・仲裁合意可由最惠國條款結合他條約爭端解決條款推得（判決第 28 段）。\n・爭端解決機制的比較須整體為之而非挑選有利部分，他條約的程序要件也必須適用（判決第 35 段）。",
+   "significance": "作者結論認為，最惠國條款可在條約文字支持時開啟替代仲裁途徑，但替代途徑的條件須一併滿足，本判決不是以最惠國條款任意改寫爭端解決機制的通行證。案件發回後，Svea 上訴法院將審查通知與等待期間要件，管轄權問題尚未終局確定。",
+   "tags": [
+    "最惠國待遇",
+    "SCC",
+    "瑞典",
+    "喬治亞",
+    "英國",
+    "雙重國籍",
+    "ICSID 公約第 25 條",
+    "管轄權",
+    "雙邊投資協定",
+    "斯德哥爾摩"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/11/mfn-clauses-as-a-gateway-to-arbitration-the-swedish-supreme-courts-2026-ruling-in-a-georgia-related-investment-dispute",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "英國",
+   "eventDate": "2026-11-24",
+   "importance": 1,
+   "author": "",
+   "caseRef": "[2026] EWCA Civ 1502",
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 Watson Farley & Williams 2026 年 12 月 1 日之判決摘要撰寫，國家檔案館判決頁面本次無法讀取，尚未取得判決原文；承審法官及第一審判決資訊待查證。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-01-arb-ewca-kazan-oil-plant-v-aves-s69-time",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "outlet": "英格蘭及威爾斯上訴法院",
+   "outletCode": "EWCA",
+   "date": "2026-12-01",
+   "title": "英國上訴法院：FOSFA 上訴委員會判斷之第 69 條上訴期間自判斷作成日起算，制裁致收受延遲不影響，維持拒絕延長",
+   "shortTitle": "英國上訴法院：第 69 條上訴逾期遭駁回",
+   "point": "期間自 FOSFA 上訴判斷作成日起算，受制裁影響延後收受也不例外，且不准延長",
+   "titleOriginal": "JSC \"Kazan Oil Plant\" v Aves Trading DMCC [2026] EWCA Civ 1502",
+   "tldr": "俄羅斯喀山油廠不服 FOSFA 上訴委員會的仲裁判斷，想依英國仲裁法第 69 條向法院上訴。判斷 2025 年 3 月 26 日作成，但因制裁導致付費問題，它 4 月 10 日才拿到，上訴時已過了 28 天期限。上訴法院認為期限從判斷作成日起算，也不准延長。",
+   "memo": "英格蘭及威爾斯上訴法院於 2026 年 11 月 24 日就 JSC \"Kazan Oil Plant\" v Aves Trading DMCC 案（[2026] EWCA Civ 1502）駁回上訴，認定 FOSFA 上訴委員會判斷本身非 1996 年仲裁法第 70 條第 3 項所稱「仲裁上訴或審查程序」，第 69 條上訴之 28 日期間應自該判斷作成日（2025 年 3 月 26 日）起算，不因制裁相關付款問題致當事人遲至 4 月 10 日始收受而延後；上訴人於判斷作成後 43 日始提起，已逾期，且其收受後放任剩餘 13 日經過，未盡合理行為，第一審拒絕延長期間並無違誤。",
+   "context": "本案為農產品貿易爭議，依 FOSFA（油籽、油脂協會）規則仲裁，先由第一審仲裁庭（FTT）作成判斷，再由 FOSFA 上訴委員會作成上訴判斷。\n依 1996 年英國仲裁法第 69 條，當事人可就判斷中的英國法問題向法院上訴；第 70 條第 3 項規定須於判斷作成後 28 日內提出，但如有「仲裁上訴或審查程序」，則自通知該程序結果之日起算。",
+   "facts": [
+    "FOSFA 上訴委員會判斷作成於 2025 年 3 月 26 日。",
+    "因制裁相關付款問題，喀山油廠（KOP）於 2025 年 4 月 10 日始收受判斷。",
+    "KOP 在收受後 28 日內、但判斷作成後 43 日提起第 69 條上訴。",
+    "第一審法院認定逾期並拒絕延長期間，KOP 上訴。"
+   ],
+   "issues": [
+    "FOSFA 上訴委員會判斷是否屬第 70 條第 3 項之「仲裁上訴或審查程序」，致期間自通知結果之日起算。",
+    "因制裁致延遲收受判斷時，法院應否延長第 69 條上訴期間。"
+   ],
+   "holding": "上訴法院認定，第 70 條第 3 項所稱「仲裁上訴或審查程序」，是指對 FOSFA 上訴委員會判斷本身的上訴或審查，上訴委員會判斷不屬之，因此期間自上訴委員會判斷作成日起算；KOP 於判斷作成後 43 日始提出，已逾期。\n關於延長期間，KOP 收受判斷時仍有 13 日可用，卻放任期間經過，未合理行事，上訴法院維持拒絕延長的決定，並強調仲裁判斷作成前後各階段均應避免遲延。",
+   "significance": "本判決提醒在英國 GAFTA、FOSFA 等兩審制商品仲裁中，第 69 條上訴期間自上訴判斷作成日起算，而非收受日；受制裁影響、須先付費才能領取判斷的當事人，應及早付款或先行提出上訴，不能期待法院延長期間。",
+   "tags": [
+    "英國",
+    "英國仲裁法第69條",
+    "上訴期間",
+    "FOSFA",
+    "制裁",
+    "商品貿易",
+    "俄羅斯"
+   ],
+   "sources": [
+    {
+     "label": "英格蘭及威爾斯上訴法院判決（國家檔案館）",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1502",
+     "official": true
+    },
+    {
+     "label": "Watson Farley & Williams 判決摘要",
+     "url": "https://www.wfw.com/articles/commercial-disputes-weekly-issue-304/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "英國",
+   "eventDate": "2026-11-20",
+   "importance": 2,
+   "author": "",
+   "caseRef": "[2026] EWCA Civ 1486",
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 Watson Farley & Williams 2026 年 12 月 1 日之判決摘要撰寫，國家檔案館判決頁面本次無法讀取，尚未取得判決原文；仲裁條款內容、仲裁機構、第一審判決及不同意見之內容待查證。",
+   "addedAt": "2026-12-03T23:05:45+08:00",
+   "id": "2026-12-01-arb-ewca-ms-v1-v-sy-s67-tort-claims",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "outlet": "英格蘭及威爾斯上訴法院",
+   "outletCode": "EWCA",
+   "date": "2026-12-01",
+   "title": "英國上訴法院多數意見：造船契約仲裁庭對船東石綿移除之侵權請求及中國法院訴訟無管轄權，准許第 67 條上訴",
+   "shortTitle": "英國上訴法院：造船仲裁庭無權管侵權請求",
+   "point": "多數意見認為保固條款移轉給船東，不當然包括將排除事項交付仲裁的效果",
+   "titleOriginal": "MS 'V1' GmbH & Co KG and another v SY Co Ltd [2026] EWCA Civ 1486",
+   "tldr": "兩艘新造船交船後，船廠的品質保固權利移轉給船東。多年後船東在中國法院起訴請求石綿移除費用，船廠則提起仲裁，仲裁庭認定自己有管轄權並駁回船東主張。英國上訴法院多數意見推翻，認為仲裁庭對船東的侵權請求和中國訴訟沒有管轄權。",
+   "memo": "英格蘭及威爾斯上訴法院於 2026 年 11 月 20 日就 MS 'V1' GmbH & Co KG and another v SY Co Ltd 案（[2026] EWCA Civ 1486）以多數意見准許船東依 1996 年仲裁法第 67 條之上訴，認定仲裁庭對船東就石綿移除費用提出之侵權請求及其於中國法院之訴訟並無管轄權；多數意見認為，造船契約第 9 條品質保固權利移轉予船東，並不當然包含將該條排除之事項交付仲裁之效果，撤銷仲裁庭之管轄權確認判斷。",
+   "context": "本案涉及兩艘新造船的造船契約，所有權於交船時移轉。交船後，買方、船廠與船東簽訂協議，將造船契約第 9 條「品質保固」權利由買方移轉予船東。船東曾依第 9 條求償，船廠完成修繕，雙方並以和解確認船廠責任已解除。\n1996 年英國仲裁法第 67 條容許當事人以仲裁庭欠缺實體管轄權為由向法院挑戰判斷。",
+   "facts": [
+    "多年後，船東在中國法院起訴請求石綿移除費用，並啟動相關仲裁。",
+    "仲裁庭作成確認判斷，認定其對石綿請求有管轄權，並認定該等請求為第 9 條所排除。",
+    "船東依第 67 條挑戰仲裁庭管轄權，第一審敗訴後上訴。",
+    "上訴法院以多數意見准許上訴。"
+   ],
+   "issues": [
+    "造船契約之仲裁條款及經移轉之第 9 條保固權利，是否使仲裁庭對船東之侵權請求及中國法院訴訟取得管轄權。",
+    "1996 年英國仲裁法第 67 條之實體管轄權審查。"
+   ],
+   "holding": "上訴法院多數意見認定，仲裁庭對船東的侵權訴訟及其在中國法院提出的請求欠缺管轄權。多數意見認為，不能當然推論「第 9 條排除的事項須以仲裁決定」是船東受讓第 9 條權利時不可分割的一部分，因此准許上訴。\n依現有摘要，本判決有不同意見，但摘要未說明不同意見法官及其理由。",
+   "significance": "本判決處理權利受讓人是否受仲裁條款拘束、以及仲裁條款能否涵蓋第三人之侵權請求等問題，對以英國為仲裁地的造船及航運契約有實務影響：船廠若希望保固權利移轉後之所有爭議均以仲裁處理，應在移轉協議中明確約定受讓人受仲裁條款拘束。",
+   "tags": [
+    "英國",
+    "英國仲裁法第67條",
+    "管轄權",
+    "造船",
+    "侵權請求",
+    "權利繼受",
+    "中國大陸",
+    "海事仲裁"
+   ],
+   "sources": [
+    {
+     "label": "英格蘭及威爾斯上訴法院判決（國家檔案館）",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1486",
+     "official": true
+    },
+    {
+     "label": "Watson Farley & Williams 判決摘要",
+     "url": "https://www.wfw.com/articles/commercial-disputes-weekly-issue-304/",
+     "official": false
+    }
+   ]
   }
  ],
  "agenda": [
@@ -10545,6 +11204,16 @@
    "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/sarama-provides-update-on-arbitration-and-riedel-exploration-1297723",
    "relatedId": "2026-11-26-arb-sarama-v-burkina-faso-update",
    "caseId": "sarama-v-burkina-faso"
+  },
+  {
+   "id": "2027-01-01-law-france-decree-2026-741-in-force",
+   "date": "2027-01-01",
+   "court": "LAW",
+   "title": "法國第 2026-741 號仲裁法修正命令施行",
+   "note": "修正民事訴訟法仲裁編，包括管轄權自決消極效力之排除約定、暫時性措施假執行、強制金結算及判斷承認等",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf",
+   "relatedId": "2026-12-01-arb-kab-french-reform-decree-2026-741",
+   "caseId": ""
   }
  ],
  "archives": [],
@@ -11352,6 +12021,18 @@
    "caseRef": "ICSID Case No. ARB/19/1",
    "summary": "美國建材公司 Vulcan Materials 就其在金塔納羅奧州的 Calica 石灰岩採石場遭墨西哥停工、關閉，依 NAFTA 在 ICSID 求償。",
    "status": "2026 年 7 月判斷認定墨西哥違約但僅判賠約 1,600 萬美元；Vulcan 已聲請部分撤銷，並以集團其他公司依荷蘭—墨西哥投資協定另提仲裁。"
+  },
+  {
+   "id": "okuashvili-v-georgia",
+   "type": "案件",
+   "court": "COURT",
+   "field": "investment",
+   "forum": "瑞典最高法院、Svea 上訴法院",
+   "name": "Okuashvili 訴喬治亞（最惠國待遇與 SCC 管轄）",
+   "nameOriginal": "Zaza Okuashvili v. Georgia",
+   "caseRef": "Swedish Supreme Court Case No. T 9380-24",
+   "summary": "英國與喬治亞雙重國籍投資人依英喬投資協定最惠國待遇條款，援引喬治亞—比盧經濟聯盟協定之 SCC 仲裁對喬治亞求償，喬治亞在瑞典法院挑戰仲裁庭管轄權。",
+   "status": "瑞典最高法院 2026 年 6 月 26 日廢棄 Svea 上訴法院撤銷管轄權判斷之判決，發回審查通知及六個月協商要件。"
   }
  ]
 }
