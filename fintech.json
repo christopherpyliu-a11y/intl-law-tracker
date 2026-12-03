@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-03T07:24:33+08:00",
-  "lastRunLocal": "2026-12-03 07:24",
+  "lastRun": "2026-12-03T23:33:12+08:00",
+  "lastRunLocal": "2026-12-03 23:33",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 2（司法案件 1、草案諮詢 1）"
+  "lastRunNote": "新增 3 則：歐盟 1（政策動態 1）、亞太與其他 2（立法動態 2：香港 1、南韓 1）"
  },
  "items": [
   {
@@ -10651,7 +10651,8 @@
    ],
    "related": [
     "2026-11-16-fin-hk-fs-paul-chan-va-dealing-custody-bill",
-    "2026-11-26-fin-sidley-hk-va-services-bill-commentary"
+    "2026-11-26-fin-sidley-hk-va-services-bill-commentary",
+    "2026-12-02-fin-hk-va-services-bill-second-reading"
    ],
    "sources": [
     {
@@ -10718,7 +10719,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-11-10-fin-ecb-cipollone-econ-digital-euro-deadline"
+    "2026-11-10-fin-ecb-cipollone-econ-digital-euro-deadline",
+    "2026-12-02-fin-ecb-digital-euro-progress-report"
    ],
    "sources": [
     {
@@ -11935,7 +11937,8 @@
     "2026-11-17-fin-korea-fsc-daba-submission-next-week",
     "2026-11-13-fin-korea-min-daba-jan-9-target",
     "2026-11-08-fin-korea-daba-draft-bank-led-stablecoin",
-    "2026-11-26-fin-korea-daba-bill-introduced"
+    "2026-11-26-fin-korea-daba-bill-introduced",
+    "2026-12-03-fin-korea-daba-assembly-hearing"
    ],
    "sources": [
     {
@@ -12750,7 +12753,8 @@
    "caseRef": "",
    "editorNote": "本網頁助理 註：本則依 Herald Business、韓國經濟新聞及 crypto.news 報導整理，本網頁助理未取得國會議案資訊系統之議案全文或編號；「柳東秀」為本網頁助理依韓文姓名「유동수」之漢字常用寫法。",
    "related": [
-    "2026-11-24-fin-korea-daba-government-bill"
+    "2026-11-24-fin-korea-daba-government-bill",
+    "2026-12-03-fin-korea-daba-assembly-hearing"
    ],
    "importance": 2,
    "addedAt": "2026-11-26T23:45:23+08:00",
@@ -13710,7 +13714,8 @@
     "香港"
    ],
    "related": [
-    "2026-11-20-fin-hk-va-services-amendment-bill-gazetted"
+    "2026-11-20-fin-hk-va-services-amendment-bill-gazetted",
+    "2026-12-02-fin-hk-va-services-bill-second-reading"
    ],
    "sources": [
     {
@@ -14558,7 +14563,9 @@
    "eventDate": "2026-11-30",
    "caseRef": "",
    "editorNote": "本網頁助理 註：The Asian Banker 專訪依 ECB 網站全文；The Banker 專訪部分本網頁助理未能開啟 ECB 頁面，內容依 Cointelegraph 報導。",
-   "related": [],
+   "related": [
+    "2026-12-02-fin-ecb-digital-euro-progress-report"
+   ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 1,
    "id": "2026-11-30-fin-ecb-cipollone-digital-euro-tokenisation-interviews",
@@ -15157,6 +15164,209 @@
     }
    ],
    "addedAt": "2026-12-03T07:24:33+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-ecb-digital-euro-progress-report",
+   "court": "ECB",
+   "kind": "政策動態",
+   "caseId": "eurosystem-digital-euro-tokenisation",
+   "jurisdiction": "歐盟",
+   "outlet": "歐洲中央銀行（ECB）",
+   "outletCode": "ECB",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-02",
+   "importance": 2,
+   "author": "",
+   "title": "歐洲央行發布數位歐元準備階段進度報告：2027 年下半年展開 12 個月試行，不再明列 2029 年發行目標",
+   "shortTitle": "歐洲央行發布數位歐元進度報告",
+   "point": "2027 年下半年起與 36 家支付業者試行，發行時程改待立法通過後再定",
+   "titleOriginal": "ECB publishes new digital euro progress report",
+   "caseRef": "",
+   "tldr": "歐洲央行公布數位歐元專案一年來的進度：2027 年下半年會先讓央行員工用「測試版」數位歐元做實地試行，並已更新業者規則手冊。依媒體觀察，報告不再寫 2029 年可發行的目標，而是說要等歐盟正式通過法律後才決定發行日期。",
+   "memo": "歐洲中央銀行於 2026 年 12 月 2 日發布數位歐元準備階段首份進度報告（涵蓋 2025 年 11 月 1 日至 2026 年 10 月 31 日），說明歐元體系將於 2027 年下半年與 36 家支付服務業者及商家，以歐洲央行及 19 國央行人員為使用者，試行不具法償地位之測試版數位歐元；並已參酌逾 4,000 則意見完成《數位歐元暫行規則手冊》更新。依 TechTimes 2026 年 12 月 3 日報導，報告未再列 2029 年發行準備目標，改稱俟歐盟法規通過後方由管理委員會考量發行並公布首次發行日期。",
+   "context": "數位歐元須先有歐盟法規（執委會 2023 年提案）始得發行。理事會於 2025 年 12 月、歐洲議會於 2026 年 7 月分別通過立場並展開三方協商；第七輪三方協商於 11 月 18 日至 19 日未達協議。\n歐洲央行於 2025 年 11 月進入數位歐元專案下一階段，先前曾表示若立法於 2026 年底完成，可望於 2029 年準備發行。",
+   "facts": [
+    "2026 年 12 月 2 日發布，為現階段（2025 年 11 月啟動）首份進度報告，涵蓋期間 2025 年 11 月 1 日至 2026 年 10 月 31 日。",
+    "試行預定 2027 年下半年展開，由歐洲央行及 19 國央行員工擔任使用者，與 36 家支付服務業者及商家合作，測試版數位歐元不具法償地位。",
+    "《數位歐元暫行規則手冊》經規則手冊發展小組審議逾 4,000 則意見後更新完成。",
+    "已選定連線網路服務供應商，並與歐洲標準制定組織簽約採用既有開放支付標準。",
+    "另開放新一輪意向徵求，邀企業開發與測試使用情境。",
+    "依 TechTimes 報導，報告未再提及 2029 年發行目標；三方協商依報導訂於 12 月 3 日、16 日續行。"
+   ],
+   "issues": [
+    "發行時程不再綁定 2029 年，是否意味立法延宕將直接推遲發行？",
+    "試行結果如何回饋至持有上限、商家收受義務及費用上限等立法爭點？"
+   ],
+   "holding": "・試行：2027 年下半年起約 12 個月，央行員工為使用者，36 家支付業者及商家參與，測試版不具法償地位。\n・規則：更新暫行規則手冊，彙整逾 4,000 則市場意見。\n・技術：推進服務平台建置，選定連線網路業者，採用既有開放支付標準，提出高無障礙標準之應用程式設計。\n・立法：呼籲儘速完成立法以提供法律確定性；依報導，發行決定與首次發行日期將俟法規通過後公布。",
+   "significance": "報告顯示歐洲央行技術準備持續推進，但發行時點明確取決於立法進度。後續觀察 12 月 3 日與 16 日三方協商能否於年底前達成政治協議，以及正式通過、公布施行之時程。",
+   "editorNote": "本網頁助理 註：「未再列 2029 年目標」係依 TechTimes 報導之比對，歐洲央行新聞稿本身未提 2029 年；報告全文頁面本次未直接開啟。",
+   "tags": [
+    "數位歐元",
+    "CBDC",
+    "歐洲央行",
+    "試行",
+    "規則手冊",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-30-fin-ecb-cipollone-digital-euro-tokenisation-interviews",
+    "2026-11-19-fin-digital-euro-seventh-trilogue-no-deal"
+   ],
+   "sources": [
+    {
+     "label": "歐洲央行新聞稿",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+     "official": true
+    },
+    {
+     "label": "TechTimes 分析",
+     "url": "https://www.techtimes.com/articles/332112/20261203/digital-euro-ecb-report-drops-2029-goal-ties-issuance-adopted-eu-law.htm",
+     "official": false
+    },
+    {
+     "label": "Cryptonomist 報導",
+     "url": "https://en.cryptonomist.ch/2026/12/02/ecb-digital-euro-progress/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T23:33:12+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-hk-va-services-bill-second-reading",
+   "court": "SFC",
+   "kind": "立法動態",
+   "caseId": "hk-stablecoin-tokenisation",
+   "jurisdiction": "香港",
+   "outlet": "香港電台",
+   "outletCode": "RTHK",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-02",
+   "importance": 2,
+   "author": "",
+   "title": "香港政府將《2026年虛擬資產服務法例（修訂）條例草案》提交立法會首讀並動議二讀，四類虛擬資產服務將納入證監會發牌",
+   "shortTitle": "香港虛擬資產服務修例草案提交立法會",
+   "point": "12 月 2 日首讀及動議二讀，生效日由局長另以憲報公告指定",
+   "titleOriginal": "政府動議二讀虛擬資產服務法例修訂條例草案 完善及擴展監管制度",
+   "caseRef": "修訂《打擊洗錢及恐怖分子資金籌集條例》（第 615 章）",
+   "tldr": "香港財經事務及庫務局局長 12 月 2 日在立法會正式提出修法，未來在香港做虛擬資產買賣中介、投資意見、資產管理和託管業務，都要向證監會領牌或註冊；銀行和儲值支付業者要做這些業務也須註冊，並由金管局負責前線監管。",
+   "memo": "依香港電台 2026 年 12 月 2 日報導，香港財經事務及庫務局局長許正宇於同日在立法會動議二讀《2026年虛擬資產服務法例（修訂）條例草案》，擬修訂《打擊洗錢及恐怖分子資金籌集條例》（第 615 章），規定於香港經營虛擬資產交易、提供意見、管理及託管服務者須向證券及期貨事務監察委員會申領牌照或註冊；受金管局規管之銀行及儲值支付工具持牌人須向證監會註冊，並由金管局擔任其前線監管機關。條例生效日期由局長另以憲報公告指定。",
+   "context": "本草案於 2026 年 11 月 20 日刊憲。香港自 2023 年 6 月起就虛擬資產交易平台實施發牌制度（依報導已有 13 家持牌平台），2025 年 8 月起實施穩定幣發行人發牌制度（已發出 2 張牌照）。\n政府先前就交易及託管服務進行兩輪公眾諮詢。",
+   "facts": [
+    "2026 年 12 月 2 日於立法會首讀，由財經事務及庫務局局長許正宇動議二讀。",
+    "新增受規管服務：虛擬資產交易、提供意見、管理、託管；交易、意見、管理範圍大致對應《證券及期貨條例》第 1、4、9 類受規管活動，託管聚焦在港持有客戶私鑰之風險。",
+    "證監會為標準制定者及持牌人之前線監管機關；金管局為銀行及儲值支付工具持牌人等註冊機構之前線監管機關。",
+    "證監會得對牌照及註冊附加條件並發布守則及指引；兩監理機關均獲查察、調查及紀律處分權力。",
+    "依 Business Innovator 報導，兩輪諮詢共收 245 份意見，政府無意為既有業者設「視為已獲發牌／註冊」之過渡安排。",
+    "生效日期由局長以憲報公告指定，尚未公布。"
+   ],
+   "issues": [
+    "既有業者不享視為持牌之過渡安排，生效前如何完成申請與審查？",
+    "託管服務以私鑰控制為核心之定義，對多方運算及多重簽章等技術方案之適用範圍。",
+    "立法會是否成立法案委員會審議及審議時程。"
+   ],
+   "holding": "・立法目的：釐清虛擬資產服務提供者合規路徑、加強投資者保障、對齊國際洗錢防制標準。\n・新增四類服務須向證監會領牌或註冊。\n・銀行及儲值支付工具持牌人：向證監會註冊，由金管局前線監管。\n・監理權限：證監會得附加條件、發布守則指引；兩機關得查察、調查及懲處。\n・生效：由局長以憲報公告指定。",
+   "significance": "草案正式進入立法會程序，香港虛擬資產監理將由交易平台與穩定幣發行延伸至交易中介、顧問、資產管理與託管。後續觀察法案委員會審議、恢復二讀辯論時點及證監會配套指引與生效日安排。",
+   "editorNote": "本網頁助理 註：本則依香港電台、Business Innovator 及智通財經報導撰寫；香港政府發布之局長發言全文本次未能直接開啟。各報導均未載明二讀辯論是否中止待委員會審議。",
+   "tags": [
+    "加密資產",
+    "虛擬資產服務提供者",
+    "託管",
+    "發牌制度",
+    "打擊洗錢條例",
+    "證監會",
+    "香港金管局",
+    "香港"
+   ],
+   "related": [
+    "2026-11-20-fin-hk-va-services-amendment-bill-gazetted",
+    "2026-11-26-fin-sidley-hk-va-services-bill-commentary"
+   ],
+   "sources": [
+    {
+     "label": "香港電台報導",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1880081-20261202.htm",
+     "official": false
+    },
+    {
+     "label": "Business Innovator 報導",
+     "url": "https://www.biz-innovator.com/2026/12/03/virtual-asset-services-amendment-bill-2026/",
+     "official": false
+    },
+    {
+     "label": "智通財經報導（Investing.com 轉載）",
+     "url": "https://cn.investing.com/news/stock-market-news/article-3695245",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T23:33:12+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-korea-daba-assembly-hearing",
+   "court": "KR",
+   "kind": "立法動態",
+   "caseId": "kr-digital-asset-basic-act",
+   "jurisdiction": "南韓",
+   "outlet": "Blockmedia",
+   "outletCode": "BM",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 2,
+   "author": "",
+   "title": "南韓國會政務委員會舉行《數位資產基本法》公聽會，朝野質疑交易所持股上限、銀行主導穩定幣發行及大量授權子法，年內通過恐生變",
+   "shortTitle": "南韓數位資產法公聽會朝野砲火集中",
+   "point": "併審 13 案，交易所持股上限 20% 與 76% 條文授權子法遭質疑，年內通過難度高",
+   "titleOriginal": "與 내부서도 \"규제 치중\" 반발…디지털자산법 연내 처리 '빨간불'",
+   "caseRef": "第 439 屆國會（定期會）政務委員會第 13 次全體會議",
+   "tldr": "南韓國會 12 月 3 日就加密資產第二階段立法舉行公聽會。不只在野黨，連執政黨議員也批評政府版法案管太多，包括限制交易所大股東持股、要求韓元穩定幣由銀行過半持股的財團發行，以及太多細節留給行政命令。依報導，原訂年內完成立法的目標恐難達成。",
+   "memo": "依 Blockmedia 及韓聯社 2026 年 12 月 3 日報導，南韓國會政務委員會於同日就政務委員會主席柳東秀所提《數位資產業創新及使用者保護法》等 13 件數位資產法案舉行公聽會，邀請學者及韓國金融研究院專家陳述意見。朝野議員就交易所大股東持股原則上限 20%（經金融委員會核准得至 34%）、韓元穩定幣由銀行過半持股財團發行，及政府版 140 條中 107 條授權總統令等事項提出質疑；金融委員會應於小組審查前提出授權事項之政策方向。依報導，於 12 月 9 日定期會閉會前通過已有困難。",
+   "context": "南韓於 2024 年 7 月施行《虛擬資產使用者保護法》，《數位資產基本法》為第二階段立法。金融委員會 11 月 24 日公布政府版法案，政務委員會主席柳東秀 11 月 26 日領銜提出。\n執政黨先前設定 2027 年 1 月 9 日前完成立法之目標。",
+   "facts": [
+    "2026 年 12 月 3 日於國會政務委員會舉行公聽會，併同審議 13 件數位資產法案。",
+    "陳述人：漢陽大學教授姜亨求、東國大學教授閔世珍、首爾大學法學院教授李恩祥、韓國金融研究院李廷斗。",
+    "政府版法案 140 條中有 107 條（76%）授權總統令，連同金融委員會告示共 388 處授權（依議員朴敏奎所述）；金融委員會尚未擬具施行令草案。",
+    "交易所大股東持股原則上限 20%，例外經金融委員會核准得至 34%。",
+    "定期會 12 月 9 日閉會；後續須經法案審查小組、全體會議、法制司法委員會及院會。",
+    "同日依報導，Upbit 母公司 Dunamu 共同創辦人金亨年以監理過度為由請辭。"
+   ],
+   "issues": [
+    "交易所大股東持股上限是否違反比例原則及財產權保障？",
+    "韓元穩定幣限由銀行過半持股財團發行，是否妨礙創新與競爭？央行角色與貨幣主權如何定位？",
+    "大量授權子法是否影響國會實質審查？"
+   ],
+   "holding": "・執政黨共同民主黨：朴敏奎批評持股上限欠缺國際一致性與比例性、授權過多；李康一主張彈性適用以免固化寡占；閔丙德批評銀行主導發行模式及法案偏重管制。\n・委員長柳東秀：法案著重使用者保護，交易所由申報制轉為許可制，既有大股東權利未必須維持；將轉達各方疑慮。\n・在野黨國民力量：朴成勳主張強制既有大股東減持侵害財產權；趙正薰指持股上限源自金融委員會而非議員提案；徐日俊主張需再舉行一兩次公聽會。\n・金融委員會：應於小組審查前提出穩定幣發行人股東要件等授權事項之政策方向。",
+   "significance": "公聽會顯示朝野對政府版法案之核心設計分歧明顯，年內甚至 2027 年 1 月 9 日之立法目標均面臨壓力。後續觀察金融委員會提出之施行令方向、法案審查小組排程及臨時國會安排。",
+   "editorNote": "本網頁助理 註：本則依 Blockmedia、首爾經濟 TV 及韓聯社（Supple 轉載）報導撰寫；各報導對陳述人李廷斗職稱記載不一，未見國會官方會議紀錄。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "數位資產基本法",
+    "交易所治理",
+    "公聽會",
+    "金融委員會",
+    "南韓"
+   ],
+   "related": [
+    "2026-11-26-fin-korea-daba-bill-introduced",
+    "2026-11-24-fin-korea-daba-government-bill"
+   ],
+   "sources": [
+    {
+     "label": "Blockmedia 報導",
+     "url": "https://www.blockmedia.co.kr/archives/1173726",
+     "official": false
+    },
+    {
+     "label": "首爾經濟 TV 報導",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612030273",
+     "official": false
+    },
+    {
+     "label": "韓聯社報導（Supple 轉載）",
+     "url": "https://supple.kr/news/cmx7dvrnbbdknqv7isqddqzl9",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-03T23:33:12+08:00"
   }
  ],
  "agenda": [
@@ -15707,7 +15917,7 @@
    "title": "香港《2026年虛擬資產服務法例（修訂）條例草案》提交立法會首讀",
    "note": "香港時間；依報導",
    "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm",
-   "relatedId": "2026-11-20-fin-hk-va-services-amendment-bill-gazetted",
+   "relatedId": "2026-12-02-fin-hk-va-services-bill-second-reading",
    "caseId": "hk-stablecoin-tokenisation"
   },
   {
@@ -15797,7 +16007,7 @@
    "title": "南韓國會政務委員會《數位資產基本法》公聽會",
    "note": "首爾時間上午 10 時（依報導）",
    "url": "https://crypto.news/south-korea-sets-dec-3-hearing-for-landmark-digital-asset-bill/",
-   "relatedId": "2026-11-26-fin-korea-daba-bill-introduced",
+   "relatedId": "2026-12-03-fin-korea-daba-assembly-hearing",
    "caseId": "kr-digital-asset-basic-act"
   },
   {
@@ -16007,7 +16217,7 @@
    "nameOriginal": "Digital euro; Pontes and Appia",
    "caseRef": "",
    "summary": "歐元體系推動數位歐元立法與試點，並以 Pontes、Appia 建構代幣化交易的央行貨幣結算基礎設施。",
-   "status": "歐洲央行 11 月 23 日核准將 DLT 試行機制平台發行之資產納入合格擔保品，預定 2027 年 6 月實施；數位歐元立法 11 月 18 日第七輪三方協商未達協議，擬 12 月 3 日、16 日再議；Pontes 9 月 21 日上線，Appia 藍圖預定 2028 年完成。 歐洲央行 11 月 24 日發布代幣化參考模型，供 ETSG 制定標準。"
+   "status": "歐洲央行 12 月 2 日發布數位歐元進度報告，2027 年下半年與 36 家支付業者展開試行，發行日期改待立法通過後公布；數位歐元立法第七輪三方協商 11 月 18 日未達協議，依報導 12 月 3 日、16 日續議；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施），11 月 24 日發布代幣化參考模型。"
   },
   {
    "id": "uk-cryptoasset-regime",
@@ -16029,7 +16239,7 @@
    "nameOriginal": "Hong Kong stablecoins and tokenised products",
    "caseRef": "Cap. 656",
    "summary": "香港依《穩定幣條例》核發穩定幣發行人牌照，證監會並開放代幣化基金於虛擬資產交易平台次級交易。",
-   "status": "政府 11 月 20 日刊憲《2026年虛擬資產服務法例（修訂）條例草案》，將虛擬資產交易、意見、管理及託管納入證監會發牌制度，12 月 2 日首讀；金管局 11 月 2 日宣布 EnsembleTX 支援 24/7 代幣化存款交易，11 月 16 日宣布與 Swift 研究代幣化存款跨境支付；滙豐 RedCoin 已於 10 月 23 日上線。 金管局 11 月 25 日正式推出 CMU 數碼資產平台，支援代幣化債券發行與鏈上結算。"
+   "status": "《2026年虛擬資產服務法例（修訂）條例草案》12 月 2 日提交立法會首讀並動議二讀，將虛擬資產交易、意見、管理及託管納入證監會發牌，生效日待憲報公告；金管局 11 月 25 日推出 CMU 數碼資產平台，並推進 EnsembleTX 代幣化存款 24/7 交易及與 Swift 之跨境支付研究。"
   },
   {
    "id": "taiwan-vasp-act",
@@ -16139,7 +16349,7 @@
    "nameOriginal": "Digital Asset Basic Act (South Korea)",
    "caseRef": "",
    "summary": "南韓第二階段加密資產立法，規範數位資產發行、流通、交易所治理及韓元穩定幣發行人資格。",
-   "status": "金融委員會 11 月 24 日公布政府版《數位資產業創新及使用者保護法》制定案，國會政務委員會主席柳東秀 11 月 26 日領銜提出法案，政務委員會依報導訂於 12 月 3 日舉行公聽會；執政黨目標 2027 年 1 月 9 日完成立法。"
+   "status": "國會政務委員會 12 月 3 日就柳東秀所提政府版法案等 13 案舉行公聽會，朝野質疑交易所持股上限、銀行主導穩定幣發行及大量授權子法，依報導 12 月 9 日定期會閉會前通過困難；執政黨目標 2027 年 1 月 9 日完成立法。"
   },
   {
    "id": "kenya-vasp-act",
