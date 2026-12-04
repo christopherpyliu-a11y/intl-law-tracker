@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-04T23:31:54+08:00",
-  "lastRunLocal": "2026-12-04 23:31",
+  "lastRun": "2026-12-05T07:29:47+08:00",
+  "lastRunLocal": "2026-12-05 07:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 2（政策動態 1、實務評論 1）"
+  "lastRunNote": "新增 3 則：美國 2（法規發布 1、政策動態 1）、亞太與其他 1（政策動態 1）"
  },
  "items": [
   {
@@ -15020,7 +15020,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-01-fin-house-fsc-prudential-regulators-genius"
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius",
+    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter"
    ],
    "sources": [
     {
@@ -15422,7 +15423,8 @@
    "related": [
     "2026-11-25-fin-cftc-event-contract-reporting-rule",
     "2026-12-03-fin-california-ag-sues-kalshi",
-    "2026-12-03-fin-oira-clears-cftc-prediction-market-rule"
+    "2026-12-03-fin-oira-clears-cftc-prediction-market-rule",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
    ],
    "sources": [
     {
@@ -15679,7 +15681,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-03-fin-cftc-dco-customer-protection-nprm"
+    "2026-12-03-fin-cftc-dco-customer-protection-nprm",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
    ],
    "sources": [
     {
@@ -15760,6 +15763,200 @@
     }
    ],
    "addedAt": "2026-12-04T23:31:54+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+   "court": "CFTC",
+   "kind": "法規發布",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "美國商品期貨交易委員會（CFTC）",
+   "outletCode": "CFTC",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-04",
+   "importance": 3,
+   "author": "",
+   "title": "CFTC 通過事件合約「公共利益認定」最終規則，修正 Regulation 40.11 並增訂 Part 40 附錄 F，建立涉及博弈等列舉活動之預測市場合約審查架構",
+   "shortTitle": "CFTC 通過預測市場公共利益認定最終規則",
+   "point": "12 月 4 日通過，聯邦公報刊登後 60 日生效；Kalshi 稱將據以在訴訟中翻案",
+   "titleOriginal": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+   "caseRef": "Release No. 9334-26；RIN 3038-AF65；17 CFR Part 40",
+   "tldr": "CFTC 正式通過一套規則，說明它如何判斷一個預測市場合約是否涉及博弈、戰爭、恐怖主義、暗殺或違法行為，以及這種合約是否「違反公共利益」而不能在受監理交易所上市。這套規則會在聯邦公報刊登後 60 天生效，預測市場業者認為它有助於對抗各州的禁令，賭博業者與部分國會議員則強烈反對。",
+   "memo": "美國商品期貨交易委員會（CFTC）於 2026 年 12 月 4 日通過「預測市場；公共利益認定」最終規則（Release No. 9334-26，RIN 3038-AF65），修正 CFTC Regulation 40.11 並增訂 Part 40 附錄 F，就事件合約是否涉及商品交易法第 5c(c)(5)(C) 條所列恐怖主義、暗殺、戰爭、博弈或依聯邦或州法屬違法之活動，以及該合約是否違反公共利益，建立認定架構；經認定違反公共利益之事件合約，不得於 CFTC 登記實體上市交易或受理結算。本規則自聯邦公報刊登後 60 日生效。",
+   "context": "商品交易法第 5c(c)(5)(C) 條授權 CFTC 就涉及上述列舉活動之事件合約，認定其違反公共利益而禁止上市。CFTC 於 2024 年 5 月曾提案全面禁止相關合約，該案於 2026 年 2 月撤回；2026 年 6 月 10 日改提結構化審查之草案（Release No. 9249-26）。\n本規則於 12 月 2 日至 3 日間完成白宮 OIRA 審查（見本站 12 月 3 日條目），CFTC 並於 12 月 3 日另提出預測市場客戶保護規則草案。各州與 Kalshi 等業者就運動事件合約是否受州賭博法規範，正於多個聯邦巡迴上訴法院及州法院訴訟中。",
+   "facts": [
+    "CFTC 新聞稿（Release No. 9334-26）日期為 2026 年 12 月 4 日，稱 CFTC 當日通過修正 Regulation 40.11 及增訂 Part 40 附錄 F 之最終規則。",
+    "新聞稿稱，CFTC 觀察到受監理實體上市之事件合約數量與種類持續增加，包括以運動賽事為標的之合約。",
+    "經認定違反公共利益之事件合約，不得於 CFTC 登記實體上市交易或受理結算。",
+    "規則自聯邦公報刊登後 60 日生效；新聞稿未載明表決情形。",
+    "依 Free Markets Report 報導，最終規則將「涉及」列舉活動限縮為合約之結算取決於該活動之發生、程度或條件；並分兩階段審查，先認定是否涉及列舉活動，再依附錄 F 就個別合約判斷是否違反公共利益。",
+    "依 StockAnalysis 引述 CNBC 報導，Kalshi 法務長 Yaakov Roth 稱本規則對預測市場訴訟具決定性，Kalshi 將據以向第四巡迴上訴法院聲請重審；美國博弈協會執行長批評其為「虛假程序」，參議員 Adam Schiff 表示新國會可能依國會審查法（Congressional Review Act）推翻。"
+   ],
+   "issues": [
+    "CFTC 以規則限縮「涉及博弈」之範圍，是否足以支持其就運動事件合約排除州賭博法之主張？",
+    "在委員會成員未滿之情況下通過重大規則，是否面臨程序或國會審查法之挑戰？",
+    "附錄 F 之公共利益判斷因素與審查期限，對交易所自行認證新合約之實務影響。"
+   ],
+   "holding": "・修正 Regulation 40.11、增訂 Part 40 附錄 F，建立評估事件合約是否涉及第 5c(c)(5)(C) 條列舉活動之架構。\n・列舉活動：恐怖主義、暗殺、戰爭、博弈，及依聯邦或州法屬違法之行為。\n・涉及列舉活動者，再就個別合約判斷是否違反公共利益；新聞稿稱規則說明 CFTC 將考量之因素、程序及須遵守之期限。\n・經認定違反公共利益者，不得於 CFTC 登記實體上市或結算。\n・生效：聯邦公報刊登後 60 日。",
+   "significance": "本規則為 CFTC 首度以最終規則界定事件合約之公共利益審查架構，將直接影響各州對 Kalshi、Polymarket、Robinhood 等業者之訴訟。應留意聯邦公報刊登日與生效日、Kalshi 於第四巡迴之重審聲請、聯邦最高法院對第九巡迴案件之處理，以及國會民主黨以國會審查法推翻本規則之動向。",
+   "editorNote": "本網頁助理 註：本網頁助理僅閱讀 CFTC 新聞稿，未能開啟最終規則全文；有關「涉及」之限縮定義及兩階段審查，取自 Free Markets Report 報導，各方反應取自 StockAnalysis 引述 CNBC 之報導，具體判斷因素、審查期限及表決情形待以規則全文核對。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "博弈",
+    "公共利益認定",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-oira-clears-cftc-prediction-market-rule",
+    "2026-12-03-fin-cftc-dco-customer-protection-nprm"
+   ],
+   "sources": [
+    {
+     "label": "CFTC 新聞稿（Release No. 9334-26）",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+     "official": true
+    },
+    {
+     "label": "CFTC 最終規則全文（Prediction Markets; Public Interest Determinations）",
+     "url": "https://www.cftc.gov/media/15111/FinalRule_PredictionMarketsPublicIntDeterm120326/download",
+     "official": true
+    },
+    {
+     "label": "Free Markets Report 分析",
+     "url": "https://www.freemarketsreport.com/cftc-prediction-market-final-rule-9334-26-robinhood-draftkings/",
+     "official": false
+    },
+    {
+     "label": "StockAnalysis 報導（引述 CNBC）",
+     "url": "https://stockanalysis.com/news/cftc-final-rule-prediction-market-event-contracts/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:29:47+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-house-democrats-wlf-trust-charter-letter",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "四名眾議院民主黨議員致函 OCC 與 CFTC，要求調查 World Liberty Financial 並暫緩或否准其國家信託銀行執照最終核准",
+   "shortTitle": "眾院民主黨促 OCC 暫緩 WLF 信託執照",
+   "point": "依報導致函 Gould 與 Selig，要求說明國安風險因應並由 CFTC 全面調查",
+   "titleOriginal": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+   "caseRef": "",
+   "tldr": "在 USD1 穩定幣脫鉤、WLFI 代幣暴跌之後，四名眾議院民主黨議員寫信給 OCC 局長與 CFTC 主席，要求調查與川普家族有關的 World Liberty Financial，並請 OCC 暫停或拒絕給它國家信託銀行執照的最終核准。",
+   "memo": "依 The Block 2026 年 12 月 4 日報導，美國眾議員 Sam Liccardo、Ritchie Torres、Nikema Williams 及 Bill Foster 致函通貨監理局（OCC）局長 Jonathan Gould 及商品期貨交易委員會（CFTC）主席 Michael Selig，要求就 World Liberty Financial 進行調查並採取適當行動，包括暫緩或否准其國家信託銀行執照申請之最終核准；函中並請 OCC 說明如何降低國家安全疑慮，請 CFTC 對該公司進行更廣泛之調查。OCC 曾於 2026 年 8 月給予該公司附條件初步核准。",
+   "context": "OCC 於 2026 年 8 月給予 World Liberty Financial 設立國家信託銀行之附條件初步核准。11 月底 WLFI 代幣下跌逾五成，其美元穩定幣 USD1 一度脫鉤；OCC 局長 Gould 於 12 月 1 日眾議院聽證表示將檢視 USD1 之發行安排（見本站 12 月 2 日條目）。",
+   "facts": [
+    "依 The Block 報導，致函議員為 Sam Liccardo、Ritchie Torres、Nikema Williams 及 Bill Foster，收件人為 OCC 局長 Gould 及 CFTC 主席 Selig；此信由 Crypto in America 率先報導。",
+    "函中要求調查並採取適當行動，包括暫緩或否准 World Liberty 國家信託銀行執照之最終核准。",
+    "函中請 OCC 說明如何降低國家安全疑慮，並請 CFTC 對該公司進行更廣泛之調查。",
+    "依報導，函中稱川普總統及其子持有 World Liberty 38% 股份；另依華爾街日報報導，阿布達比 Tahnoon 親王與共同投資人持有為申請執照而設之控股公司 49%。",
+    "議員表示對孫宇晨與 World Liberty 間之訴訟不表示立場；OCC 與 CFTC 未回應媒體詢問。"
+   ],
+   "issues": [
+    "穩定幣發行相關業者申請信託銀行執照時，外國持股與國家安全疑慮應如何納入審查？",
+    "與政治人物有關之申請案，監理機關之利益衝突與審查透明度。"
+   ],
+   "holding": "・議員請求：OCC 調查並暫緩或否准 World Liberty 信託銀行執照最終核准。\n・OCC 應說明如何因應國家安全疑慮。\n・CFTC 應就該公司進行更廣泛之調查。",
+   "significance": "本信使 World Liberty 信託銀行執照之最終核准成為國會監督焦點，並與 OCC 對 USD1 之檢視相互牽動。應留意 OCC 是否回覆或調整審查進度，以及新國會開議後之監督行動。此信為議員請求，不具拘束力。",
+   "editorNote": "本網頁助理 註：本則依 The Block 報導，本網頁助理未取得信函全文，報導亦未載明確切發信日期。",
+   "tags": [
+    "穩定幣",
+    "信託執照",
+    "USD1",
+    "World Liberty Financial",
+    "OCC",
+    "CFTC",
+    "國會",
+    "美國"
+   ],
+   "related": [
+    "2026-12-02-fin-occ-gould-usd1-issuer-review"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+     "official": false
+    },
+    {
+     "label": "Crypto in America 報導",
+     "url": "https://www.cryptoinamerica.com/p/exclusive-democrats-call-for-world",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:29:47+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-jamaica-stablecoin-jamdex-offramp-bill",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "牙買加",
+   "outlet": "The Industry Spread（引述路透社）",
+   "outletCode": "TIS",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-01",
+   "importance": 1,
+   "author": "",
+   "title": "依路透社報導，牙買加央行總裁表示正研擬法律，要求美元穩定幣持有人須先兌換為央行數位貨幣 JAM-DEX 始得消費或提領",
+   "shortTitle": "牙買加擬令美元穩定幣須轉 JAM-DEX",
+   "point": "依報導央行總裁 12 月 1 日稱草案研擬中，兌換價格、時程與罰則均未公布",
+   "titleOriginal": "Jamaica draft would send dollar stablecoins through JAM-DEX",
+   "caseRef": "Virtual Asset Service Providers Act, 2026（Act 15 of 2026）",
+   "tldr": "牙買加央行總裁對路透社表示，政府正在起草法律：民眾持有的美元穩定幣，要先換成央行發行的數位貨幣 JAM-DEX，才能拿來消費或提領，目的在維持貨幣政策效果與匯兌管理。法案內容尚未公開。",
+   "memo": "依 The Industry Spread 2026 年 12 月 4 日引述路透社之報導，牙買加銀行（央行）總裁 Brian Langrin 於 2026 年 12 月 1 日表示，該國正研擬法律，要求與美元連結之穩定幣持有人於消費或提領前，須先兌換為央行數位貨幣 JAM-DEX，作為與貨幣政策及貨幣兌換性相關之出金管道。法案條文尚未公布，兌換機制、價格、時程及罰則均未明。另牙買加已於 2026 年 10 月 20 日制定虛擬資產服務提供者法（Act 15 of 2026），尚待公告施行日。",
+   "context": "牙買加於 2022 年推出央行數位貨幣 JAM-DEX，並修法使其成為法定貨幣。2026 年 10 月 20 日制定虛擬資產服務提供者法（Act 15 of 2026），金融服務委員會（FSC）曾於 2026 年 6 月就 VASP 執照制度提出諮詢，該法尚待公告施行日。",
+   "facts": [
+    "依報導，牙買加央行總裁 Brian Langrin 於 2026 年 12 月 1 日向路透社表示，正研擬要求美元穩定幣持有人先兌換為 JAM-DEX 始得消費或提領之法律。",
+    "依報導，該措施被定位為與貨幣政策及貨幣兌換性相關之「出金管道」；法案條文尚未公布。",
+    "依報導，虛擬資產服務提供者法（Act 15 of 2026）於 2026 年 10 月 20 日經批准，FSC 表示須待公告施行日後始得持有 VASP 執照。",
+    "依報導，牙買加 2026 年 10 月通膨率 8.2%，高於 4% 至 6% 目標區間。"
+   ],
+   "issues": [
+    "以 CBDC 作為外幣穩定幣強制兌換管道，是否構成實質外匯管制及其對使用者之影響？",
+    "小型開放經濟體面對美元穩定幣普及，對貨幣主權之法律因應方式。"
+   ],
+   "holding": "・依報導之政策方向：美元穩定幣持有人須先兌換為 JAM-DEX，始得消費或提領。\n・法案尚在研擬，未公布條文；兌換方、價格、價差、時程與罰則均未明。",
+   "significance": "此為以央行數位貨幣作為外幣穩定幣強制出金管道之少見立法構想，反映新興市場對美元穩定幣侵蝕本國貨幣之疑慮。應留意法案是否提出及其具體機制，以及 VASP 法之施行日公告。",
+   "editorNote": "本則為媒體對研擬中法案之報導，非已通過之法律。本網頁助理 註：本網頁助理未能閱讀路透社原報導，內容取自 The Industry Spread 之轉述與分析。",
+   "tags": [
+    "穩定幣",
+    "CBDC",
+    "JAM-DEX",
+    "虛擬資產",
+    "牙買加央行",
+    "牙買加"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "The Industry Spread 分析（引述路透社）",
+     "url": "https://theindustryspread.com/jamaica-draft-would-send-dollar-stablecoins-through-jam-dex/",
+     "official": false
+    },
+    {
+     "label": "路透社報導",
+     "url": "https://www.reuters.com/business/finance/jamaica-is-preparing-new-stablecoin-off-ramp-law-2026-12-01/",
+     "official": false
+    },
+    {
+     "label": "牙買加央行 JAM-DEX 頁面",
+     "url": "https://boj.org.jm/core-functions/currency/cbdc/",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-05T07:29:47+08:00"
   }
  ],
  "agenda": [
@@ -16542,6 +16739,16 @@
    "url": "",
    "relatedId": "2026-12-03-fin-taiwan-fsc-vasp-financial-consumer-protection",
    "caseId": "taiwan-vasp-act"
+  },
+  {
+   "id": "tbd-cftc-event-contracts-public-interest-effective",
+   "date": "",
+   "court": "CFTC",
+   "title": "CFTC 事件合約公共利益認定最終規則生效",
+   "note": "聯邦公報刊登後 60 日生效，刊登日未定",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+   "relatedId": "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -16686,7 +16893,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "依報導白宮 12 月 3 日完成 CFTC 預測市場公共利益認定最終規則審查，待聯邦公報刊登；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，於聯邦公報刊登後 60 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。"
   },
   {
    "id": "kr-tokenised-securities",
