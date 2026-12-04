@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-04T06:56:41+08:00",
-  "lastRunLocal": "2026-12-04 06:56",
+  "lastRun": "2026-12-04T22:57:48+08:00",
+  "lastRunLocal": "2026-12-04 22:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未新增：網頁讀取權限連續第六次未獲核准，法院官網、兩部落格原文與新聞報導皆無法開啟（僅國際法院與 ITLOS 首頁可讀，未見新動態）；11 月 29 日以後的動態（含締約國大會法官改選結果）將於下次執行回補"
+  "lastRunNote": "新增 1 則：ICC 1（法官改選結果，僅依搜尋所得報導標題）；網頁讀取權限連續第七次未獲核准，法院官網、兩部落格原文與報導內文皆無法開啟，歐洲人權法院 12 月 1 日烏克蘭兒童案判決等動態待下次回補"
  },
  "items": [
   {
@@ -10627,7 +10627,8 @@
     "2026-10-09-ejil-icc-judicial-vetting",
     "2026-11-17-ejil-icc-prosecutor-election-process",
     "2026-11-27-oj-asp25-guide",
-    "2026-11-30-icc-asp25-opens"
+    "2026-11-30-icc-asp25-opens",
+    "2026-12-01-icc-asp25-judicial-election"
    ]
   },
   {
@@ -10770,7 +10771,82 @@
    "addedAt": "2026-11-30T22:59:23+08:00",
    "related": [
     "2026-11-29-icc-judicial-vetting-ap-investigation",
-    "2026-11-27-oj-asp25-guide"
+    "2026-11-27-oj-asp25-guide",
+    "2026-12-01-icc-asp25-judicial-election"
+   ]
+  },
+  {
+   "id": "2026-12-01-icc-asp25-judicial-election",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "icc-governance",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "title": "國際刑事法院締約國大會完成六名法官改選：五人首輪當選，肯亞籍 Njoki Ndung'u 經四輪投票取得最後一席",
+   "shortTitle": "ICC 六名新法官選出，肯亞籍候選人奪末席",
+   "point": "五人於首輪當選（含日本籍 Yamauchi），第六席僵持兩輪後於 12 月 1 日第四輪選出",
+   "titleOriginal": "Election of six judges of the International Criminal Court (2026), 25th session of the Assembly of States Parties",
+   "caseRef": "",
+   "tldr": "國際刑事法院的會員國大會在海牙改選三分之一、共六名法官。依新聞標題，前五席在第一輪就選出，其中包括日本籍候選人；最後一席兩輪都沒有人達到門檻，暫停到 12 月 1 日再投，肯亞的 Njoki Ndung'u 在第四輪當選。",
+   "memo": "羅馬規約締約國大會第 25 屆會議於海牙改選國際刑事法院六名法官。據媒體報導，五名法官於第一輪投票即告當選，其中包括日本籍候選人 Yamauchi；第六席經兩輪投票未能產生，投票暫停至 2026 年 12 月 1 日續行，肯亞籍候選人 Njoki Ndung'u 於第四輪投票當選。本屆選舉係在美國制裁法院及法官被提名人品格審查程序受質疑之背景下進行。",
+   "context": "國際刑事法院 18 名法官每三年改選三分之一，由締約國大會以出席並投票締約國三分之二多數選出，並須符合羅馬規約第 36 條所定法系、區域及性別等最低投票要求。\n本屆選舉於第 25 屆締約國大會（2026 年 11 月 30 日至 12 月 7 日，海牙）舉行。會前美聯社報導被提名人品格審查程序有缺失（見本站 11 月 29 日一則），大會開幕情形見本站 11 月 30 日一則。",
+   "facts": [
+    "據 GSM Global News 2026 年 11 月 30 日報導標題，五名法官於第一輪投票當選，其中包括日本籍候選人 Yamauchi，第六席延至 12 月 1 日決定。",
+    "據 Eastleigh Voice 報導標題，第六席選舉經兩輪投票陷入僵局，投票暫停至 12 月 1 日（週二）。",
+    "據 The Star（肯亞）、Kenyans.co.ke 及 Eastleigh Voice 2026 年 12 月 1 日報導標題，肯亞籍 Njoki Ndung'u 經四輪投票當選國際刑事法院法官。",
+    "締約國大會已設有 2026 年法官選舉結果網頁。"
+   ],
+   "issues": [
+    "法官選舉之多數門檻與最低投票要求如何影響選舉結果（羅馬規約第 36 條）。",
+    "品格審查程序缺失對新任法官正當性之影響。"
+   ],
+   "holding": "六席法官均已選出：五席於首輪產生，第六席由肯亞籍 Njoki Ndung'u 於 12 月 1 日第四輪投票取得。其餘四名首輪當選者之姓名與國籍，本次未能自可讀資料確認。新任法官依例於 2027 年 3 月宣誓就職。",
+   "significance": "新任法官將於美國制裁全面生效前後就任，並參與杜特蒂案等重大案件的後續程序及法院內部選舉（如院長）。選舉前被提名人品格審查的缺失是否在會期內獲得處理，仍待大會結論文件。",
+   "editorNote": "本網頁助理 註：本次執行期間網頁讀取權限未獲核准，無法開啟締約國大會官方選舉結果頁及各則報導內文，本則僅依網路搜尋所得之報導標題撰寫；當選者全名（日本籍當選人僅知姓氏 Yamauchi）、其餘四名當選者、得票數及各輪投票日期均未能核實，將於可讀取官方結果頁時補正。以下為本網頁助理補充，非來源內容：選舉門檻、羅馬規約第 36 條及新任法官於翌年 3 月就職之說明為一般背景，非來源內容。",
+   "tags": [
+    "國際刑事法院",
+    "締約國大會",
+    "法官選舉",
+    "肯亞",
+    "日本"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院締約國大會：2026 年法官選舉結果頁",
+     "url": "https://asp.icc-cpi.int/elections/judges/2026/Results",
+     "official": true
+    },
+    {
+     "label": "The Star（肯亞）報導",
+     "url": "https://www.the-star.co.ke/news/2026-12-01-njoki-ndungu-elected-icc-judge-after-4-rounds-of-voting",
+     "official": false
+    },
+    {
+     "label": "Eastleigh Voice 報導：四輪投票後當選",
+     "url": "https://eastleighvoice.co.ke/news/430143/justice-njoki-ndungu-elected-icc-judge-after-bruising-four-round-battle",
+     "official": false
+    },
+    {
+     "label": "Eastleigh Voice 報導：兩輪僵局、暫停至 12 月 1 日",
+     "url": "https://eastleighvoice.co.ke/news/429847/icc-judge-election-deadlocked-after-two-rounds-voting-suspended-until-tuesday-december-1",
+     "official": false
+    },
+    {
+     "label": "GSM Global News 報導：五人首輪當選",
+     "url": "https://gsmglobalnews.com/article/d20261130-iccjudges1.html",
+     "official": false
+    },
+    {
+     "label": "Kenyans.co.ke 報導",
+     "url": "https://www.kenyans.co.ke/news/129826-kenyas-njoki-ndungu-elected-international-criminal-court-judge",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T22:57:48+08:00",
+   "related": [
+    "2026-11-30-icc-asp25-opens",
+    "2026-11-29-icc-judicial-vetting-ap-investigation"
    ]
   }
  ],
@@ -11170,7 +11246,7 @@
    "nameOriginal": "ICC Prosecutor removal and 2026 judicial elections",
    "caseRef": "",
    "summary": "締約國大會於 2026 年 7 月首度罷免檢察官 Karim Khan；同年 12 月改選六名法官，品格審查機制受到批評。",
-   "status": "締約國大會第 25 屆會議於 11 月 30 日在海牙開幕（至 12 月 7 日），將改選法官並審議預算，品格審查程序缺失受關注；第四任檢察官選舉預定 2027 年 12 月舉行。"
+   "status": "締約國大會第 25 屆會議（11 月 30 日至 12 月 7 日，海牙）已選出六名新法官，最後一席由肯亞籍 Njoki Ndung'u 於 12 月 1 日第四輪當選；第四任檢察官選舉預定 2027 年。"
   },
   {
    "id": "ccw-laws",
