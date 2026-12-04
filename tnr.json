@@ -1,13 +1,253 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-04T23:15:17+08:00",
-  "lastRunLocal": "2026-12-04 23:15",
+  "lastRun": "2026-12-05T07:10:17+08:00",
+  "lastRunLocal": "2026-12-05 07:10",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：其他與綜合 1（白俄羅斯政府措施 1）"
+  "lastRunNote": "新增 4 則：中國 3（政府措施 1、倡議 1、國際組織 1）、俄羅斯 1（調查報導 1）"
  },
  "items": [
+  {
+   "id": "2026-12-04-tnr-taiwan-pi-industry-regulation",
+   "court": "CN",
+   "kind": "政府措施",
+   "caseId": "taiwan-tnr-response",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-04",
+   "importance": 2,
+   "author": "",
+   "title": "卓榮泰：絕不允許徵信業者成為在地協力者或外國代理人；經濟部長稱年底前提出個人徵信管理修法草案",
+   "shortTitle": "政院年底前提徵信業管理草案",
+   "point": "卓榮泰稱政府掌握的徵信涉案「還有更多」，個人徵信擬改由內政部主管",
+   "titleOriginal": "卓榮泰：絕不允許徵信業者成在地協力者或外國代理人",
+   "caseRef": "",
+   "tldr": "立委指多起被指與中國有關的跟監案由徵信業者執行，並在立法院質詢時要求管理這個只需登記就能開業的行業。行政院長卓榮泰說政府絕不允許徵信業者替外國勢力做事，經濟部長龔明鑫則說年底前會先提出修法草案，個人徵信將改由內政部主管。",
+   "memo": "依中央社 2026 年 12 月 4 日報導，立法委員林楚茵於同日立法院院會總質詢援引沈伯洋遭監控案、網紅跟監案及黃逸豪案等，指徵信業僅須登記即可設立、管理寬鬆。行政院長卓榮泰答稱政府掌握之相關案件更多，絕不允許徵信業者成為在地協力者或外國代理人，將以立法明定主管機關；經濟部長龔明鑫表示將於 2026 年底前提出修法草案，工商徵信仍由經濟部主管，個人徵信改由內政部會同法務部及個人資料保護委員會籌備處主管。",
+   "context": "台灣近月多起被指與中國有關的跟監案由徵信業者執行，包括受託跟監立委沈伯洋、網紅八炯與閩南狼等案，部分業者僅以個人資料保護法等罪名追訴。\n目前徵信業只需辦理公司登記即可營業，主管機關為經濟部，缺乏專法規範。行政院另已推動《反滲透法》修正，增訂跨國鎮壓相關罪責。",
+   "facts": [
+    "依中央社，2026 年 12 月 4 日立法院院會總質詢時，民進黨立委林楚茵列舉退役空軍上尉共諜案、沈伯洋遭監控案、網紅跟監案及黃逸豪案，指徵信業者涉入。",
+    "依中央社，林楚茵稱徵信業目前只需登記即可設立，主管機關為經濟部。",
+    "依中央社，卓榮泰稱政府知道及掌握的案子更多，部分業者正派經營、部分遭幫派掌控並承接「特殊任務」，並稱將透過立法指定主管機關制止。",
+    "依中央社，龔明鑫稱 10 月 19 日已召開專案會議，工商徵信續由經濟部主管，個人徵信改由內政部會同法務部及個資會籌備處管理，年底前先提出草案。",
+    "依 Mega News 報導，林楚茵援引日本偵探業法的申報制與排除幫派條款，以及美國加州證照制度；龔明鑫稱草案將規範個人徵信行為與管理機制，並辦理公開諮詢。"
+   ],
+   "issues": [
+    "徵信業應採登記制、許可制或證照制，如何排除幫派與境外勢力介入？",
+    "個人徵信業務與個人資料保護法、《反滲透法》修正如何分工，避免受託跟監者只以輕罪論處？"
+   ],
+   "holding": "・林楚茵質詢指多起跨境鎮壓相關跟監案由徵信業者執行，現行登記制管理不足。\n・卓榮泰稱絕不允許徵信業者成為在地協力者或外國代理人，將立法明定主管機關。\n・龔明鑫稱年底前提出修法草案，個人徵信改由內政部主管，之後辦理公開諮詢。",
+   "significance": "這是行政院首度公開設定徵信業管理草案的時程，可留意草案是否於 2026 年底前提出、是否採許可或證照制、對受境外委託跟監有無特別罰則，以及與《反滲透法》修正案的銜接。",
+   "editorNote": "本網頁助理 註：中央社報導未提及八炯、閩南狼案，背景中的該案資訊取自本站 11 月 17 日條目。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "徵信業",
+    "在地協力者",
+    "反滲透法",
+    "個人資料保護法"
+   ],
+   "related": [
+    "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/aipl/202612040092.aspx",
+     "official": false
+    },
+    {
+     "label": "Mega News 報導",
+     "url": "https://www.contentplatform.info/articles/603961/%E5%BE%B5%E4%BF%A1%E6%A5%AD%E6%B6%89%E8%B7%A8%E5%A2%83%E9%8E%AE%E5%A3%93%E3%80%80%E6%94%BF%E9%99%A2%EF%BC%9A%E5%B9%B4%E5%BA%95%E5%89%8D%E6%8F%90%E5%80%8B%E4%BA%BA%E5%BE%B5%E4%BF%A1%E7%AE%A1%E7%90%86/",
+     "official": false
+    },
+    {
+     "label": "自由時報報導",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662908",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:10:17+08:00"
+  },
+  {
+   "id": "2026-12-02-tnr-taiwan-civic-groups-anti-infiltration-amendment",
+   "court": "CN",
+   "kind": "倡議",
+   "caseId": "taiwan-tnr-response",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-02",
+   "importance": 1,
+   "author": "",
+   "title": "立委王定宇與民間團體記者會，籲行政院與立法院儘速修正《反滲透法》以因應跨國鎮壓",
+   "shortTitle": "民團籲速修反滲透法",
+   "point": "台灣永社指現行法不足，沈伯洋、矢板明夫案只能以個資法、刑法論處",
+   "titleOriginal": "跨國鎮壓頻傳 民團籲行政立法兩院速修反滲透法",
+   "caseRef": "",
+   "tldr": "民進黨立委王定宇和民間團體開記者會，要求行政院趕快把《反滲透法》修正草案送到立法院。學者和律師團體指出，現行法只管選舉期間，像沈伯洋被跟監、矢板明夫被打等案件，最後都只能用個資法或一般刑法處理。",
+   "memo": "依中央社 2026 年 12 月 2 日報導，立法委員王定宇同日偕民間團體於立法院召開記者會，促請行政院儘速提出《反滲透法》修正草案，並稱其所提國家安全法及反滲透法修正草案已付委。台灣永社副董事長黃帝穎指現行反滲透法嚴重不足，沈伯洋遭跟監案僅以個人資料保護法起訴、矢板明夫遇襲案以刑法及組織犯罪防制條例論處；東吳大學副教授陳方隅建議要求灰色地帶行為人申報資金來源，未申報或不實申報者課予刑責。",
+   "context": "台灣近月多起被指與中國有關的跟監、恐嚇與暴力事件陸續進入司法程序。法務部 11 月 18 日稱《反滲透法》修正草案（增訂跨國鎮壓罪）已送行政院審查，條文尚未公布；朝野立委亦已各自提案。",
+   "facts": [
+    "依中央社，王定宇 12 月 2 日與民間團體在立法院開記者會，要求行政院儘速提出《反滲透法》修正草案，並稱其國安法與反滲透法草案已付委。",
+    "依中央社，王定宇稱保護國家安全不分黨派，阻擋修法者形同幫兇。",
+    "依中央社，台灣永社副董事長黃帝穎指沈伯洋遭港人僱用徵信業者跟監案，業者認罪但以個資法起訴；矢板明夫遭港幫毆打案則以刑法傷害及組織犯罪條例處理。",
+    "依中央社，東吳大學政治系副教授陳方隅指現行法主要規範選舉期間，校園、社區與宮廟滲透不在範圍內，建議要求灰色地帶行為人申報資金並課予刑責。"
+   ],
+   "issues": [
+    "《反滲透法》是否應增訂獨立的跨國鎮壓罪，涵蓋非選舉期間的跟監、恐嚇與暴力？",
+    "資金申報義務如何界定「灰色地帶行為人」，並兼顧結社與言論自由？"
+   ],
+   "holding": "・王定宇與民間團體要求行政院儘速提出《反滲透法》修正草案。\n・黃帝穎以沈伯洋、矢板明夫案說明現行法只能以輕罪或一般刑法論處。\n・陳方隅建議擴大規範範圍並課予資金申報義務。",
+   "significance": "可留意行政院版《反滲透法》修正草案何時送立法院、與委員版如何併案審查，以及是否納入資金申報與跨國鎮壓罪。",
+   "editorNote": "",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "反滲透法",
+    "國家安全法",
+    "修法"
+   ],
+   "related": [
+    "2026-11-18-tnr-taiwan-moj-tnr-crime-draft-ey",
+    "2026-12-03-tnr-yaita-akio-attacker-sentenced"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/aipl/202612020144.aspx",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:10:17+08:00"
+  },
+  {
+   "id": "2026-12-01-tnr-russia-civic-death-registry-46",
+   "court": "RU",
+   "kind": "調查報導",
+   "caseId": "russia-civil-death-law",
+   "jurisdiction": "",
+   "outlet": "莫斯科時報",
+   "outletCode": "MT",
+   "date": "2026-12-01",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Angelina Trefilova（莫斯科時報）",
+   "title": "莫斯科時報：俄羅斯司法部「海外逃避處罰者」名單一個月內增至 46 人，流亡批評者遭凍結資產並失去領事服務",
+   "shortTitle": "俄「公民死亡」名單增至 46 人",
+   "point": "11 月三度增列，Yashin、Katz、Dud、Volkov 等入列；律師預估一年內可達數百人",
+   "titleOriginal": "With Yet Another List, Russia Imposes 'Civic Death' on Exiled Critics",
+   "caseRef": "",
+   "tldr": "俄羅斯 10 月底開始公布「在國外逃避處罰」的人員名單，一個月內從 12 人增加到 46 人，包括多名知名反對派、記者與藝人。被列名的人在俄羅斯的資產會被凍結，也無法在使領館辦護照、證明或離婚等手續。",
+   "memo": "依莫斯科時報 2026 年 12 月 1 日報導，俄羅斯司法部依 2026 年通過之流亡者限制法，自同年 10 月底公布「在國外逃避處罰者」名單，首批 12 人，其後於 11 月 6 日、20 日及 27 日增列，至報導時共 46 人，包括 Ilya Yashin、Maxim Katz、Yury Dud、Leonid Volkov 等。列名者在俄資產遭凍結並喪失領事服務；司法部列名依據包括散布軍隊「不實資訊」及公開號召恐怖活動等罪。人權觀察研究員將之比擬白俄羅斯禁止領館核發護照之措施。",
+   "context": "俄羅斯國會 2026 年 7 月通過被稱為「公民死亡」的法律，針對遭缺席定罪或處罰而居留國外的批評者，凍結其資產、限制財產交易並拒絕領事服務。司法部 10 月公布首批 12 人名單，副部長稱該法合憲。",
+   "facts": [
+    "依莫斯科時報，名單首批 12 人包括 Vladimir Milov、Mikhail Khodorkovsky、Ekaterina Schulmann，約一個月後增至 46 人。",
+    "依莫斯科時報，11 月 6 日增列 Yury Dud、Leonid Volkov、Dmitry Gudkov、Boris Akunin、Dmitry Bykov、Alexander Nevzorov 等；11 月 20 日增列 Maxim Katz、Lyubov Sobol、Tatyana Lazareva、Pyotr Verzilov 等；11 月 27 日增列 Ilya Yashin 等。",
+    "依莫斯科時報，司法部對 Katz、Verzilov 等人援引散布軍隊「不實資訊」罪，對 Lazareva 援引公開號召恐怖活動罪。",
+    "依莫斯科時報，Perviy Otdel 律師 Yevgeny Smirnov 稱列名者無法取得證明文件、新護照或辦理離婚，並預估名單一年內可能達數百人。",
+    "依莫斯科時報，人權觀察 Tanya Lokshina 將之比擬白俄羅斯禁止領館核發護照，並稱列名者也失去政府數位服務。"
+   ],
+   "issues": [
+    "以缺席判決為基礎剝奪領事服務與凍結資產，是否違反公民權利和政治權利國際公約對遷徙自由與公平審判的保障？",
+    "居留國是否應為無法取得俄國證件的流亡者提供替代身分文件或保護？"
+   ],
+   "holding": "・名單自 10 月底首批 12 人，經 11 月三次增列至 46 人，涵蓋政治人物、記者、作家與藝人。\n・列名後果包括在俄資產凍結與喪失領事服務。\n・律師預期名單持續擴大，人權觀察將其與白俄羅斯的護照禁令並列。",
+   "significance": "名單擴張速度顯示該法已成為對流亡者系統性施壓的工具；可留意歐洲各國是否為受影響者提供旅行證件，以及名單是否擴及較不知名的流亡者。",
+   "editorNote": "本網頁助理 註：莫斯科時報在俄羅斯被列為「不受歡迎組織」；本則未見俄羅斯官方對報導的回應。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "公民死亡",
+    "缺席判決",
+    "領事服務",
+    "資產凍結"
+   ],
+   "related": [
+    "2026-10-23-tnr-russia-civil-death-registry"
+   ],
+   "sources": [
+    {
+     "label": "莫斯科時報報導",
+     "url": "https://www.themoscowtimes.com/2026/12/01/with-yet-another-list-russia-imposes-civic-death-on-exiled-critics-a94362",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:10:17+08:00"
+  },
+  {
+   "id": "2026-12-03-tnr-interpol-ga-hong-kong-closes",
+   "court": "CN",
+   "kind": "國際組織",
+   "caseId": "china-hk-interpol-red-notices",
+   "jurisdiction": "香港",
+   "outlet": "南華早報",
+   "outletCode": "SCMP",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "國際刑警組織香港大會閉幕，通過全球緝捕逃犯統一框架等決議，香港警方簽署加入國際刑警全球學院網絡之訓練協議",
+   "shortTitle": "國際刑警香港大會閉幕",
+   "point": "通過逃犯緝捕統一框架決議、港警加入訓練網絡；未見回應紅色通緝濫用指控",
+   "titleOriginal": "Hong Kong police sign Interpol training deal as general assembly closes",
+   "caseRef": "",
+   "tldr": "國際刑警組織在香港舉行的大會 12 月 3 日閉幕，通過建立全球緝捕逃犯統一框架等決議，香港警方也和國際刑警簽約，讓香港的警察學院成為國際刑警訓練夥伴。人權團體會前指控中港濫用紅色通緝追捕海外異議者，但閉幕相關報導都沒有提到這項爭議。",
+   "memo": "依南華早報及點心日報 2026 年 12 月 3 日報導，國際刑警組織第 94 屆全體大會於同日在香港閉幕，通過建立全球逃犯緝捕統一框架、修訂國家中心局品質標準、加強兒童被害人保護及因應 AI 犯罪與恐怖主義等決議，下屆大會由卡達杜哈主辦。香港警務處與國際刑警組織簽署協議，香港國際警察學院加入國際刑警全球學院網絡為訓練夥伴。上述報導均未提及人權團體對中港濫用紅色通緝之指控。",
+   "context": "人權團體與律師指控中國及香港濫用國際刑警組織紅色通緝與擴散通報追捕海外異議者、少數民族，並在大會前要求建立獨立監督。大會 11 月 30 日開幕時已一致通過銀色通告常設化。",
+   "facts": [
+    "依點心日報，四天大會於 12 月 3 日在香港會議展覽中心閉幕，通過全球逃犯緝捕統一框架、修訂國家中心局品質標準、加強兒童被害人保護、協調因應 AI 犯罪與恐怖主義等決議；下屆大會在杜哈舉行。",
+    "依南華早報，香港警務處處長周一鳴稱大會期間港警舉行 38 場雙邊會談，包括非洲與東南亞國家；港警將與國際刑警合辦訓練並對會員國開課。",
+    "依香港政府發布之新聞通稿（MENAFN 轉載），香港國際警察學院即日起加入國際刑警全球學院網絡。",
+    "依 Meridian 轉述新聞週刊報導，維吾爾人 Idris Hasan 2021 年因中國申請的紅色通緝在摩洛哥被拘押，國際刑警同年撤銷通緝；國際刑警發言人稱每件紅色通緝均經審查並逐步提高透明度。"
+   ],
+   "issues": [
+    "「全球逃犯緝捕統一框架」如何確保章程第 3 條禁止政治性案件的審查不被繞過？",
+    "香港警方成為國際刑警訓練夥伴，是否擴大其在通報與跨境追捕上的影響力？"
+   ],
+   "holding": "・大會 12 月 3 日閉幕，通過逃犯緝捕統一框架等決議，下屆在杜哈。\n・香港警方簽署訓練協議，香港國際警察學院加入國際刑警全球學院網絡。\n・閉幕報導未提及紅色通緝濫用爭議，亦未見國際刑警組織或港府對人權團體指控作公開回應。",
+   "significance": "可留意逃犯緝捕統一框架的具體內容是否公布，以及是否涉及紅色通緝或擴散通報的審查程序；人權團體對中港濫用通報的指控仍未獲正面回應。",
+   "editorNote": "本網頁助理 註：南華早報原文未載明日期，僅稱大會「週四」閉幕，依點心日報與港府通稿為 12 月 3 日。決議清單依點心日報，可能不完整；本網頁助理未取得國際刑警組織官方決議文本。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "香港",
+    "國際刑警組織",
+    "紅色通緝"
+   ],
+   "related": [
+    "2026-12-01-tnr-interpol-ga-hong-kong-opens"
+   ],
+   "sources": [
+    {
+     "label": "南華早報報導",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376762/hong-kong-police-sign-interpol-training-deal-general-assembly-closes",
+     "official": false
+    },
+    {
+     "label": "點心日報報導",
+     "url": "https://www.dimsumdaily.hk/94th-interpol-general-assembly-concludes-successfully-in-hong-kong/",
+     "official": false
+    },
+    {
+     "label": "香港政府新聞通稿（MENAFN 轉載）",
+     "url": "https://menafn.com/1112067657/INTERPOL-General-Assembly-Wraps-Up-In-Hong-Kong-Marking-New-Beginning-For-International-Police-Co-Operation",
+     "official": false
+    },
+    {
+     "label": "Meridian 報導（紅色通緝濫用爭議）",
+     "url": "https://meridian.news/p/2855067984810449032/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:10:17+08:00"
+  },
   {
    "id": "2026-12-01-tnr-mwaipaya-amin-show-cause",
    "court": "OTHER",
@@ -1177,7 +1417,8 @@
     "2026-11-03-tnr-taiwan-nsb-anti-infiltration-report",
     "2026-11-11-tnr-tao-anti-infiltration-evil-law",
     "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf",
-    "2026-11-24-tnr-mac-advisory-tnr-special-law"
+    "2026-11-24-tnr-mac-advisory-tnr-special-law",
+    "2026-12-02-tnr-taiwan-civic-groups-anti-infiltration-amendment"
    ],
    "sources": [
     {
@@ -1240,7 +1481,8 @@
    "related": [
     "2026-11-05-tnr-taiwan-mac-nine-patterns",
     "2026-11-18-tnr-taiwan-moj-tnr-crime-draft-ey",
-    "2026-11-26-tnr-winnie-xi-vendor-threats-indictment"
+    "2026-11-26-tnr-winnie-xi-vendor-threats-indictment",
+    "2026-12-04-tnr-taiwan-pi-industry-regulation"
    ],
    "sources": [
     {
@@ -6615,7 +6857,8 @@
    "related": [
     "2026-10-06-tnr-un-sr-russia-nowhere-is-safe",
     "2026-10-26-tnr-russia-karetnikova-prosecution",
-    "2026-11-03-tnr-russia-nevzorov-family-eviction"
+    "2026-11-03-tnr-russia-nevzorov-family-eviction",
+    "2026-12-01-tnr-russia-civic-death-registry-46"
    ],
    "sources": [
     {
@@ -9379,7 +9622,8 @@
     "銀色通告"
    ],
    "related": [
-    "2026-11-25-tnr-red-notice-trap-report"
+    "2026-11-25-tnr-red-notice-trap-report",
+    "2026-12-03-tnr-interpol-ga-hong-kong-closes"
    ],
    "sources": [
     {
@@ -9589,7 +9833,8 @@
     "言論自由"
    ],
    "related": [
-    "2026-11-11-tnr-yaita-akio-attacker-guilty-plea"
+    "2026-11-11-tnr-yaita-akio-attacker-guilty-plea",
+    "2026-12-02-tnr-taiwan-civic-groups-anti-infiltration-amendment"
    ],
    "sources": [
     {
@@ -9960,6 +10205,16 @@
    "url": "https://nation.africa/kenya/news/court-declines-to-order-arrest-of-dci-amin-over-missing-tanzanian-activist-5690944",
    "relatedId": "2026-12-01-tnr-mwaipaya-amin-show-cause",
    "caseId": "mwaipaya-kenya-abduction"
+  },
+  {
+   "id": "2026-12-31-cn-taiwan-pi-regulation-draft",
+   "date": "2026-12-31",
+   "court": "CN",
+   "title": "經濟部預定提出徵信業（個人徵信）管理修法草案",
+   "note": "經濟部長龔明鑫稱年底前提出草案並辦理公開諮詢，實際日期可能變動",
+   "url": "https://www.cna.com.tw/news/aipl/202612040092.aspx",
+   "relatedId": "2026-12-04-tnr-taiwan-pi-industry-regulation",
+   "caseId": "taiwan-tnr-response"
   }
  ],
  "archives": [],
@@ -9984,7 +10239,7 @@
    "nameOriginal": "Taiwan's response to China-linked transnational repression",
    "caseRef": "",
    "summary": "台灣政府對受中國指使的跟監、恐嚇與暴力事件的偵辦、警示與修法動向。",
-   "status": "法務部 11 月 18 日稱《反滲透法》修正草案（增訂跨國鎮壓罪、加重刑度）已送行政院審查，條文尚未公布；陸委會諮詢委員會議建議研議跨境鎮壓專法；新北地檢署 11 月 26 日起訴 6 名受境外委託恐嚇「習唯呢」公仔賣家的幫派成員。"
+   "status": "《反滲透法》修正草案（增訂跨國鎮壓罪）已送行政院審查、委員版已付委，民團 12 月 2 日籲儘速送院；經濟部長 12 月 4 日稱年底前提出徵信業（個人徵信改由內政部主管）管理修法草案。"
   },
   {
    "id": "viet-tan-cambodia-abduction",
@@ -10050,7 +10305,7 @@
    "nameOriginal": "Russia's 'civic death' law and registry of exiles under restrictive measures",
    "caseRef": "",
    "summary": "俄羅斯 2026 年 7 月通過法律，對被缺席定罪或處罰而居留國外的批評者凍結資產、限制財產交易並拒絕領事服務，並由司法部公布名單。",
-   "status": "司法部於 2026 年 10 月公布首批 12 人名單，副部長稱該法合憲但可能微調。"
+   "status": "司法部 10 月底公布首批 12 人名單，經 11 月三度增列，至 12 月初已達 46 人。"
   },
   {
    "id": "thailand-uyghur-detainees",
@@ -10193,7 +10448,7 @@
    "nameOriginal": "China and Hong Kong use of Interpol Red Notices against people abroad",
    "caseRef": "",
    "summary": "人權團體與律師指控中國（及經北京提出請求之香港）濫用國際刑警組織紅色通緝與擴散通報，追捕海外異見者、少數民族及外逃人員。",
-   "status": "國際刑警組織第 94 屆大會 2026 年 11 月 30 日於香港開幕（至 12 月 3 日），開幕日一致通過銀色通告常設化；人權團體 11 月 25 日報告指中港濫用紅色通緝，迄未見國際刑警組織或港府公開回應。"
+   "status": "國際刑警組織第 94 屆大會 12 月 3 日在香港閉幕，通過全球逃犯緝捕統一框架等決議，港警加入國際刑警訓練網絡；迄未見國際刑警組織或港府公開回應人權團體對紅色通緝濫用的指控。"
   },
   {
    "id": "haarlem-tahmasbi-plot",
