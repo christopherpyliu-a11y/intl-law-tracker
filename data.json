@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-04T22:57:48+08:00",
-  "lastRunLocal": "2026-12-04 22:57",
+  "lastRun": "2026-12-05T07:02:34+08:00",
+  "lastRunLocal": "2026-12-05 07:02",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：ICC 1（法官改選結果，僅依搜尋所得報導標題）；網頁讀取權限連續第七次未獲核准，法院官網、兩部落格原文與報導內文皆無法開啟，歐洲人權法院 12 月 1 日烏克蘭兒童案判決等動態待下次回補"
+  "lastRunNote": "新增 7 則：ECtHR 1（補 12 月 1 日烏克蘭兒童案）、ICC 1、EJIL 評論 3、Opinio Juris 評論 2；國際刑事法院、國際法院新聞稿頁與歐洲人權法院官網仍無法讀取，締約國大會成果待下次補充"
  },
  "items": [
   {
@@ -8499,7 +8499,10 @@
     "2026-11-25-oj-gambia-myanmar-duty-to-prevent",
     "2026-11-26-icj-gambia-myanmar-partial-noncompliance",
     "2026-11-26-ejil-gambia-myanmar-ihl-compliance",
-    "2026-11-27-oj-gambia-myanmar-compensation"
+    "2026-11-27-oj-gambia-myanmar-compensation",
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+    "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
+    "2026-12-04-oj-gambia-myanmar-citizenship"
    ]
   },
   {
@@ -10306,7 +10309,9 @@
     }
    ],
    "related": [
-    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+    "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -10707,7 +10712,8 @@
    "addedAt": "2026-11-30T22:59:23+08:00",
    "related": [
     "2026-11-21-icc-duterte-defence-oppose-p0002",
-    "2026-11-25-other-ph-sc-duterte-habeas-moot"
+    "2026-11-25-other-ph-sc-duterte-habeas-moot",
+    "2026-12-04-icc-duterte-ressa-alston-testimony"
    ]
   },
   {
@@ -10848,6 +10854,462 @@
     "2026-11-30-icc-asp25-opens",
     "2026-11-29-icc-judicial-vetting-ap-investigation"
    ]
+  },
+  {
+   "id": "2026-12-01-ecthr-ukrainian-children-crimea",
+   "court": "ECtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "title": "歐洲人權法院判決俄羅斯隱匿克里米亞十名烏克蘭機構安置兒童、強加國籍並列入收養，違反公約",
+   "shortTitle": "俄羅斯隱匿克里米亞十名兒童遭判違約",
+   "point": "小法庭一致認定侵害人身自由與私生活，命俄方查明兒童下落並配合返還機制",
+   "titleOriginal": "Ukrainian Helsinki Human Rights Union on behalf of ten Ukrainian children v. Russia",
+   "caseRef": "Application no. 6719/23",
+   "tldr": "2014 年俄羅斯佔領克里米亞時，有十名住在當地兒童安置機構的烏克蘭兒童從此下落不明。歐洲人權法院認定俄羅斯把他們藏起來、讓他們變成俄羅斯公民、放上俄國收養平台，部分還被送到俄國境內，侵害了他們的人身自由與私生活，並要求俄羅斯儘速查明孩子在哪裡。",
+   "memo": "歐洲人權法院第四庭小法庭於 2026 年 12 月 1 日就烏克蘭赫爾辛基人權聯盟代表十名烏克蘭兒童訴俄羅斯案（第 6719/23 號）作成判決，一致認定俄羅斯違反人身自由及尊重私生活之權利；理由為俄方以未經承認之方式拘束原居克里米亞安置機構之兒童、強加俄羅斯國籍、列入收養及寄養名單並移送至俄境，且依佔領法佔領國不得變更兒童個人身分，延伸適用於克里米亞之俄國法不構成合法依據。法院並要求俄羅斯儘速查明兒童下落及配合國際返還機制。判決須待三個月內未移請大法庭審理始告確定。",
+   "context": "俄羅斯於 2014 年 2 月起佔領克里米亞，當時十名兒童居住於當地兒童安置機構，其後下落不明。俄羅斯已於 2022 年遭歐洲理事會除名，惟法院仍就其於除名生效前之行為行使管轄權。\n本案言詞辯論於 2026 年 9 月 22 日舉行，國際人權夥伴組織（IPHR）及耶魯大學公衛學院人道研究實驗室以第三人身分參與。",
+   "facts": [
+    "據 IPHR 報導，十名兒童於 2014 年 2 月俄羅斯佔領克里米亞時居住在當地兒童安置機構，此後下落不明。",
+    "法院認定俄羅斯以未經承認的方式拘束這些兒童，使其取得俄羅斯國籍而無實質拒絕機會，並將其列於俄羅斯國家收養與寄養平台。",
+    "至少四名兒童被移送至俄羅斯境內；俄方拒絕回應烏克蘭的資訊請求，也未向法院提供資訊。",
+    "法院採用耶魯大學人道研究實驗室保存的四名兒童收養平台檔案作為證據。"
+   ],
+   "issues": [
+    "俄羅斯拘束並隱匿兒童是否侵害人身自由（依 IPHR 報導；條號未見於所讀來源）。",
+    "強加國籍、列入收養及抹除烏克蘭身分是否侵害尊重私生活之權利。",
+    "佔領國依國際人道法不得變更兒童個人身分，延伸適用於佔領地之國內法可否作為干預之法律依據。",
+    "被告國拒絕向法院提供資訊是否違反公約義務。"
+   ],
+   "holding": "據 IPHR 報導，小法庭一致認定俄羅斯侵害人身自由及尊重私生活之權利。\n法院認為，隱匿兒童使其喪失法律人格，壓制其烏克蘭身分係出於故意；延伸適用於克里米亞的俄國法不構成合法依據，因佔領法禁止佔領國變更兒童個人身分。\n法院另認定俄羅斯拒絕提供資訊違反其公約義務，並要求俄方儘速查明兒童的命運與下落，並配合辨識及安全返還烏克蘭兒童之國際機制。",
+   "significance": "本判決將兒童國籍與收養問題與佔領法連結，IPHR 指出同樣的收養及入籍做法其後亦見於 2022 年 2 月後被俄羅斯佔領的烏克蘭其他地區。判決為小法庭判決，三個月內若未移請大法庭審理即告確定；俄羅斯已退出歐洲理事會，實際履行有疑問。",
+   "editorNote": "本網頁助理 註：未能讀取歐洲人權法院新聞稿及判決全文，本則依國際人權夥伴組織（IPHR）報導撰寫；所違反之公約條號（一般對應第 5 條及第 8 條）、公正補償金額及第 46 條指示之確切用語均未經核對。判決連結係 IPHR 所附之 HUDOC 連結。",
+   "tags": [
+    "歐洲人權法院",
+    "俄羅斯",
+    "烏克蘭",
+    "克里米亞",
+    "兒童",
+    "佔領法",
+    "國籍",
+    "收養",
+    "人身自由",
+    "私生活"
+   ],
+   "sources": [
+    {
+     "label": "歐洲人權法院判決（HUDOC）",
+     "url": "https://hudoc.echr.coe.int/?i=001-253816",
+     "official": true
+    },
+    {
+     "label": "歐洲人權法院案件頁面",
+     "url": "https://www.echr.coe.int/w/ukrainian-helsinki-human-rights-union-on-behalf-of-ten-ukrainian-children-v.-russia-2",
+     "official": true
+    },
+    {
+     "label": "國際人權夥伴組織（IPHR）報導",
+     "url": "https://iphronline.org/articles/european-court-finds-russia-concealed-crimean-children-and-suppressed-their-ukrainian-identity/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-12-04-icc-duterte-ressa-alston-testimony",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 2,
+   "title": "杜特蒂案檢方傳喚首批證人：諾貝爾和平獎得主瑞薩與前聯合國特別報告員奧爾斯頓出庭作證",
+   "shortTitle": "杜特蒂案：瑞薩、奧爾斯頓出庭作證",
+   "point": "奧爾斯頓稱達沃 500 多起殺害幾乎無人調查或起訴；分庭准許專家證人合併提出證據",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – prosecution witnesses Maria Ressa and Philip Alston",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂案開審後，檢方第一位證人是 Rappler 執行長、諾貝爾和平獎得主瑞薩，她從 12 月 1 日起作證，描述掃毒戰爭期間每天都有人被殺的情形。12 月 4 日第二位證人是前聯合國法外處決特別報告員奧爾斯頓，他說達沃市警方與地方人權機構對死亡小隊的 500 多起殺害幾乎沒有調查或起訴。",
+   "memo": "國際刑事法院第三審判分庭審理檢察官訴杜特蒂案，檢方於 2026 年 12 月 1 日起傳喚首位證人 Rappler 執行長 Maria Ressa，其於 12 月 3 日完成作證；12 月 4 日續傳前聯合國法外處決問題特別報告員 Philip Alston，其證稱達沃市 500 餘件殺害案件幾無調查或追訴。審判分庭同日准許專家證人合併提出證據。檢方預計傳喚約 100 名證人，審判將續行。",
+   "context": "杜特蒂案於 2026 年 11 月 30 日開審，杜特蒂就三項危害人類罪表示無罪（見本站前則）。審判分庭先前於 10 月 2 日准許檢方採用證人 P-1100 先前錄製之證詞及書面陳述。\n奧爾斯頓於 2004 至 2010 年擔任聯合國法外處決特別報告員，2007 年曾赴菲律賓實地調查。",
+   "facts": [
+    "12 月 1 日（週二），辯方於當日稍早主張本案屬國內法事項、未達危害人類罪門檻而應駁回；同日 Maria Ressa 以檢方首位證人身分出庭。",
+    "Ressa 描述杜特蒂上任後掃毒行動中每日發生的殺害；Rappler 曾刊登殺害現場照片並質疑掃毒的法律依據。",
+    "據 Inquirer 及 GMA News 報導，Ressa 於 12 月 3 日（週四）完成作證，當日提早休庭。",
+    "12 月 4 日（週五），前聯合國特別報告員 Philip Alston 出庭，表示達沃市警察首長與當地人權委員會對死亡小隊不知情，地方官員認為問題「難以處理」，500 多起殺害幾乎未見調查或起訴。",
+    "同日審判分庭准許專家證人合併提出證據。"
+   ],
+   "issues": [
+    "羅馬規約第 7 條：是否存在針對平民之廣泛或有系統攻擊。",
+    "羅馬規約第 68 條及第 69 條第 2 項：證人保護措施與先前錄製證詞之採用。"
+   ],
+   "holding": "審判進入檢方舉證階段，首兩名證人分別為 Ressa 與 Alston。\n審判分庭 12 月 4 日准許專家證人合併提出證據；報導未提及其他實體裁定。辯方駁回本案的主張，報導未見分庭就此作成決定。",
+   "significance": "檢方以新聞工作者與聯合國人權機制證人開場，意在建立殺害之規模、系統性及國家未予追究的背景，以支持危害人類罪的「攻擊」與「政策」要件。檢方預計傳喚約 100 名證人，審判預計持續數年。",
+   "editorNote": "本網頁助理 註：未能讀取國際刑事法院新聞稿，本則依法新社（Free Malaysia Today 轉載）、南華早報、Inquirer 及 GMA News 報導撰寫；報導未說明奧爾斯頓是否已於 12 月 4 日完成作證，亦未列出下次開庭日期。Inquirer 稱 12 月 4 日證人代號為 P-1100，並同時點名奧爾斯頓，二者是否為同一人係本網頁助理依報導推斷。以下為本網頁助理補充，非來源內容：議題所列羅馬規約條文為本網頁助理整理。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "掃毒戰爭",
+    "達沃死亡小隊",
+    "危害人類罪",
+    "審判",
+    "證人"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "法新社報導（Free Malaysia Today 轉載）",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/nobel-peace-prize-winner-ressa-gives-evidence-at-duterte-icc-trial",
+     "official": false
+    },
+    {
+     "label": "南華早報報導",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376463/nobel-winner-maria-ressa-testifies-duterte-icc-trial-recalls-drug-war-horror",
+     "official": false
+    },
+    {
+     "label": "Inquirer 12 月 4 日審判直播",
+     "url": "https://www.inquirer.net/497958/live-updates-rodrigo-duterte-on-icc-trial-dec-4-2026/",
+     "official": false
+    },
+    {
+     "label": "GMA News 12 月 4 日審判直播",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011632/live-updates-rodrigo-duterte-trial-at-icc-dec-4-2026/story/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-30-icc-duterte-trial-opens"
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-11-30-ejil-ukraine-attacks-russian-ships-libya",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-11-30",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Stefan Talmon（波昂大學國際公法研究所所長）",
+   "title": "作者認為：烏克蘭在利比亞班加西攻擊俄羅斯船艦，違反中立法與自衛權要件，攻擊貨輪更可能構成戰爭罪",
+   "shortTitle": "烏克蘭在利比亞攻擊俄艦違反國際法",
+   "point": "作者認為擊沉港內俄艦不符必要與比例，貨輪非軍事目標，攻擊可能構成戰爭罪",
+   "titleOriginal": "Even the “Good Guys” Do Not Always Get Everything Right: An International Law Assessment of the Ukrainian Attacks on Russian Ships in Libya",
+   "caseRef": "",
+   "tldr": "烏克蘭 11 月 22 日用無人艇在利比亞班加西港攻擊兩艘俄國船，一艘軍艦沉沒，兩名利比亞士兵死亡。作者認為：軍艦雖然是合法攻擊目標，但不能在中立國的港口內打；離戰場約 1,900 公里也談不上自衛的必要；另一艘貨輪只是載運要送去非洲的軍車，不算軍事目標，攻擊可能是戰爭罪。",
+   "memo": "Stefan Talmon 於 EJIL:Talk! 撰文主張，烏克蘭於 2026 年 11 月 22 日以無人艇攻擊停泊利比亞班加西之俄羅斯軍艦及貨輪，違反國際法。作者認為，依海牙第十三公約第 1 條及第 2 條，交戰國不得於中立水域從事敵對行為，利比亞允許補給並未違反中立，烏克蘭不得主張自助；依聯合國憲章第 51 條，於約 1,900 公里外第三國港口擊沉軍艦不符必要性與比例性；貨輪載運軍車前往非洲而非戰區，依第一附加議定書第 52 條第 2 項屬民用物體，攻擊可能構成羅馬規約第 8 條之戰爭罪。",
+   "context": "俄烏武裝衝突持續中，雙方均曾在主要戰區以外攻擊對方船舶。俄羅斯與利比亞東部當局有合作安排，俄艦可於班加西港補給。利比亞已接受國際刑事法院對 2011 年至 2027 年底間犯罪之管轄。",
+   "facts": [
+    "2026 年 11 月 22 日，烏克蘭以無人艇攻擊利比亞東部班加西港內及港外的兩艘俄羅斯船舶；澤倫斯基次日承認係烏方所為。",
+    "據報導，正在港內加油補給的護衛艦 Merkury 遭擊沉，貨輪 MV Angara 在港外錨地受損，兩名利比亞士兵死亡。",
+    "烏方稱 Angara 載運戰爭物資；據作者所述，該船載運軍車由加里寧格勒前往在非洲的俄軍。",
+    "班加西當局與的黎波里政府均譴責攻擊侵犯利比亞主權，聯合國表示嚴重關切；烏克蘭援引自衛權。"
+   ],
+   "issues": [
+    "海牙第十三公約第 1、2、5 條：交戰國在中立國港口的敵對行為與中立國義務。",
+    "聖雷莫手冊第 22 段：中立國未阻止時交戰國的自助權。",
+    "聯合國憲章第 51 條：遠離戰區的攻擊是否符合自衛的必要性與比例性。",
+    "第一附加議定書第 52 條第 2 項及聖雷莫手冊第 60 段：載運軍品之商船何時成為軍事目標。",
+    "羅馬規約第 8 條第 2 項 b 款 i、ii 目：攻擊民用物體之戰爭罪。"
+   ],
+   "holding": "・作者區分戰爭法與訴諸武力法。軍艦無論位於何處都是軍事目標，但海牙第十三公約禁止在中立水域從事敵對行為。\n・作者認為利比亞允許軍艦加油補給，並未將港口作為海軍基地，未違反中立義務，因此烏克蘭不能依聖雷莫手冊第 22 段主張自助。\n・依尼加拉瓜案的必要性與比例性標準，在約 1,900 公里外第三國港口擊沉軍艦不符自衛要件。\n・Angara 載運的軍車並非送往戰區，不足以使其成為軍事目標，應屬民用物體；攻擊可能構成羅馬規約上的戰爭罪，國際刑事法院對利比亞境內犯罪有管轄權。",
+   "significance": "作者結論是烏克蘭對利比亞及俄羅斯均有國際不法行為，澤倫斯基稱「一切做得正確」值得懷疑；西方國家對盟友的違法行為也應公開指出，以維持國際法的一致適用。文末讀者留言則認為 Angara 可能屬海軍輔助船。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：攻擊事實與傷亡係依作者引述之報導，本網頁未另行核對。",
+   "tags": [
+    "使用武力",
+    "自衛",
+    "第51條",
+    "中立法",
+    "國際人道法",
+    "軍事目標",
+    "戰爭罪",
+    "國際刑事法院",
+    "烏克蘭",
+    "俄羅斯",
+    "利比亞"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/even-the-good-guys-do-not-always-get-everything-right-an-international-law-assessment-of-the-ukrainian-attacks-on-russian-ships-in-libya/",
+     "official": false
+    },
+    {
+     "label": "國際刑事法院新聞稿：利比亞接受管轄",
+     "url": "https://www.icc-cpi.int/news/libya-accepts-icc-jurisdiction-over-alleged-crimes-2011-end-2027",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-12-02-ejil-merchant-ships-drone-launchpads",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-02",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Henning Jessen（世界海事大學）",
+   "title": "作者主張：商船作為無人機起降平台落在海洋法與航空法的縫隙，應由國際海事組織建立申報與管制規則",
+   "shortTitle": "商船放飛無人機的海洋法與航空法缺口",
+   "point": "作者指出領海外沿海國缺乏管轄依據，主張由國際海事組織訂定申報及港口國管制規則",
+   "titleOriginal": "Merchant Ships as Drone Launchpads – Maritime Law and Aviation Law at the Crossroads",
+   "caseRef": "",
+   "tldr": "新加坡最近處罰兩名在油輪上違規放飛無人機的船員。作者藉此討論：從商船起飛的無人機該由誰管？在領海內，沿海國可以把它當作非無害通過處理；但到了專屬經濟區或公海，國際法幾乎沒有給沿海國管轄權。作者建議由國際海事組織訂定船上無人機申報與檢查規則。",
+   "memo": "Henning Jessen 於 EJIL:Talk! 撰文指出，自商船起飛之無人機處於海洋法與航空法之交界。芝加哥公約第 8 條雖涵蓋無人航空器，實際上由各國國內法規範；於領海內，依聯合國海洋法公約第 19 條第 2 項 e、f 款，起降航空器或軍事裝置屬非無害通過，沿海國得依第 25 條防止並依第 27 條行使刑事管轄；惟於專屬經濟區沿海國無安全權利，公海上亦無登臨權，緊追權之適用亦有疑義。作者主張由國際海事組織建立船上無人機申報、安全管理及港口國管制規則，以免沿海國擴張管轄。",
+   "context": "近年歐洲多國機場與軍事設施附近出現不明無人機，部分懷疑自商船起飛，引發沿海國對商船登檢與管轄的討論。",
+   "facts": [
+    "據作者引述，新加坡依《航空法》及 2019 年無人航空器規則起訴兩名船員，其自停泊於新加坡領海、樟宜機場五公里範圍內的油輪無許可放飛休閒無人機，分別被罰 5,000 及 3,000 新加坡元。",
+    "新加坡海事及港務管理局其後發布 2026 年第 136 號港口海事公告，規範港區水域內無人機操作。",
+    "作者並提及丹麥無人機目擊事件、基爾運河 Scanlark 號搜查及 Boracay 號遭登檢等事件。"
+   ],
+   "issues": [
+    "芝加哥公約第 8 條對無人航空器的適用。",
+    "聯合國海洋法公約第 19 條第 2 項 e、f 款、第 25 條、第 27 條：領海內的無害通過與沿海國管轄。",
+    "第 56、58 條：專屬經濟區內沿海國權利與「適當顧及」義務。",
+    "第 110 條登臨權及第 111 條第 4 項緊追權能否適用於無人機起降。"
+   ],
+   "holding": "・作者表明分析不涉及責任歸屬，也排除軍艦及武裝衝突法。\n・小型無人機屬芝加哥公約定義的航空器，但實際由國內法規範。\n・在領海內，自商船起降航空器或軍事裝置使通過喪失無害性，沿海國可防止並行使刑事管轄。\n・在專屬經濟區，沿海國沒有安全方面的權利；公海上第 110 條未將起降無人機列為登臨事由；第 111 條第 4 項的「航空器」是否包括無人機有疑問，實務上也難以執行。\n・作者建議國際海事組織要求在船舶文件申報無人機、修訂國際安全管理章程政策、依國際船舶與港口設施保安章程將無人機列為受控設備並保存起降紀錄，以及納入港口國管制檢查。",
+   "significance": "作者指出國際海事組織已通過的強化檢驗章程修正（2028 年 1 月 1 日生效）只處理以無人機進行檢驗，若無多邊規則，沿海國可能以安全為由逐步擴張管轄，侵蝕航行自由。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。",
+   "tags": [
+    "海洋法",
+    "聯合國海洋法公約",
+    "無害通過",
+    "專屬經濟區",
+    "航行自由",
+    "航空法",
+    "芝加哥公約",
+    "無人機",
+    "國際海事組織",
+    "新加坡"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/merchant-ships-as-drone-launchpads-maritime-law-and-aviation-law-at-the-crossroads/",
+     "official": false
+    },
+    {
+     "label": "新加坡海事及港務管理局 2026 年第 136 號港口海事公告",
+     "url": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-136-of-2026-operation-of-unmanned-aircraft-over-singapore-port-waters",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-02",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Jane Alice Hofbauer（德國聯邦國防軍慕尼黑大學博士後研究員）；Philipp Janig（奧地利科學院 APART-GSK 研究員、中歐大學研究員）",
+   "title": "作者認為：緬甸案首次明確適用不重犯保證三要件並推定惡意，命緬甸自行提出賠償方案，有別於過去交由雙方談判",
+   "shortTitle": "緬甸案賠償判決的初步觀察",
+   "point": "作者指出法院首度明列不重犯保證三要件，並改由緬甸提出賠償報告，但羅興亞人缺乏發言權",
+   "titleOriginal": "Reparation for the Rohingya: Some Preliminary Observations on The Gambia v. Myanmar",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院判緬甸犯種族滅絕後，命它把財產還給羅興亞人、讓難民安全返鄉，無法回復的部分要賠錢。作者觀察到幾個新做法：法院第一次明確列出要求「保證不再犯」的條件，還因為緬甸否認有傷害而不再推定它有誠意；賠償方面則要緬甸自己在兩年內提出方案。但羅興亞人本身在程序裡沒被問過意見。",
+   "memo": "Jane Alice Hofbauer 及 Philipp Janig 於 EJIL:Talk! 撰文指出，國際法院 2026 年 11 月 19 日甘比亞訴緬甸案判決首次明確以被違反義務之性質、嚴重性及重犯風險三要件審查不重犯保證，並因緬甸持續排斥羅興亞人及否認損害而不再推定其善意；法院以羅興亞人為最終受益人，肯認甘比亞得依國家責任條款第 48 條第 2 項 b 款請求賠償，並命緬甸報告回復原狀措施或提出賠償金額及方式，有別於迪亞洛案及剛果境內武裝活動案交由當事國談判之做法。作者認為羅興亞人未獲表達意見，且開放之當事人適格可能引發其他國家之干擾性請求。",
+   "context": "甘比亞依種族滅絕公約第 9 條以對締約國整體義務為據起訴，請求緬甸讓羅興亞人安全、自願並有尊嚴地返鄉、返還財產、家庭團聚、尋回並重新安葬死者及給予公民身分。法院於 2026 年 11 月 19 日作成實體判決（見本站前則）。",
+   "facts": [
+    "據作者引述，法院命緬甸回復原狀，無法回復時予以賠償，但認為給予羅興亞人公民身分在本案情形下並不適當（判決第 603 段）。",
+    "法院以三要件審查不重犯保證（第 600 段），並由緬甸持續排斥羅興亞人及否認損害推論其欠缺善意（第 602 段）。",
+    "法院命緬甸報告已採取的回復原狀措施，或具體提出賠償金額與方式（第 625 段）；主文第 11 點以 10 票對 5 票通過。"
+   ],
+   "issues": [
+    "國家責任條款第 30 條：不重犯保證的要件與善意推定。",
+    "國家責任條款第 48 條第 2 項 b 款：非受害國為受益人請求賠償的依據及其習慣法地位。",
+    "受害群體在國家間訴訟中的參與。",
+    "賠償階段的程序設計。"
+   ],
+   "holding": "・作者指出法院首次明確採用不重犯保證三要件，並放棄通常的善意推定。\n・作者認為法院依據 2022 年初步反對判決、2025 年氣候變遷諮詢意見及「最終受益人」概念，肯認甘比亞得為羅興亞人群體及個人請求賠償，但未解決該條款的習慣法地位疑義。\n・岩澤院長及 Aurescu、Tomka、Nolte 法官質疑甘比亞賠償請求的範圍；作者主張請求內容取決於原告的訴之聲明，開放的當事人適格可能招致其他國家的干擾性請求，且羅興亞人雖有倖存者作證，卻未被徵詢意見。\n・法院要求緬甸提出報告，偏離迪亞洛案與剛果境內武裝活動案的談判模式；作者認為鑑於剛果案賠償款遭挪用，此一改變合理。",
+   "significance": "作者結論是，對締約國整體義務訴訟可以產生超越宣示判決的結果，但第 48 條的集體性質與雙邊訴訟程序之間仍有緊張；考量軍政府統治與領土失控，緬甸是否履行仍有疑問。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：判決段落、票數與各法官立場係依作者引述，未逐一核對判決與個別意見全文。本則與同期 Opinio Juris 兩篇緬甸案評論分別成則，以 related 互相連結。",
+   "tags": [
+    "種族滅絕公約",
+    "賠償",
+    "國家責任",
+    "第48條",
+    "不重犯保證",
+    "對世義務",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/reparation-for-the-rohingya-some-preliminary-observations-on-the-gambia-v-myanmar/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-27-oj-gambia-myanmar-compensation",
+    "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
+    "2026-12-04-oj-gambia-myanmar-citizenship"
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-03",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Emilia Klebanowski（拉德堡德大學博士候選人、Opinio Juris 助理編輯）；Johanna Ritter（拉德堡德大學博士候選人）",
+   "title": "作者主張：為確保賠償真正到達羅興亞人，國際法院應仿照歐洲人權法院國家間案件，自行認定被害人、個別金額與發放機制",
+   "shortTitle": "緬甸案：賠償應確保到達羅興亞人手中",
+   "point": "作者主張法院應指定專家、確定個別金額並監督發放，以免重蹈剛果案賠償未達被害人",
+   "titleOriginal": "Ensuring that Reparations Reach the Rohingya after The Gambia v Myanmar",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院判緬甸要賠償羅興亞人，但賠償方案由緬甸提出、由甘比亞主張，羅興亞人自己沒有角色。作者擔心重演剛果案：剛果拿到 3.25 億美元，被害人幾年後幾乎沒拿到錢。作者建議法院像歐洲人權法院那樣，直接認定被害人、定出每人金額、規定發放方式並持續監督。",
+   "memo": "Emilia Klebanowski 及 Johanna Ritter 於 Opinio Juris 撰文主張，國際法院 2026 年 11 月 19 日甘比亞訴緬甸案判決以 10 票對 5 票命緬甸回復原狀並於無法回復時賠償，惟將賠償金額及方式延後決定，由應負責之緬甸提出方案、無羅興亞人授權之甘比亞主張，恐重蹈剛果境內武裝活動案賠償未及於個別被害人之覆轍。作者建議法院參照歐洲人權法院塞浦路斯訴土耳其及喬治亞訴俄羅斯（一）案，自行認定被害人及個別金額，依規約第 50 條委任專家，明定發放機制與期限，並以報告監督及要求諮詢羅興亞人。",
+   "context": "非受害國的請求資格自西南非洲案遭拒，經巴塞隆納電車案、國家責任條款第 48 條及比利時訴塞內加爾案發展；2025 年氣候變遷諮詢意見將非受害國的賠償請求限於為受害國或受益人提出。剛果境內武裝活動案中，法院於 2022 年判命烏干達賠償 3.25 億美元。",
+   "facts": [
+    "據作者引述，判決第 581 至 590 段肯認非受害國請求賠償的資格，第 588 段指出個人為最終受益人。",
+    "法院命回復原狀，包括返還或替代財產、協助尋找失蹤者及使流離失所的羅興亞人安全、自願並有尊嚴地返鄉（第 615 段）。",
+    "法院認定無法回復時緬甸應賠償，但延後決定金額與方式，緬甸須於兩年內報告（第 618 至 626 段）。",
+    "據作者所述，剛果境內武裝活動案判決未處理個人如何受領賠償，四年多後個別被害人幾乎未獲賠償。"
+   ],
+   "issues": [
+    "國家責任條款第 48 條第 2 項 b 款：非受害國請求之賠償如何歸於受益人。",
+    "國際法院規約第 50 條：委任專家協助認定損害。",
+    "國家間訴訟中個別被害人的認定、金額及發放監督。"
+   ],
+   "holding": "・作者回顧非受害國請求資格的發展，指出法院在本案先後於臨時措施與初步反對階段確認甘比亞的資格。\n・判決後的程序完全經由國家：負責的緬甸提出方案，未獲羅興亞人授權的甘比亞追索，數名法官在個別意見中質疑此安排。\n・剛果境內武裝活動案顯示國家間賠償可能無法到達被害人。\n・歐洲人權法院在塞浦路斯訴土耳其及喬治亞訴俄羅斯（一）案中認定被害人並定出每人金額，雖然兩國至今均未支付。\n・作者建議國際法院認定被害人、於判決中確定個別金額、依第 50 條委任專家、明定發放機制及期限、透過報告監督，並要求與羅興亞人協商；同理亦適用於加拿大及荷蘭訴敘利亞案與南非訴以色列案。",
+   "significance": "作者結論是，若沿用國家對國家的框架，緬甸案可能重演剛果案的結果，法院應採取史特拉斯堡模式，確保賠償以個別被害人為中心。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：判決段落與各法官立場係依作者引述，未逐一核對判決與個別意見全文。",
+   "tags": [
+    "種族滅絕公約",
+    "賠償",
+    "國家責任",
+    "第48條",
+    "對世義務",
+    "國際法院",
+    "剛果境內武裝活動案",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/03/ensuring-that-reparation-reach-the-rohingya-after-the-gambia-v-myanmar/",
+     "official": false
+    },
+    {
+     "label": "國際法院剛果境內武裝活動案賠償判決（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/116/116-20220209-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-27-oj-gambia-myanmar-compensation",
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations"
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-12-04-oj-gambia-myanmar-citizenship",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Aashish Yadav（墨爾本大學法學院 Peter McMullin 無國籍研究中心博士候選人）；Hannah Gordon（墨爾本大學法學院 Peter McMullin 無國籍研究中心博士候選人）",
+   "title": "作者認為：緬甸案判決把剝奪羅興亞人國籍當作種族滅絕意圖的核心脈絡，卻未要求緬甸恢復其公民身分",
+   "shortTitle": "緬甸案判決中的國籍與無國籍問題",
+   "point": "作者認為法院不承認剝奪國籍為種族滅絕行為，救濟也只禁止歧視而未要求恢復公民身分",
+   "titleOriginal": "The Presence and Absence of Citizenship in The Gambia v Myanmar Decision",
+   "caseRef": "General List No. 178",
+   "tldr": "羅興亞人自 1982 年緬甸國籍法後多數成為無國籍人。作者指出，國際法院在判斷緬甸有種族滅絕意圖時，把剝奪國籍當作重要背景，卻不承認它本身是種族滅絕行為；在救濟上，也只要求緬甸在取得國籍時不得歧視，而沒有要求恢復羅興亞人的公民身分。",
+   "memo": "Aashish Yadav 及 Hannah Gordon 於 Opinio Juris 撰文指出，國際法院 2026 年 11 月 19 日甘比亞訴緬甸案判決將剝奪國籍、無國籍狀態及排除性身分識別制度列為認定種族滅絕意圖之核心脈絡，但未說明其與種族滅絕行為之因果關係，並拒絕將剝奪國籍認定為公約第 2 條 c 款之獨立行為；救濟上亦未命給予完整平等之公民身分作為不重犯保證，僅命緬甸於取得國籍及遷徙自由方面不得歧視。作者認為此舉保留緬甸之保留領域，未處理造成無國籍之行政抹除。",
+   "context": "緬甸 1982 年國籍法將完整公民身分與官方承認的「國族」掛鉤，羅興亞人未被列入，此後多數處於事實上無國籍狀態，並因歧視性查驗程序逐步喪失公民與政治權利。",
+   "facts": [
+    "據作者引述，判決第 137 至 142 段敘述羅興亞人遭排除於官方族群名單及歧視性查驗程序。",
+    "法院將剝奪國籍與無國籍狀態列為認定種族滅絕意圖的核心脈絡（第 400 段）。",
+    "甘比亞主張剝奪國籍構成第 2 條 c 款行為（第 340 段），法院未予採納（第 353 至 355 段）。",
+    "法院拒絕命給予完整平等的公民身分作為不重犯保證（第 603 段），改命緬甸於取得國籍及遷徙自由方面保護羅興亞人免受歧視（第 615 至 616 段）。"
+   ],
+   "issues": [
+    "種族滅絕公約第 2 條 c 款：剝奪國籍是否構成故意使群體處於足以毀滅其生命的生活狀況。",
+    "國籍歧視作為推論種族滅絕特定意圖的證據。",
+    "不重犯保證能否要求恢復公民身分，及其與國內管轄事項的界線。"
+   ],
+   "holding": "・作者指出法院雖重視國籍問題，但與 Brant、Pillay 法官共同聲明相同，未說明剝奪國籍與種族滅絕行為之間的因果關係。\n・法院不承認剝奪國籍為第 2 條 c 款的獨立行為，儘管國籍限制使羅興亞人難以取得食物、醫療與生計。\n・救濟上，法院從「給予國籍」的積極義務轉向「不得歧視」的義務，保留了緬甸的國內管轄領域，未處理造成無國籍的行政抹除；作者並指出安全返鄉有賴法律地位。\n・作者認為即使共同聲明主張以平等取得國籍作為首要不重犯保證，仍未觸及排除結構，國籍之外尚需更廣泛的法制改革與救濟。",
+   "significance": "作者結論是，判決承認國籍在歧視與種族滅絕意圖認定中的核心地位，卻未要求恢復公民身分，凸顯國際法處理國籍問題時與國家主權之間的張力；鑑於軍政府統治及若開軍在若開邦勢力擴大，持續種族滅絕的風險仍在。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：判決段落係依作者引述，未逐一核對判決全文。",
+   "tags": [
+    "種族滅絕公約",
+    "種族滅絕意圖",
+    "國籍",
+    "無國籍",
+    "不重犯保證",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/04/the-presence-and-absence-of-citizenship-in-the-gambia-v-myanmar-decision/",
+     "official": false
+    },
+    {
+     "label": "Brant、Pillay 法官共同聲明（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-10-en.pdf",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations"
+   ],
+   "addedAt": "2026-12-05T07:02:34+08:00"
   }
  ],
  "agenda": [
@@ -11121,7 +11583,7 @@
    "title": "烏克蘭赫爾辛基人權聯盟代表十名烏克蘭兒童訴俄羅斯：小法庭宣判",
    "note": "歐洲人權法院 11 月 23 日公告，史特拉斯堡",
    "url": "https://www.echr.coe.int/w/ukrainian-helsinki-human-rights-union-on-behalf-of-ten-ukrainian-children-v.-russia-2",
-   "relatedId": "",
+   "relatedId": "2026-12-01-ecthr-ukrainian-children-crimea",
    "caseId": ""
   }
  ],
@@ -11213,7 +11675,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "第三審判分庭於 2026 年 11 月 30 日開始審判，杜特蒂到庭就三項危害人類罪表示無罪，現進入檢方舉證階段。"
+   "status": "第三審判分庭於 2026 年 11 月 30 日開審，杜特蒂就三項危害人類罪表示無罪；檢方已傳喚 Maria Ressa 與 Philip Alston 等證人，舉證程序進行中。"
   },
   {
    "id": "icc-afghanistan",
