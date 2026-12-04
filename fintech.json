@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-04T07:28:46+08:00",
-  "lastRunLocal": "2026-12-04 07:28",
+  "lastRun": "2026-12-04T23:31:54+08:00",
+  "lastRunLocal": "2026-12-04 23:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：美國 3（草案諮詢 1、司法案件 1、政策動態 1）、台灣 1（草案諮詢 1）"
+  "lastRunNote": "新增 2 則：美國 2（政策動態 1、實務評論 1）"
  },
  "items": [
   {
@@ -12407,7 +12407,9 @@
     "SEC",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-01-fin-mayer-brown-molecule-digital-tool"
+   ],
    "sources": [
     {
      "label": "SEC 無異議函頁面（Molecule AG）",
@@ -15408,7 +15410,7 @@
    ],
    "holding": "・行銷：結算機構須建立行銷合規計畫，防止欺罔或濫用性行銷；禁止暗示衍生性商品交易適合所有人、針對未成年人之廣告及高壓銷售。\n・網紅與第三人：結算機構就代其行銷之網紅及第三人負責；未揭露合作關係之網紅推廣及未附虧損風險揭露之推薦見證不得使用；部分有償招攬者可能須登記為介紹經紀商。\n・介面：於同一介面提供衍生性商品與州管博彩產品而未充分區隔及揭露者，原則上視為欺罔。\n・促銷：抽獎式獎勵、轉盤、選擇性留客獎金及部分無風險交易優惠可能違法；依交易量給予之獎勵及造市者獲利保證列為可能構成虛偽交易之風險；每項促銷活動須於推出前向 CFTC 申報，符合條件者可一個營業日快速審查。\n・開戶與資金：直接結算客戶須透過登記期貨商或介紹經紀商辦理開戶、風險揭露及洗錢防制；不得以信用卡、簽帳卡繳交保證金；客戶資金須與結算機構自有資金分離。",
    "significance": "本案為 CFTC 首度針對預測市場散戶行為訂定全面性行為規範，與其在州法訴訟中主張專屬管轄之立場相互呼應。應留意聯邦公報刊登日及意見截止日、行銷限制是否提前適用，以及新任委員就任後之立場。",
-   "editorNote": "本網頁助理 註：本則依 CoinDesk、The Block 及 Legal Sports Report 報導；CFTC 新聞稿（Release 9333-26）網址取自報導連結，本網頁助理未能開啟該頁面核對，聯邦公報刊登日與意見截止日尚待確認。",
+   "editorNote": "本網頁助理 註：本則依 CoinDesk、The Block 及 Legal Sports Report 報導；CFTC 新聞稿（Release 9333-26）網址取自報導連結，本網頁助理未能開啟該頁面核對，聯邦公報刊登日與意見截止日尚待確認。本網頁助理 註（12 月 4 日補）：依 ReadWrite、The Paypers 報導，RIN 3038-AF65 為 CFTC「預測市場；公共利益認定」最終規則之編號，The Block 將其連結於本草案或有誤植，請參見相關條目。",
    "tags": [
     "預測市場",
     "事件合約",
@@ -15419,7 +15421,8 @@
    ],
    "related": [
     "2026-11-25-fin-cftc-event-contract-reporting-rule",
-    "2026-12-03-fin-california-ag-sues-kalshi"
+    "2026-12-03-fin-california-ag-sues-kalshi",
+    "2026-12-03-fin-oira-clears-cftc-prediction-market-rule"
    ],
    "sources": [
     {
@@ -15630,6 +15633,133 @@
     }
    ],
    "addedAt": "2026-12-04T07:28:46+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-oira-clears-cftc-prediction-market-rule",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "Wisevoter（引述 POLITICO）",
+   "outletCode": "WV",
+   "date": "2026-12-03",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "依報導白宮資訊及法規事務辦公室完成審查 CFTC 預測市場「公共利益認定」最終規則，界定事件合約何時構成違法博弈",
+   "shortTitle": "白宮完成 CFTC 預測市場最終規則審查",
+   "point": "依報導 12 月 3 日放行，界定「博弈」並劃定可禁止之事件合約，刊登日未定",
+   "titleOriginal": "White House Clears CFTC Prediction Market Rule",
+   "caseRef": "RIN 3038-AF65（依 ReadWrite、The Paypers 報導）；草案 Release No. 9249-26、91 FR 35806",
+   "tldr": "CFTC 今年 6 月提出、用來決定哪些預測市場合約因「違反公共利益」（例如屬於博弈）而可被禁止的規則，11 月底已定稿送白宮審查；依報導白宮已於 12 月 3 日審查完畢，接下來只待 CFTC 在聯邦公報正式公布。",
+   "memo": "依 Wisevoter 2026 年 12 月 3 日引述 POLITICO 之報導，白宮管理及預算局所屬資訊及法規事務辦公室（OIRA）已完成美國商品期貨交易委員會（CFTC）「預測市場；公共利益認定」最終規則（RIN 3038-AF65）之第 12866 號行政命令審查。該規則源自 CFTC 2026 年 6 月 10 日提出之草案（Release No. 9249-26，91 FR 35806），擬修正 Regulation 40.11 並增訂 Part 40 附錄 F，界定「博弈」之意義及 CFTC 得以違反公共利益為由禁止事件合約上市之條件。最終規則全文、聯邦公報刊登日及生效日均尚未公布。",
+   "context": "商品交易法第 5c(c)(5)(C) 條授權 CFTC 對涉及博弈、戰爭、恐怖主義、暗殺或違法活動之事件合約，認定其違反公共利益而禁止上市。CFTC 於 2026 年 6 月 10 日提出公共利益認定規則草案，依 ReadWrite 報導共收到約 1,400 則意見，意見期至 7 月 27 日。\nCFTC 另於 10 月以暫行最終規則將運動博彩投注與賭場遊戲排除於交換定義之外（見本站 10 月 9 日條目），並於 11 月 25 日訂定事件合約資料申報最終規則、12 月 3 日提出客戶保護規則草案；同時與二十餘州就運動事件合約之管轄進行訴訟。",
+   "facts": [
+    "依 The Paypers（11 月 26 日）及 ReadWrite（11 月 29 日）報導，OIRA 審查紀錄顯示 CFTC 已將「Prediction Markets; Public Interest Determinations」最終規則（RIN 3038-AF65）送審，列為非經濟顯著規則、無法定期限。",
+    "依 Wisevoter 12 月 3 日引述 POLITICO 報導，白宮已完成該規則之審查。",
+    "依 ReadWrite 報導，該規則被描述為 CFTC 首部關於事件合約之最終規則；最終條文尚未公開，可能與草案不同。",
+    "依 The Paypers 報導，草案將「博弈」狹義界定為輪盤、撲克等機會或技巧遊戲，多數運動合約可續交易；44 州檢察總長於 11 月 20 日表示反對 CFTC 之預測市場規則制定。",
+    "依 Wisevoter 報導，CFTC 目前僅主席 Michael Selig 一人在任，國會民主黨預料將就本規則與其交鋒。"
+   ],
+   "issues": [
+    "CFTC 以規則界定「博弈」並保留運動事件合約，是否強化其在州法訴訟中之聯邦專屬管轄主張？",
+    "在委員會僅一人在任之情況下通過重大最終規則之正當性與後續被挑戰之風險。",
+    "最終規則對純機會型、賭場式合約之處理，與 10 月暫行最終規則之關係。"
+   ],
+   "holding": "・依報導，最終規則訂定 CFTC 以違反公共利益為由禁止事件合約之條件，並定義「博弈」。\n・依 ReadWrite 對草案之解讀，草案對運動賽果、晉級及個人或球隊統計數據合約採較有利之評價，純機會型、賭場式遊戲則極可能遭禁止。\n・草案擬修正 Regulation 40.11 並增訂 Part 40 附錄 F。\n・最終條文及其與草案之差異，待聯邦公報刊登後方能確認。",
+   "significance": "OIRA 審查為規則公布前之最後程序，CFTC 可隨時於聯邦公報刊登。最終規則將成為 CFTC 與各州就運動事件合約定性爭議之核心依據，應留意刊登日、生效日、與草案之差異，以及州政府或國會是否提起挑戰。",
+   "editorNote": "本網頁助理 註：OIRA 完成審查之消息僅見於 Wisevoter 引述 POLITICO 之報導，本網頁助理未能開啟 reginfo.gov 審查紀錄核對審查完成日及結論；規則名稱、RIN 及草案文號取自 ReadWrite 與 The Paypers 報導。本站 12 月 3 日 CFTC 客戶保護草案條目所引 The Block 報導，稱 RIN 3038-AF65 於 12 月 2 日標示審查完成，該 RIN 依上開報導應屬本則公共利益認定規則，兩者或為同一審查事件，日期以官方紀錄為準。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "博弈",
+    "公共利益認定",
+    "CFTC",
+    "OIRA",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-cftc-dco-customer-protection-nprm"
+   ],
+   "sources": [
+    {
+     "label": "Wisevoter 報導（引述 POLITICO）",
+     "url": "https://wisevoter.com/world/us/2026/12/03/white-house-clears-cftc-prediction-market-rule",
+     "official": false
+    },
+    {
+     "label": "ReadWrite 報導（最終規則送白宮審查）",
+     "url": "https://readwrite.com/cftc-sends-final-prediction-market-rule-to-white-house-with-pure-chance-games-in-its-sights/",
+     "official": false
+    },
+    {
+     "label": "The Paypers 報導",
+     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/cftc-sends-prediction-market-rule-to-the-white-house-for-review",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T23:31:54+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-mayer-brown-molecule-digital-tool",
+   "court": "SEC",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "Free Writings & Perspectives（Mayer Brown）",
+   "outletCode": "MB",
+   "date": "2026-12-01",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Evan Eldridge、Liz Walsh（Mayer Brown）",
+   "title": "評論：Mayer Brown 分析 SEC 對 Molecule 科研代幣之無異議函如何適用「數位工具」框架",
+   "shortTitle": "評論：Mayer Brown 析 Molecule 無異議函",
+   "point": "認為代幣搭配傳統股權募資之雙軌結構，可作發行人規劃藍本",
+   "titleOriginal": "SEC No-Action Letter Applies the “Digital Tool” Framework to Research-Funding Tokens",
+   "caseRef": "",
+   "tldr": "Mayer Brown 律師分析 SEC 公司財務部 11 月 24 日給瑞士 Molecule 公司的無異議函：科研專案代幣只提供會員、存取等功能，沒有分紅、股權或治理權，所以被當成「數位工具」而非證券；若研究有成要募資，另外依法發行股權。作者認為這是想把功能型代幣和傳統股權募資結合的發行人可參考的路線圖。",
+   "memo": "Mayer Brown 律師 Evan Eldridge、Liz Walsh 於 2026 年 12 月 1 日撰文分析美國證券交易委員會（SEC）公司財務部 2026 年 11 月 24 日致 Molecule AG 之無異議函。該函表示，Molecule 美國子公司 LabsCo 於所述條件下發行科研專案代幣而未依證券法第 5 條註冊、亦未依證券交易法第 12(g) 條登記者，幕僚將不建議執法。作者指出，申請函援引 2026 年 3 月之解釋性指引，主張代幣不具股權、收益或治理權且不承諾供給，屬非證券之「數位工具」；鎖定代幣不構成認購股權之權利，股權募資另依註冊或豁免辦理。作者認為幕僚雖未明示採納該定性，該申請函仍可作為功能型代幣搭配傳統股權募資之規劃藍本。",
+   "context": "SEC 於 2026 年 3 月發布解釋性指引，認為具實際功能（如會員資格、票券、憑證、所有權或身分證明）之「數位工具」不屬證券，並將質押收據代幣與可贖回包裝代幣列為非證券。本站已於 11 月 24 日收錄 SEC 對 Molecule 之無異議函本身。\nMolecule 自 2018 年起主導 Molecule Protocol，以區塊鏈資助、治理及商業化生技研究之智慧財產權，採「Coin-to-Company」模式。",
+   "facts": [
+    "本文於 2026 年 12 月 1 日發表於 Mayer Brown 之 Free Writings & Perspectives 部落格。",
+    "無異議函由 SEC 公司財務部幕僚於 2026 年 11 月 24 日發出。",
+    "結構採雙實體：LabsCo（德拉瓦州有限責任公司）發行代幣、持有專案智慧財產權並主導研究；UNA（懷俄明州非營利非法人社團形式之研究 DAO）成員限於代幣持有人，功能限於受讓及移轉智慧財產權與責任限制。",
+    "代幣用途包括 UNA 會員憑證、協定存取、代幣門檻內容、社群活動及研究資料存取，亦以空投及任務獎勵方式發放。",
+    "持有人得自願將代幣鎖入經審計之非託管智慧合約，取得不可轉讓之鎖定代幣收據，並就研究優先順序進行僅具諮詢性質之投票。"
+   ],
+   "issues": [
+    "SEC 幕僚未明示採納「數位工具」定性，無異議函之先例價值與射程為何？",
+    "代幣與後續股權發行之連結（股權投資人須鎖定相同數量代幣）是否使代幣構成證券法第 2(a)(1) 條之「認購權」？",
+    "Howey 測試第三要件中，研發由 LabsCo 主導之事實與「消費性動機」主張之調和。"
+   ],
+   "holding": "・作者整理申請函理由：代幣不表彰 LabsCo 或 UNA 之所有權或股權，無收益或利潤分配權，不得轉換為選擇權、認股權證或認購權，無對 LabsCo 之治理權，且不承諾固定供給。\n・行銷不得提及以經營努力提升價值、價格上漲或投資報酬，亦不得提及股權發行。\n・申請函援引 United Housing Foundation v. Forman 主張購買者係基於消費性動機，Howey 測試第三要件不成立；並援引 Gwozdzinsky v. Zell/Chilmark Fund 主張鎖定機制無預定數量、履約價格或期間，不構成認購權。\n・股權募資僅於研究有實質進展且 LabsCo 獨立決定商業化時，依註冊或豁免辦理，代幣持有人無優先配售權。\n・作者結論：幕僚回覆雖未明示採納申請人之「數位工具」定性，申請函仍提供功能型代幣搭配傳統股權募資之規劃藍本。",
+   "significance": "本文顯示 SEC 幕僚已在個案中適用 2026 年 3 月解釋性指引之數位工具框架，為科研、DeSci 等以代幣募集社群參與、另以股權募資之結構提供參考；惟無異議函屬幕僚立場且高度依賴申請事實，後續應觀察是否有類似個案或 SEC 正式規則納入。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。本網頁助理 註：作者所屬事務所係依部落格網站頁尾認定；文中所稱 2026 年 3 月解釋性指引之正式文號，原文未載明。",
+   "tags": [
+    "加密資產",
+    "代幣",
+    "數位工具",
+    "無異議函",
+    "證券定性",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-24-fin-sec-molecule-no-action"
+   ],
+   "sources": [
+    {
+     "label": "SEC 無異議函頁面（Molecule AG）",
+     "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/molecule-ag-112426",
+     "official": true
+    },
+    {
+     "label": "Mayer Brown 分析（Free Writings & Perspectives）",
+     "url": "https://www.freewritings.law/2026/12/sec-no-action-letter-applies-the-digital-tool-framework-to-research-funding-tokens/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-04T23:31:54+08:00"
   }
  ],
  "agenda": [
@@ -16556,7 +16686,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "第六巡迴上訴法院 12 月 1 日駁回 Kalshi 就俄亥俄州、田納西州案之全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；紐約州最高法院 12 月 1 日核發部分暫時限制令，禁止 Kalshi 向紐約州境內未滿 21 歲用戶提供運動事件合約，初步禁制令依報導 2027 年 1 月 8 日審理。；加州檢察總長 12 月 2 日於州法院起訴 Kalshi，CFTC 12 月 3 日提出預測市場客戶保護規則草案。"
+   "status": "依報導白宮 12 月 3 日完成 CFTC 預測市場公共利益認定最終規則審查，待聯邦公報刊登；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。"
   },
   {
    "id": "kr-tokenised-securities",
