@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-05T07:29:47+08:00",
-  "lastRunLocal": "2026-12-05 07:29",
+  "lastRun": "2026-12-05T23:26:37+08:00",
+  "lastRunLocal": "2026-12-05 23:26",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（法規發布 1、政策動態 1）、亞太與其他 1（政策動態 1）"
+  "lastRunNote": "新增 4 則：國際組織 1（國際標準 1）、美國 1（司法案件 1）、歐盟 1（立法動態 1）、英國 1（研究報告 1）"
  },
  "items": [
   {
@@ -1201,7 +1201,8 @@
    "related": [
     "2026-10-12-fin-fsb-global-stablecoin-monitoring",
     "2026-10-15-fin-hkma-art-responsible-ai",
-    "2026-10-19-fin-fca-ai-good-poor-practice"
+    "2026-10-19-fin-fca-ai-good-poor-practice",
+    "2026-12-03-fin-boe-fca-ai-consortium-report"
    ],
    "sources": [
     {
@@ -2565,7 +2566,8 @@
     "2026-10-29-fin-kalshi-sues-missouri",
     "2026-11-02-fin-illinois-prediction-markets-injunction-appeal",
     "2026-11-12-fin-doj-cftc-sue-arkansas-prediction-markets",
-    "2026-11-24-fin-kalshi-pauses-utah"
+    "2026-11-24-fin-kalshi-pauses-utah",
+    "2026-12-04-fin-utah-court-denies-cftc-tro"
    ],
    "sources": [
     {
@@ -6105,7 +6107,8 @@
    ],
    "related": [
     "2026-10-23-fin-council-psd3-first-reading-position",
-    "2026-11-04-fin-commission-wp2027-withdraw-fida"
+    "2026-11-04-fin-commission-wp2027-withdraw-fida",
+    "2026-12-03-fin-econ-psd3-psr-second-reading"
    ],
    "sources": [
     {
@@ -13472,7 +13475,8 @@
    ],
    "related": [
     "2026-10-28-fin-utah-criminal-charges-kalshi",
-    "2026-11-24-fin-kalshi-pauses-utah"
+    "2026-11-24-fin-kalshi-pauses-utah",
+    "2026-12-04-fin-utah-court-denies-cftc-tro"
    ],
    "sources": [
     {
@@ -14170,7 +14174,8 @@
     "英國"
    ],
    "related": [
-    "2026-10-19-fin-fca-ai-good-poor-practice"
+    "2026-10-19-fin-fca-ai-good-poor-practice",
+    "2026-12-03-fin-boe-fca-ai-consortium-report"
    ],
    "sources": [
     {
@@ -15810,7 +15815,8 @@
    ],
    "related": [
     "2026-12-03-fin-oira-clears-cftc-prediction-market-rule",
-    "2026-12-03-fin-cftc-dco-customer-protection-nprm"
+    "2026-12-03-fin-cftc-dco-customer-protection-nprm",
+    "2026-12-04-fin-utah-court-denies-cftc-tro"
    ],
    "sources": [
     {
@@ -15957,6 +15963,256 @@
     }
    ],
    "addedAt": "2026-12-05T07:29:47+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-utah-court-denies-cftc-tro",
+   "court": "CFTC",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國猶他州",
+   "outlet": "DeFi Rate",
+   "outletCode": "DFR",
+   "date": "2026-12-05",
+   "eventDate": "2026-12-04",
+   "importance": 2,
+   "author": "",
+   "title": "美國聯邦地院 Shelby 法官駁回 CFTC 對猶他州官員之暫時限制令聲請，認 CFTC 未能證明《商品交易法》優先適用於猶他州反賭博法",
+   "shortTitle": "聯邦地院駁回 CFTC 對猶他州限制令",
+   "point": "12 月 4 日裁定 CFTC 欠缺勝訴可能，猶他州對 Kalshi 民事訴訟可續行",
+   "titleOriginal": "Federal Court Denies CFTC's Request For Restraining Order Against Utah Officials",
+   "caseRef": "",
+   "tldr": "美國商品期貨交易委員會（CFTC）先前告猶他州，主張聯邦法優先、州政府不能用賭博法管預測市場，並請法院先下令讓猶他州停手。聯邦法官 12 月 4 日拒絕，認為 CFTC 很難打贏，猶他州可以繼續在州法院告 Kalshi。",
+   "memo": "依 DeFi Rate 2026 年 12 月 5 日報導，美國聯邦地方法院 Robert J. Shelby 法官於 2026 年 12 月 4 日駁回美國商品期貨交易委員會（CFTC）對猶他州官員所提暫時限制令聲請，該聲請旨在阻止猶他州於州法院對 Kalshi 提起之民事訴訟。法院認定 CFTC 未能證明其主張《商品交易法》優先適用於猶他州反賭博法具有勝訴可能，並以 Kalshi 運動事件合約為例，認其欠缺區別交換契約與一般賭注之經濟關聯；CFTC 得否上訴第十巡迴上訴法院，尚待觀察。",
+   "context": "CFTC 於 2026 年 10 月 26 日起訴猶他州，主張《商品交易法》賦予其對指定契約市場上市之事件合約專屬管轄，州政府不得以賭博法禁止。猶他州則於 10 月 28 日對 Kalshi 提起刑事追訴，11 月底撤回刑事案，但檢察總長另於州法院對 Kalshi 提起民事訴訟。\nShelby 法官先前於 Kalshi 起訴猶他州官員一案中已作成對猶他州有利之判決；第十巡迴上訴法院 9 月亦駁回 Kalshi 之緊急禁制令聲請，該案實體上訴仍繫屬中。",
+   "facts": [
+    "依報導，Shelby 法官於 2026 年 12 月 4 日（週五）作成意見駁回 CFTC 暫時限制令聲請。",
+    "CFTC 聲請之目的在阻止猶他州檢察總長 Derek Brown 於州法院對 Kalshi 提起之民事訴訟。",
+    "依報導，Polymarket 已停止處理源自猶他州之交易，DKeX、Fanatics Markets、FanDuel Predicts 限制猶他州用戶，Kalshi 停止接受新猶他州交易。",
+    "報導未載明本案案號。"
+   ],
+   "issues": [
+    "《商品交易法》是否對指定契約市場上市之事件合約產生排除州賭博法之優先效力？",
+    "運動事件合約是否屬於《商品交易法》上的「交換契約」（swap）？",
+    "CFTC 12 月 4 日通過之公共利益認定最終規則，能否改變法院對優先適用的判斷？"
+   ],
+   "holding": "・法院認定 CFTC 未能證明其主張《商品交易法》優先適用於猶他州反賭博法具有勝訴可能性，因此駁回暫時限制令。\n・法院認為《商品交易法》並未及於 CFTC 優先適用主張所涵蓋之整類交易。\n・法院以 Kalshi 運動事件合約為例，指其欠缺區分交換契約與一般賭注之基礎經濟關聯。",
+   "significance": "這是聯邦法院首度在 CFTC 本身作為原告、主張聯邦優先的訴訟中表態，且結論不利 CFTC，與先前紐約聯邦地院 11 月 20 日駁回 CFTC 對紐約州之限制令一致。後續可留意 CFTC 是否上訴第十巡迴、猶他州是否將民事訴訟擴及其他指定契約市場，以及 CFTC 新最終規則生效後各法院的態度。",
+   "editorNote": "本網頁助理 註：本則依 DeFi Rate 報導整理，未能取得法院裁定原文；另一則 Regulation Gaming（rg.org）報導無法開啟。報導未載明本案所屬法院之正式名稱及案號，惟 Shelby 法官為猶他州聯邦地方法院法官。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "聯邦優先",
+    "CFTC",
+    "Kalshi",
+    "猶他州",
+    "美國"
+   ],
+   "related": [
+    "2026-10-27-fin-cftc-sues-utah-prediction-markets",
+    "2026-11-27-fin-utah-drops-kalshi-criminal-charges",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "DeFi Rate 報導",
+     "url": "https://defirate.com/news/federal-court-denies-cftc-request-restraining-order-utah-officials/",
+     "official": false
+    },
+    {
+     "label": "Regulation Gaming 報導",
+     "url": "https://rg.org/news/prediction-markets/shelby-denies-cftc-tro-utah-kalshi-preemption",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T23:26:37+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-bcbs-cryptoasset-standard-review-update",
+   "court": "BCBS",
+   "kind": "國際標準",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "巴塞爾銀行監理委員會（BCBS）",
+   "outletCode": "BCBS",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "巴塞爾銀行監理委員會表示持續檢視銀行加密資產曝險審慎標準之特定要素，將於 2027 年第一季提出更新",
+   "shortTitle": "巴塞爾委員會續審加密資產曝險標準",
+   "point": "12 月 3 日稱將於 2027 年第一季公布檢視進度",
+   "titleOriginal": "Basel Committee review of prudential standard for banks' cryptoasset exposures",
+   "caseRef": "",
+   "tldr": "國際上制定銀行資本規則的巴塞爾委員會說，它還在重新檢討「銀行持有加密資產要準備多少資本」的規則中幾個特定部分，明年第一季才會公布進展。",
+   "memo": "巴塞爾銀行監理委員會（BCBS）於 2026 年 12 月 3 日發布新聞稿，表示其仍持續檢視銀行加密資產曝險審慎標準之特定要素，並將於 2027 年第一季提供工作進度更新。該新聞稿未載明檢視範圍、諮詢程序或施行日期之調整。",
+   "context": "巴塞爾委員會於 2022 年 12 月發布銀行加密資產曝險審慎處理標準，將加密資產分為第一類（代幣化傳統資產及具有效穩定機制之穩定幣）與第二類（其他加密資產，含比特幣），並訂有嚴格資本計提；原訂 2025 年 1 月 1 日施行，後延至 2026 年 1 月 1 日。\n美國、英國等主要法域並未如期採行，美國監理機關並公開要求重新檢討該標準，特別是對無須許可區塊鏈與穩定幣之處理。",
+   "facts": [
+    "新聞稿日期為 2026 年 12 月 3 日。",
+    "新聞稿僅表示委員會持續檢視標準之「特定要素」，並將於 2027 年第一季提供更新。",
+    "新聞稿未載明諮詢期限、施行日期或具體修正方向。"
+   ],
+   "issues": [
+    "檢視是否放寬無須許可區塊鏈上資產及穩定幣之資本處理？",
+    "在主要法域未採行的情況下，國際標準的一致性如何維持？"
+   ],
+   "holding": "・巴塞爾委員會繼續對銀行加密資產曝險審慎標準之特定要素進行檢視。\n・委員會預計於 2027 年第一季對外提供本項工作之更新。",
+   "significance": "此訊息顯示加密資產資本規則的修正仍未定案，各國銀行（包括台灣銀行業）持有穩定幣或代幣化資產的資本計提方向仍不確定。可留意 2027 年第一季是否發布諮詢文件，以及其對美國 GENIUS Act 下銀行穩定幣子公司的影響。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：脈絡段落有關 2022 年標準內容、延後施行及美國要求重新檢討之說明，係依本網頁助理對既有公開資訊之理解整理，非本次新聞稿內容。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "銀行資本",
+    "巴塞爾委員會",
+    "BCBS",
+    "國際"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "BIS 巴塞爾委員會新聞稿",
+     "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+     "official": true
+    },
+    {
+     "label": "巴塞爾委員會加密資產曝險標準",
+     "url": "https://www.bis.org/bcbs/publ/d579.htm",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-05T23:26:37+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-econ-psd3-psr-second-reading",
+   "court": "EU",
+   "kind": "立法動態",
+   "caseId": "eu-psd3-psr",
+   "jurisdiction": "歐盟",
+   "outlet": "Global Regulation Tomorrow（Norton Rose Fulbright）",
+   "outletCode": "RT",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-03",
+   "importance": 2,
+   "author": "",
+   "title": "歐洲議會 ECON 委員會通過並公布 PSD3 與 PSR 二讀建議，建議全會核准理事會第一讀立場",
+   "shortTitle": "歐洲議會 ECON 通過 PSD3、PSR 二讀建議",
+   "point": "依報導全會暫定 12 月 14 日表決，核准後即完成立法",
+   "titleOriginal": "ECON recommendations for second reading on proposed PSD3 and PSR",
+   "caseRef": "A10-0322/2026（PSR）；A10-0323/2026（PSD3）",
+   "tldr": "歐盟新的支付服務規則（PSD3 指令與 PSR 規則）只差最後一步。歐洲議會經濟委員會已建議全會直接接受理事會版本；如果全會 12 月中通過，整套規則就完成立法，詐騙退款等主要規定大約 2028 年底才會適用。",
+   "memo": "歐洲議會經濟及貨幣事務委員會（ECON）於 2026 年 12 月 3 日公布第二讀會建議（PSR：A10-0322/2026；PSD3：A10-0323/2026），建議全會核准理事會就《支付服務規則》（PSR）及《第三號支付服務指令》（PSD3）之第一讀立場。依報導，委員會表決結果為 PSR 45 票贊成、2 票反對，PSD3 43 票贊成、2 票反對、2 票棄權，全會暫定於 2026 年 12 月 14 日表決。PSR 於公報刊登後 20 日生效、21 個月後適用，收款人名稱核對及相關責任條款於 27 個月後適用；PSD3 轉換期間為 21 個月。",
+   "context": "執委會於 2023 年 6 月 28 日提出 PSD3 及 PSR 草案，三方協商於 2025 年 11 月 26 日達成暫定協議，ECON 於 2026 年 5 月背書協議文本。理事會於 2026 年 10 月 29 日（執委會文件記載為 28 日）以第一讀立場通過兩案。\n依歐盟二讀程序，歐洲議會核准理事會第一讀立場即完成立法；若要否決或修正，須全體議員絕對多數。",
+   "facts": [
+    "ECON 於 2026 年 12 月 3 日公布兩份第二讀會建議，內含核准理事會第一讀立場之立法決議草案。",
+    "依 The Paypers 及 FinTech Weekly 報導，委員會表決 PSR 為 45 比 2，PSD3 為 43 比 2、棄權 2；FinTech Weekly 記載表決日為 12 月 1 日。",
+    "依報導，全會暫定於 2026 年 12 月 14 日（12 月 14 至 17 日史特拉斯堡會期）表決；提出修正或否決動議之期限為 12 月 8 日 13 時。",
+    "PSR 於公報刊登後 20 日生效，21 個月後適用；第 51 條（所有轉帳之收款人名稱核對）及第 58 條（核對錯誤之責任）於 27 個月後適用。",
+    "PSD3 轉換期間 21 個月；既有電子貨幣機構得於最長 27 個月內免重新申請執照繼續營業。"
+   ],
+   "issues": [
+    "冒用支付服務業者名義詐騙之全額退款規定，對業者與消費者之風險分配是否妥適？",
+    "大型線上平台與電信業者之防詐義務能否有效執行？"
+   ],
+   "holding": "・ECON 建議歐洲議會核准理事會就 PSR 與 PSD3 之第一讀立場，不提修正。\n・依報導，PSR 要求付款人之支付服務業者於次一營業日結束前退還未經授權交易，但有客觀合理理由懷疑詐欺或重大過失者除外。\n・詐騙者冒用消費者所屬支付服務業者名義者，消費者如及時通知並報警，得獲全額退款；投資、感情及假冒警察詐騙不在此限。\n・開放銀行方面，設置授權管理儀表板；ATM 費用等須於付款前揭露；PSD3 允許商店於無消費情況下提供現金，每次上限 150 歐元。",
+   "significance": "若全會 12 月 14 日依暫定時程通過，歐盟支付服務改革即完成立法，刊登公報後進入約 21 個月的準備期，主要規定預計約 2028 年底至 2029 年初適用。後續可留意全會表決結果、公報刊登日，以及 EBA 於 2027 至 2028 年間之技術標準。",
+   "editorNote": "本網頁助理 註：ECON 表決日，FinTech Weekly 記為 12 月 1 日，Global Regulation Tomorrow 則稱建議於 12 月 3 日公布；理事會通過日，理事會文件記為 10 月 29 日、執委會文件記為 10 月 28 日。表決票數、全會日期及實體規定細節依 The Paypers 與 FinTech Weekly 報導，全會日期為暫定。",
+   "tags": [
+    "PSD3",
+    "PSR",
+    "支付服務",
+    "開放銀行",
+    "詐騙防制",
+    "歐洲議會",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-04-fin-council-adopts-psd3-psr-first-reading"
+   ],
+   "sources": [
+    {
+     "label": "歐洲議會 PSR 二讀建議全文（A10-0322/2026）",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf",
+     "official": true
+    },
+    {
+     "label": "歐洲議會 PSD3 二讀建議全文（A10-0323/2026）",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0323_EN.pdf",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 摘要",
+     "url": "https://www.regulationtomorrow.com/2026/12/econ-recommendations-for-second-reading-on-proposed-psd3-and-psr/",
+     "official": false
+    },
+    {
+     "label": "The Paypers 報導",
+     "url": "https://thepaypers.com/regulations/news/eu-parliament-committee-backs-psd3-and-psr-ahead-of-plenary-vote",
+     "official": false
+    },
+    {
+     "label": "FinTech Weekly 分析",
+     "url": "https://www.fintechweekly.com/magazine/articles/psd3-psr-final-vote-fraud-liability-timeline-2026",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T23:26:37+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-boe-fca-ai-consortium-report",
+   "court": "BOE",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "英格蘭銀行（Bank of England）",
+   "outletCode": "BOE",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "英格蘭銀行與 FCA 共組之人工智慧諮詢平台發布 2026 年報告，指出金融業依賴少數 AI 供應商並提出代理型 AI 失效控管建議",
+   "shortTitle": "英格蘭銀行 AI 諮詢平台發布 2026 報告",
+   "point": "指出金融業集中依賴少數 AI 供應商，建議代理型 AI 設定失效觸發條件",
+   "titleOriginal": "Artificial Intelligence Consortium Report 2026",
+   "caseRef": "",
+   "tldr": "英國央行和金融行為監理總署（FCA）找業界與學界組成的 AI 交流平台，交出第一份成果報告：很多金融機構都靠同幾家 AI 供應商，換不了手；能自己動作的 AI 代理要先證明測得夠、控得住才上線。報告強調這不是官方政策。",
+   "memo": "英格蘭銀行於 2026 年 12 月 3 日發布其與英國金融行為監理總署（FCA）共同設立之人工智慧諮詢平台（AI Consortium）2026 年報告。報告指出金融機構相當程度依賴少數 AI 供應商，可替代性未隨採用速度同步發展；代理型 AI 之部署應以業者能證明充分測試及有效控管為前提，完全停機未必為最安全之因應；並提出模型系統治理、自主系統失效觸發條件、供應鏈透明及跨機構依存關係監測等四項行動選項。報告明載其不代表英格蘭銀行或 FCA 之立場，亦非正式指引。",
+   "context": "AI Consortium 自 2025 年 5 月 2 日啟動第一階段，由英格蘭銀行副總裁 Sarah Breeden 與 FCA 執行董事 David Geale 共同主持，自逾 300 件申請中選出 26 名來自金融機構、科技業者與學界之成員以個人身分參與，競爭及市場管理局（CMA）、資訊專員辦公室（ICO）、財政部及 Ofcom 為觀察員。\n英國監理機關近期密集處理金融業 AI 議題，包括 FCA 12 月 1 日公布個人 AI 代理良好與不良做法，以及 FSB 10 月發布之 AI 負責任採用良好實務。",
+   "facts": [
+    "報告於 2026 年 12 月 3 日發布。",
+    "第一階段召開四次季會及工作坊，主題為生成式 AI 可解釋性與透明度、AI 邊緣情境、AI 生態系集中風險、AI 加速之金融體系傳染。",
+    "報告明載其內容不代表英格蘭銀行或 FCA 觀點，亦不應視為正式指引或未來政策方向。"
+   ],
+   "issues": [
+    "金融業對少數 AI 供應商之集中依賴，是否應納入關鍵第三方監理？",
+    "代理型 AI 之「緊急停止」機制如何兼顧停止損害與維持關鍵支付服務？"
+   ],
+   "holding": "・集中風險：許多機構依賴相對少數之供應商與能力，可替代性的發展落後於採用速度。\n・代理型 AI：部署速度應以業者能證明充分測試與有效控管為限，無法符合者應限制、重新設計或延後。\n・緊急停止：完全停機並非總是最安全的因應；人工監督須在權限、時點、介入點與備援安排均已界定且可行時才有效。\n・傳染：AI 本身不創造傳染現象，但自動化與共用技術可能改變中斷擴散的速度與路徑。\n・四項行動選項：機構層級 AI 模型系統治理、自主系統之失效觸發條件、供應鏈透明與轉換測試、跨機構監測與依存關係盤點。",
+   "significance": "報告雖非官方政策，但由英國央行與 FCA 主導，可視為英國未來 AI 監理（如關鍵第三方制度、模型風險管理）可能方向的訊號。對使用同一雲端或模型供應商的金融機構，集中風險與失效應變值得提早規劃。",
+   "editorNote": "本網頁助理 註：英格蘭銀行報告頁面僅部分讀取，主要發現依已讀取之原文段落整理。",
+   "tags": [
+    "人工智慧",
+    "代理型 AI",
+    "集中風險",
+    "英格蘭銀行",
+    "FCA",
+    "英國"
+   ],
+   "related": [
+    "2026-12-01-fin-fca-personal-ai-agents-practice",
+    "2026-10-15-fin-fsb-ai-sound-practices-final"
+   ],
+   "sources": [
+    {
+     "label": "英格蘭銀行 AI Consortium 2026 年報告",
+     "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 摘要",
+     "url": "https://www.regulationtomorrow.com/2026/12/ai-consortium-report-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-05T23:26:37+08:00"
   }
  ],
  "agenda": [
@@ -16749,6 +17005,26 @@
    "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
    "relatedId": "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
    "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "2026-12-14-eu-psd3-psr-plenary",
+   "date": "2026-12-14",
+   "court": "EU",
+   "title": "歐洲議會全會就 PSD3 與 PSR 二讀表決",
+   "note": "史特拉斯堡 12 月 14–17 日會期；依報導為暫定日期，可能變動；修正或否決動議期限為 12 月 8 日 13 時",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf",
+   "relatedId": "2026-12-03-fin-econ-psd3-psr-second-reading",
+   "caseId": "eu-psd3-psr"
+  },
+  {
+   "id": "tbd-bcbs-cryptoasset-standard-review-update",
+   "date": "",
+   "court": "BCBS",
+   "title": "巴塞爾委員會公布銀行加密資產曝險標準檢視進度",
+   "note": "新聞稿稱於 2027 年第一季提出，確切日期未定",
+   "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+   "relatedId": "2026-12-03-fin-bcbs-cryptoasset-standard-review-update",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -16816,7 +17092,7 @@
    "nameOriginal": "Third Payment Services Directive and Payment Services Regulation",
    "caseRef": "",
    "summary": "以 PSD3 與直接適用的 PSR 取代 PSD2 並整併電子貨幣指令，規範支付機構執照、開放銀行與詐欺防制。",
-   "status": "依 Global Regulation Tomorrow 報導，理事會已於第一讀會通過 PSD3 與 PSR（10 月 29 日發布聲明），待歐洲議會全會通過後刊登公報。"
+   "status": "理事會已於第一讀會通過 PSD3 與 PSR；歐洲議會 ECON 於 12 月 3 日公布二讀建議，建議核准理事會立場，依報導全會暫定 12 月 14 日表決，通過即完成立法。"
   },
   {
    "id": "eurosystem-digital-euro-tokenisation",
@@ -16893,7 +17169,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，於聯邦公報刊登後 60 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，於聯邦公報刊登後 60 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。"
   },
   {
    "id": "kr-tokenised-securities",
