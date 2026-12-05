@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-05T07:02:34+08:00",
-  "lastRunLocal": "2026-12-05 07:02",
+  "lastRun": "2026-12-05T23:00:34+08:00",
+  "lastRunLocal": "2026-12-05 23:00",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 7 則：ECtHR 1（補 12 月 1 日烏克蘭兒童案）、ICC 1、EJIL 評論 3、Opinio Juris 評論 2；國際刑事法院、國際法院新聞稿頁與歐洲人權法院官網仍無法讀取，締約國大會成果待下次補充"
+  "lastRunNote": "新增 3 則：ICC 1、其他 1（補 12 月 1 日 DAWN 陳報）、Opinio Juris 評論 1；網頁讀取權限受限，多數法院官網未能直接讀取，締約國大會閉幕成果待下次補充"
  },
  "items": [
   {
@@ -8502,7 +8502,8 @@
     "2026-11-27-oj-gambia-myanmar-compensation",
     "2026-12-02-ejil-gambia-myanmar-reparation-observations",
     "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
-    "2026-12-04-oj-gambia-myanmar-citizenship"
+    "2026-12-04-oj-gambia-myanmar-citizenship",
+    "2026-12-03-oj-gambia-myanmar-duty-to-punish"
    ]
   },
   {
@@ -9783,7 +9784,8 @@
    "related": [
     "2026-10-13-other-sdny-icc-sanctions-injunction",
     "2026-10-09-icc-us-sanctions",
-    "2026-11-25-oj-netherlands-host-state-icj-icc"
+    "2026-11-25-oj-netherlands-host-state-icj-icc",
+    "2026-12-01-other-dawn-icc-referrals-trump-rubio"
    ],
    "addedAt": "2026-11-25T06:59:10+08:00"
   },
@@ -9980,7 +9982,8 @@
    ],
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-11-20-ejil-gambia-myanmar-intent-change-part1"
+    "2026-11-20-ejil-gambia-myanmar-intent-change-part1",
+    "2026-12-03-oj-gambia-myanmar-duty-to-punish"
    ],
    "addedAt": "2026-11-25T22:59:19+08:00"
   },
@@ -10778,7 +10781,8 @@
    "related": [
     "2026-11-29-icc-judicial-vetting-ap-investigation",
     "2026-11-27-oj-asp25-guide",
-    "2026-12-01-icc-asp25-judicial-election"
+    "2026-12-01-icc-asp25-judicial-election",
+    "2026-12-04-icc-asp25-general-debate-sanctions"
    ]
   },
   {
@@ -11310,6 +11314,214 @@
     "2026-12-02-ejil-gambia-myanmar-reparation-observations"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
+  },
+  {
+   "id": "2026-12-01-other-dawn-icc-referrals-trump-rubio",
+   "court": "OTHER",
+   "kind": "其他",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "title": "美國人權團體 DAWN 向國際刑事法院檢察官提出兩份陳報，請求對川普與魯比歐聲請逮捕令：一指控協助加薩罪行，一指控以制裁妨害司法",
+   "shortTitle": "DAWN 請 ICC 對川普、魯比歐聲請逮捕令",
+   "point": "一份指控協助以色列在加薩的罪行，另一份依第 70 條指控以制裁報復妨害司法",
+   "titleOriginal": "DAWN submissions to the ICC Office of the Prosecutor regarding Donald Trump and Marco Rubio (Article 15 and Article 70 of the Rome Statute)",
+   "caseRef": "",
+   "tldr": "總部在華府的人權團體 DAWN 12 月 1 日宣布，向國際刑事法院檢察官辦公室遞交兩份資料，請檢察官考慮對美國總統川普和國務卿魯比歐聲請逮捕令：一份說他們協助以色列在加薩犯罪，另一份說美國制裁法院人員是在妨害法院司法。民間陳報不會自動開啟調查，法院也未公開回應。",
+   "memo": "美國人權團體「阿拉伯世界民主組織」（DAWN）於 2026 年 12 月 1 日宣布向國際刑事法院檢察官辦公室提出兩份陳報：其一依羅馬規約第 15 條，主張美國總統川普及國務卿魯比歐以解除炸彈出口限制、以緊急權限規避國會審查對以色列軍售及資助加薩人道基金會等方式，協助以色列在加薩之種族滅絕、危害人類罪及戰爭罪，請求擴大巴勒斯坦情勢調查並聲請逮捕令；其二依第 70 條，主張美國對法院法官、檢察官及提供證據之人權工作者實施制裁，構成妨害司法之罪。據報導，法院未就該陳報公開表示意見。",
+   "context": "美國自 2025 年 2 月起以行政命令制裁國際刑事法院人員，2026 年 10 月 9 日擴及法院整體，過渡期至 2027 年 4 月 7 日屆滿。DAWN 等團體於同年 7 月在紐約南區聯邦地院起訴，11 月 23 日取得永久禁制令，禁止以服務禁止條款限制其向法院提供以言論為主的協助（見本站 11 月 24 日一則）。\n巴勒斯坦於 2015 年加入羅馬規約，法院前審分庭 2021 年認定其屬地管轄及於加薩與西岸；美國與以色列均非締約國。DAWN 曾於 2025 年 1 月就拜登政府官員提出類似陳報，尚無公開決定。",
+   "facts": [
+    "DAWN 於 2026 年 12 月 1 日（週二）宣布提出兩份陳報，時間與在海牙舉行的第 25 屆締約國大會重疊。",
+    "第一份陳報依羅馬規約第 15 條提出，據報導援引第 25 條個人刑事責任中的協助犯理論，所列行為包括川普上任後解除前政府暫緩的 1,800 枚 2,000 磅炸彈出口、魯比歐三度動用緊急權限規避國會對軍售的審查、撥款 3,000 萬美元予加薩人道基金會，以及解除對以色列屯墾者的制裁；Common Dreams 報導其並請檢察官檢視國防部長 Hegseth 與財政部長 Bessent 的角色。",
+    "第二份陳報依第 70 條（妨害司法之罪）提出，主張對法院法官、檢察官及提供證據之人權工作者實施制裁，屬報復與恐嚇行為；DAWN 指出該罪最高可處五年有期徒刑。",
+    "據報導，美國制裁對象已包括前檢察官 Karim Khan、兩名副檢察官、18 名法官中的 9 名、聯合國特別報告員 Albanese 及三個巴勒斯坦人權團體。",
+    "IBTimes 報導法院發言人表示法院會獨立、公正審查所收陳報並予保密，但未明確表示是否針對本案；美國政府未回應媒體詢問。"
+   ],
+   "issues": [
+    "非締約國國民在締約國領域內（巴勒斯坦情勢）所為行為之屬地管轄（羅馬規約第 12 條第 2 項 a 款）。",
+    "以提供武器及資金協助他人犯罪之個人責任（第 25 條第 3 項）。",
+    "對法院人員及證人之制裁是否構成妨害司法之罪（第 70 條）。",
+    "民間陳報與檢察官依職權開始調查之關係（第 15 條）。"
+   ],
+   "holding": "陳報已遞交，檢察官辦公室尚未公開回應。民間依第 15 條提出的資料不會自動開啟調查，是否擴大巴勒斯坦情勢調查並聲請逮捕令，由檢察官辦公室評估後決定。",
+   "significance": "這是美國制裁法院整體後，首次有團體以第 70 條把制裁本身作為妨害司法罪行陳報。陳報出現在締約國大會討論如何回應制裁之際，可能加深法院與美國的對立；但實際上檢察官辦公室在制裁壓力下是否處理、何時處理，仍不確定。",
+   "editorNote": "本網頁助理 註：本則依 Common Dreams、IBTimes 及 NationofChange 報導撰寫，未能讀取 DAWN 陳報原文或其新聞稿；各報導所述援引條文略有出入（IBTimes 提及第 25 條，Common Dreams 未提及），所列金額與數字為 DAWN 所主張，報導亦表示未經查證。本則來源發布日期早於上次更新，係本次補列。以下為本網頁助理補充，非來源內容：議題欄所列第 12 條、第 25 條第 3 項為本網頁助理整理。",
+   "tags": [
+    "國際刑事法院",
+    "美國制裁",
+    "第70條",
+    "巴勒斯坦情勢",
+    "加薩",
+    "逮捕令",
+    "美國",
+    "以色列",
+    "巴勒斯坦"
+   ],
+   "sources": [
+    {
+     "label": "Common Dreams 報導",
+     "url": "https://www.commondreams.org/news/trump-rubio-hegseth-icc-war-crimes",
+     "official": false
+    },
+    {
+     "label": "IBTimes 報導",
+     "url": "https://www.ibtimes.co.uk/dawn-icc-investigate-trump-rubio-gaza-crimes-1836086",
+     "official": false
+    },
+    {
+     "label": "NationofChange 報導",
+     "url": "https://www.nationofchange.org/2026/12/04/rights-group-asks-icc-to-seek-arrest-warrants-for-trump-and-rubio/",
+     "official": false
+    },
+    {
+     "label": "Middle East Eye 報導",
+     "url": "https://www.middleeasteye.net/news/us-rights-group-asks-icc-prosecute-trump-and-rubio-over-israeli-crimes-and-sanctions",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-24-other-sdny-icc-sanctions-permanent-injunction",
+    "2026-12-04-icc-asp25-general-debate-sanctions"
+   ],
+   "addedAt": "2026-12-05T23:00:34+08:00"
+  },
+  {
+   "id": "2026-12-04-icc-asp25-general-debate-sanctions",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-03",
+   "importance": 2,
+   "title": "締約國大會一般辯論聚焦美國制裁：荷蘭稱 4 月 7 日前四個月關鍵，南非表達關切，國際特赦組織促以歐洲央行帳戶保護法院",
+   "shortTitle": "締約國大會辯論：各方研議因應美國制裁",
+   "point": "荷蘭稱 4 月 7 日制裁全面生效前四個月關鍵；國際特赦促先保護法院再談對話",
+   "titleOriginal": "25th session of the Assembly of States Parties – general debate statements (Netherlands, South Africa, Amnesty International)",
+   "caseRef": "",
+   "tldr": "國際刑事法院締約國大會在海牙進行一般辯論，美國制裁是主要話題。地主國荷蘭的部長說，到明年 4 月 7 日制裁全面生效前的四個月很關鍵，呼籲各國提前繳費、協助法院保住金流並公開發聲；南非也表示關切。國際特赦組織則要求各國先保護法院，例如協助法院在歐洲央行開戶，之後才談與美國對話。",
+   "memo": "羅馬規約締約國大會第 25 屆會議於 2026 年 12 月 3 日至 4 日一般辯論期間，地主國荷蘭部長 Tom Berendsen 表示，美國對國際刑事法院之制裁將於 2027 年 4 月 7 日全面生效，其前四個月至為關鍵，荷蘭以撤回既有制裁、防止新制裁、維護法院獨立及保護人員為目標，任何解決方案均不得損及國際法及羅馬規約，並呼籲各國提前繳納分攤款、協助維持金融往來；南非司法部長據報亦表達關切。國際特赦組織秘書長 Callamard 則促請各國先協助法院於歐洲中央銀行開立帳戶並啟動阻斷法令，再與美方對話。",
+   "context": "美國於 2026 年 10 月 9 日將制裁擴及國際刑事法院整體，並給予約 180 日過渡期，至 2027 年 4 月 7 日屆滿。第 25 屆締約國大會因此由紐約移至海牙，於 11 月 30 日開幕、預定 12 月 7 日閉幕（見本站 11 月 30 日一則），會前即有締約國以「對話」換取美方讓步的提案流傳。",
+   "facts": [
+    "荷蘭部長 Tom Berendsen 於 12 月 3 日在大會發言，表示荷蘭自美國實施制裁以來與法院保持密切聯繫，法院維持運作的努力令人印象深刻，但任務艱鉅且無簡單解方。",
+    "Berendsen 指出各方措施包括接洽服務供應商、與在地夥伴研擬長期方案，以及歐盟層面行動：歐洲理事會重申歐盟準備採取行動，並請歐盟執委會保護法院。",
+    "Berendsen 列出四項目標：撤回最近的制裁、防止新制裁、維護法院獨立、保護官員及非政府組織人員免受威脅；並強調任何解決方案不得損及國際法及羅馬規約，呼籲各國提前繳款、協助確保金融往來並公開發聲。",
+    "國際特赦組織秘書長 Agnès Callamard 於 12 月 3 日發言，要求各國「一磚一瓦」捍衛法院、不妥協也不姑息；主張應先採取有效保護措施，再與美國等威脅法院者對話。",
+    "Callamard 建議法院依歐洲中央銀行章程第 23 條立即申請在歐洲央行開立主權帳戶，歐盟成員國應在 12 月 17 日歐盟執委會會議前表態支持，之後再啟動歐盟及各國阻斷法令並處理企業過度遵循問題。",
+    "據 Wisevoter 轉引 Voice of the Cape 報導，南非司法部長 Mmamoloko Kubayi 於 12 月 4 日報導之發言中對美國制裁表示關切，並重申支持國際刑事司法與問責。"
+   ],
+   "issues": [
+    "締約國如何在維護司法獨立（羅馬規約第 40 條）與減輕制裁衝擊之間取捨。",
+    "歐洲中央銀行帳戶與歐盟阻斷法令能否保障法院金融運作。",
+    "締約國與美國「對話」是否會以修改羅馬規約或限縮管轄為代價。"
+   ],
+   "holding": "一般辯論已進行，大會預定 12 月 7 日閉幕；有關制裁的結論文件、預算及總括決議內容尚待公布。",
+   "significance": "各方發言顯示締約國正以 2027 年 4 月 7 日為期限，尋求金融與法律上的保護措施，同時對是否與美方談判仍有分歧。12 月 17 日歐盟執委會的討論及大會閉幕時通過的決議，將是觀察重點。",
+   "editorNote": "本網頁助理 註：荷蘭部長發言依荷蘭政府官網所載講稿撰寫；國際特赦組織部分依其官網發言稿；南非部分僅有 Wisevoter 轉引之二手報導，未能讀取南非發言原文，報導中所稱美方「要求」並未具體說明，未予採用。12 月 17 日歐盟執委會會議日期係依國際特赦組織發言稿，未經官方資料核實。以下為本網頁助理補充，非來源內容：議題欄所列羅馬規約第 40 條為本網頁助理整理。",
+   "tags": [
+    "國際刑事法院",
+    "締約國大會",
+    "美國制裁",
+    "歐盟阻斷法令",
+    "歐洲中央銀行",
+    "荷蘭",
+    "南非",
+    "美國"
+   ],
+   "sources": [
+    {
+     "label": "荷蘭政府：Berendsen 部長於締約國大會發言稿",
+     "url": "https://www.government.nl/documents/2026/12/3/stetement-minister-tom-berendsen-at-the-assembly-of-state-parties-from-the-icc",
+     "official": false
+    },
+    {
+     "label": "國際特赦組織：Callamard 於締約國大會發言稿",
+     "url": "https://www.amnesty.org/en/latest/campaigns/2026/12/assembly-state-parties-hague-3-december-2026-agnes-callamard/",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導：南非表達關切",
+     "url": "https://wisevoter.com/world/2026/12/04/south-africa-concern-us-sanctions-icc",
+     "official": false
+    },
+    {
+     "label": "國際刑事法院新聞稿：第 25 屆締約國大會在海牙開幕",
+     "url": "https://www.icc-cpi.int/news/25th-session-assembly-states-parties-opens-hague",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-30-icc-asp25-opens",
+    "2026-12-01-other-dawn-icc-referrals-trump-rubio"
+   ],
+   "addedAt": "2026-12-05T23:00:34+08:00"
+  },
+  {
+   "id": "2026-12-03-oj-gambia-myanmar-duty-to-punish",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-03",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Aude Brejon（巴黎南泰爾大學 CEDIN 及巴黎第二大學 CRDH 副研究員）；Mischa Gureghian Hall",
+   "title": "作者認為：緬甸案判決以「懲治」一詞涵蓋調查、追訴與處罰，混淆了種族滅絕公約中「壓制」與狹義「懲治」兩種義務",
+   "shortTitle": "緬甸案：懲治義務與「壓制」的區分",
+   "point": "作者主張應以「壓制」涵蓋調查到處罰的全程，屬強化的手段義務，狹義處罰則為附條件結果義務",
+   "titleOriginal": "One Word Doing the Work of Four: Suppression and Punishment in The Gambia v. Myanmar; The Duty to Punish in Gambia v Myanmar and the Principle of Complementarity before the ICC",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院在緬甸案命緬甸調查並在有必要時追訴、處罰種族滅絕的行為人。作者指出，判決有時把「懲治」當成從調查到處罰的整套程序，有時又只指定罪後的處罰，兩種意思混用。作者建議改稱整套程序為「壓制」，分別適用不同標準。同日另一篇文章討論懲治義務與國際刑事法院補充性原則的關係，本站未能讀取。",
+   "memo": "Aude Brejon 於 Opinio Juris 撰文指出，國際法院 2026 年甘比亞訴緬甸案判決以「懲治」一詞同時指涉自調查、追訴至處罰之整體程序及狹義之定罪處罰，混淆種族滅絕公約中「壓制」與「懲治」兩組概念。作者主張，整體壓制義務性質上屬隨程序推進而強化之手段義務，狹義處罰則屬以充分證據及定罪為條件之結果義務；Abraham 法官及 Sebutinde 副院長以種族滅絕未經證明為由否定懲治義務之違反，就狹義處罰而言正確，就壓制義務而言則有誤。",
+   "context": "國際法院於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸對羅興亞人實施種族滅絕，並於主文命緬甸調查，且於有必要時追訴並處罰行為人（見本站 11 月 19 日一則）。2007 年波士尼亞案曾表示防止義務以種族滅絕實際發生為前提，懲治義務則以種族滅絕罪行經認定為前提。",
+   "facts": [
+    "據作者引述，判決將調查義務列為公約中具預防性質的義務（第 487 段），又在懲治部分再度提及（第 514 段）。",
+    "判決第 514 段稱懲治義務須以違反公約第 3 條經認定為前提，但在第 426、477、524、550 段又以較廣義使用「懲治」。",
+    "判決借用比利時訴塞內加爾案（禁止酷刑公約）及烏克蘭訴俄羅斯案（制止資助恐怖主義公約）中的壓制義務（第 514 至 515、518 段），將懲治義務描述為調查、追訴與處罰的一組義務（第 508 段），並及於指揮官（第 525 段）。",
+    "判決主文第 646 段第 7 項命緬甸調查，並於有必要時追訴與處罰。"
+   ],
+   "issues": [
+    "種族滅絕公約第 1 條、第 4 條至第 6 條下「懲治」義務的範圍與性質。",
+    "調查義務屬預防義務或懲治義務，及其是否以種族滅絕經認定為前提。",
+    "手段義務與結果義務的區分在壓制與處罰階段的適用。"
+   ],
+   "holding": "・Brejon（12 月 3 日）：公約英文本標題與第 8 條使用「懲治」與「壓制」，法文本則在標題與第 8 條用「répression」、第 1 條用「punir」；作者建議以「壓制」指稱從調查到處罰的全程。\n・判決用語不一致：第 514 段採狹義，其他段落採廣義；判決借用其他公約的壓制義務，構成一組調查、追訴與處罰的義務。\n・依波士尼亞案「區分而相連」的說法，壓制義務具有預防義務的手段性質，且隨程序接近終點而強化；其中狹義處罰則是以充分證據（第 517 段）及無罪推定經定罪推翻為條件的結果義務。第 517 段近於德國的起訴法定原則，第 518 段則容許法國式的起訴裁量。\n・Abraham 法官與 Sebutinde 副院長以種族滅絕未經證明為由否定懲治義務之違反，作者認為就狹義處罰正確、就壓制義務則有誤；判決同時把調查列為預防義務、又由懲治義務導出，並視懲治義務為獨立義務，存在內在張力。\n・Gureghian Hall（12 月 3 日）：討論懲治義務與國際刑事法院補充性原則的關係，本站未能讀取，未予摘要。",
+   "significance": "Brejon 認為本判決首度賦予懲治義務實質的國內內容，但沿用單一用語會模糊各義務的區別，主張明確使用「壓制」一詞，讓各項義務分別依其規範判斷。此一區分將影響緬甸履行判決及其他種族滅絕案件中第三國義務的評估。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：本則合併 Opinio Juris 同日兩篇討論緬甸案懲治義務的文章撰寫；僅依 Brejon 一文撰寫摘要，Mischa Gureghian Hall〈The Duty to Punish in Gambia v Myanmar and the Principle of Complementarity before the ICC〉因無法讀取全文而未逐篇摘要，其作者服務機構亦未能確認。判決段落係依作者引述，未逐一核對判決全文。",
+   "tags": [
+    "種族滅絕公約",
+    "懲治義務",
+    "防止義務",
+    "補充性原則",
+    "國際法院",
+    "國際刑事法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文（Brejon）",
+     "url": "https://opiniojuris.org/2026/12/03/one-word-doing-the-work-of-four-suppression-and-punishment-in-the-gambia-v-myanmar/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Gureghian Hall，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/03/the-duty-to-punish-in-gambia-v-myanmar-and-the-principle-of-complementarity-before-the-icc/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-25-oj-gambia-myanmar-duty-to-prevent"
+   ],
+   "addedAt": "2026-12-05T23:00:34+08:00"
   }
  ],
  "agenda": [
@@ -11585,6 +11797,16 @@
    "url": "https://www.echr.coe.int/w/ukrainian-helsinki-human-rights-union-on-behalf-of-ten-ukrainian-children-v.-russia-2",
    "relatedId": "2026-12-01-ecthr-ukrainian-children-crimea",
    "caseId": ""
+  },
+  {
+   "id": "2027-04-07-other-us-sanctions-icc-full-effect",
+   "date": "2027-04-07",
+   "court": "OTHER",
+   "title": "美國對國際刑事法院整體制裁過渡期屆滿",
+   "note": "荷蘭部長於締約國大會稱此前四個月為關鍵期",
+   "url": "https://www.government.nl/documents/2026/12/3/stetement-minister-tom-berendsen-at-the-assembly-of-state-parties-from-the-icc",
+   "relatedId": "2026-12-04-icc-asp25-general-debate-sanctions",
+   "caseId": "us-sanctions-icc"
   }
  ],
  "archives": [],
@@ -11697,7 +11919,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "美國紐約南區聯邦地院 11 月 23 日永久禁止對言論形式的服務執行制裁命令；締約國大會 11 月 30 日在海牙開幕，研議以央行機制及歐盟阻斷法令因應 2027 年 4 月全面生效的制裁。"
+   "status": "締約國大會 12 月初一般辯論聚焦因應 2027 年 4 月 7 日全面生效的制裁，荷蘭等國呼籲維護法院獨立與金融往來；DAWN 另以制裁構成妨害司法為由向檢察官提出陳報。"
   },
   {
    "id": "icc-governance",
