@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-05T23:26:37+08:00",
-  "lastRunLocal": "2026-12-05 23:26",
+  "lastRun": "2026-12-06T07:27:03+08:00",
+  "lastRunLocal": "2026-12-06 07:27",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：國際組織 1（國際標準 1）、美國 1（司法案件 1）、歐盟 1（立法動態 1）、英國 1（研究報告 1）"
+  "lastRunNote": "新增 2 則：美國 1（政策動態 1）、西班牙 1（執法案件 1）"
  },
  "items": [
   {
@@ -6754,7 +6754,8 @@
    ],
    "related": [
     "2026-10-26-fin-occ-ripple-trust-bank-final",
-    "2026-11-24-fin-occ-payoneer-trust-bank-conditional"
+    "2026-11-24-fin-occ-payoneer-trust-bank-conditional",
+    "2026-12-05-fin-occ-payward-trust-bank-conditional"
    ],
    "sources": [
     {
@@ -12216,7 +12217,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-09-fin-coinbase-occ-final-trust-charter"
+    "2026-11-09-fin-coinbase-occ-final-trust-charter",
+    "2026-12-05-fin-occ-payward-trust-bank-conditional"
    ],
    "sources": [
     {
@@ -15816,7 +15818,8 @@
    "related": [
     "2026-12-03-fin-oira-clears-cftc-prediction-market-rule",
     "2026-12-03-fin-cftc-dco-customer-protection-nprm",
-    "2026-12-04-fin-utah-court-denies-cftc-tro"
+    "2026-12-04-fin-utah-court-denies-cftc-tro",
+    "2026-12-04-fin-spain-dgoj-kalshi-fine-ban"
    ],
    "sources": [
     {
@@ -15887,7 +15890,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-02-fin-occ-gould-usd1-issuer-review"
+    "2026-12-02-fin-occ-gould-usd1-issuer-review",
+    "2026-12-05-fin-occ-payward-trust-bank-conditional"
    ],
    "sources": [
     {
@@ -16213,6 +16217,142 @@
     }
    ],
    "addedAt": "2026-12-05T23:26:37+08:00"
+  },
+  {
+   "id": "2026-12-05-fin-occ-payward-trust-bank-conditional",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "icba-v-occ-trust-charters",
+   "jurisdiction": "美國",
+   "outlet": "CoinDesk",
+   "outletCode": "CD",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "Kraken 母公司 Payward 宣布獲 OCC 附條件核准設立全國性信託公司，以提供數位資產受託保管服務",
+   "shortTitle": "OCC 附條件核准 Kraken 母公司信託銀行",
+   "point": "Payward 12 月 4 日宣布，PNTC 須符合其餘條件始得開業，開業時程未定",
+   "titleOriginal": "Kraken Parent Payward Clears Key Hurdle to Become U.S. Crypto Trust Bank",
+   "caseRef": "",
+   "tldr": "加密交易所 Kraken 的母公司 Payward 宣布，美國貨幣監理署（OCC）已附條件核准其設立「Payward National Trust Company」，未來主要提供數位資產保管與信託服務。這是 OCC 近一年核發給加密業者的又一張聯邦信託執照，但正式開業前仍須達成 OCC 的其他要求。",
+   "memo": "依 CoinDesk 2026 年 12 月 4 日及 The Block 同年 12 月 5 日報導，Kraken 母公司 Payward 於 2026 年 12 月 4 日發布新聞稿，宣布美國貨幣監理署（OCC）已附條件核准其設立全國性信託公司 Payward National Trust Company，主要提供數位資產之受託保管及相關服務；該公司須符合 OCC 其餘要求後始得開業，開業時程尚未確定。Payward 係於 2026 年 5 月提出申請，銀行政策研究所（BPI）曾以《國家銀行法》限制信託銀行業務範圍為由表示反對。",
+   "context": "OCC 自 2025 年 12 月起陸續附條件核准 Ripple、Circle、BitGo、Fidelity Digital Assets、Paxos 等業者之全國性信託銀行執照，其後 Circle（2026 年 7 月）、Ripple（10 月）、Coinbase（11 月）取得最終核准，Payoneer 亦於 11 月取得附條件核准。\n美國獨立社區銀行家協會（ICBA）於 2026 年 10 月 2 日起訴 OCC，主張核發不以受託業務為主的信託銀行執照逾越《國家銀行法》授權。\nPayward 旗下另有懷俄明州特殊目的存款機構 Kraken Financial，依報導已於 2026 年 3 月取得聯準會有限制的主帳戶。",
+   "facts": [
+    "依 CoinDesk 與 The Block 報導，Payward 於 2026 年 12 月 4 日（週五）以新聞稿宣布取得 OCC 附條件核准；報導未載明 OCC 作成核准之日期。",
+    "擬設機構為 Payward National Trust Company（PNTC）；依 The Block 引述 OCC 申請紀錄，總部登記於紐約。",
+    "Payward 於 2026 年 5 月提出申請；銀行政策研究所（BPI）於 2026 年 6 月 8 日提出反對意見書。",
+    "依 Payward 新聞稿（經報導引述），PNTC 將主要就數位資產提供受託保管及其他服務，服務對象包括機構客戶與個人客戶。",
+    "依 The Block 引述 Kraken 說明，PNTC 開業後，Kraken Prime 客戶可選擇將資產存放於 PNTC 或 Kraken Financial；開業時程將另行公布。"
+   ],
+   "issues": [
+    "主要從事數位資產保管、而非傳統受託業務的機構，是否符合《國家銀行法》對全國性信託銀行的授權範圍（BPI 異議與 ICBA 訴訟爭點）？",
+    "同一集團同時持有州特殊目的存款機構與聯邦信託執照時，監理分工與客戶資產保護如何安排？"
+   ],
+   "holding": "・OCC 附條件核准 Payward National Trust Company 之全國性信託銀行設立申請。\n・業務：主要為數位資產之受託保管及相關信託服務。\n・須符合 OCC 其餘要求後始得開業；報導未列出具體條件。\n・BPI 主張《國家銀行法》第 27 條(a)項將全國性信託銀行限於主要從事信託及受託業務之機構，據以反對本件申請。",
+   "significance": "大型加密交易所再取得聯邦信託執照之路徑，使 OCC 信託執照的適用範圍持續擴大，也增加 ICBA 訴訟結果的影響面。後續可觀察 PNTC 是否取得最終核准、OCC 是否公開核准文件與條件，以及國會民主黨對 OCC 核照（包括 World Liberty Financial 案）的監督。",
+   "editorNote": "本網頁助理 註：本則依 CoinDesk、The Block 引述 Payward 新聞稿及 Kraken 部落格之內容；截至本次更新，本網頁助理未找到 OCC 就本件發布之新聞稿或核准文件，Payward 新聞稿原頁亦未能開啟，故 eventDate 留空。",
+   "tags": [
+    "信託執照",
+    "加密資產",
+    "保管",
+    "OCC",
+    "Kraken",
+    "Payward",
+    "美國"
+   ],
+   "related": [
+    "2026-11-09-fin-coinbase-occ-final-trust-charter",
+    "2026-11-24-fin-occ-payoneer-trust-bank-conditional",
+    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter"
+   ],
+   "sources": [
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+     "official": false
+    },
+    {
+     "label": "Payward 新聞稿",
+     "url": "https://www.payward.com/press-release/payward-conditional-approval-national-trust-charter",
+     "official": false
+    },
+    {
+     "label": "BPI 對 Payward 申請之意見書",
+     "url": "https://bpi.com/bpi-comments-on-payward-national-trust-company-charter-application/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T07:27:03+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-spain-dgoj-kalshi-fine-ban",
+   "court": "OTHER",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "西班牙",
+   "outlet": "iGaming Business",
+   "outletCode": "IGB",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "西班牙博弈主管機關認定 Kalshi 未經許可經營賭博，處 500 萬歐元罰鍰並禁止四年",
+   "shortTitle": "西班牙對 Kalshi 罰 500 萬歐元禁業四年",
+   "point": "DGOJ 認定事件合約屬未經許可之賭博，屬非常嚴重違規，並命立即停止",
+   "titleOriginal": "Spain finalises €5 million Kalshi fine and four-year gambling ban",
+   "caseRef": "",
+   "tldr": "西班牙博弈監理機關（DGOJ）認定預測市場業者 Kalshi 未取得西班牙執照，就向當地民眾提供付費的事件合約，構成非法經營賭博，罰款 500 萬歐元，四年內不得在西班牙從事博弈業務或申請執照。這是美國以外監理機關把預測市場當作賭博處罰的明確案例。",
+   "memo": "依 iGaming Business 2026 年 12 月 4 日報導，西班牙社會權利、消費及 2030 議程部所屬博弈管理總局（DGOJ）公布最近半年確定之線上博弈裁罰，認定 Kalshi Inc 未取得西班牙全國性執照即向境內民眾提供付費事件合約，依《第 13/2011 號博弈管理法》構成非常嚴重違規，處 500 萬歐元罰鍰、四年內禁止從事該法規範之博弈活動（含申請執照），並命立即停止境內業務及採取封鎖措施。Kalshi 得於送達後一個月內申請行政覆議或二個月內提起行政訴訟。",
+   "context": "西班牙消費部與 DGOJ 於 2026 年 5 月 26 日宣布對 Polymarket 及 Kalshi 開啟裁罰程序，並命以封鎖網站作為暫時措施。\n美國境內，Kalshi 的運動事件合約正面臨多州以博弈法執法及聯邦與州管轄權之爭；CFTC 則於 12 月 4 日通過預測市場公共利益認定最終規則。",
+   "facts": [
+    "依報導，DGOJ 稽查人員於 2026 年 3 月 20 日以西班牙居民身分在 Kalshi 網站註冊，以信用卡存入 10 歐元並完成交易及獲得獎金。",
+    "裁罰程序於 2026 年 4 月 8 日開始；兩次送達未果後，依報導於 2026 年 5 月 26 日在西班牙官方公報（BOE）公告。",
+    "Kalshi 未於 15 個工作日內提出陳述，啟動程序之決定即視為擬議處分。",
+    "罰鍰 500 萬歐元，四年內禁止從事博弈活動，包括取得西班牙執照之資格。",
+    "本輪公布共 17 件確定裁罰、總額 4,731.2 萬歐元，其中 10 件為非常嚴重違規。",
+    "報導未載明處分作成之日期；未見 Kalshi 回應。"
+   ],
+   "issues": [
+    "以事件結果為標的之預測市場合約，在西班牙法下是否屬須取得執照之賭博活動？",
+    "在美國受 CFTC 監理之指定契約市場，於境外提供服務時應如何因應各國博弈法制？"
+   ],
+   "holding": "・DGOJ 認定 Kalshi 未取得全國性執照，向西班牙境內民眾提供付費事件合約，構成《第 13/2011 號博弈管理法》第 39 條 a 款之非常嚴重違規（依 CasinoBeats 報導之條號）。\n・處罰：500 萬歐元罰鍰；四年內禁止從事該法規範之博弈活動，包括申請執照。\n・命立即停止於西班牙之活動，並由 DGOJ 採取終局封鎖措施。\n・救濟：送達後一個月內得申請行政覆議，或二個月內提起行政訴訟。",
+   "significance": "歐洲監理機關明確把預測市場事件合約定性為賭博並施以重罰與禁業，與美國 CFTC 將其視為受聯邦監理之衍生性商品的立場形成對照，對預測市場業者的海外擴張具指標意義。後續可觀察 Kalshi 是否提起救濟，以及西班牙對 Polymarket 程序的結果。",
+   "editorNote": "本網頁助理 註：本則依 iGaming Business 及 CasinoBeats 報導；DGOJ 裁罰公布頁面本網頁助理未能開啟，處分作成日期未經官方文件確認，故 eventDate 留空。",
+   "tags": [
+    "預測市場",
+    "Kalshi",
+    "DGOJ",
+    "博弈",
+    "西班牙"
+   ],
+   "related": [
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "DGOJ 公布最近半年確定裁罰頁面",
+     "url": "https://www.ordenacionjuego.es/novedades/consumo-publica-sanciones-firmes-ultimo-semestre-materia-juego-online",
+     "official": true
+    },
+    {
+     "label": "iGaming Business 報導",
+     "url": "https://igamingbusiness.com/legal-compliance/spain-finalises-e5-million-kalshi-fine-and-four-year-gambling-ban/",
+     "official": false
+    },
+    {
+     "label": "CasinoBeats 報導",
+     "url": "https://casinobeats.com/2026/12/05/spain-fines-kalshi-e5m-and-bans-it-for-four-years-in-e47-3m-dgoj-enforcement-round/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T07:27:03+08:00"
   }
  ],
  "agenda": [
@@ -17059,7 +17199,7 @@
    "nameOriginal": "Independent Community Bankers of America v. Office of the Comptroller of the Currency (D.D.C.)",
    "caseRef": "",
    "summary": "美國獨立社區銀行家協會主張 OCC 核發不從事受託業務之全國性信託銀行執照（多為加密資產業者）逾越《國家銀行法》授權。",
-   "status": "ICBA 於 2026 年 10 月 2 日起訴，訴訟進行中；OCC 續於 10 月至 11 月最終核准 Ripple、Coinbase 之信託銀行，並於 11 月 20 日附條件初步核准 Payoneer 之 PAYO Digital Bank。"
+   "status": "ICBA 於 2026 年 10 月 2 日起訴，訴訟進行中；OCC 續於 10 月至 11 月最終核准 Ripple、Coinbase 之信託銀行，11 月 20 日附條件初步核准 Payoneer，Kraken 母公司 Payward 並於 12 月 4 日宣布獲附條件核准。"
   },
   {
    "id": "mica-stablecoin-supervision",
