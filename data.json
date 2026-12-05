@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-05T23:00:34+08:00",
-  "lastRunLocal": "2026-12-05 23:00",
+  "lastRun": "2026-12-06T06:58:32+08:00",
+  "lastRunLocal": "2026-12-06 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 3 則：ICC 1、其他 1（補 12 月 1 日 DAWN 陳報）、Opinio Juris 評論 1；網頁讀取權限受限，多數法院官網未能直接讀取，締約國大會閉幕成果待下次補充"
+  "lastRunNote": "新增 2 則：ICC 1、Opinio Juris 評論 1；多數法院官網與 EJIL:Talk! 本次無法直接讀取，改以新聞搜尋補充"
  },
  "items": [
   {
@@ -10989,7 +10989,8 @@
     }
    ],
    "related": [
-    "2026-11-30-icc-duterte-trial-opens"
+    "2026-11-30-icc-duterte-trial-opens",
+    "2026-12-05-icc-duterte-defence-ressa-expert"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11522,6 +11523,122 @@
     "2026-11-25-oj-gambia-myanmar-duty-to-prevent"
    ],
    "addedAt": "2026-12-05T23:00:34+08:00"
+  },
+  {
+   "id": "2026-12-05-icc-duterte-defence-ressa-expert",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-05",
+   "eventDate": "2026-12-04",
+   "importance": 1,
+   "title": "杜特蒂辯方聲請審判分庭不將瑞薩列為專家證人，僅容許其就親身見聞作證",
+   "shortTitle": "杜特蒂辯方反對瑞薩以專家身分作證",
+   "point": "辯方稱瑞薩欠缺專業資格且自認受害人，其意見不應被當作專家證據",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Defence submission on the expert status of witness P-1302 (Maria Ressa)",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂的律師向國際刑事法院提出書狀，要求法官不要把已出庭作證的記者瑞薩當作「專家證人」，只能把她當成就親眼所見作證的一般證人。辯方說她沒有分析網路攻擊的專業背景，又自認是杜特蒂政府的受害人，不夠中立。審判下週一繼續，檢方將傳第三名證人。",
+   "memo": "國際刑事法院檢察官訴杜特蒂案，辯方首席律師 Peter Haynes 於 2026 年 12 月 4 日向第三審判分庭提出書狀（公開版經遮蔽），請求不認定檢方證人 Maria Ressa（P-1302）為專家證人，僅就其親身見聞作為事實證人，並禁止其就被告意圖及有組織殺害體系表示意見；理由為其學經歷不足以證明具備分析網路攻擊之專業、未列入書記處專家名冊、自認為受害人而欠缺中立，且檢方未區分其陳述中之意見與事實部分。審判預定 12 月 7 日續行，由第三名檢方證人 P-1400 作證。",
+   "context": "杜特蒂案於 2026 年 11 月 30 日開審，杜特蒂就三項危害人類罪（2011 至 2019 年間與掃毒行動有關之謀殺及謀殺未遂）表示無罪。Rappler 執行長瑞薩為檢方首位證人，於 12 月 1 日至 3 日作證；前聯合國特別報告員奧爾斯頓於 12 月 4 日作證（見本站前則）。\n辯方在開審前已多次就檢方專家報告及先前錄製證詞提出異議。",
+   "facts": [
+    "瑞薩（證人代號 P-1302）於 12 月 1 日至 2 日作證約六小時，12 月 3 日結束作證；據 GMA News 報導，審判長 Joanna Korner 於其離席時稱許其為好記者。",
+    "辯方首席律師 Peter Haynes 於 12 月 4 日提出書狀，公開版經遮蔽後於 12 月 5 日經菲律賓媒體報導。",
+    "書狀指出瑞薩的學歷為英文學士及戲劇舞蹈證書，不足以證明其具備分析網路鎖定攻擊的能力，且她不在書記處的專家名冊上。",
+    "辯方主張瑞薩自認是杜特蒂政府的受害人，欠缺中立性；檢方亦未說明其陳述哪些部分屬專家意見、哪些屬事實。",
+    "辯方表示瑞薩可就個人經歷作證，但網路攻擊如何組織、由誰主導及其效果等結論應由審判分庭判斷，並請求禁止其就杜特蒂的意圖及有組織殺害體系表示意見。",
+    "據法院公共事務組通知，審判於 12 月 7 日（週一）續行，第三名檢方證人 P-1400 預計就杜特蒂任市長及總統期間的暴力模式作證。"
+   ],
+   "issues": [
+    "羅馬規約第 69 條第 4 項：證據之關聯性、證明力與可採性。",
+    "專家證人資格之認定標準，以及事實證人與專家證人之區分。"
+   ],
+   "holding": "辯方書狀已提出，審判分庭尚未就此作成決定（截至報導時）。\n檢方舉證繼續，12 月 7 日由 P-1400 作證。",
+   "significance": "瑞薩證詞中關於線上攻擊與殺害體系的部分若不被當作專家意見，其證明力將較有限。分庭如何處理此一異議，也會影響檢方後續專家證人（如 P-1400）的證據定位。",
+   "editorNote": "本網頁助理 註：未能讀取國際刑事法院網站及辯方書狀原文，本則依 GMA News 與 Daily Tribune 於 12 月 5 日之報導撰寫；兩則報導對瑞薩作證日期之描述略有不同（作證六小時於 12 月 1 至 2 日、12 月 3 日離席），本則併列之。以下為本網頁助理補充，非來源內容：議題欄所列專家證人資格問題為本網頁助理整理。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "掃毒戰爭",
+    "危害人類罪",
+    "審判",
+    "證人",
+    "專家證人"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "GMA News 報導：辯方請求不將瑞薩列為專家證人",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011768/rodrigo-duterte-s-defense-team-asks-icc-to-reject-maria-ressa-as-expert-witness/story/",
+     "official": false
+    },
+    {
+     "label": "Daily Tribune 報導",
+     "url": "https://tribune.net.ph/2026/12/05/duterte-defense-challenges-ressas-qualifications-as-icc-expert-witness",
+     "official": false
+    },
+    {
+     "label": "GMA News 報導：審判 12 月 7 日續行",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011733/rodrigo-duterte-trial-to-resume-monday-with-3rd-prosecution-witness-set-to-testify/story/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-04-icc-duterte-ressa-alston-testimony"
+   ],
+   "addedAt": "2026-12-06T06:58:32+08:00"
+  },
+  {
+   "id": "2026-12-03-oj-emotions-reasonable-commander",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-03",
+   "eventDate": "",
+   "importance": 1,
+   "title": "作者主張比例原則下的「合理軍事指揮官」標準應納入人類情感因素，以回應人工智慧決策輔助系統的挑戰",
+   "shortTitle": "合理軍事指揮官標準應考量情感",
+   "point": "作者認為情感影響情報判斷且是軍事專業的一部分，可據以界定對人工智慧的人類控制",
+   "titleOriginal": "Symposium on Emotions and International Law: Emotions and the Reasonable Military Commander Standard",
+   "caseRef": "",
+   "tldr": "國際人道法要求攻擊造成的平民損害不能「過分」超過預期軍事利益，判斷標準是「合理的軍事指揮官」會怎麼想。作者認為這個標準本來就有主觀判斷空間，而情感會影響指揮官如何理解情報、如何自我節制；在人工智慧輔助決策越來越普遍時，更應正視情感在判斷中的角色。",
+   "memo": "Aliki Semertzi（日內瓦國際及發展研究院）於 Opinio Juris 撰文主張，第一附加議定書第 51 條第 5 項第 2 款及第 57 條第 2 項第 1 款第 3 目比例原則所採之合理軍事指揮官標準，應納入情感因素理解；理由為「過分」「預期」等評價性用語本含主觀判斷空間，情感影響情報之處理，軍事訓練亦將情感管理視為專業能力，且勇氣、榮譽與憐憫等軍事倫理有助於節制，排除人類道德判斷將使倫理責任落空，於人工智慧決策輔助系統普及之際尤具意義。",
+   "context": "本文屬 Opinio Juris「情感與國際法」研討專題（2026 年 12 月 1 日起）之一篇。比例原則要求攻擊預期造成之附帶平民傷亡，不得與預期具體直接軍事利益相較為過分，實務上以「合理軍事指揮官」之判斷為準。",
+   "facts": [
+    "第一附加議定書第 51 條第 5 項第 2 款及第 57 條第 2 項第 1 款第 3 目規定攻擊之比例原則。",
+    "1987 年紅十字國際委員會議定書評注承認指揮官在比例判斷上享有相當寬的判斷餘地。",
+    "人工智慧決策輔助系統日益用於目標選定，引發人類判斷是否被取代的疑慮。"
+   ],
+   "issues": [
+    "合理軍事指揮官標準是否及如何考量指揮官之情感狀態。",
+    "人工智慧決策輔助下，「有意義的人類控制」應如何界定。"
+   ],
+   "holding": "・作者指出「過分」「預期」等用語屬評價性概念，標準本即建立於主觀判斷之上。\n・情感影響資訊處理，而不只是事實本身，因此情報的情感性處理也應納入合規評估。\n・軍事訓練與戰術將情感管理視為專業能力的一部分，情感覺察不等於冷漠抽離。\n・開戰理由會透過交戰規則影響作戰方式。\n・勇氣、榮譽、憐憫等軍事倫理支持節制；排除人類道德判斷，即排除倫理責任。",
+   "significance": "作者反對認為技術發展無可避免的「危險宿命論」，主張以判斷中的情感面向來界定人工智慧時代的人類控制。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則僅就本專題中與國際人道法比例原則直接相關之 Semertzi 一文撰寫；同專題其他文章（如 Mignot-Mahdavi 論國際人道法如何限縮暴力的情感面向、Buis 論國際法院訴訟中的情感記憶，以及關於難民、隆丁案、聯合國、衛生條例等文章）或屬範圍外、或未逐篇閱讀，未予摘要。",
+   "tags": [
+    "國際人道法",
+    "比例原則",
+    "第一附加議定書",
+    "合理軍事指揮官",
+    "人工智慧",
+    "軍事目標"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/03/emotions-and-the-reasonable-military-commander-standard/",
+     "official": false
+    }
+   ],
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Aliki Semertzi（日內瓦國際及發展研究院）",
+   "addedAt": "2026-12-06T06:58:32+08:00"
   }
  ],
  "agenda": [
@@ -11807,6 +11924,16 @@
    "url": "https://www.government.nl/documents/2026/12/3/stetement-minister-tom-berendsen-at-the-assembly-of-state-parties-from-the-icc",
    "relatedId": "2026-12-04-icc-asp25-general-debate-sanctions",
    "caseId": "us-sanctions-icc"
+  },
+  {
+   "id": "2026-12-07-icc-duterte-witness-p1400",
+   "date": "2026-12-07",
+   "court": "ICC",
+   "title": "杜特蒂案審判續行：檢方第三名證人 P-1400 作證",
+   "note": "海牙國際刑事法院第三審判分庭；證人預計就暴力模式作證",
+   "url": "https://www.icc-cpi.int/philippines/duterte",
+   "relatedId": "2026-12-05-icc-duterte-defence-ressa-expert",
+   "caseId": "icc-duterte"
   }
  ],
  "archives": [],
@@ -11897,7 +12024,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "第三審判分庭於 2026 年 11 月 30 日開審，杜特蒂就三項危害人類罪表示無罪；檢方已傳喚 Maria Ressa 與 Philip Alston 等證人，舉證程序進行中。"
+   "status": "審判進行中，檢方已傳兩名證人，12 月 7 日續傳第三名證人；辯方另聲請不將瑞薩列為專家證人。"
   },
   {
    "id": "icc-afghanistan",
