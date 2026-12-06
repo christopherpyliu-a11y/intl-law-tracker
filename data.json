@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-06T22:56:47+08:00",
-  "lastRunLocal": "2026-12-06 22:56",
+  "lastRun": "2026-12-07T06:59:06+08:00",
+  "lastRunLocal": "2026-12-07 06:59",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態（週末期間）；ICJ、ICC、美洲人權法院、ITLOS 官網及兩部落格本次無法直接讀取，改以新聞搜尋補充"
+  "lastRunNote": "新增 2 則：Opinio Juris 評論 2（皆為甘比亞訴緬甸案）；ICJ、ICC、歐洲人權法院、美洲人權法院官網及 EJIL:Talk! 本次無法直接讀取，改以新聞搜尋補充"
  },
  "items": [
   {
@@ -8503,7 +8503,9 @@
     "2026-12-02-ejil-gambia-myanmar-reparation-observations",
     "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
     "2026-12-04-oj-gambia-myanmar-citizenship",
-    "2026-12-03-oj-gambia-myanmar-duty-to-punish"
+    "2026-12-03-oj-gambia-myanmar-duty-to-punish",
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review",
+    "2026-12-06-oj-gambia-myanmar-historic-who-served"
    ]
   },
   {
@@ -9983,7 +9985,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-20-ejil-gambia-myanmar-intent-change-part1",
-    "2026-12-03-oj-gambia-myanmar-duty-to-punish"
+    "2026-12-03-oj-gambia-myanmar-duty-to-punish",
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
    ],
    "addedAt": "2026-11-25T22:59:19+08:00"
   },
@@ -10109,7 +10112,8 @@
    "addedAt": "2026-11-27T22:58:28+08:00",
    "related": [
     "2026-11-20-icj-gambia-myanmar-reactions",
-    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
    ]
   },
   {
@@ -10252,7 +10256,8 @@
    ],
    "related": [
     "2026-11-21-oj-ihl-genocide-gambia-myanmar",
-    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-06-oj-gambia-myanmar-historic-who-served"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -11639,6 +11644,139 @@
    "outletCode": "OJ",
    "author": "Aliki Semertzi（日內瓦國際及發展研究院）",
    "addedAt": "2026-12-06T06:58:32+08:00"
+  },
+  {
+   "id": "2026-12-06-oj-gambia-myanmar-asean-manila-review",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-06",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Viven Rao Krishna Moorthi（布魯塞爾自由大學博士研究生、馬來亞高等法院律師）",
+   "title": "作者主張：國際法院認定緬甸實施種族滅絕後，東協成員國負有防止、不承認與合作終止違法的國際義務，判決前四天通過的「馬尼拉檢討」應配合修正",
+   "shortTitle": "緬甸案判決後東協應修正馬尼拉檢討",
+   "point": "作者認為不干涉原則不能排除防止種族滅絕義務，恢復緬甸代表權應以履行判決為條件",
+   "titleOriginal": "ASEAN’s Legal Obligations After The Gambia v. Myanmar: Why the Manila Review Must Change",
+   "caseRef": "General List No. 178",
+   "tldr": "東協領袖在國際法院判決前四天通過一份檢討文件（馬尼拉檢討），完全沒提羅興亞人，還留下讓緬甸恢復完整參與東協的空間。作者認為，法院認定種族滅絕後，東協國家不能再以「不干涉內政」為由置身事外：依種族滅絕公約和一般國際法，它們有義務防止種族滅絕、不承認違法造成的狀態，並合作讓違法停止，所以應把緬甸是否履行判決列為恢復其地位的條件。",
+   "memo": "Viven Rao Krishna Moorthi 於 Opinio Juris 撰文主張，國際法院 2026 年 11 月 19 日認定緬甸對羅興亞人實施種族滅絕後，東協成員國之回應涉及東協憲章、種族滅絕公約及習慣國際法上之義務，非單純區域外交問題；理由為依維也納條約法公約第 31 條第 3 項 c 款解釋，東協憲章第 2 條第 2 項 j 款納入國際法，不干涉原則不能排除禁止種族滅絕之強行法義務，公約締約國負有第 1 條之防止義務，非締約國則依國家責任條款第 40 條及第 41 條負不承認、不援助及合作終止嚴重違反之義務。作者建議修正判決前四天通過之馬尼拉檢討，以緬甸履行判決作為恢復其代表權之條件。",
+   "context": "國際法院於 2026 年 11 月 19 日就甘比亞訴緬甸案作成實體判決，認定緬甸違反種族滅絕公約，並命其回復原狀或賠償、於兩年內提出報告（見本站前則）。緬甸其後表示不會完全履行判決。\n2021 年緬甸政變後，東協以「五點共識」處理緬甸問題，並限制緬甸軍政府派政治代表出席東協會議。依作者所述，東協領袖於判決前四天通過「馬尼拉檢討」，對五點共識進行檢討並作成決定。",
+   "facts": [
+    "據作者所述，馬尼拉檢討維持限制緬甸僅派非政治代表的集體決定（第 24 段），但改採「校準接觸」，緬甸若有持續具體進展即可能恢復完整代表權（第 25 段），並鼓勵個別成員國與緬甸各方接觸（第 20 段）。",
+    "馬尼拉檢討未提及羅興亞人，也未提及究責。",
+    "判決後，泰國、馬來西亞、越南等國與緬甸仍有雙邊往來，泰國為其接觸政策辯護。",
+    "東協十一國中，柬埔寨、寮國、馬來西亞、緬甸、菲律賓、新加坡、越南為種族滅絕公約締約國；汶萊、印尼、泰國、東帝汶則否。"
+   ],
+   "issues": [
+    "東協憲章第 2 條第 2 項的主權與不干涉原則，與同條 h 至 j 款法治、人權及遵守國際法原則之間如何調和（維也納條約法公約第 31 條第 3 項 c 款）。",
+    "種族滅絕公約第 1 條防止義務對第三締約國的內容與觸發時點。",
+    "非締約國依國家責任條款第 40 條、第 41 條對違反強行法所負的不承認、不援助及合作終止義務。"
+   ],
+   "holding": "・作者指出東協憲章同時規定不干涉與遵守國際法，依條約解釋應考量相關國際法規則，第 2 條第 2 項 j 款既納入國際法，不干涉原則即不能架空一般國際法義務。\n・禁止種族滅絕屬強行法，公約義務對締約國整體負擔，因此要求緬甸履行判決不構成非法干涉。\n・七個締約國依公約第 1 條負有防止義務，依波黑訴塞爾維亞案屬手段義務，於得知存在嚴重風險時即被觸發。\n・四個非締約國依國家責任條款第 40 條、第 41 條及隔離牆、佔領巴勒斯坦領土兩件諮詢意見的思路，負有不承認、不援助並合作終止違法狀態的義務。\n・作者提出四項修正：以履行判決（調查、起訴、安全返鄉）作為「持續具體進展」的判準；釐清個別接觸不包括使緬甸對被夷平地區的控制正當化的訪問；強化特使職務並納入羅興亞人議題，與包括若開軍在內的非國家行為者協商；透過東協人道援助協調中心提供跨境援助，並以不遣返原則處理流離失所問題。",
+   "significance": "作者結論是，判決命緬甸兩年內提出報告，這段期限也成為檢驗東協自身的基準；把判決要求的救濟納入馬尼拉檢討，是成員國遵守東協憲章與國際法的最低要求。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：馬尼拉檢討的段落內容、判決後各國往來情形及所引判決段落，均依作者所述，未另行核對原始文件。",
+   "tags": [
+    "種族滅絕公約",
+    "防止義務",
+    "不承認義務",
+    "強行法",
+    "對世義務",
+    "國家責任",
+    "東協",
+    "不干涉原則",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人",
+    "泰國",
+    "馬來西亞",
+    "越南",
+    "菲律賓",
+    "新加坡"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/06/aseans-legal-obligations-after-the-gambia-v-myanmar-why-the-manila-review-must-change/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-26-icj-gambia-myanmar-partial-noncompliance",
+    "2026-11-25-oj-gambia-myanmar-duty-to-prevent",
+    "2026-12-06-oj-gambia-myanmar-historic-who-served"
+   ],
+   "addedAt": "2026-12-07T06:59:06+08:00"
+  },
+  {
+   "id": "2026-12-06-oj-gambia-myanmar-historic-who-served",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-06",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Kim Christian Priemel（奧斯陸大學當代史教授）",
+   "title": "作者認為：緬甸案判決對史學與證據方法意義重大，但法官意見分裂且履行前景不明，對國際法而言可能只是代價高昂的勝利",
+   "shortTitle": "歷史學者看緬甸案：「歷史性」判決為誰服務",
+   "point": "作者指出法院證據認定較過去寬鬆，但多數僅 9 比 6，少數意見將被用來質疑判決",
+   "titleOriginal": "Who is Served by an “Historic” Decision? The Gambia v. Myanmar Case",
+   "caseRef": "General List No. 178",
+   "tldr": "很多國際法學者稱讚緬甸案是「歷史性」判決。一位歷史學者反問：對誰而言？他認為對歷史研究來說確實重要——這是國際法院第一次認定國家直接犯下種族滅絕，法院也比過去更願意從間接證據推論意圖；但法官意見分裂嚴重，若緬甸不履行、各國也不願執行，判決反而可能削弱法院與種族滅絕公約。",
+   "memo": "Kim Christian Priemel 於 Opinio Juris 撰文指出，國際法院 2026 年 11 月 19 日甘比亞訴緬甸案判決為該院首度認定國家直接負種族滅絕責任，且對證據之處理較波黑訴塞爾維亞案及克羅埃西亞訴塞爾維亞案更具彈性，對史學方法具重要意義；惟法官意見分裂，曾參與克羅埃西亞案之法官均屬少數，少數意見將削弱判決權威並被引用於南非訴以色列案等相關爭論。作者認為若當事國不接受且欠缺執行之政治意願，判決可能成為國際法之代價高昂之勝利。",
+   "context": "國際法院於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸對羅興亞人實施種族滅絕（見本站前則）。判決後多位國際法學者以「歷史性」「里程碑」形容本案。法院過去在波黑訴塞爾維亞案（2007 年）及克羅埃西亞訴塞爾維亞案（2015 年）均以「唯一合理推論」標準從行為模式推論種族滅絕意圖，且均未認定被告國直接實施種族滅絕。",
+   "facts": [
+    "本案為國際法院首次認定國家直接負有實施種族滅絕的責任。",
+    "據作者所述，曾參與克羅埃西亞訴塞爾維亞案的四名法官均屬少數；德國籍的 Nolte 法官與緬甸指派的專案法官 Kress 均提出不同意見；甘比亞指派的專案法官為 Navi Pillay。",
+    "烏克蘭訴俄羅斯、南非訴以色列及尼加拉瓜訴德國等涉及種族滅絕公約的案件仍在國際法院繫屬中。"
+   ],
+   "issues": [
+    "推論種族滅絕特定意圖的證據標準（「唯一合理推論」）與間接證據的運用。",
+    "法官意見分裂對判決權威及後續案件的影響。",
+    "欠缺執行機制時，國家間種族滅絕訴訟對受害群體的實際效益。"
+   ],
+   "holding": "・作者質疑學界稱讚判決時所說的「我們」究竟指誰。\n・對史學而言，本案首度認定國家直接負種族滅絕責任，並大量運用歷史研究；大屠殺史學可協助回答「贏得戰爭」與種族滅絕意圖能否並存的問題。\n・法院處理證據的方式較 2007 年及 2015 年兩案更具彈性；作者指出種族滅絕案件取決於證據與推論，而間接證據本是史學研究的常態，「唯一合理推論」因此是方法論問題。\n・自 1993 年以來法院逐步發展種族滅絕判例，仍在繫屬的相關案件使本案評議具有前瞻效果。\n・法官意見分裂：曾審理克羅埃西亞案的法官全屬少數，兩名德國籍法官均持不同意見，作者推測其法學養成可能影響其證據觀。\n・對法律人而言，意見分裂降低判決權威，少數意見將在國內爭論中被大量引用，特別是關於南非訴以色列案與加薩。",
+   "significance": "作者結論是，若當事國不接受判決認定、各國又缺乏執行的政治意願，國際法院將被削弱，種族滅絕公約在實務上仍無足輕重；此一代價是否值得，作者留待未來史家評斷。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：作者為歷史學者，本文兼具史學評論性質；因主要討論種族滅絕判決之證據認定與權威，依本站收錄範圍列入。法官意見分布係依作者所述，未另核對各個別意見。",
+   "tags": [
+    "種族滅絕公約",
+    "種族滅絕意圖",
+    "唯一合理推論",
+    "證據",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/06/who-is-served-by-an-historic-decision-the-gambia-v-myanmar-case/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-26-ejil-gambia-myanmar-ihl-compliance",
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
+   ],
+   "addedAt": "2026-12-07T06:59:06+08:00"
   }
  ],
  "agenda": [
