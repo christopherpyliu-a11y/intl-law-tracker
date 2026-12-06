@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-06T23:31:36+08:00",
-  "lastRunLocal": "2026-12-06 23:31",
+  "lastRun": "2026-12-07T07:23:47+08:00",
+  "lastRunLocal": "2026-12-07 07:23",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：美國 3（法規發布 1、政策動態 1、草案諮詢 1）、歐盟 2（政策動態 2）"
+  "lastRunNote": "新增 1 則：美國 1（執法案件 1）"
  },
  "items": [
   {
@@ -6357,7 +6357,8 @@
    ],
    "related": [
     "2026-10-02-fin-ofac-a7-a7a5-designation",
-    "2026-11-06-fin-ofac-canadian-msb-iran-crypto"
+    "2026-11-06-fin-ofac-canadian-msb-iran-crypto",
+    "2026-12-04-fin-fincen-mexc-order-effective-date-extended"
    ],
    "sources": [
     {
@@ -16662,6 +16663,82 @@
     }
    ],
    "addedAt": "2026-12-06T23:31:36+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-fincen-mexc-order-effective-date-extended",
+   "court": "TREAS",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "Cointelegraph",
+   "outletCode": "CT",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-04",
+   "importance": 2,
+   "author": "",
+   "title": "FinCEN 將對 MEXC Global 之資金移轉禁令生效日由 2026 年 12 月 10 日延至 2027 年 1 月 9 日，其餘內容不變",
+   "shortTitle": "FinCEN 延後 MEXC 資金移轉禁令生效",
+   "point": "12 月 4 日修正命令，生效日延至 2027 年 1 月 9 日，主要洗錢疑慮認定不變",
+   "titleOriginal": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "caseRef": "Section 9714(a), Combating Russian Money Laundering Act",
+   "tldr": "美國財政部金融犯罪執法網（FinCEN）11 月宣布禁止美國金融機構與加密貨幣交易所 MEXC Global 往來，原定 12 月 10 日生效。FinCEN 12 月 4 日把生效日往後延 30 天到 2027 年 1 月 9 日，但沒有撤銷或修改原本的認定，也未說明延後原因；MEXC 表示會繼續與 FinCEN 協商。",
+   "memo": "依 Cointelegraph 2026 年 12 月 4 日報導，美國金融犯罪執法網（FinCEN）於 2026 年 12 月 4 日修正其同年 11 月 6 日依《打擊俄羅斯洗錢法》第 9714 條所發布之命令，將禁止美國境內金融機構與塞席爾設立之可轉換虛擬貨幣交易所 MEXC Global 進行資金移轉之生效日，由 2026 年 12 月 10 日延後至 2027 年 1 月 9 日，命令其餘內容不變，亦不影響 MEXC Global 經認定為與俄羅斯不法金融有關之主要洗錢疑慮機構之地位；FinCEN 未公開說明延後理由，並受理相關當事人提出資訊。",
+   "context": "FinCEN 於 2026 年 11 月 6 日依《打擊俄羅斯洗錢法》第 9714 條（援用 31 U.S.C. 5318A 之特別措施）發布命令，認定 MEXC Global 為與俄羅斯不法金融有關之主要洗錢疑慮機構，並禁止美國金融機構從事以其為對象之資金移轉；命令於 11 月 10 日刊登聯邦公報，原定刊登後 30 日即 12 月 10 日生效。\n財政部將此行動列為「Operation Economic Outcast」的一部分。",
+   "facts": [
+    "依 Cointelegraph 與 Crypto Briefing 報導，FinCEN 於 2026 年 12 月 4 日（週五）宣布修正命令。",
+    "依 Briefs 報導，延後命令日期為 2026 年 12 月 4 日，由 FinCEN 代理局長 Jenna H. Casanova 簽署，將另刊登聯邦公報。",
+    "生效日由 2026 年 12 月 10 日延至 2027 年 1 月 9 日，命令其他條款不變。",
+    "原命令認定 2021 年 5 月至 2026 年 5 月間約 160 億至 167 億美元資金與俄羅斯不法金融、規避制裁及網路犯罪等活動有關。",
+    "依 Cointelegraph 報導，MEXC 表示用戶帳戶與服務照常運作，將持續與 FinCEN 合作尋求解決，並稱已強化金融犯罪風險控管。"
+   ],
+   "issues": [
+    "第 9714 條特別措施命令之生效日延後，是否意味主管機關與被認定機構之間存在和解或補救空間？",
+    "美國金融機構在延後期間如何安排與 MEXC Global 相關之資金移轉監控及客戶溝通？"
+   ],
+   "holding": "・FinCEN 修正 11 月 6 日命令，生效日改為 2027 年 1 月 9 日。\n・對 MEXC Global（含其美國境外子公司、分支、辦事處及繼受者）之主要洗錢疑慮認定與資金移轉禁止內容均不變。\n・FinCEN 未說明延後理由；受理 MEXC 及其他關係人提出相關資訊。",
+   "significance": "延後使美國金融機構與 MEXC 多出 30 天調整期，也顯示 MEXC 與 FinCEN 正在接觸。應留意 2027 年 1 月 9 日前 FinCEN 是否再延後、修正或撤回命令，以及延後命令刊登聯邦公報之內容。",
+   "editorNote": "本網頁助理 註：本則依 Cointelegraph、Crypto Briefing、TokenPost 及 Briefs 報導；FinCEN 延後命令 PDF 之連結取自 Cointelegraph 報導，本網頁助理未能開啟核對其全文。",
+   "tags": [
+    "洗錢防制",
+    "制裁",
+    "加密資產交易所",
+    "FinCEN",
+    "財政部",
+    "MEXC",
+    "俄羅斯",
+    "美國"
+   ],
+   "related": [
+    "2026-11-06-fin-fincen-mexc-section-9714-order"
+   ],
+   "sources": [
+    {
+     "label": "FinCEN 延後生效日命令（PDF）",
+     "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+     "official": true
+    },
+    {
+     "label": "FinCEN 原命令全文（PDF）",
+     "url": "https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf",
+     "official": true
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+     "official": false
+    },
+    {
+     "label": "Crypto Briefing 報導",
+     "url": "https://cryptobriefing.com/fincen-extends-mexc-global-prohibition-order/",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/69489",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-07T07:23:47+08:00"
   }
  ],
  "agenda": [
@@ -17493,6 +17570,16 @@
    "note": "依聯邦公報 12 月 4 日刊登後 30 日推算，以公報所載為準",
    "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
    "relatedId": "2026-12-01-fin-fed-fednow-intermediaries-final-rule",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-09-treas-mexc-order-effective",
+   "date": "2027-01-09",
+   "court": "TREAS",
+   "title": "FinCEN 對 MEXC Global 資金移轉禁令生效",
+   "note": "經 12 月 4 日修正延後；FinCEN 仍可能再調整。",
+   "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+   "relatedId": "2026-12-04-fin-fincen-mexc-order-effective-date-extended",
    "caseId": ""
   }
  ],
