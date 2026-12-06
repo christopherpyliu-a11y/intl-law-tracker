@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-06T07:27:03+08:00",
-  "lastRunLocal": "2026-12-06 07:27",
+  "lastRun": "2026-12-06T23:31:36+08:00",
+  "lastRunLocal": "2026-12-06 23:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 1（政策動態 1）、西班牙 1（執法案件 1）"
+  "lastRunNote": "新增 5 則：美國 3（法規發布 1、政策動態 1、草案諮詢 1）、歐盟 2（政策動態 2）"
  },
  "items": [
   {
@@ -10944,7 +10944,8 @@
    ],
    "related": [
     "2026-10-21-fin-occ-genius-act-final-rule",
-    "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor"
+    "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
+    "2026-12-04-fin-ncua-genius-final-rule-oira"
    ],
    "sources": [
     {
@@ -15225,7 +15226,8 @@
    ],
    "related": [
     "2026-11-30-fin-ecb-cipollone-digital-euro-tokenisation-interviews",
-    "2026-11-19-fin-digital-euro-seventh-trilogue-no-deal"
+    "2026-11-19-fin-digital-euro-seventh-trilogue-no-deal",
+    "2026-12-03-fin-ecb-epc-digital-euro-standards"
    ],
    "sources": [
     {
@@ -16353,6 +16355,313 @@
     }
    ],
    "addedAt": "2026-12-06T07:27:03+08:00"
+  },
+  {
+   "id": "2026-12-04-fin-ncua-genius-final-rule-oira",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "NewsBTC",
+   "outletCode": "NBTC",
+   "date": "2026-12-06",
+   "eventDate": "2026-12-04",
+   "importance": 2,
+   "author": "",
+   "title": "美國國家信用合作社管理局（NCUA）將 GENIUS Act 支付型穩定幣發行人最終規則送交白宮資訊及法規事務辦公室審查",
+   "shortTitle": "NCUA 穩定幣發行人最終規則送白宮審查",
+   "point": "依報導 12 月 4 日送審，距 GENIUS Act 2027 年 1 月 18 日生效不到七週",
+   "titleOriginal": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
+   "caseRef": "",
+   "tldr": "美國負責監理信用合作社的 NCUA，已把信用合作社旗下穩定幣發行子公司的最終規則送到白宮做最後審查。這套規則決定信用合作社能怎麼透過子公司發行美元穩定幣，最終條文還沒公開。",
+   "memo": "依 NewsBTC 2026 年 12 月 6 日報導，美國國家信用合作社管理局（NCUA）已於 2026 年 12 月 4 日將其依《GENIUS Act》訂定之支付型穩定幣發行人標準最終規則送交白宮資訊及法規事務辦公室（OIRA）審查。該規則適用於受聯邦保險信用合作社之穩定幣發行子公司，係延續 NCUA 2026 年 2 月之核准程序草案及同年 5 月之營運與安全標準草案；最終條文尚未公布。《GENIUS Act》依法最遲於 2027 年 1 月 18 日生效。",
+   "context": "GENIUS Act 於 2025 年 7 月 18 日簽署，要求各聯邦監理機關訂定支付型穩定幣發行人施行規則；信用合作社須透過經 NCUA 核准之發行子公司發行。\nNCUA 於 2026 年 2 月提出發行子公司核准程序草案，5 月提出營運、準備資產與贖回等標準草案。OCC 已於 10 月 21 日發布最終規則；FDIC、FinCEN 最終規則亦已於 11 月送 OIRA 審查。",
+   "facts": [
+    "依 NewsBTC 引述聯邦法規審查紀錄，NCUA 最終規則於 2026 年 12 月 4 日送交 OIRA。",
+    "依報導，本次送審之規則為 5 月草案中的營運與安全標準部分；2 月草案則涉及核准程序。",
+    "依報導，5 月草案規定贖回原則上不得逾兩個營業日，24 小時內贖回請求逾流通量 10% 時可延長至七個日曆天；最終規則是否維持尚不得而知。",
+    "依 Crypto Briefing 報導，草案限制信用合作社對發行子公司之投資，例如以資本及盈餘之 1% 為上限。",
+    "《GENIUS Act》於 2027 年 1 月 18 日或最終施行規則發布後 120 日（以較早者為準）生效。"
+   ],
+   "issues": [
+    "NCUA 能否在 GENIUS Act 生效前完成審查並公布最終規則？",
+    "信用合作社會員帳戶的股金保險，與穩定幣不得享有聯邦保險之規定如何區隔？"
+   ],
+   "holding": "・NCUA 已將支付型穩定幣發行人標準最終規則送 OIRA 審查，送審本身不代表核准任何代幣或發行計畫。\n・依報導，規則對象為受聯邦保險信用合作社之發行子公司，涵蓋準備資產、贖回、營運及安全標準。\n・依報導，5 月草案擬維持合格會員帳戶（含代幣化帳戶）之股金保險，惟支付型穩定幣本身依 GENIUS Act 第 4 條(e)項不受聯邦保險。",
+   "significance": "繼 OCC 發布、FDIC 與 FinCEN 送審之後，NCUA 亦進入最後階段，聯準會則依報導恐趕不上生效日。後續可留意 OIRA 審查完成時間、最終條文是否修改贖回期限及投資上限，以及信用合作社能否於 1 月 18 日起申請發行子公司核准。",
+   "editorNote": "本網頁助理 註：送審日期係依 NewsBTC 引述 reginfo.gov 紀錄（RRID 1618063）；本網頁助理未能直接開啟該紀錄。Crypto Briefing 報導未載明送審日期。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "NCUA",
+    "信用合作社",
+    "OIRA",
+    "美國"
+   ],
+   "related": [
+    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira"
+   ],
+   "sources": [
+    {
+     "label": "reginfo.gov OIRA 審查紀錄（NCUA 規則）",
+     "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1618063",
+     "official": true
+    },
+    {
+     "label": "NCUA 2026 年 5 月規則草案（聯邦公報）",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-18/html/2026-09915.htm",
+     "official": true
+    },
+    {
+     "label": "NewsBTC 報導",
+     "url": "https://www.newsbtc.com/regulation/genius-act-stablecoin-rules-white-house",
+     "official": false
+    },
+    {
+     "label": "Crypto Briefing 報導",
+     "url": "https://cryptobriefing.com/ncua-genius-act-stablecoin-rule-white-house",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T23:31:36+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-fed-fednow-intermediaries-final-rule",
+   "court": "FED",
+   "kind": "法規發布",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "美國聯邦準備理事會（FED）",
+   "outletCode": "FED",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "author": "",
+   "title": "美國聯準會通過 Regulation J 修正最終規則，允許銀行與信用合作社透過中介機構使用 FedNow 即時支付服務辦理跨境匯款",
+   "shortTitle": "聯準會開放 FedNow 經中介辦理跨境支付",
+   "point": "修正 Regulation J，聯邦公報刊登後 30 日生效，內容與 4 月草案一致",
+   "titleOriginal": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve's instant payments infrastructure",
+   "caseRef": "Regulation J；FR Doc. 2026-24595",
+   "tldr": "過去美國央行的即時支付系統 FedNow 一筆轉帳只能在兩家美國銀行之間完成。聯準會 12 月 1 日改規則，讓銀行可以透過代理（通匯）銀行轉接，處理跨國匯款中的國際段。",
+   "memo": "美國聯邦準備理事會於 2026 年 12 月 1 日通過 Regulation J 修正最終規則，允許美國銀行及信用合作社透過中介機構經由 FedNow 即時支付服務移轉資金，使參與者得與通匯銀行合作處理跨境支付之國際段；修正前，經 FedNow 傳送之資金移轉僅得涉及兩家美國銀行。該規則內容與 2026 年 4 月之草案一致，並於 2026 年 12 月 4 日刊登聯邦公報，自刊登後 30 日生效。",
+   "context": "FedNow 為聯準會 2023 年推出之即時支付基礎設施，其法律關係主要規範於 Regulation J（聯邦準備銀行代收支票及經 Fedwire、FedNow 之資金移轉）。\n聯準會於 2026 年 4 月 10 日刊登草案，提議允許中介機構參與 FedNow 資金移轉，以利跨境支付。",
+   "facts": [
+    "聯準會理事會於 2026 年 12 月 1 日（週二）通過最終規則。",
+    "修正前，經 FedNow 傳送之資金移轉僅能涉及兩家美國銀行。",
+    "最終規則與 2026 年 4 月草案一致。",
+    "最終規則於 2026 年 12 月 4 日刊登聯邦公報，自刊登後 30 日生效。"
+   ],
+   "issues": [
+    "中介機構參與後，FedNow 各方責任與付款完成時點如何界定？",
+    "跨境段之洗錢防制與制裁篩檢責任如何分配？"
+   ],
+   "holding": "・允許 FedNow 參與者透過中介機構移轉資金。\n・參與者得與通匯銀行合作，以 FedNow 處理跨境支付之國際段。\n・自聯邦公報刊登後 30 日生效。",
+   "significance": "此舉使 FedNow 由純國內即時支付延伸至跨境匯款鏈，與 G20 跨境支付改善路線圖及各國即時支付互連趨勢相呼應，也與穩定幣跨境支付形成競爭。後續可留意聯邦準備銀行之營運通告修訂及首批跨境服務上線時程。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：依刊登日 12 月 4 日加 30 日推算，生效日約為 2027 年 1 月 3 日，實際日期以聯邦公報所載為準。本網頁助理 註：聯邦公報全文及理事會備忘錄未能開啟，案號、意見數量等細節未經核對。",
+   "tags": [
+    "支付服務",
+    "即時支付",
+    "FedNow",
+    "跨境支付",
+    "聯準會",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "聯準會新聞稿",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+     "official": true
+    },
+    {
+     "label": "聯邦公報最終規則全文",
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+     "official": true
+    },
+    {
+     "label": "BBVA Research 金融監理週報（2026 年 12 月 4 日）",
+     "url": "https://www.bbvaresearch.com/en/publicaciones/global-financial-regulation-weekly-update-december-04-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T23:31:36+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-ecb-epc-digital-euro-standards",
+   "court": "ECB",
+   "kind": "政策動態",
+   "caseId": "eurosystem-digital-euro-tokenisation",
+   "jurisdiction": "歐盟",
+   "outlet": "歐洲中央銀行（ECB）",
+   "outletCode": "ECB",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "歐洲央行與歐洲支付委員會簽署合作備忘錄，數位歐元將沿用 EPC 之 QR Code 及收款人驗證標準",
+   "shortTitle": "歐洲央行數位歐元沿用 EPC 支付標準",
+   "point": "簽署備忘錄採用 QR Code 與收款人驗證，SEPA Request to Pay 仍在評估",
+   "titleOriginal": "ECB to reuse European Payments Council payment standards for digital euro transactions",
+   "caseRef": "",
+   "tldr": "歐洲央行跟歐洲支付委員會簽約，未來若推出數位歐元，掃 QR Code 付款和付款前核對收款人姓名，都會直接用歐洲現有的標準，讓商家和銀行不用另外開發一套。",
+   "memo": "歐洲中央銀行於 2026 年 12 月 3 日宣布與歐洲支付委員會（EPC）簽署合作備忘錄，數位歐元線上支付將沿用 EPC 之 QR Code 支付標準（適用實體店、網路及行動支付）及收款人驗證（Verification of Payee）機制，並評估沿用 SEPA Request to Pay；歐洲央行稱此安排與擬議之數位歐元規則一致，旨在降低導入成本並提供一致之支付體驗。",
+   "context": "歐洲央行於 2026 年已決定數位歐元採用 CPACE、nexo 及 Berlin Group 等開放標準。12 月 2 日發布之進度報告表示，將於 2027 年下半年與 36 家支付業者試行，發行日期待數位歐元規則通過後再定。",
+   "facts": [
+    "歐洲央行 2026 年 12 月 3 日公布與 EPC 簽署合作備忘錄。",
+    "沿用之標準為 EPC QR Code 支付標準及收款人驗證（VOP）。",
+    "歐洲央行正評估是否沿用 SEPA Request to Pay（SRTP）。",
+    "歐洲央行表示其做法與擬議之數位歐元規則一致；數位歐元能否發行仍取決於立法。"
+   ],
+   "issues": [
+    "沿用既有 SEPA 標準能否降低商家與支付服務提供者之導入成本？",
+    "數位歐元規則尚在三方協商，標準選擇是否可能隨立法內容調整？"
+   ],
+   "holding": "・數位歐元線上支付將採用 EPC QR Code 標準及收款人驗證機制。\n・SEPA Request to Pay 之沿用尚在評估。\n・目的在降低導入成本與複雜度、便利商家受理，並使歐元區支付體驗一致。",
+   "significance": "此為數位歐元技術準備中將既有歐洲支付標準納入的一步，與 12 月 2 日進度報告相銜接。後續應留意數位歐元規則三方協商結果及 2027 年試行範圍。",
+   "editorNote": "本網頁助理 註：歐洲央行頁面僅部分內容經逐字核對；其餘內容並參考 fintechnews.ch 報導。",
+   "tags": [
+    "數位歐元",
+    "CBDC",
+    "支付服務",
+    "歐洲支付委員會",
+    "歐洲央行",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-02-fin-ecb-digital-euro-progress-report"
+   ],
+   "sources": [
+    {
+     "label": "歐洲央行公告",
+     "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html",
+     "official": true
+    },
+    {
+     "label": "Fintech News Switzerland 報導",
+     "url": "https://fintechnews.ch/payments/digital-euro-payment-standards-ecb-epc/87598/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T23:31:36+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-esas-dora-ai-providers-oversight",
+   "court": "EBA",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "outlet": "Reuters（The Star 轉載）",
+   "outletCode": "RTRS",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-02",
+   "importance": 2,
+   "author": "",
+   "title": "歐盟金融監理官員表示 AI 業者未來可能被指定為 DORA 關鍵資通訊第三方服務提供者而受直接監理",
+   "shortTitle": "歐盟監理官：AI 業者可能納 DORA 直接監理",
+   "point": "12 月 2 日巴黎會議表態，尚無時程；2025 年已指定 19 家關鍵供應商",
+   "titleOriginal": "AI companies will likely come under EU financial supervision, regulators say",
+   "caseRef": "",
+   "tldr": "歐盟《數位營運韌性法》（DORA）讓監理機關可以直接監督對金融業很重要的雲端等科技供應商。歐盟監理官員 12 月 2 日在巴黎說，隨著銀行越來越依賴 AI，專門的 AI 公司未來很可能也會被列入，但還沒有時間表。",
+   "memo": "依路透社 2026 年 12 月 2 日報導，歐洲三大金融監理機關（EBA、EIOPA、ESMA）於巴黎舉行 DORA 監理兩週年會議，DORA 聯合監理主管 Marc Andries 表示 AI 業者已表達參與興趣，未來可能符合《數位營運韌性法》關鍵資通訊第三方服務提供者之指定標準，惟未提出時程；歐洲系統性風險委員會秘書處主管亦稱 AI 業者將具受評估資格。歐盟於 2025 年 11 月指定 19 家關鍵供應商，目前未含專業 AI 業者。",
+   "context": "DORA 自 2025 年 1 月 17 日適用，授權三大歐洲監理機關（ESAs）指定對金融業具關鍵性之資通訊第三方服務提供者（CTPP），並由主監理機關直接檢查。2025 年 11 月首批指定 19 家，包括 AWS、Google Cloud 與 Microsoft 之歐洲實體。\nESAs 於 2026 年 7 月曾支持 ESRB 有關前沿 AI 模型系統性資安風險之警示。",
+   "facts": [
+    "會議於 2026 年 12 月 2 日在巴黎舉行，由三大歐洲監理機關召開，檢視 DORA 監理首兩年。",
+    "依報導，Marc Andries 表示 AI 業者對加入監理表示興趣，未來可能符合指定標準，未提供時程。",
+    "依報導，ESRB 秘書處主管 Francesco Mazzaferro 稱系統性網路風險為金融體系首要系統性風險。",
+    "依 PYMNTS 報導，EBA 主席 Michaud 稱已接近確認 2026 年度首批指定；法國央行副總裁 Beau 建議將 AI 服務列為 DORA 下獨立之技術服務類別。",
+    "依報導，2025 年指定之 19 家 CTPP 目前不含專業 AI 開發業者。"
+   ],
+   "issues": [
+    "AI 模型供應商是否符合 DORA 第 31 條關鍵性指定標準？",
+    "DORA 直接監理與《人工智慧法》對通用 AI 模型之監理如何分工？"
+   ],
+   "holding": "・監理官員認為 AI 業者未來可能被指定為 DORA 關鍵第三方服務提供者，但尚無時程。\n・依報導，指定後將受聯合檢查及監理建議追蹤；金融機構仍須自行管理委外風險。\n・依報導，法國央行建議未來 DORA 檢討時將 AI 服務列為獨立類別，並考慮訂定修補程式部署期限。",
+   "significance": "若 AI 業者被納入 CTPP，將首度使 AI 模型供應商直接受歐盟金融監理，對提供金融機構 AI 服務之業者影響重大。後續可留意 2026 年度指定名單、DORA 檢討報告及 ESAs 對 AI 服務分類之立場。",
+   "editorNote": "本網頁助理 註：本則依路透社報導（經 The Star 轉載）及 PYMNTS 報導整理，為官員於會議中之發言，非正式決定；EBA 會議頁面未能開啟。",
+   "tags": [
+    "人工智慧",
+    "DORA",
+    "關鍵第三方",
+    "資安",
+    "EBA",
+    "ESMA",
+    "歐盟"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "EBA 會議頁面（DORA 監理兩週年）",
+     "url": "https://www.eba.europa.eu/publications-and-media/events/first-two-years-dora-oversight-key-european-response-context-rising-global-cyber-challenges",
+     "official": true
+    },
+    {
+     "label": "路透社報導（The Star 轉載）",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say",
+     "official": false
+    },
+    {
+     "label": "PYMNTS 報導",
+     "url": "https://www.pymnts.com/legal/2026/ai-providers-could-face-direct-eu-financial-oversight/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T23:31:36+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-fdic-it-exam-rfi-ai",
+   "court": "FDIC",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "CDO Magazine",
+   "outletCode": "CDO",
+   "date": "2026-12-02",
+   "eventDate": "2026-11-27",
+   "importance": 1,
+   "author": "",
+   "title": "美國 FDIC 就銀行資訊科技檢查程序徵詢意見，聚焦前沿 AI、代理型 AI 及量子運算等新興科技風險",
+   "shortTitle": "FDIC 就 AI 等新興科技 IT 檢查徵詢意見",
+   "point": "11 月 27 日發布、12 月 1 日刊登聯邦公報，意見期至 2027 年 1 月 15 日",
+   "titleOriginal": "FDIC Seeks Input on Bank IT Examinations, With Focus on AI and Emerging Technology Risks",
+   "caseRef": "FR Doc. 2026-24372",
+   "tldr": "美國存款保險公司（FDIC）想更新檢查銀行資訊系統的方法，公開問大家：面對先進 AI、AI 代理、量子電腦和更厲害的駭客手法，檢查人員應該怎麼看銀行的風險。這只是徵詢意見，還沒有新規定。",
+   "memo": "依 CDO Magazine 2026 年 12 月 2 日報導，美國聯邦存款保險公司（FDIC）於 2026 年 11 月 27 日發布資訊科技檢查程序徵詢意見書，並於 2026 年 12 月 1 日刊登聯邦公報，就如何更新 IT 檢查以因應前沿 AI 模型與代理型 AI 系統、第三方科技供應商、量子運算及資安威脅等新興風險徵求意見，意見期限至 2027 年 1 月 15 日；該徵詢未新增監理要求。",
+   "context": "FDIC 近年推動「適度化」監理，檢討檢查重點是否集中於重大風險。美國監理機關亦關注 AI 被用於發掘軟體漏洞及自動化攻擊對銀行之影響。",
+   "facts": [
+    "依報導，FDIC 於 2026 年 11 月 27 日發布徵詢意見書，12 月 1 日刊登聯邦公報。",
+    "徵詢範圍包括前沿 AI 模型及代理型 AI 系統、先進 AI 基礎設施、第三方科技供應商、量子運算與資安威脅。",
+    "亦詢問外部人以 AI 發掘漏洞、自動化攻擊或社交工程時，檢查人員應如何評估風險。",
+    "意見期限為 2027 年 1 月 15 日。"
+   ],
+   "issues": [
+    "IT 檢查應如何評估銀行使用及依賴先進 AI 之風險？",
+    "對社區銀行之檢查是否應更精簡並聚焦重大風險？"
+   ],
+   "holding": "・FDIC 就更新 IT 檢查程序徵求意見，聚焦 AI 及其他新興科技風險。\n・依報導，本徵詢僅蒐集意見，未導入新監理要求。",
+   "significance": "此為美國銀行監理機關少見明確將代理型 AI 及 AI 驅動資安威脅納入檢查程序檢討之舉，可與英國央行 AI 諮詢平台報告及歐盟 DORA 對 AI 業者之討論對照。後續應留意 1 月 15 日意見期屆滿後之檢查手冊修正。",
+   "editorNote": "本網頁助理 註：本則依 CDO Magazine 報導整理，聯邦公報原文未能開啟，日期與意見期限尚待以原文核對。",
+   "tags": [
+    "人工智慧",
+    "資安",
+    "檢查",
+    "量子運算",
+    "FDIC",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "FDIC 徵詢意見書（聯邦公報公開檢視版 PDF）",
+     "url": "https://public-inspection.federalregister.gov/2026-24372.pdf",
+     "official": true
+    },
+    {
+     "label": "CDO Magazine 報導",
+     "url": "https://www.cdomagazine.tech/us-federal-news-bureau/fdic-seeks-input-on-bank-it-examinations-with-focus-on-ai-and-emerging-technology-risks",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-06T23:31:36+08:00"
   }
  ],
  "agenda": [
@@ -17165,6 +17474,26 @@
    "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
    "relatedId": "2026-12-03-fin-bcbs-cryptoasset-standard-review-update",
    "caseId": ""
+  },
+  {
+   "id": "2027-01-15-fdic-it-exam-rfi-deadline",
+   "date": "2027-01-15",
+   "court": "FDIC",
+   "title": "FDIC 資訊科技檢查（AI 等新興科技）徵詢意見截止",
+   "note": "美東時間；依 CDO Magazine 報導之期限",
+   "url": "https://public-inspection.federalregister.gov/2026-24372.pdf",
+   "relatedId": "2026-12-02-fin-fdic-it-exam-rfi-ai",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-03-fed-fednow-intermediaries-effective",
+   "date": "2027-01-03",
+   "court": "FED",
+   "title": "聯準會 FedNow 中介機構跨境支付規則生效（推算）",
+   "note": "依聯邦公報 12 月 4 日刊登後 30 日推算，以公報所載為準",
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+   "relatedId": "2026-12-01-fin-fed-fednow-intermediaries-final-rule",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -17177,7 +17506,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。"
+   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -17243,7 +17572,7 @@
    "nameOriginal": "Digital euro; Pontes and Appia",
    "caseRef": "",
    "summary": "歐元體系推動數位歐元立法與試點，並以 Pontes、Appia 建構代幣化交易的央行貨幣結算基礎設施。",
-   "status": "歐洲央行 12 月 2 日發布數位歐元進度報告，2027 年下半年與 36 家支付業者展開試行，發行日期改待立法通過後公布；數位歐元立法第七輪三方協商 11 月 18 日未達協議，依報導 12 月 3 日、16 日續議；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施），11 月 24 日發布代幣化參考模型。"
+   "status": "歐洲央行 12 月 2 日發布數位歐元進度報告，2027 年下半年與 36 家支付業者展開試行，發行日期改待立法通過後公布，12 月 3 日與 EPC 簽署備忘錄沿用其 QR Code 及收款人驗證標準；數位歐元立法第七輪三方協商 11 月 18 日未達協議，依報導 12 月 3 日、16 日續議；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施），11 月 24 日發布代幣化參考模型。"
   },
   {
    "id": "uk-cryptoasset-regime",
