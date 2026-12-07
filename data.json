@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-07T06:59:06+08:00",
-  "lastRunLocal": "2026-12-07 06:59",
+  "lastRun": "2026-12-08T06:58:10+08:00",
+  "lastRunLocal": "2026-12-08 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 2 則：Opinio Juris 評論 2（皆為甘比亞訴緬甸案）；ICJ、ICC、歐洲人權法院、美洲人權法院官網及 EJIL:Talk! 本次無法直接讀取，改以新聞搜尋補充"
+  "lastRunNote": "新增 6 則：ICC 2、EJIL 評論 1、Opinio Juris 評論 3；ICJ、ICC、ECtHR、IACtHR、非洲人權法院、ITLOS 官網本次無法直接讀取，改以新聞搜尋補充"
  },
  "items": [
   {
@@ -5427,7 +5427,8 @@
    "related": [
     "2026-11-02-icj-judges-election-2026",
     "2026-11-04-ejil-icj-presidency-election",
-    "2026-11-09-ejil-icj-election-grulac"
+    "2026-11-09-ejil-icj-election-grulac",
+    "2026-12-07-oj-icj-election-conventions"
    ]
   },
   {
@@ -6594,7 +6595,8 @@
    "author": "Eric Chan（倫敦大學亞非學院 SOAS 法學院博士候選人）",
    "related": [
     "2026-11-03-icj-judges-elected-2026",
-    "2026-11-04-ejil-icj-presidency-election"
+    "2026-11-04-ejil-icj-presidency-election",
+    "2026-12-07-oj-icj-election-conventions"
    ]
   },
   {
@@ -8505,7 +8507,8 @@
     "2026-12-04-oj-gambia-myanmar-citizenship",
     "2026-12-03-oj-gambia-myanmar-duty-to-punish",
     "2026-12-06-oj-gambia-myanmar-asean-manila-review",
-    "2026-12-06-oj-gambia-myanmar-historic-who-served"
+    "2026-12-06-oj-gambia-myanmar-historic-who-served",
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
    ]
   },
   {
@@ -10457,7 +10460,8 @@
     }
    ],
    "related": [
-    "2026-11-18-ejil-bbnj-secretariat-merged-bid"
+    "2026-11-18-ejil-bbnj-secretariat-merged-bid",
+    "2026-12-07-oj-bbnj-secretariat-bids"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -10570,7 +10574,8 @@
     "2026-11-16-oj-asp-regret-not-defence",
     "2026-11-17-ejil-icc-prosecutor-election-process",
     "2026-11-29-icc-judicial-vetting-ap-investigation",
-    "2026-11-30-icc-asp25-opens"
+    "2026-11-30-icc-asp25-opens",
+    "2026-12-07-icc-asp25-concludes-contact-group"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -10995,7 +11000,8 @@
    ],
    "related": [
     "2026-11-30-icc-duterte-trial-opens",
-    "2026-12-05-icc-duterte-defence-ressa-expert"
+    "2026-12-05-icc-duterte-defence-ressa-expert",
+    "2026-12-08-icc-duterte-p1400-iglesias"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11181,7 +11187,8 @@
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-27-oj-gambia-myanmar-compensation",
     "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
-    "2026-12-04-oj-gambia-myanmar-citizenship"
+    "2026-12-04-oj-gambia-myanmar-citizenship",
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11317,7 +11324,8 @@
    ],
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-02-ejil-gambia-myanmar-reparation-observations"
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11458,7 +11466,8 @@
    ],
    "related": [
     "2026-11-30-icc-asp25-opens",
-    "2026-12-01-other-dawn-icc-referrals-trump-rubio"
+    "2026-12-01-other-dawn-icc-referrals-trump-rubio",
+    "2026-12-07-icc-asp25-concludes-contact-group"
    ],
    "addedAt": "2026-12-05T23:00:34+08:00"
   },
@@ -11593,7 +11602,8 @@
     }
    ],
    "related": [
-    "2026-12-04-icc-duterte-ressa-alston-testimony"
+    "2026-12-04-icc-duterte-ressa-alston-testimony",
+    "2026-12-08-icc-duterte-p1400-iglesias"
    ],
    "addedAt": "2026-12-06T06:58:32+08:00"
   },
@@ -11777,6 +11787,352 @@
     "2026-12-06-oj-gambia-myanmar-asean-manila-review"
    ],
    "addedAt": "2026-12-07T06:59:06+08:00"
+  },
+  {
+   "id": "2026-12-07-icc-asp25-concludes-contact-group",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-07",
+   "importance": 3,
+   "title": "國際刑事法院締約國大會第 25 屆會議閉幕，一致通過決議設立與非締約國對話的聯絡小組，但拒絕美方限縮法院權限的要求",
+   "shortTitle": "締約國大會設聯絡小組因應美國制裁",
+   "point": "至多 11 國組成、每月回報，優先爭取解除妨礙法院運作的措施，不讓步司法獨立",
+   "titleOriginal": "Assembly of States Parties concludes its twenty-fifth session",
+   "caseRef": "",
+   "tldr": "國際刑事法院 125 個締約國在海牙開完年度大會，最後一天（12 月 7 日）一致通過決議，成立一個最多 11 國的聯絡小組，去和美國等非締約國對話，目標是先讓威脅法院運作的制裁鬆綁；但大會沒有接受美方希望限制法院追訴政治、軍事領袖的要求。法院離 2027 年 4 月制裁全面生效只剩約四個月，銀行帳戶問題仍無備案。",
+   "memo": "國際刑事法院締約國大會第 25 屆會議於 2026 年 12 月 7 日在海牙閉幕，經一週協商後一致通過決議，設立至多 11 國（含地主國荷蘭）組成之聯絡小組，與非締約國進行對話，優先處理威脅法院運作之措施，該小組無權代表全體締約國作成決定，並應按月回報；大會未採納限縮法院對政治或軍事領袖追訴權限之要求。美國對法院整體之制裁多數將於 2027 年 4 月 7 日寬限期屆滿後全面生效。",
+   "context": "美國於 2026 年 10 月將國際刑事法院整體列入制裁，多數最嚴厲的措施設有六個月寬限期，將於 2027 年 4 月 7 日全面生效；另有 13 名現任及前任職員受個別制裁（見本站「美國制裁國際刑事法院」案件頁）。\n締約國大會第 25 屆會議於 11 月 30 日至 12 月 7 日在海牙舉行，會中已選出六名新法官，一般辯論亦以因應制裁為焦點（見本站 12 月 4 日一則）。",
+   "facts": [
+    "締約國大會第 25 屆會議於 2026 年 12 月 7 日閉幕，由芬蘭外交官 Päivi Kaukoranta 主持協商。",
+    "大會一致通過決議，設立至多 11 國的聯絡小組（含地主國荷蘭），與非締約國進行「建設性且包容」的對話，優先處理威脅法院運作的措施；該小組不能代表全體締約國作決定，須每月向法院回報。",
+    "據美聯社報導，會前流傳的談話要點曾提及限縮管轄權、取消對現任國家元首的追訴等選項，大會未予接受。",
+    "書記官長 Osvaldo Zavala Giler 請求各國提供主權層級的銀行解決方案，法院正研究透過歐洲中央銀行處理；據報導法院約四個月後可能無法使用自有銀行帳戶。",
+    "被害人信託基金主任 Deborah Ruiz Verduzco 表示賠償執行已受延誤。",
+    "據烏克蘭媒體引述其外交部，大會同日選出烏克蘭為第 26 至 28 屆會議主席團成員，並選出羅馬尼亞籍 Nicolae Comănescu 為大會主席（任期三年），奧地利及聖文森及格瑞那丁為副主席。"
+   ],
+   "issues": [
+    "締約國大會與非締約國就制裁進行對話的授權範圍與界限。",
+    "《羅馬規約》下法院司法獨立（第40條）與締約國合作義務（第86條）在制裁壓力下如何維持。"
+   ],
+   "holding": "大會以共識方式通過決議設立聯絡小組；決議未包含任何限縮法院管轄或豁免規則的讓步。\n學者 Marieke de Hoon 評論決議保留探索放寬制裁的空間。\n會議前一日（12 月 6 日）約百名支持者在海牙遊行聲援法院。",
+   "significance": "聯絡小組的組成及其與美方的接觸，將是 2027 年 4 月 7 日制裁全面生效前的關鍵；法院的銀行及金融往來安排、被害人賠償的執行，均取決於此期間能否取得緩解。",
+   "editorNote": "本網頁助理 註：ICC 官方閉幕新聞稿（icc-cpi.int）本次無法直接讀取，本則主要依美聯社及路透社報導撰寫；大會主席與主席團選舉資訊僅見於烏克蘭 UNN 報導，未經官方文件核對。",
+   "tags": [
+    "國際刑事法院",
+    "締約國大會",
+    "美國制裁",
+    "美國",
+    "非締約國",
+    "司法獨立",
+    "荷蘭",
+    "烏克蘭",
+    "被害人信託基金"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院新聞稿：締約國大會第 25 屆會議閉幕",
+     "url": "https://www.icc-cpi.int/news/assembly-states-parties-concludes-its-twenty-fifth-session",
+     "official": true
+    },
+    {
+     "label": "美聯社報導（News4JAX 轉載）",
+     "url": "https://www.news4jax.com/news/world/2026/12/07/icc-is-willing-to-talk-to-the-us-about-sanctions-but-will-not-concede-independence/",
+     "official": false
+    },
+    {
+     "label": "路透社報導（MarketScreener 轉載）",
+     "url": "https://www.marketscreener.com/news/icc-states-adopt-resolution-for-trying-to-mitigate-or-delay-us-sanctions-ce7851d3dd8af327",
+     "official": false
+    },
+    {
+     "label": "UNN 報導：烏克蘭進入大會主席團",
+     "url": "https://unn.ua/en/news/ukraine-joined-the-bureau-of-the-assembly-of-states-parties-to-the-rome-statute-of-the-icc-diplomats-explained-why-this-is-important",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-04-icc-asp25-general-debate-sanctions",
+    "2026-11-27-oj-asp25-guide"
+   ],
+   "addedAt": "2026-12-08T06:58:10+08:00"
+  },
+  {
+   "id": "2026-12-08-icc-duterte-p1400-iglesias",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-07",
+   "importance": 1,
+   "title": "杜特蒂案審判第六天：菲律賓大學教授 Iglesias 作證，分析達沃死亡小隊與掃毒期間殺害的模式",
+   "shortTitle": "杜特蒂案：學者證人分析殺害模式",
+   "point": "證人稱 2016 至 2021 年殺害出於巧合的機率低於百分之五，殺害隨政治事件起落",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – trial hearing, 7 December 2026",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂危害人類罪審判在 12 月 7 日進入第六天。檢方傳喚菲律賓大學教授 Iglesias（原以代號 P-1400 稱之），她用統計分析指出，達沃死亡小隊與總統任內掃毒的殺害並非隨機，而是隨政治情勢升降。辯方交互詰問尚未結束，審判 12 月 8 日續行。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 12 月 7 日續行檢察官訴杜特蒂案審判，檢方傳喚菲律賓大學教授 Sol Dorothea Rosales Iglesias（原代號 P-1400）作證。證人就殺害模式證稱，達沃死亡小隊殺害自 2002 年中期起增加，於 2007 年聯合國特別報告員訪查及 2009 年人權委員會調查後下降，並認 2016 年至 2021 年間殺害出於巧合之機率低於百分之五。辯方交互詰問未竟，審判於翌日續行。",
+   "context": "杜特蒂被控 2011 年 11 月至 2019 年 3 月間謀殺及謀殺未遂之危害人類罪，審判於 2026 年 11 月 30 日開始；12 月 4 日瑞薩、奧爾斯頓先後出庭（見本站前則），辯方另反對瑞薩以專家身分作證。",
+   "facts": [
+    "12 月 7 日為審判第六天，由第三審判分庭審理。",
+    "證人為菲律賓大學教授 Sol Dorothea Rosales Iglesias，原以代號 P-1400 稱之。",
+    "證人稱達沃死亡小隊殺害自 1998 年起每年數起，2002 年中期後明顯增加；2007 年聯合國特別報告員 Alston 訪查及 2009 年人權委員會（由 de Lima 主持）調查後下降。",
+    "證人稱總統任內殺害減少，與 Jee Ick-Joo 及 Kian Delos Santos 遇害引發的輿論有關；並稱 2016 至 2021 年殺害屬巧合的機率低於百分之五。",
+    "當日在辯方交互詰問中休庭，審判 12 月 8 日（菲律賓時間下午 5 時）續行。"
+   ],
+   "issues": [
+    "統計及模式分析作為證明「廣泛或系統性攻擊」及組織政策（《羅馬規約》第7條）的證據價值。"
+   ],
+   "holding": "本日為證據調查程序，分庭未作成實體裁判。",
+   "significance": "模式證據是檢方證明殺害屬系統性攻擊、並與被告政策相連的重要一環；辯方交互詰問將檢驗其方法與資料來源。",
+   "editorNote": "本網頁助理 註：本則依 GMA News 報導撰寫，未能取得法院官方紀錄。該報導標題稱證人為檢方「第三名證人」，內文則稱其為「第二名專家證人」，兩者並不矛盾但表述不一，特此說明。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "達沃死亡小隊",
+    "專家證人",
+    "證據"
+   ],
+   "sources": [
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/content/1011964/rodrigo-duterte-icc-trial-dec-7-2026-third-prosecution-witness-testifies-on-pattern-of-violence/story/",
+     "official": false
+    },
+    {
+     "label": "Philstar 即時報導",
+     "url": "https://www.philstar.com/headlines/2026/12/07/2575235/live-dutertes-trial-international-criminal-court-dec-7",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-04-icc-duterte-ressa-alston-testimony",
+    "2026-12-05-icc-duterte-defence-ressa-expert"
+   ],
+   "addedAt": "2026-12-08T06:58:10+08:00"
+  },
+  {
+   "id": "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Khaled Elmahmoud（柏林高等地方法院司法助理）",
+   "title": "作者認為：緬甸案判決把強迫流離失所納入種族滅絕行為與意圖的認定，並把協助返鄉定為回復原狀的義務",
+   "shortTitle": "緬甸案：流離失所、毀滅與返鄉",
+   "point": "作者主張驅逐與毀滅意圖可以並存，返鄉本身即可構成回復原狀義務",
+   "titleOriginal": "Displacement, Destruction, and Restitution: The ICJ's Judgment in The Gambia v. Myanmar",
+   "caseRef": "General List No. 178",
+   "tldr": "把人趕走，算不算種族滅絕？作者分析緬甸案判決後認為：單純驅逐不是種族滅絕，但驅逐過程中造成的嚴重精神傷害可以構成；驅逐的意圖也不排除毀滅的意圖。法院還要求緬甸協助羅興亞人返鄉、歸還財產，作者認為這讓「返鄉」本身成為賠償的一種。",
+   "memo": "Khaled Elmahmoud 於 EJIL:Talk! 撰文指出，國際法院於甘比亞訴緬甸案判決中認為流離失所本身雖非種族滅絕，但其伴隨情狀可構成公約第 2 條(b)款之嚴重精神傷害，惟未說明何以較波黑案更重視流離失所；作者並主張驅逐意圖與毀滅意圖得以並存，反駁不同意見所稱多數混淆二者。關於救濟，作者認為法院命緬甸協助返鄉、家庭團聚及歸還財產，使返鄉本身成為回復原狀義務。",
+   "context": "國際法院於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸對羅興亞人實施種族滅絕並命其賠償（見本站前則）。數十萬羅興亞人至今仍流離失所。驅逐在國際刑法上通常以《羅馬規約》第 7 條第 1 項(d)款（驅逐或強制遷移人口）及第 8 條處理，而非種族滅絕。",
+   "facts": [
+    "判決認定緬甸實施種族滅絕，大量羅興亞人被迫逃離若開邦。",
+    "不同意見法官主張多數將驅逐與毀滅混為一談。",
+    "判決第 605 至 617 段處理受益人及回復原狀內容，包括協助返鄉、家庭團聚、歸還財產及國籍上不受歧視。"
+   ],
+   "issues": [
+    "流離失所能否構成公約第 2 條(b)款（嚴重身體或精神傷害）或(c)款（故意施加生活條件）之種族滅絕行為。",
+    "流離失所能否作為推論特定意圖的證據。",
+    "回復原狀的內容與受益人。"
+   ],
+   "holding": "・流離失所本身不是種族滅絕，但其伴隨情狀可造成第 2 條(b)款的嚴重精神傷害；作者指出這與波黑案、克羅埃西亞案及前南斯拉夫法庭判例一脈相承，但法院賦予流離失所的分量遠高於波黑案而未說明理由。\n・第 2 條(c)款未成立，作者認為與克羅埃西亞案的高門檻一致。\n・意圖方面，作者不同意六位不同意見法官的批評：克羅埃西亞案的考量因素並非窮盡，行為模式不須逐一證明意圖，驅逐意圖與毀滅意圖可以並存。\n・救濟方面，受益人為羅興亞人；法院依 2024 年巴勒斯坦被占領土諮詢意見的論理，命緬甸協助返鄉、家庭團聚、歸還財產並防止國籍歧視，返鄉本身可成為回復原狀義務。",
+   "significance": "作者認為判決更接近 Lemkin 將種族滅絕視為「過程」的理解，並如 2024 年諮詢意見一樣，將人口返鄉與回復原狀連結。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。",
+   "tags": [
+    "種族滅絕公約",
+    "特定意圖",
+    "強迫遷移",
+    "回復原狀",
+    "賠償",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/displacement-destruction-and-restitution-the-icjs-judgment-in-the-gambia-v-myanmar/",
+     "official": false
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-04-oj-gambia-myanmar-citizenship",
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations"
+   ],
+   "addedAt": "2026-12-08T06:58:10+08:00"
+  },
+  {
+   "id": "2026-12-07-oj-ecocide-lawful-military-operations",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Fiona Bogensberger（維也納大學法律系、維也納經濟大學）",
+   "title": "作者認為：生態滅絕罪提案與國際刑事法院檢察官環境政策可互補，但提案對戰時「合法」軍事行動如何適用仍待釐清",
+   "shortTitle": "合法軍事行動能否構成生態滅絕",
+   "point": "作者以卡霍夫卡水壩為例，指出「肆意」要件是否計入軍事利益提案未說明",
+   "titleOriginal": "Can Lawful Military Operations Constitute Ecocide? The Ecocide Proposal vs the ICC OTP Policy",
+   "caseRef": "",
+   "tldr": "萬那杜等國提議把「生態滅絕」列為國際刑事法院的新罪名。作者以 2023 年烏克蘭卡霍夫卡水壩潰堤為例，問：一個依戰爭法合法的軍事行動，會不會仍被算成生態滅絕？她認為提案沒有回答這個問題；檢察官辦公室 2025 年的環境政策則是用既有罪名處理環境破壞，兩者可以互補。",
+   "memo": "Fiona Bogensberger 於 Opinio Juris 撰文主張，《羅馬規約》第 8 條第 2 項(b)款(iv)目對戰時環境破壞之規範過窄；獨立專家小組之生態滅絕定義雖涵蓋平時與戰時，但於依國際人道法合法之軍事行動，「肆意」要件之損益衡量是否計入軍事利益並未說明。檢察官辦公室 2025 年環境政策則以第 8 條第 2 項(a)款(iv)目及第 7 條第 1 項(d)款處理環境破壞，作者認為兩者互補，生態滅絕定義仍應修正以填補漏洞。",
+   "context": "萬那杜、斐濟及薩摩亞提議將獨立專家小組（IEP）提出的生態滅絕定義納入《羅馬規約》。國際刑事法院檢察官辦公室於 2025 年 12 月發布「透過羅馬規約處理環境損害」政策文件。",
+   "facts": [
+    "卡霍夫卡水壩於 2023 年 6 月 6 日俄羅斯全面入侵烏克蘭期間潰堤；據聯合國環境署評估，造成有毒物質外洩及嚴重生態破壞，約 10 萬人受影響。",
+    "水壩潰堤的責任迄未經司法認定。"
+   ],
+   "issues": [
+    "依國際人道法合法的破壞，能否仍構成生態滅絕。",
+    "水壩潰堤是否達到 IEP 定義的門檻（嚴重、廣泛或長期、非法或肆意）。",
+    "檢察官辦公室政策能否透過既有罪名處理環境破壞。"
+   ],
+   "holding": "・《羅馬規約》第 8 條第 2 項(b)款(iv)目門檻極高，學者甚至認為形同具文。\n・IEP 定義也適用於平時；水壩損害可能符合嚴重及廣泛要件，但「非法」要件援引國內法而有爭議，是否「肆意」則不明。\n・依第一附加議定書第 49 條第 1 項，「攻擊」須是對敵方的暴力行為；若俄方當時控制水壩，可能不構成攻擊；若屬攻擊，則適用第 52 條及第 56 條（含危險力量之工程）。\n・若行為依人道法合法，「肆意」須以「明顯過度」的損益衡量判斷；作者追問軍事利益是否屬於社會或經濟利益，若否，許多軍事行動都可能構成生態滅絕，而 IEP 未處理此點。\n・檢察官辦公室政策改以第 8 條第 2 項(a)款(iv)目（大規模破壞財產，不以「攻擊」為要件）及第 7 條第 1 項(d)款（強制遷移）處理。",
+   "significance": "作者結論是兩種途徑互補：檢察官政策擴張既有罪名的適用，但受限於其構成要件；修正後的生態滅絕定義應填補其餘漏洞，並釐清戰時「肆意」要件的判斷方式。作者亦提及烏克蘭刑法第 441 條已有生態滅絕罪。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：本文主題涉及環境法，因主要討論《羅馬規約》罪名、國際刑事法院檢察官政策及國際人道法，依本站收錄範圍列入。",
+   "tags": [
+    "國際刑事法院",
+    "生態滅絕",
+    "羅馬規約",
+    "國際人道法",
+    "第一附加議定書",
+    "戰爭罪",
+    "烏克蘭",
+    "俄羅斯",
+    "萬那杜"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/07/can-lawful-military-operations-constitute-ecocide-the-ecocide-proposal-vs-the-icc-otp-policy/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T06:58:10+08:00"
+  },
+  {
+   "id": "2026-12-07-oj-icj-election-conventions",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "icj-election-2026",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Isabella Keith（紐約大學法學院 LLM 候選人、研究助理）",
+   "title": "作者認為：2026 年國際法院選舉中，「常任理事國必有法官」的慣例壓過區域席次慣例，最後一席改由候選國撤回而非投票決定",
+   "shortTitle": "國際法院選舉：兩項不成文慣例的衝突",
+   "point": "作者指出區域分配讓位於常任理事國慣例，慣例的作用轉為影響候選國是否撤回",
+   "titleOriginal": "Musical Chairs at the 2026 ICJ Election: Unwritten Conventions, Permanent Members and Regional Succession",
+   "caseRef": "",
+   "tldr": "國際法院規約沒有規定哪個地區分幾席，但實務上有兩個不成文慣例：各區域固定席次、五個常任理事國各有一名法官。作者分析 11 月的選舉，認為兩者這次正面衝突，結果是區域席次讓步，拉丁美洲只剩一名法官；最後一席則是幾個候選國在第一天就撤回而定案。",
+   "memo": "Isabella Keith 於 Opinio Juris 撰文指出，《國際法院規約》第 2 條及第 10 條並未分配席次，區域分配與常任理事國席次均屬不成文慣例；2026 年 11 月 3 日選舉中兩名常任理事國候選人均當選，兩項慣例發生衝突，由區域分配慣例讓步。作者並指出最後一席係由候選國於首日撤回而非反覆投票決定，顯示慣例之作用已由引導選舉人投票轉為影響候選國之撤回決定，建議觀察 2029 年選舉前之互惠期待。",
+   "context": "國際法院十五名法官每三年改選五名，由安理會與聯合國大會分別投票，須在兩機關均獲絕對多數。2026 年 11 月 3 日選出 Akande（英國）、Alabrune（法國）、Lee（新加坡），Hmoud（約旦）與 Okowa（肯亞）連任（見本站前則）。",
+   "facts": [
+    "首輪 Akande、Alabrune、Lee、Hmoud 即在兩機關獲絕對多數。",
+    "第五席在數名候選人撤回後由 Okowa 取得。",
+    "英國重返法院，西歐及其他國家組回到五席，拉丁美洲及加勒比海國家組自 2027 年 2 月起僅剩墨西哥籍 Gómez Robledo 一名法官。"
+   ],
+   "issues": [
+    "《國際法院規約》第 2 條（不問國籍選舉）、第 4 條（由常設仲裁法院國別團體提名）及第 10 條（兩機關絕對多數、無否決權）下，不成文席次慣例的地位。",
+    "規約未規範候選人撤回時，慣例如何發揮作用。"
+   ],
+   "holding": "・國際法院的組成受兩項不成文慣例支配：區域席次接續，以及五個常任理事國各有一席。\n・今年兩名常任理事國候選人均當選，兩慣例發生衝突，讓步的是區域慣例，雖然多國代表曾援引之。\n・區域配額（非洲 3、亞太 2、拉美 2、西歐 5、東歐 1）來自實務而非規約。\n・最後一席不是靠投票分出勝負，而是在一次未決的第二輪投票後，候選國於首日撤回而定案。\n・因此慣例的作用已由引導選舉人投票，轉為影響候選國如何回應。",
+   "significance": "作者認為秘密投票使真正理由無從得知，但本次選舉顯示區域分配不再是優先考量；建議觀察 2029 年選舉前互惠期待是否改變。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：本站取得之原文版本部分文字缺漏，各輪票數未能完整核對，故本則未列出作者所引票數；區域配額之「西歐 5」係依作者所述本次選舉後之狀態。",
+   "tags": [
+    "國際法院",
+    "法官選舉",
+    "聯合國大會",
+    "安理會",
+    "第10條",
+    "區域分配",
+    "英國",
+    "法國",
+    "肯亞"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/07/musical-chairs-at-the-2026-icj-election-unwritten-conventions-permanent-members-and-regional-succession/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-03-icj-judges-elected-2026",
+    "2026-11-09-ejil-icj-election-grulac"
+   ],
+   "addedAt": "2026-12-08T06:58:10+08:00"
+  },
+  {
+   "id": "2026-12-07-oj-bbnj-secretariat-bids",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Jiangyu Wang（香港城市大學法學教授）、Jianping Guo（西安交通大學法學院副教授）",
+   "title": "作者認為：BBNJ 協定秘書處採智利與比利時分處設置雖非違法，但與條約設計及起草歷史不盡相符",
+   "shortTitle": "BBNJ 秘書處申辦：分處或單一所在地",
+   "point": "作者認為第 50 條指單一「所在地」，分處設置將增加問責與成本問題",
+   "titleOriginal": "Compactness or Compromise? The Applications for the BBNJ Secretariat between Chile–Belgium and China",
+   "caseRef": "",
+   "tldr": "《國家管轄範圍以外區域海洋生物多樣性協定》（BBNJ）要設秘書處，智利與比利時聯合申辦（秘書處在智利瓦爾帕萊索、資訊交換機制在布魯塞爾），中國則申辦廈門單一所在地。作者從條約條文與起草經過分析，認為分處方案不違法，但較難和條約設想的單一所在地相容，兩案都應在 2027 年 1 月表決前提出更具體內容。",
+   "memo": "Jiangyu Wang 與 Jianping Guo 於 Opinio Juris 撰文指出，BBNJ 協定第 50 條規定秘書處之單一「所在地」及單一地主國，智利與比利時合併申辦案將秘書處設於瓦爾帕萊索、資訊交換機制設於布魯塞爾，雖非違法，然與條約起草歷史不盡相符，且衍生問責及成本問題；中國則以廈門單一所在地申辦。作者主張兩案均應於 2027 年 1 月表決前具體化。",
+   "context": "《聯合國海洋法公約》下關於國家管轄範圍以外區域海洋生物多樣性養護與永續利用協定（BBNJ 協定）生效後，締約方大會須決定秘書處所在地。",
+   "facts": [
+    "智利與比利時提出合併申辦案：秘書處設於智利瓦爾帕萊索，資訊交換機制由布魯塞爾運作。",
+    "中國提出以廈門為單一所在地的申辦案。",
+    "據作者所述，表決預定於 2027 年 1 月進行。"
+   ],
+   "issues": [
+    "BBNJ 協定第 50 條關於秘書處「所在地」及地主國的解釋，是否容許分處設置。"
+   ],
+   "holding": "・作者依條文文義及起草歷史，認為第 50 條設想單一所在地與單一地主國。\n・分處方案本身不違法，但與條約設計不盡相符，並帶來問責歸屬與營運成本問題。\n・兩案在細節上均有不足，應在表決前具體化。",
+   "significance": "秘書處所在地的選擇將影響 BBNJ 協定機構的運作效率與問責結構。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：本文主要涉及海洋法條約之機構設計與條約解釋，依本站收錄範圍列入。",
+   "tags": [
+    "海洋法",
+    "BBNJ協定",
+    "條約解釋",
+    "國際組織法",
+    "智利",
+    "比利時",
+    "中國"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/07/compactness-or-compromise-the-applications-for-the-bbnj-secretariat-between-chile-belgium-and-china/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-24-ejil-bbnj-itlos-advisory-other-bodies"
+   ],
+   "addedAt": "2026-12-08T06:58:10+08:00"
   }
  ],
  "agenda": [
@@ -12162,7 +12518,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "審判進行中，檢方已傳兩名證人，12 月 7 日續傳第三名證人；辯方另聲請不將瑞薩列為專家證人。"
+   "status": "審判進行中，12 月 7 日檢方傳喚學者證人 Iglesias（P-1400）就殺害模式作證，辯方交互詰問於 12 月 8 日續行。"
   },
   {
    "id": "icc-afghanistan",
@@ -12184,7 +12540,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "締約國大會 12 月初一般辯論聚焦因應 2027 年 4 月 7 日全面生效的制裁，荷蘭等國呼籲維護法院獨立與金融往來；DAWN 另以制裁構成妨害司法為由向檢察官提出陳報。"
+   "status": "締約國大會 12 月 7 日一致通過決議，設立至多 11 國的聯絡小組與非締約國對話、爭取解除妨礙法院運作的措施，但拒絕限縮法院權限；制裁將於 2027 年 4 月 7 日全面生效。"
   },
   {
    "id": "icc-governance",
@@ -12195,7 +12551,7 @@
    "nameOriginal": "ICC Prosecutor removal and 2026 judicial elections",
    "caseRef": "",
    "summary": "締約國大會於 2026 年 7 月首度罷免檢察官 Karim Khan；同年 12 月改選六名法官，品格審查機制受到批評。",
-   "status": "締約國大會第 25 屆會議（11 月 30 日至 12 月 7 日，海牙）已選出六名新法官，最後一席由肯亞籍 Njoki Ndung'u 於 12 月 1 日第四輪當選；第四任檢察官選舉預定 2027 年。"
+   "status": "締約國大會第 25 屆會議已於 12 月 7 日閉幕，選出六名新法官（最後一席由肯亞籍 Njoki Ndung'u 當選）；第四任檢察官選舉預定 2027 年。"
   },
   {
    "id": "ccw-laws",
