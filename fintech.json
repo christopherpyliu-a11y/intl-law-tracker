@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-07T07:23:47+08:00",
-  "lastRunLocal": "2026-12-07 07:23",
+  "lastRun": "2026-12-08T07:30:04+08:00",
+  "lastRunLocal": "2026-12-08 07:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：美國 1（執法案件 1）"
+  "lastRunNote": "新增 3 則：美國 2（司法案件 1、監理指引 1）、英國 1（政策動態 1）"
  },
  "items": [
   {
@@ -709,7 +709,8 @@
     "2026-10-27-fin-occ-community-banks-stablecoin-issuers",
     "2026-11-04-fin-mayer-brown-occ-genius-final-rule",
     "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
-    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira"
+    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
+    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount"
    ],
    "sources": [
     {
@@ -1790,7 +1791,8 @@
     "英國"
    ],
    "related": [
-    "2026-10-21-fin-ecb-cipollone-pontes-appia"
+    "2026-10-21-fin-ecb-cipollone-pontes-appia",
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap"
    ],
    "sources": [
     {
@@ -3359,7 +3361,8 @@
    ],
    "related": [
     "2026-10-09-fin-esma-ccp-tokenised-collateral-cfe",
-    "2026-11-16-fin-boe-ccp-mobilisation-policy"
+    "2026-11-16-fin-boe-ccp-mobilisation-policy",
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap"
    ],
    "sources": [
     {
@@ -15822,7 +15825,8 @@
     "2026-12-03-fin-oira-clears-cftc-prediction-market-rule",
     "2026-12-03-fin-cftc-dco-customer-protection-nprm",
     "2026-12-04-fin-utah-court-denies-cftc-tro",
-    "2026-12-04-fin-spain-dgoj-kalshi-fine-ban"
+    "2026-12-04-fin-spain-dgoj-kalshi-fine-ban",
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition"
    ],
    "sources": [
     {
@@ -16739,6 +16743,202 @@
     }
    ],
    "addedAt": "2026-12-07T07:23:47+08:00"
+  },
+  {
+   "id": "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "CoinDesk",
+   "outletCode": "CD",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "author": "",
+   "title": "Kalshi 向美國最高法院提出答辯，以 CFTC 新通過之預測市場規則為由，主張紐澤西州調卷聲請為時過早",
+   "shortTitle": "Kalshi 促最高法院暫緩審理紐澤西案",
+   "point": "12 月 7 日提出答辯，稱 CFTC 新規則已實質改變法律情勢，應先由下級法院審酌",
+   "titleOriginal": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+   "caseRef": "No. 26-299",
+   "tldr": "紐澤西州 9 月請美國最高法院審理它與預測市場業者 Kalshi 的運動事件合約爭議。Kalshi 12 月 7 日回應說，CFTC 剛通過新規則、還有其他規則在路上，法律情勢已經改變，最高法院應該先讓下級法院依新規則審理，不要現在就介入。",
+   "memo": "依 CoinDesk 及 The Block 2026 年 12 月 7 日報導，預測市場業者 Kalshi 於同日就紐澤西州檢察總長向美國聯邦最高法院提出之調卷聲請（No. 26-299）提出 47 頁答辯狀，主張 CFTC 於 2026 年 12 月 4 日通過之事件合約公共利益認定最終規則及其他規則草案已實質改變法律情勢，最高法院於主管機關完成規則訂定及下級法院審酌前介入為時過早；Kalshi 並主張運動事件合約屬交換契約，其非自行設定賠率之賭博莊家。",
+   "context": "紐澤西州 2026 年 9 月就第三巡迴上訴法院有利 Kalshi 之判決（認定運動事件合約屬 CFTC 專屬管轄之交換契約）聲請最高法院調卷審理。第四、第六、第九巡迴則作出不利 Kalshi 之判決，形成巡迴法院間歧見。\nCFTC 於 12 月 3 日提出預測市場客戶保護規則草案，12 月 4 日通過事件合約公共利益認定最終規則（均見本站條目）。",
+   "facts": [
+    "依 CoinDesk 報導，Kalshi 於 2026 年 12 月 7 日（週一）提出 47 頁書狀，CoinDesk 連結之檔名顯示為調卷聲請答辯狀（brief in opposition）。",
+    "依 CoinDesk 報導，Kalshi 稱 CFTC 相關規則「合起來實質改變法律情勢」，其中一項規則消除第六、第九巡迴對商品交易法適用範圍過廣之疑慮。",
+    "依 The Block 報導，Kalshi 稱在主管機關完成規則且下級法院審酌前，最高法院現在介入為時過早；若下級法院考量新發展後仍有歧見，最高法院屆時自須介入。",
+    "Kalshi 主張其運動合約屬交換契約，並稱其並非單方設定賠率與客戶對賭之賭博「莊家」。",
+    "兩則報導均未載明最高法院討論本案之會議日期。"
+   ],
+   "issues": [
+    "CFTC 新規則是否足以構成最高法院拒絕或延後審理之理由？",
+    "運動事件合約屬商品交易法上之交換契約，抑或受州賭博法規範之賭博？",
+    "巡迴法院歧見是否須由最高法院儘速統一？"
+   ],
+   "holding": "・Kalshi 請求最高法院此時不介入，讓下級法院先就 CFTC 新規則審理。\n・主張 CFTC 12 月 4 日最終規則及其他規則草案實質改變法律情勢，可回應第六、第九巡迴及紐澤西州之論點。\n・主張運動事件合約屬交換契約，業者非賭博莊家。\n・依 The Block 報導，各州則主張運動事件合約屬賭博而違反州賭博法。",
+   "significance": "最高法院是否受理本案，將決定預測市場聯邦與州管轄之爭能否儘速統一。應留意紐澤西州之再答辯、最高法院會議排程，以及 CFTC 最終規則刊登聯邦公報與生效日。",
+   "editorNote": "本網頁助理 註：本網頁助理未能取得答辯狀全文，內容取自 CoinDesk 及 The Block 報導；書狀性質依 CoinDesk 連結之檔名（BIO）判斷，案件名稱及最高法院會議日期未經核對。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "聯邦最高法院",
+    "Kalshi",
+    "紐澤西州",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T07:30:04+08:00"
+  },
+  {
+   "id": "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap",
+   "court": "FCA",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "英國金融行為監理總署（FCA）",
+   "outletCode": "FCA",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "author": "",
+   "title": "英國 FCA 與英格蘭銀行發布批發市場代幣化路線圖，提出 18 項措施並以 2028 年年中建立代幣化證券常設制度為目標",
+   "shortTitle": "英國發布批發市場代幣化路線圖",
+   "point": "18 項措施，2028 年年中建立代幣化證券常設制度，DIGIT 預定 2027 年第一季發行",
+   "titleOriginal": "The Tokenisation Roadmap: our plan for wholesale markets",
+   "caseRef": "",
+   "tldr": "英國金融監理機關和央行聯手公布一份時間表，說明要怎麼讓股票、債券等以區塊鏈「代幣」形式發行、交易與交割，從試驗走向正式上路，目標是 2028 年年中前建立長期制度。",
+   "memo": "英國金融行為監理總署（FCA）與英格蘭銀行於 2026 年 12 月 7 日發布「代幣化路線圖：批發市場計畫」，就代幣化資產之發行、使用（含作為擔保品）及支付與交割三項目標提出 18 項措施，目標於 2028 年年中前建立代幣化證券發行及交割之常設制度以取代數位證券沙盒等暫行安排；數位公債 DIGIT 預定 2027 年第一季於數位證券沙盒內發行，英格蘭銀行並預定於 2028 年透過同步化服務與央行貨幣完全整合。依報導，數位證券沙盒將延長至 2032 年，由財政部立法。",
+   "context": "英國以數位證券沙盒（DSS）作為代幣化證券之暫行法制，並於 2026 年 5 月由 FCA 與英格蘭銀行發表代幣化共同願景；財政部推動數位公債 DIGIT 試行，英格蘭銀行另就系統性穩定幣及 CCP 代幣化擔保品進行諮詢（見本站相關條目）。",
+   "facts": [
+    "路線圖封面標示 2026 年 12 月，提出三項相互連結之目標（發行、安全使用含作為擔保品、支付與交割）及 18 項主要措施，目標為「從試行走向正式營運」。",
+    "路線圖所列時程：DIGIT 2027 年第一季於 HSBC Orion 平台、數位證券沙盒內發行；非原生代幣指引 2027 年第一季；代幣化黃金 FCA 諮詢 2027 年上半年；基金代幣化第二階段 2027 年底前；PRA 審慎處理諮詢 2027 年下半年、最終政策 2028 年上半年；同步化服務 2028 年。",
+    "路線圖載明 FCA 將於 2026 年 12 月發布貨幣市場基金緩衝水準之最終暫行指引，自 2027 年第一季生效。",
+    "依 Decrypt 及 Disruption Banking 報導，代幣化證券發行及交割之常設制度以 2028 年年中為目標；依 Disruption Banking 報導，CHAPS 延長營運時間預定 2027 年 9 月，數位證券沙盒將延長至 2032 年，已有 3 家業者獲准營運、另 15 家獲接受。",
+    "依報導，FCA 執行長 Nikhil Rathi、英格蘭銀行總裁 Andrew Bailey 及財政部經濟次長 Lucy Rigby 均發表聲明支持。"
+   ],
+   "issues": [
+    "暫行沙盒轉為常設制度時，代幣化證券之交割終局性與法律保障如何確保？",
+    "代幣化工具之審慎及擔保品處理能否與傳統資產一致？",
+    "穩定幣及央行貨幣在代幣化交割中之角色分工。"
+   ],
+   "holding": "・三大目標：代幣化資產發行、安全使用（含擔保品）、支付與交割，共 18 項措施。\n・發行：2028 年年中前建立代幣化證券發行及交割常設制度，取代暫行安排。\n・使用：就保管、營運韌性、擔保品及審慎處理提供明確規範，原則上比照傳統資產處理。\n・交割：英格蘭銀行 2028 年透過同步化服務與央行貨幣整合；DIGIT 2027 年第一季發行。\n・業界可透過 FCA 與英格蘭銀行指定信箱、監理管道或批發數位市場特使反映意見與障礙。",
+   "significance": "路線圖將英國代幣化政策由個別試行整合為有時程之制度建置計畫，對在英發行或交易代幣化證券、基金及擔保品之業者具指標性。應留意 2027 年第一季 DIGIT 發行、常設制度之諮詢與財政部立法，以及 PRA 審慎處理諮詢。",
+   "editorNote": "本網頁助理 註：本網頁助理閱讀路線圖 PDF 之前半部分，未能開啟 FCA 及英格蘭銀行新聞稿頁面；常設制度 2028 年年中目標、沙盒延長及官員發言取自 Decrypt、Disruption Banking 報導。路線圖內時程圖將本路線圖列為 11 月，與封面所載 12 月不一致，發布日依報導為 12 月 7 日。",
+   "tags": [
+    "代幣化",
+    "代幣化證券",
+    "數位證券沙盒",
+    "DIGIT",
+    "FCA",
+    "英格蘭銀行",
+    "英國"
+   ],
+   "related": [
+    "2026-10-06-fin-uk-digit-lead-managers",
+    "2026-10-29-fin-boe-ccp-tokenised-collateral-cp"
+   ],
+   "sources": [
+    {
+     "label": "FCA 代幣化路線圖全文（PDF）",
+     "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf",
+     "official": true
+    },
+    {
+     "label": "FCA 新聞稿",
+     "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+     "official": true
+    },
+    {
+     "label": "英格蘭銀行新聞稿",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+     "official": true
+    },
+    {
+     "label": "Decrypt 報導",
+     "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+     "official": false
+    },
+    {
+     "label": "Disruption Banking 分析",
+     "url": "https://www.disruptionbanking.com/2026/12/07/what-is-in-the-uks-tokenisation-roadmap-for-wholesale-markets/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T07:30:04+08:00"
+  },
+  {
+   "id": "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
+   "court": "OCC",
+   "kind": "監理指引",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "Coin Insider",
+   "outletCode": "CI",
+   "date": "2026-12-02",
+   "eventDate": "2026-12-01",
+   "importance": 1,
+   "author": "",
+   "title": "OCC 公布 2027 年規費與評費，一般評費費率調降 25%，穩定幣準備資產適用 35% 折減並自 2027 年 9 月收取",
+   "shortTitle": "OCC 公布 2027 年穩定幣發行人評費",
+   "point": "準備資產評費折減 35%，2027 年 9 月 30 日首次收取，評等不佳者加收 50% 至 100%",
+   "titleOriginal": "OCC Bulletin 2026-60: 2027 fees and assessments (as reported)",
+   "caseRef": "OCC Bulletin 2026-60",
+   "tldr": "OCC 公布 2027 年向受監理機構收取監理費的方式：一般費率降 25%；受 OCC 監理的穩定幣發行人，其合格準備資產可打 65 折計費，2027 年 9 月第一次收，經營評等差的要加收。",
+   "memo": "依 Coin Insider 2026 年 12 月 2 日報導，美國通貨監理署（OCC）於 2026 年 12 月 1 日發布公告（Bulletin 2026-60），公布 2027 年規費及評費：一般評費費率調降 25%；依 GENIUS Act 施行規則，受其監理之許可支付型穩定幣發行人及外國支付型穩定幣發行人，就合格支付型穩定幣準備資產之評費適用 35% 折減，相關規定自 2027 年 1 月 18 日生效，並自 2027 年 9 月 30 日以 6 月 30 日資料計算之評費首次適用；評等未達滿意者加收 50%，評等缺失或嚴重缺失者加收 100%。",
+   "context": "OCC 2026 年 10 月 21 日發布 GENIUS Act 施行最終規則（見本站條目），已就穩定幣發行人評費訂定 35% 準備資產折減，並授權未來調高至 55%；GENIUS Act 及該規則於 2027 年 1 月 18 日生效。",
+   "facts": [
+    "依 Coin Insider 報導，OCC 於 12 月 1 日發布 2027 年規費與評費公告。",
+    "一般評費費率 2027 年調降 25%，OCC 稱係因營運效率改善並為吸引新業者。",
+    "35% 折減適用於合格支付型穩定幣準備資產（含超過法定最低標準之合格持有），係降低監理費而非準備要求，且不及於發行人所有資產。",
+    "首次收取為 2027 年 9 月 30 日，以 2027 年 6 月 30 日資料計算，並使用新的穩定幣發行人申報表 PS-02。",
+    "評等未達滿意者加收 50%，缺失或嚴重缺失者加收 100%。"
+   ],
+   "issues": [
+    "評費折減設計是否足以吸引發行人選擇聯邦監理而非州監理？",
+    "一般費率 25% 調降是否適用於穩定幣發行人，報導未明。"
+   ],
+   "holding": "・2027 年一般評費費率調降 25%。\n・OCC 監理之穩定幣發行人：合格準備資產評費折減 35%（最終規則授權未來可調高至 55%）。\n・GENIUS Act 相關評費規定 2027 年 1 月 18 日生效，2027 年 9 月 30 日首次收取。\n・依評等加收：未達滿意 50%，缺失或嚴重缺失 100%。",
+   "significance": "本公告具體化 OCC 對穩定幣發行人之收費方式，影響申請 OCC 監理之發行人成本估算。應留意 PS-02 申報表之發布與 2027 年 9 月首次收取。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟 OCC 公告頁面，公告編號與內容取自 Coin Insider 報導及其連結，待以 OCC 原文核對；一般費率 25% 調降是否適用穩定幣發行人，報導未說明。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "監理規費",
+    "OCC",
+    "美國"
+   ],
+   "related": [
+    "2026-10-21-fin-occ-genius-act-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "OCC 公告頁面（Bulletin 2026-60）",
+     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-60.html",
+     "official": true
+    },
+    {
+     "label": "Coin Insider 報導",
+     "url": "https://www.coininsider.org/news/occ-stablecoin-reserve-assessment-discount-2027/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T07:30:04+08:00"
   }
  ],
  "agenda": [
@@ -17479,7 +17679,7 @@
    "title": "美國最高法院紐澤西州訴 Kalshi 案（No. 26-299）：Kalshi 對調卷聲請之答辯期限",
    "note": "依 CoinDesk 報導；是否受理之決定或於 2027 年 1 月前後作成",
    "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-   "relatedId": "",
+   "relatedId": "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
    "caseId": "us-prediction-markets-preemption"
   },
   {
@@ -17581,6 +17781,16 @@
    "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
    "relatedId": "2026-12-04-fin-fincen-mexc-order-effective-date-extended",
    "caseId": ""
+  },
+  {
+   "id": "2027-09-30-occ-stablecoin-first-assessment",
+   "date": "2027-09-30",
+   "court": "OCC",
+   "title": "OCC 首次向穩定幣發行人收取評費（適用準備資產 35% 折減）",
+   "note": "以 2027 年 6 月 30 日資料計算；依報導",
+   "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-60.html",
+   "relatedId": "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
+   "caseId": "genius-act-implementation"
   }
  ],
  "cases": [
@@ -17593,7 +17803,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。"
+   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。OCC 12 月 1 日依報導公布 2027 年評費，穩定幣準備資產評費折減 35%，2027 年 9 月 30 日首次收取。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -17725,7 +17935,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，於聯邦公報刊登後 60 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，於聯邦公報刊登後 60 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。"
   },
   {
    "id": "kr-tokenised-securities",
