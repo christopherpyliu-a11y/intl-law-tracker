@@ -1,11 +1,220 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-11-30T08:12:34+08:00",
-  "lastRunLocal": "2026-11-30 08:12",
-  "lastRunNote": "新增每週重點（11 月 23 日至 29 日）：國際公法 19 則、國際仲裁法 6 則、跨國鎮壓 15 則、Fintech Law 34 則"
+  "lastRun": "2026-12-07T08:12:10+08:00",
+  "lastRunLocal": "2026-12-07 08:12",
+  "lastRunNote": "新增每週重點（11 月 30 日至 12 月 6 日）：國際公法 17 則、國際仲裁法 7 則、跨國鎮壓 21 則、Fintech Law 46 則"
  },
  "issues": [
+  {
+   "id": "2026-11-30",
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "published": "2026-12-07",
+   "title": "本週重點｜11 月 30 日至 12 月 6 日",
+   "lead": "本週國際公法以國際刑事法院杜特蒂案開審、締約國大會選出新法官並研議因應美國制裁為主，歐洲人權法院另認定俄羅斯隱匿克里米亞兒童違約；國際仲裁法以英國上訴法院兩件仲裁判決為主。跨國鎮壓方面，矢板明夫遇襲案一審判刑，英國就中國使館電擊棍事件召見大使；Fintech Law 方面，CFTC 通過預測市場公共利益最終規則，西班牙則以非法賭博重罰 Kalshi。",
+   "sections": [
+    {
+     "section": "pil",
+     "count": 17,
+     "summary": "本週國際公法以國際刑事法院杜特蒂案開審為主，首兩名證人瑞薩、奧爾斯頓已出庭；同期在海牙召開的締約國大會選出六名新法官，一般辯論則集中於如何因應明年 4 月全面生效的美國制裁。歐洲人權法院認定俄羅斯隱匿克里米亞十名兒童違約；緬甸種族滅絕判決的評論持續，聚焦賠償能否到達羅興亞人、懲治義務與國籍問題。",
+     "highlights": [
+      {
+       "itemId": "2026-11-30-icc-duterte-trial-opens",
+       "note": "首次審判亞洲前國家元首，被告否認全部罪名；瑞薩、奧爾斯頓已出庭作證，辯方反對以專家身分採瑞薩證詞。"
+      },
+      {
+       "itemId": "2026-12-01-ecthr-ukrainian-children-crimea",
+       "note": "依 IPHR 報導，法院將隱匿兒童、變更國籍與佔領法連結，命俄方查明下落；俄已退出歐洲理事會，履行有疑。"
+      },
+      {
+       "itemId": "2026-12-01-icc-asp25-judicial-election",
+       "note": "改選六名法官，第六席僵持後由肯亞籍 Ndung'u 第四輪當選；新法官將在美國制裁全面生效前後就任。"
+      },
+      {
+       "itemId": "2026-12-04-icc-asp25-general-debate-sanctions",
+       "note": "荷蘭稱明年 4 月 7 日前四個月關鍵，籲提前繳費保住金流；同週 DAWN 請檢察官對川普、魯比歐聲請逮捕令。"
+      },
+      {
+       "itemId": "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+       "note": "作者指法院首度列明「保證不再犯」條件，但羅興亞人未參與程序；本週另有多篇評論檢視賠償與國籍問題。"
+      },
+      {
+       "itemId": "2026-11-30-ejil-ukraine-attacks-russian-ships-libya",
+       "note": "作者認為不得在中立國港口內攻擊俄艦，自衛必要性亦難成立，攻擊貨輪則可能構成戰爭罪。"
+      }
+     ]
+    },
+    {
+     "section": "arb",
+     "count": 7,
+     "summary": "本週國際仲裁法收錄較少，以英國上訴法院兩件判決為主：一件認定造船仲裁庭對受讓船東的侵權請求欠缺管轄權，另一件確認第 69 條上訴期間自判斷作成日起算。評論方面涉及法國仲裁法修正命令、Akhmetov 訴俄羅斯案仲裁人社群媒體偏頗、仲裁人使用 AI、ICC 新規則下的制裁核閱，以及菲律賓營建仲裁管轄的禁反言。",
+     "highlights": [
+      {
+       "itemId": "2026-12-01-arb-ewca-ms-v1-v-sy-s67-tort-claims",
+       "note": "多數意見認保固權利移轉不當然使受讓船東受仲裁拘束；船廠宜在移轉協議中明定受讓人受仲裁條款拘束。"
+      },
+      {
+       "itemId": "2026-12-01-arb-ewca-kazan-oil-plant-v-aves-s69-time",
+       "note": "期間自判斷作成日而非收受日起算，受制裁影響延後領取也不准延長；商品仲裁當事人宜及早付款或上訴。"
+      },
+      {
+       "itemId": "2026-12-01-arb-kab-french-reform-decree-2026-741",
+       "note": "新制 2027 年 1 月 1 日施行，支援法官得宣告暫時性措施先行執行；作者批評多契約合併仍過於保守。"
+      },
+      {
+       "itemId": "2026-12-01-arb-dj-akhmetov-russia-social-media-bias",
+       "note": "作者指巴黎上訴法院係結合事務所聲明綜合判斷，非僅因按讚即撤銷；涉俄投資仲裁的獨立性受更嚴格檢驗。"
+      }
+     ]
+    },
+    {
+     "section": "tnr",
+     "count": 21,
+     "summary": "本週跨國鎮壓以台灣為重心：矢板明夫遇襲案一審判刑，行政院表示將提徵信業管理草案，民團與檢察官則促修反滲透法或增訂跨國迫害罪。英國就中國使館警衛持電擊棍事件召見中國大使，倫敦警方其後結案；國際刑警組織首度在香港召開大會，13 國在聯大批評中國跨國鎮壓。其他有肯亞 Mwaipaya 案法院命調查局長說明、俄羅斯「公民死亡」名單擴大，以及埃及、北韓相關報告。",
+     "highlights": [
+      {
+       "itemId": "2026-12-03-tnr-yaita-akio-attacker-sentenced",
+       "note": "台灣被列為中國跨境鎮壓的暴力案件中首件一審判決；「跨國鎮壓」為檢方定性，幕後指使者身分仍不詳。"
+      },
+      {
+       "itemId": "2026-12-01-tnr-mwaipaya-amin-show-cause",
+       "note": "肯亞刑事調查局局長未依令到庭，法院未令逮捕，改命 12 月 15 日到庭說明，將檢驗調查是否推進。"
+      },
+      {
+       "itemId": "2026-12-01-tnr-uk-summons-china-envoy-stun-batons",
+       "note": "依報導涉事警衛不得返英；倫敦警方隨後結案，藏人媒體稱因中方拒絕放棄外交豁免、調查受阻。"
+      },
+      {
+       "itemId": "2026-12-04-tnr-taiwan-pi-industry-regulation",
+       "note": "經濟部稱年底前提徵信業修法草案；同週民團促修反滲透法，檢察官亦建議增訂「跨國迫害罪」。"
+      },
+      {
+       "itemId": "2026-12-06-tnr-un-13-states-china-statement",
+       "note": "聲明指《民族團結進步促進法》域外條款恐助長跨國鎮壓；中方稱指控無據，並稱有 88 國與其聯署反制。"
+      },
+      {
+       "itemId": "2026-12-03-tnr-egypt-women-exile-report",
+       "note": "報告依 84 件案例指控埃及扣發證件、逮捕國內親屬並褫奪國籍，以壓制流亡女性批評者，促歐盟關注。"
+      }
+     ]
+    },
+    {
+     "section": "fin",
+     "count": 46,
+     "summary": "本週 Fintech Law 仍以美國預測市場最密集：CFTC 通過事件合約公共利益最終規則並提出散戶保護草案，第六巡迴駁回 Kalshi 重審聲請，加州起訴 Kalshi，紐約法院禁止對未滿 21 歲提供運動合約，西班牙亦對 Kalshi 重罰。其他有美國司法部對幣安駭案 USDC 提沒收訴訟、香港虛擬資產服務修例草案提交立法會、歐盟 PSD3／PSR 接近完成立法，以及金管會預告將虛擬資產業者納入金保法；南韓數位資產基本法公聽會則遭朝野批評。",
+     "highlights": [
+      {
+       "itemId": "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+       "note": "首度以最終規則界定事件合約公共利益審查，將影響各州訴訟；同週另提散戶保護規則草案，意見期 60 天。"
+      },
+      {
+       "itemId": "2026-11-30-fin-doj-binance-hack-usdc-forfeiture-complaint",
+       "note": "依律師專欄轉述，扣押推進至終局沒收，Circle 承諾配合發行替代 USDC；仍屬政府指控，待法院審理。"
+      },
+      {
+       "itemId": "2026-12-02-fin-hk-va-services-bill-second-reading",
+       "note": "監理範圍由交易平台與穩定幣延伸至中介、顧問、資管與託管；草案剛進入立法會，生效日另以憲報公告。"
+      },
+      {
+       "itemId": "2026-12-03-fin-econ-psd3-psr-second-reading",
+       "note": "委員會建議全會直接接受理事會版本；全會暫定 12 月 14 日表決，通過即完成立法，主要規定約 2028 年底適用。"
+      },
+      {
+       "itemId": "2026-12-04-fin-spain-dgoj-kalshi-fine-ban",
+       "note": "歐洲監理機關把事件合約定性為賭博並重罰，與 CFTC 的衍生性商品定位形成對照；Kalshi 仍得提起救濟。"
+      },
+      {
+       "itemId": "2026-12-03-fin-taiwan-fsc-vasp-financial-consumer-protection",
+       "note": "仍為預告草案：持牌虛擬資產業者與穩定幣發行人將適用金保法評議機制，網紅有償廣告亦納入管理責任。"
+      }
+     ]
+    }
+   ],
+   "ahead": [
+    {
+     "date": "2026-12-07",
+     "section": "pil",
+     "court": "ICC",
+     "title": "杜特蒂案審判續行：檢方第三名證人 P-1400 作證",
+     "note": "海牙國際刑事法院第三審判分庭；證人預計就暴力模式作證",
+     "url": "https://www.icc-cpi.int/philippines/duterte"
+    },
+    {
+     "date": "2026-12-14",
+     "section": "arb",
+     "court": "LAW",
+     "title": "UNCITRAL 第二工作組第 84 屆會議：研議將投資爭端補充規定納入 UNCITRAL 仲裁規則",
+     "note": "維也納，2026 年 12 月 14–16 日及 18 日（17 日休會），14 日上午 10 時開幕",
+     "url": "https://uncitral.un.org/sites/default/files/2026-10/wp-245_advance_copy.pdf"
+    },
+    {
+     "date": "2026-12-14",
+     "section": "fin",
+     "court": "EU",
+     "title": "歐洲議會全會就 PSD3 與 PSR 二讀表決",
+     "note": "史特拉斯堡 12 月 14–17 日會期；依報導為暫定日期，可能變動；修正或否決動議期限為 12 月 8 日 13 時",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf"
+    },
+    {
+     "date": "2026-12-15",
+     "section": "tnr",
+     "court": "OTHER",
+     "title": "刑事調查局局長 Amin 到庭說明缺席及藐視法庭事由並作證（Mwaipaya 案，肯亞高等法院）",
+     "note": "上午 11 時，奈洛比米利馬尼法院，法官 Alexander Muteti；日期可能變動",
+     "url": "https://nation.africa/kenya/news/court-declines-to-order-arrest-of-dci-amin-over-missing-tanzanian-activist-5690944"
+    },
+    {
+     "date": "2026-12-16",
+     "section": "fin",
+     "court": "TW",
+     "title": "《虛擬資產服務法》虛擬資產服務商子法草案預告期間屆滿",
+     "note": "依蕃新聞轉載報導，證期局所列預告期間為 11 月 6 日至 12 月 16 日；以金管會公告為準",
+     "url": "https://n.yam.com/Article/20261107597260"
+    },
+    {
+     "date": "2026-12-17",
+     "section": "pil",
+     "court": "ICC",
+     "title": "阿富汗分案上訴：檢方答辯期限",
+     "note": "檢方就各方書狀提出答辯（依 EJIL:Talk! 轉述）",
+     "url": "https://www.ejiltalk.org/splitting-the-iccs-afghanistan-investigation-judicial-oversight-or-overreach/"
+    },
+    {
+     "date": "2026-12-21",
+     "section": "tnr",
+     "court": "IR",
+     "title": "哈倫刺殺伊朗作家 Tahmasbi 未遂案宣判（荷蘭北荷蘭地方法院）",
+     "note": "報導僅稱 12 月 21 日宣判，年份推定 2026 年；日期可能變動。",
+     "url": "https://nltimes.nl/2026/11/12/six-face-20-years-prison-attempted-assassination-iranian-activist"
+    },
+    {
+     "date": "2027-01-01",
+     "section": "arb",
+     "court": "LAW",
+     "title": "法國第 2026-741 號仲裁法修正命令施行",
+     "note": "修正民事訴訟法仲裁編，包括管轄權自決消極效力之排除約定、暫時性措施假執行、強制金結算及判斷承認等",
+     "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf"
+    },
+    {
+     "date": "2027-01-07",
+     "section": "fin",
+     "court": "US",
+     "title": "紐約州訴 Kalshi 案初步禁制令聽審",
+     "note": "依 Forbes 報導法官提出 1 月 7 日或 8 日；crypto.news 12 月 2 日報導稱 1 月 8 日。以排程命令為準，可能變動。",
+     "url": ""
+    },
+    {
+     "date": "2027-01-18",
+     "section": "fin",
+     "court": "OCC",
+     "title": "GENIUS Act 與 OCC 施行規則生效",
+     "note": "洗錢防制與制裁規則另訂。",
+     "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    }
+   ],
+   "note": "本期由本網頁助理依本站 2026 年 11 月 30 日至 12 月 6 日收錄的動態整理；各則下方的短評是本網頁助理的觀察，非來源內容。完整內容與出處請點入各則。"
+  },
   {
    "id": "2026-11-23",
    "from": "2026-11-23",
