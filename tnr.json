@@ -1,13 +1,81 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-08T07:13:30+08:00",
-  "lastRunLocal": "2026-12-08 07:13",
+  "lastRun": "2026-12-08T23:13:11+08:00",
+  "lastRunLocal": "2026-12-08 23:13",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 1 則：白俄羅斯 1（國際組織 1）"
  },
  "items": [
+  {
+   "id": "2026-12-08-tnr-un-experts-belarus-exiles",
+   "court": "BY",
+   "kind": "國際組織",
+   "caseId": "",
+   "jurisdiction": "波蘭、立陶宛、捷克",
+   "outlet": "聯合國人權事務高級專員辦事處（OHCHR）",
+   "outletCode": "",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "聯合國人權專家關切白俄羅斯加劇對流亡人權捍衛者與政治運動者的跨國鎮壓",
+   "shortTitle": "聯合國專家批白俄羅斯跨國鎮壓",
+   "point": "列舉缺席追訴、通緝、威脅家屬與查封房產等個案，提醒各國拒絕政治性引渡",
+   "titleOriginal": "Belarus: UN experts concerned by intensified transnational repression of exiled human rights defenders, civic and political activists",
+   "caseRef": "",
+   "tldr": "聯合國人權專家發表聲明，指白俄羅斯當局對流亡海外的人權工作者與反對派人士施壓日益嚴重，包括缺席起訴、列入通緝名單、威脅留在國內的家人、查封房產，以及在波蘭、捷克等地的恐嚇。專家要求白俄羅斯停止這些作法，並提醒其他國家不要配合政治性的引渡請求。",
+   "memo": "依聯合國人權事務高級專員辦事處 2026 年 12 月 8 日新聞稿及 Devdiscourse 同日報導，聯合國人權專家表示關切白俄羅斯當局加劇對流亡人權捍衛者及政治運動者之跨國鎮壓，所指情形包括對流亡律師 Leanid Sudalenka 以協助極端主義活動為由進行缺席刑事程序並列入白俄羅斯及俄羅斯通緝名單、以拘押或監禁親屬脅迫流亡者返國、查封其國內房產，以及於波蘭、捷克對流亡者寄送恐嚇訊息等。專家敦促白俄羅斯立即停止上開行為並使反極端主義法制符合國際標準，並提醒各國於有實質理由認當事人係因政治意見或人權工作受追訴時拒絕引渡請求；報導未載白俄羅斯回應。",
+   "context": "白俄羅斯自 2020 年總統選舉後大規模鎮壓異議，大批人權工作者、記者與反對派人士流亡波蘭、立陶宛等地。本站先前已收錄季哈諾夫斯卡婭與德國官員及聯合國特別報告員會面、歐安組織部長理事會聯合聲明等相關動態。\n白俄羅斯近年將人權組織「春天」（Viasna）的網路資源列為極端主義資料，並將白俄羅斯赫爾辛基委員會列為「極端主義組織」，流亡者亦面臨護照失效、缺席審判等措施。",
+   "facts": [
+    "依報導，流亡律師 Leanid Sudalenka 因接受訪問遭指「協助極端主義活動」而面臨缺席刑事程序，並被列入白俄羅斯及俄羅斯通緝名單，有遭逮捕及引渡之風險。",
+    "依報導，五名前政治犯在向人權組織「春天」講述羈押經歷後遭新的刑事追訴。",
+    "依報導，2025 年被強制驅逐至立陶宛的 Hanna Kurys 收到審前羈押令通知。",
+    "依報導，2026 年 5 月流亡反對派協調委員會選舉前，至少 21 名居住海外的首次參選人成為打壓對象；其中 Mikita Semianenka 的家人遭施壓要他退選返國，Mikalai Liapeshka 的親屬遭威脅監禁，其在白俄羅斯的公寓遭查封。",
+    "依報導，在波蘭經營庇護所的 Hanna Fedaronak 門外被放置喪禮花圈，並收到經變造、顯示其在白俄羅斯親屬（包括孫輩）墓碑的圖片；在捷克的協調委員會代表 Ryta Hatsikh 收到匿名電郵，威脅公開私密照片，除非她停止公開活動。",
+    "依報導，2026 年 6 月獲釋的 Aliaksei Sanchuk 遭兩年預防性監管，其妻受壓後全家離開白俄羅斯。",
+    "專家指，將人權組織及其網站列為極端主義，會使受害者與證人不敢與人權團體或聯合國機制聯繫。"
+   ],
+   "issues": [
+    "以反極端主義法對流亡者進行缺席追訴及通緝，是否符合公民與政治權利國際公約對表意自由與公正審判之保障。",
+    "接獲白俄羅斯或俄羅斯通緝或引渡請求的國家，應如何審查政治性追訴並拒絕引渡。",
+    "以家屬及國內財產脅迫海外人士，以及數位恐嚇，地主國應如何提供保護。"
+   ],
+   "holding": "・專家表示關切白俄羅斯對流亡人權捍衛者、公民及政治運動者的跨國鎮壓加劇，並列舉缺席刑事程序、列入通緝名單、對親屬施壓、查封房產、跨境恐嚇及數位威脅等手法。\n・專家敦促白俄羅斯當局立即採取措施停止所稱侵害，並使反極端主義法制符合國際人權標準。\n・專家提醒各國，若有實質理由相信當事人因政治意見或人權工作受追訴，應拒絕相關引渡請求。\n・報導未載白俄羅斯政府回應。",
+   "significance": "此聲明以具體個案記錄白俄羅斯如何把國內刑事程序、通緝名單與家屬施壓延伸到波蘭、立陶宛、捷克等歐盟國家，並把矛頭指向引渡合作，對收容白俄羅斯流亡者的國家具參考價值。後續可觀察白俄羅斯是否回應、相關國家如何處理白俄羅斯及俄羅斯的通緝與引渡請求，以及聯合國人權理事會後續會期是否延續此議題。",
+   "editorNote": "本網頁助理 註：聯合國官網新聞稿無法直接讀取，本則個案內容依 Devdiscourse 同日（日內瓦電）報導整理；該報導未列出發表聲明之專家姓名與職權，故本則未載。",
+   "tags": [
+    "跨國鎮壓",
+    "白俄羅斯",
+    "波蘭",
+    "立陶宛",
+    "捷克",
+    "俄羅斯",
+    "聯合國特別報告員",
+    "缺席審判",
+    "家屬施壓",
+    "引渡",
+    "極端主義"
+   ],
+   "related": [
+    "2026-12-04-tnr-osce-belarus-joint-statement",
+    "2026-11-26-tnr-tsikhanouskaya-muiznieks-meeting"
+   ],
+   "sources": [
+    {
+     "label": "聯合國人權事務高級專員辦事處新聞稿原文",
+     "url": "https://www.ohchr.org/en/press-releases/2026/12/belarus-un-experts-concerned-intensified-transnational-repression-exiled",
+     "official": true
+    },
+    {
+     "label": "Devdiscourse 報導",
+     "url": "https://www.devdiscourse.com/article/other/4018153-belarusian-activists-in-exile-face-growing-threats-un-experts-demand-protection",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T23:13:11+08:00"
+  },
   {
    "id": "2026-12-04-tnr-taiwan-pi-industry-regulation",
    "court": "CN",
@@ -828,7 +896,8 @@
    ],
    "related": [
     "2026-11-11-tnr-belarus-tsikhanouskaya-berlin-roundtable",
-    "2026-12-04-tnr-osce-belarus-joint-statement"
+    "2026-12-04-tnr-osce-belarus-joint-statement",
+    "2026-12-08-tnr-un-experts-belarus-exiles"
    ],
    "sources": [
     {
@@ -10068,7 +10137,8 @@
     "政治犯"
    ],
    "related": [
-    "2026-11-26-tnr-tsikhanouskaya-muiznieks-meeting"
+    "2026-11-26-tnr-tsikhanouskaya-muiznieks-meeting",
+    "2026-12-08-tnr-un-experts-belarus-exiles"
    ],
    "sources": [
     {
