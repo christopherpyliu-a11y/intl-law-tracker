@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-08T06:58:10+08:00",
-  "lastRunLocal": "2026-12-08 06:58",
+  "lastRun": "2026-12-08T23:00:21+08:00",
+  "lastRunLocal": "2026-12-08 23:00",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 6 則：ICC 2、EJIL 評論 1、Opinio Juris 評論 3；ICJ、ICC、ECtHR、IACtHR、非洲人權法院、ITLOS 官網本次無法直接讀取，改以新聞搜尋補充"
+  "lastRunNote": "新增 4 則：ICC 1、EJIL 評論 2、Opinio Juris 評論 1；ICJ、ICC、ECtHR、IACtHR、ITLOS 官網本次無法直接讀取，改以新聞搜尋補充"
  },
  "items": [
   {
@@ -8508,7 +8508,10 @@
     "2026-12-03-oj-gambia-myanmar-duty-to-punish",
     "2026-12-06-oj-gambia-myanmar-asean-manila-review",
     "2026-12-06-oj-gambia-myanmar-historic-who-served",
-    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
+    "2026-12-07-ejil-gambia-myanmar-selectively-criminal",
+    "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
+    "2026-12-08-oj-gambia-myanmar-symposium-intro"
    ]
   },
   {
@@ -11001,7 +11004,8 @@
    "related": [
     "2026-11-30-icc-duterte-trial-opens",
     "2026-12-05-icc-duterte-defence-ressa-expert",
-    "2026-12-08-icc-duterte-p1400-iglesias"
+    "2026-12-08-icc-duterte-p1400-iglesias",
+    "2026-12-08-icc-duterte-ressa-expert-ruling"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11566,7 +11570,7 @@
     "羅馬規約第 69 條第 4 項：證據之關聯性、證明力與可採性。",
     "專家證人資格之認定標準，以及事實證人與專家證人之區分。"
    ],
-   "holding": "辯方書狀已提出，審判分庭尚未就此作成決定（截至報導時）。\n檢方舉證繼續，12 月 7 日由 P-1400 作證。",
+   "holding": "辯方書狀已提出。（更正：據 12 月 8 日報導，第三審判分庭早於 11 月 25 日即已駁回辯方聲請，見本站後則。）\n檢方舉證繼續，12 月 7 日由 P-1400 作證。",
    "significance": "瑞薩證詞中關於線上攻擊與殺害體系的部分若不被當作專家意見，其證明力將較有限。分庭如何處理此一異議，也會影響檢方後續專家證人（如 P-1400）的證據定位。",
    "editorNote": "本網頁助理 註：未能讀取國際刑事法院網站及辯方書狀原文，本則依 GMA News 與 Daily Tribune 於 12 月 5 日之報導撰寫；兩則報導對瑞薩作證日期之描述略有不同（作證六小時於 12 月 1 至 2 日、12 月 3 日離席），本則併列之。以下為本網頁助理補充，非來源內容：議題欄所列專家證人資格問題為本網頁助理整理。",
    "tags": [
@@ -11603,7 +11607,8 @@
    ],
    "related": [
     "2026-12-04-icc-duterte-ressa-alston-testimony",
-    "2026-12-08-icc-duterte-p1400-iglesias"
+    "2026-12-08-icc-duterte-p1400-iglesias",
+    "2026-12-08-icc-duterte-ressa-expert-ruling"
    ],
    "addedAt": "2026-12-06T06:58:32+08:00"
   },
@@ -11784,7 +11789,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-26-ejil-gambia-myanmar-ihl-compliance",
-    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review",
+    "2026-12-08-oj-gambia-myanmar-symposium-intro"
    ],
    "addedAt": "2026-12-07T06:59:06+08:00"
   },
@@ -11911,7 +11917,8 @@
    ],
    "related": [
     "2026-12-04-icc-duterte-ressa-alston-testimony",
-    "2026-12-05-icc-duterte-defence-ressa-expert"
+    "2026-12-05-icc-duterte-defence-ressa-expert",
+    "2026-12-08-icc-duterte-ressa-expert-ruling"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -12133,6 +12140,275 @@
     "2026-11-24-ejil-bbnj-itlos-advisory-other-bodies"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
+  },
+  {
+   "id": "2026-12-08-icc-duterte-ressa-expert-ruling",
+   "court": "ICC",
+   "kind": "裁定",
+   "caseId": "icc-duterte",
+   "date": "2026-12-08",
+   "eventDate": "2026-11-25",
+   "importance": 1,
+   "title": "杜特蒂案審判分庭駁回辯方限制瑞薩證詞的聲請，認定專業知識可來自實務經驗；審判第七天由攝影記者 Lerma 出庭",
+   "shortTitle": "杜特蒂案：分庭駁回限制瑞薩證詞聲請",
+   "point": "專家資格不限學歷，可來自實務經驗；客觀性問題屬證明力而非可採性",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Decision on the Defence request concerning the expert status of P-1302 (Maria Ressa); trial hearing, 8 December 2026",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂的律師曾要求法官只讓記者瑞薩就親身經歷作證、不把她當專家。12 月 7 日公開的裁定顯示，法官早在 11 月 25 日就駁回了這項要求：專家不一定要有學位，長年實務經驗也算，至於她是否中立，留待交互詰問與評價證據時處理。12 月 8 日審判續行，辯方繼續詰問學者證人 Iglesias，檢方並傳喚以掃毒照片聞名的攝影記者 Lerma。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 11 月 25 日就檢察官訴杜特蒂案作成裁定（12 月 7 日公開），駁回辯方於 11 月 3 日提出、請求將證人 Maria Ressa（P-1302）證詞限於親身見聞之聲請；理由為專業知識不以正式學歷或訓練為限，得來自專業經驗，並考量其監測數位資訊生態之工作、學術職務及已列入書記處專家名冊，至於其客觀性、公正性與獨立性，屬證明力而非可採性問題，得於交互詰問中檢驗。審判於 12 月 8 日續行，辯方續行詰問 P-1400，檢方並傳喚第四名證人 P-1263。",
+   "context": "杜特蒂被控 2011 年至 2019 年間與掃毒行動相關之謀殺及謀殺未遂危害人類罪，審判於 2026 年 11 月 30 日開始。瑞薩為檢方首位證人，於 12 月 1 日起作證。\n辯方對瑞薩專家身分的異議在她作證後的 12 月 4 日才公開，本站前則曾報導該異議並記載分庭「尚未決定」；本次公開的裁定顯示分庭其實早在瑞薩作證前即已駁回。",
+   "facts": [
+    "辯方於 2026 年 11 月 3 日質疑瑞薩的專家身分，主張她欠缺學歷、專業訓練與客觀性，請求將其證詞限於親身見聞；檢方於 11 月 12 日回應。",
+    "第三審判分庭於 11 月 25 日作成約 10 頁的裁定駁回聲請，於 12 月 7 日（菲律賓時間深夜）公開，距瑞薩 12 月 1 日出庭早六天。",
+    "12 月 8 日為審判第七天，辯方首席律師 Peter Haynes 續行交互詰問學者證人 Sol Iglesias（P-1400），並向審判長 Joanna Korner 表示需要更多時間；報告中的統計資料除一項數字外均未公開。",
+    "Iglesias 在詰問中就「問責機制」與死亡人數下降關聯的假設，答稱有證據支持。",
+    "檢方第四名證人、攝影記者 Raffy Lerma（P-1263）於同日出庭，預計就其記錄掃毒期間殺害（包括起訴事件）的經過作證。"
+   ],
+   "issues": [
+    "《羅馬規約》第 69 條第 4 項：證據之關聯性、證明力與可採性。",
+    "專家證人資格之認定標準：學歷、訓練與實務經驗。",
+    "證人之客觀性與獨立性應影響可採性抑或證明力。"
+   ],
+   "holding": "分庭駁回辯方聲請。分庭認為，專業知識不必僅來自正式學歷或訓練，透過專業經驗取得的特殊知識亦足以構成；並考量瑞薩監測數位資訊生態的工作、其學術職務，以及她新近被列入書記處專家名冊，認其證詞有助於評估被告的個人刑事責任。\n關於公正性，分庭區分可採性與證明力：專家的客觀性、公正性與獨立性屬證明力問題，得於交互詰問中探究，而非排除證據的理由。",
+   "significance": "裁定確認分庭對專家資格採取較寬的實務經驗標準，並將中立性爭議留到證據評價階段，這對檢方後續的學者與專家證人（如 P-1400）也具參考意義。辯方對 Iglesias 統計分析的詰問仍在進行。",
+   "editorNote": "本網頁助理 註：未能讀取國際刑事法院網站及裁定原文，本則依 Philstar 與 GMA News 於 12 月 8 日之報導撰寫。前則（12 月 5 日）依當時報導記載分庭「尚未決定」，實際上裁定日期早於該則，特此更正說明。Manila Times 另有報導標題稱法官質疑 Iglesias 的數據，本網頁助理未能讀取其內容，故未摘要。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "掃毒戰爭",
+    "危害人類罪",
+    "審判",
+    "證人",
+    "專家證人",
+    "證據"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "Philstar 報導：分庭駁回限制瑞薩證詞聲請",
+     "url": "https://www.philstar.com/headlines/2026/12/08/2575453/icc-rejected-duterte-lawyers-bid-limit-ressas-testimony",
+     "official": false
+    },
+    {
+     "label": "GMA News 即時報導（12 月 8 日）",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011970/live-updates-rodrigo-duterte-trial-at-icc-dec-8-2026/story/",
+     "official": false
+    },
+    {
+     "label": "GMA News 報導：第四名證人 Raffy Lerma",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012048/icc-prosecution-s-4th-witness-is-photojournalist-raffy-lerma/story/",
+     "official": false
+    },
+    {
+     "label": "Philstar 即時報導（12 月 8 日）",
+     "url": "https://www.philstar.com/headlines/2026/12/08/2575452/live-dutertes-trial-international-criminal-court-dec-8",
+     "official": false
+    },
+    {
+     "label": "Manila Times 報導（未讀取）",
+     "url": "https://www.manilatimes.net/2026/12/08/news/icc-judge-questions-iglesias-figures-in-duterte-drug-war-killings-report/2485646",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-05-icc-duterte-defence-ressa-expert",
+    "2026-12-08-icc-duterte-p1400-iglesias",
+    "2026-12-04-icc-duterte-ressa-alston-testimony"
+   ],
+   "addedAt": "2026-12-08T23:00:21+08:00"
+  },
+  {
+   "id": "2026-12-07-ejil-gambia-myanmar-selectively-criminal",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Liyu Feng（劍橋大學法學博士候選人）",
+   "title": "作者認為：國際法院在緬甸案援用刑事法的證明標準，卻未以刑事法的方法審查證據，形成「選擇性刑事化」",
+   "shortTitle": "緬甸案：法院「選擇性」借用刑事標準",
+   "point": "作者指出法院沿用刑事證明門檻，卻依賴調查報告並整體認定行為，標準因而失去作用",
+   "titleOriginal": "Selectively Criminal? The ICJ's Approach to Establishing Genocide in The Gambia v Myanmar",
+   "caseRef": "General List No. 178",
+   "tldr": "國家責任不是刑事責任，但國際法院認定種族滅絕時，卻借用刑事審判「唯一合理推論」等嚴格標準。作者指出，法院在審查證據時又不用刑事程序那套嚴謹方法，只聽少數證人、大量依賴聯合國調查報告。她認為這種「挑著用」的做法讓標準失去意義，法院應說清楚何時適用刑事標準。",
+   "memo": "Liyu Feng 於 EJIL:Talk! 撰文指出，國際法院於甘比亞訴緬甸案判決雖稱國家責任不具刑事性質，卻採取「完全確證」之證明標準及「唯一合理推論」之意圖認定方法，並援用前南斯拉夫及盧安達法庭判例；惟於證據審查上，法院倚重證明標準較低之事實調查團報告、整體評價客觀要件，且僅聽取少數證人，未具刑事程序之揭露與詰問保障。作者認為此種選擇性援用使標準失其功能、欠缺可預測性，並可能影響國內與國際刑事追訴，主張法院應說明適用刑事標準之範圍並發展證據程序。",
+   "context": "國際法院於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸對羅興亞人實施種族滅絕（見本站前則）。六位不同意見法官與部分評論者認為，多數意見實際上放寬了波黑案（2007 年）與克羅埃西亞案（2015 年）所建立的證明門檻。",
+   "facts": [
+    "判決稱國家責任「不具刑事性質」（第 295 段），但要求「完全確證」的證據（第 80 段），並以「唯一合理推論」作為推論意圖的標準（第 442 段）。",
+    "法院援用前南斯拉夫及盧安達國際刑事法庭關於補強證據與公約第 2 條要件的判例。",
+    "法院倚重聯合國事實調查團報告（第 109 至 110 段），並整體、累積地評價客觀行為（第 248 至 372 段、第 388 段）。",
+    "本案涉及逾 81 萬 5 千人逃離，法院僅聽取四名證人與一名專家（第 81、87、379 段）。"
+   ],
+   "issues": [
+    "國家責任程序中，刑事法上的證明標準與推論方法應否及如何適用。",
+    "聯合國及非政府組織調查報告的證據價值。",
+    "國際法院證人證據程序（規約第 43、51 條；法院規則第 62 至 65 條）。"
+   ],
+   "holding": "・作者接受不同意見與部分評論者的看法：法院實際上降低或寬鬆適用了波黑案與克羅埃西亞案的門檻。\n・作者承認採用類似刑事的高標準有其理由：種族滅絕是國際法上的罪行（公約第 1 條），認定具有嚴重的污名效果。\n・然而法院只借用刑事標準，卻未借用刑事程序對證據的嚴謹審查，包括揭露與交互詰問。\n・作者列出四個問題：標準缺乏相應的事實嚴謹度而失去功能；法院未說明何時適用刑事標準；寬鬆的事實認定可能被國際刑事法院、阿根廷及其他國內刑事程序援引；標準變得難以預測。",
+   "significance": "作者主張法院應說明刑事標準適用的範圍與理由，並就證人證據及聯合國、非政府組織報告的證明力發展程序規則；她認為這對審理中的南非訴以色列案尤為重要。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。",
+   "tags": [
+    "種族滅絕公約",
+    "特定意圖",
+    "證明標準",
+    "證據",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/selectively-criminal-the-icjs-approach-to-establishing-genocide-in-the-gambia-v-myanmar/",
+     "official": false
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-08-ejil-gambia-myanmar-genocide-or-war"
+   ],
+   "addedAt": "2026-12-08T23:00:21+08:00"
+  },
+  {
+   "id": "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Tolga Dogan（日內瓦國際人道法與人權學院 LL.M.）",
+   "title": "作者認為：緬甸案判決對國際人道法與種族滅絕公約關係的表述，可能悄悄修正了克羅埃西亞案的立場",
+   "shortTitle": "緬甸案與「種族滅絕或戰爭」之爭",
+   "point": "作者指出判決稱合法攻擊不排除滅絕意圖，與克羅埃西亞案排除附帶死亡的見解有張力",
+   "titleOriginal": "The Gambia v. Myanmar: The 'Genocide or War' Debate",
+   "caseRef": "General List No. 178",
+   "tldr": "戰爭中的攻擊如果符合國際人道法，還能不能被認定為種族滅絕？作者發現，國際法院在緬甸案中說公約第 2 條不要求行為另外違法、合法瞄準也不排除滅絕意圖，這跟 2015 年克羅埃西亞案把攻擊軍事目標造成的平民死亡排除在外的說法不太一樣。作者認為這可能是在為南非訴以色列案預作修正。",
+   "memo": "Tolga Dogan 於 EJIL:Talk! 撰文指出，國際法院於甘比亞訴緬甸案判決確認種族滅絕公約於武裝衝突中適用，並稱公約第 2 條不以行為依其他法規違法為要件、合法瞄準不排除滅絕意圖，且知悉死亡為可能結果即可能足夠；此與克羅埃西亞案要求殺害須具致死故意、從而排除攻擊軍事目標所生平民死亡之見解存有張力。法院因認定本案屬直接瞄準或無差別射擊而迴避此一問題，作者認為其措辭軟化顯示法院可能於南非訴以色列案修正立場。",
+   "context": "國際法院於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸實施種族滅絕，為法院首次認定國家本身實施種族滅絕，而非僅未防止或懲治（見本站前則）。\n「種族滅絕或戰爭」之爭在於：國際人道法是否排除或限縮種族滅絕公約在武裝衝突中的適用。南非訴以色列案臨時措施命令（2024 年 1 月 26 日）中，Barak 專案法官持前說；Kress 專案法官等則認為遵守國際人道法不當然排除種族滅絕。",
+   "facts": [
+    "判決認定緬甸於 2017 年在若開邦北部的「清除行動」中對羅興亞人實施種族滅絕（第 310、646 段）。",
+    "判決確認公約適用於武裝衝突（第 296 段），並稱第 2 條文字不要求行為依其他法規違法（第 303 段）。",
+    "判決稱攻擊是否「僅針對軍事目標」與意圖認定「相關」，合法瞄準不排除滅絕意圖（第 304 段），且知悉死亡為可能結果可能足夠（第 315 段）。",
+    "克羅埃西亞案（第 153、474 段）認為第 2 條(a)款殺害須具致死故意，攻擊軍事目標所致平民死亡因非故意造成而不在其內。",
+    "本案法院認定屬直接瞄準或無差別射擊（第 318 段），因而未處理上述問題。"
+   ],
+   "issues": [
+    "種族滅絕公約第 1 條、第 2 條(a)款與國際人道法（含比例原則）的關係。",
+    "合法軍事行動造成的平民死亡能否構成種族滅絕的客觀行為。"
+   ],
+   "holding": "・作者整理學說爭議：一說認為國際人道法排除公約，另一說認為遵守國際人道法不排除種族滅絕。\n・判決確認公約在武裝衝突中適用，並以較軟化的措辭處理國際人道法的角色：行為不須另外違法，合法瞄準不排除滅絕意圖。\n・作者指出張力所在：若克羅埃西亞案排除附帶平民死亡的見解仍然有效，則合法攻擊根本不構成客觀行為，特定意圖無從附著。\n・法院因本案事實屬直接瞄準或無差別射擊而迴避此問題。",
+   "significance": "作者認為判決措辭的軟化顯示法院可能準備在南非訴以色列案中修正克羅埃西亞案的立場。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：作者簡介於原文顯示不完整，所屬機關未完整列出。",
+   "tags": [
+    "種族滅絕公約",
+    "特定意圖",
+    "國際人道法",
+    "比例原則",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "以色列",
+    "南非"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-the-genocide-or-war-debate/",
+     "official": false
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-07-ejil-gambia-myanmar-selectively-criminal"
+   ],
+   "addedAt": "2026-12-08T23:00:21+08:00"
+  },
+  {
+   "id": "2026-12-08-oj-gambia-myanmar-symposium-intro",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Priya Pillai（國際法律師）",
+   "title": "Opinio Juris 與亞洲正義聯盟合辦緬甸案判決研討專題，從羅興亞人觀點到判決履行分六個主題檢討",
+   "shortTitle": "Opinio Juris 推出緬甸案判決專題",
+   "point": "作者指出判決是羅興亞人與暴行問責的里程碑，專題將檢討意圖、證據與履行",
+   "titleOriginal": "Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Introduction to the Symposium",
+   "caseRef": "General List No. 178",
+   "tldr": "Opinio Juris 和亞洲正義聯盟合辦一系列文章，檢討國際法院 11 月 19 日的緬甸種族滅絕判決。導言回顧甘比亞 2019 年起訴以來七年的發展，並預告將討論羅興亞人的看法、哪些行為被認定為種族滅絕、法院如何認定意圖、證據標準、性別暴力，以及判決如何落實。",
+   "memo": "Priya Pillai 於 Opinio Juris 撰文介紹該刊與亞洲正義聯盟合辦之甘比亞訴緬甸案實體判決研討專題，指出該判決對羅興亞人、大規模暴行之回應及其他程序均具里程碑意義，並回顧 2019 年起訴、2021 年政變、國際刑事法院檢察官 2024 年對敏昂萊聲請逮捕令及聯合國緬甸獨立調查機制等背景。專題將就羅興亞倡議者觀點、種族滅絕行為、意圖認定、國家責任證據標準、性別暴力及判決履行等六項主題分篇探討。",
+   "context": "國際法院於 2026 年 11 月 19 日判決緬甸對羅興亞人實施種族滅絕（見本站前則）。甘比亞於 2019 年 11 月提起本案。Opinio Juris 先前已陸續刊出多篇單篇評論（見相關則）。",
+   "facts": [
+    "專題由 Opinio Juris 與亞洲正義聯盟（Asia Justice Coalition）合辦，導言於 2026 年 12 月 8 日刊出。",
+    "導言回顧 2021 年緬甸政變、國際刑事法院檢察官 2024 年就危害人類罪對敏昂萊聲請逮捕令，以及聯合國緬甸獨立調查機制的工作。",
+    "同日刊出專題首篇〈The Substantive Law of Genocide in Gambia v Myanmar〉。"
+   ],
+   "issues": [
+    "種族滅絕公約下的行為要件與特定意圖認定。",
+    "國家責任程序的證據標準。",
+    "性別暴力作為種族滅絕行為，以及判決履行。"
+   ],
+   "holding": "・Priya Pillai（12 月 8 日，導言）：導言本身不作法律分析，說明判決的意義與背景，並預告六個主題：羅興亞倡議者的反思、被認定為種族滅絕的行為、法院對意圖的處理、國家責任的證據標準、性與性別暴力，以及履行與後續步驟。",
+   "significance": "作者期望專題為讀者提供思考與行動的素材；後續各篇將分別刊出。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則依專題導言撰寫；同日刊出的〈The Substantive Law of Genocide in Gambia v Myanmar〉本網頁助理未能讀取，未予摘要，僅列為來源。專題後續文章將另立新則。",
+   "tags": [
+    "種族滅絕公約",
+    "特定意圖",
+    "證據",
+    "賠償",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文（專題導言）",
+     "url": "https://opiniojuris.org/2026/12/08/reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-introduction-to-the-symposium/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 專題文章：The Substantive Law of Genocide in Gambia v Myanmar（未讀取）",
+     "url": "https://opiniojuris.org/2026/12/08/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-the-substantive-law-of-genocide-in-gambia-v-myanmar/",
+     "official": false
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-06-oj-gambia-myanmar-historic-who-served"
+   ],
+   "addedAt": "2026-12-08T23:00:21+08:00"
   }
  ],
  "agenda": [
@@ -12518,7 +12794,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "審判進行中，12 月 7 日檢方傳喚學者證人 Iglesias（P-1400）就殺害模式作證，辯方交互詰問於 12 月 8 日續行。"
+   "status": "審判進行中，12 月 8 日辯方續行詰問學者證人 Iglesias（P-1400），檢方傳喚第四名證人攝影記者 Lerma（P-1263）；分庭已駁回辯方限制瑞薩專家證詞的聲請。"
   },
   {
    "id": "icc-afghanistan",
