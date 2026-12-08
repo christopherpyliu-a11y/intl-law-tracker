@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-08T23:00:21+08:00",
-  "lastRunLocal": "2026-12-08 23:00",
+  "lastRun": "2026-12-09T06:58:41+08:00",
+  "lastRunLocal": "2026-12-09 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 4 則：ICC 1、EJIL 評論 2、Opinio Juris 評論 1；ICJ、ICC、ECtHR、IACtHR、ITLOS 官網本次無法直接讀取，改以新聞搜尋補充"
+  "lastRunNote": "新增 1 則：其他 1（人權理事會緬甸特別會議）；ICJ、ICC、ITLOS、美洲人權法院官網及 EJIL:Talk!、Opinio Juris 本次無法讀取，部分改以新聞搜尋補充，部落格評論未更新"
  },
  "items": [
   {
@@ -8511,7 +8511,8 @@
     "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
     "2026-12-07-ejil-gambia-myanmar-selectively-criminal",
     "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
-    "2026-12-08-oj-gambia-myanmar-symposium-intro"
+    "2026-12-08-oj-gambia-myanmar-symposium-intro",
+    "2026-12-08-other-hrc-myanmar-special-session"
    ]
   },
   {
@@ -10119,7 +10120,8 @@
    "related": [
     "2026-11-20-icj-gambia-myanmar-reactions",
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review",
+    "2026-12-08-other-hrc-myanmar-special-session"
    ]
   },
   {
@@ -11728,7 +11730,8 @@
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-26-icj-gambia-myanmar-partial-noncompliance",
     "2026-11-25-oj-gambia-myanmar-duty-to-prevent",
-    "2026-12-06-oj-gambia-myanmar-historic-who-served"
+    "2026-12-06-oj-gambia-myanmar-historic-who-served",
+    "2026-12-08-other-hrc-myanmar-special-session"
    ],
    "addedAt": "2026-12-07T06:59:06+08:00"
   },
@@ -12409,6 +12412,74 @@
     "2026-12-06-oj-gambia-myanmar-historic-who-served"
    ],
    "addedAt": "2026-12-08T23:00:21+08:00"
+  },
+  {
+   "id": "2026-12-08-other-hrc-myanmar-special-session",
+   "court": "OTHER",
+   "kind": "機構動態",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "title": "聯合國人權理事會召開緬甸特別會議並通過決議，敦促緬甸完全、迅速且善意履行國際法院種族滅絕判決",
+   "shortTitle": "人權理事會促緬甸履行種族滅絕判決",
+   "point": "特別會議決議注意到國際法院判決，要求緬甸立即停止對羅興亞人的暴力；中國表示不加入共識",
+   "titleOriginal": "UN Human Rights Council adopts call for Myanmar to comply with ICJ genocide ruling",
+   "caseRef": "",
+   "tldr": "國際法院 11 月 19 日判決緬甸對羅興亞人實施種族滅絕後，聯合國人權理事會 12 月 7 日在日內瓦就緬甸召開特別會議，通過決議要求緬甸完全、迅速且善意地履行判決，並立即停止對羅興亞人和其他少數群體的暴力。中國表示不加入共識。",
+   "memo": "聯合國人權理事會於 2026 年 12 月 7 日在日內瓦就緬甸情勢召開特別會議並通過決議，注意到國際法院於甘比亞訴緬甸案之判決，敦促緬甸完全、迅速且善意履行該判決及其國際法上義務，並立即採取有效措施終止對羅興亞人及其他少數群體之暴力、防止進一步侵害；中國代表表示不加入共識。同日聯合國人權事務高級專員並呼籲安全理事會將緬甸整體情勢移交國際刑事法院。",
+   "context": "國際法院於 2026 年 11 月 19 日就甘比亞訴緬甸案作成實體判決，認定緬甸違反《防止及懲治種族滅絕罪公約》，命其追訴行為人、保證不再發生、賠償被害人並讓流離失所者返鄉（見本站 11 月 19 日一則）。緬甸其後表示不會履行其認為不適當的要求（見本站 11 月 26 日一則）。\n國際法院判決的執行，依《聯合國憲章》第 94 條第 2 項由安全理事會處理；人權理事會的決議不具拘束力，但反映國際社會對履行判決的政治壓力。",
+   "facts": [
+    "2026 年 12 月 7 日（星期一），聯合國人權理事會在日內瓦就緬甸召開特別會議（聯合國新聞圖說稱為第 40 屆特別會議）。",
+    "據美聯社報導，理事會在會議結束時通過決議，注意到國際法院上月的判決，敦促緬甸完全、迅速且善意地履行判決及其國際法上的一切義務，並立即採取有效措施終止對羅興亞人及其他少數群體的暴力、防止進一步侵害。",
+    "同一報導指出，中國大使李至江表示中國不加入共識。",
+    "同日，聯合國人權事務高級專員 Volker Türk 呼籲各國重新檢討與緬甸軍方的關係，並促請安全理事會將緬甸整體情勢移交國際刑事法院；安全理事會同日亦聽取聯合國緬甸問題特使 Julie Bishop 的簡報。"
+   ],
+   "issues": [
+    "國際法院判決的履行與《聯合國憲章》第 94 條：判決執行除安全理事會外，其他聯合國機關可扮演的角色。",
+    "《防止及懲治種族滅絕罪公約》第 1 條防止及懲治義務在判決後的履行與監督。"
+   ],
+   "holding": "決議以呼籲方式敦促緬甸履行國際法院判決並終止暴力，不具法律拘束力。\n報導未提供決議編號、正式名稱或表決票數；中國表示不加入共識。\n人權高專另促請安全理事會將緬甸情勢移交國際刑事法院，此為高專之呼籲，非決議內容。",
+   "significance": "這是國際法院判決後，聯合國政府間機關首次以決議形式要求緬甸履行判決；判決要求緬甸在兩年內提出履行報告，國際社會的後續監督（包括安全理事會能否依憲章第 94 條第 2 項採取行動）值得觀察。",
+   "editorNote": "本網頁助理 註：人權高專辦公室（OHCHR）會議摘要本次無法讀取，本則依美聯社報導（DVB 轉載）及聯合國新聞即時報導撰寫；決議編號、正式名稱、通過方式（共識或表決）及完整執行段落均未經官方文件核對。美聯社報導一方面稱決議以共識通過，一方面稱中國「不加入共識」，確切通過方式待官方文件確認。\n以下為本網頁助理補充，非來源內容：「此為判決後聯合國政府間機關首次以決議形式要求履行」係依本站既有紀錄所作判斷。",
+   "tags": [
+    "種族滅絕公約",
+    "羅興亞人",
+    "緬甸",
+    "甘比亞",
+    "人權理事會",
+    "判決履行",
+    "中國",
+    "國際刑事法院"
+   ],
+   "sources": [
+    {
+     "label": "聯合國人權高專辦公室會議摘要",
+     "url": "https://www.ohchr.org/en/meeting-summaries/2026/12/human-rights-council-calls-myanmar-fully-comply-international-court",
+     "official": true
+    },
+    {
+     "label": "聯合國新聞即時報導：緬甸危機",
+     "url": "https://news.un.org/en/story/2026/12/1168947",
+     "official": true
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "美聯社報導（DVB 轉載）",
+     "url": "https://english.dvb.no/un-human-rights-council-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-26-icj-gambia-myanmar-partial-noncompliance",
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
+   ],
+   "addedAt": "2026-12-09T06:58:41+08:00"
   }
  ],
  "agenda": [
@@ -12739,7 +12810,7 @@
    "nameOriginal": "Application of the Convention on the Prevention and Punishment of the Crime of Genocide (The Gambia v. Myanmar)",
    "caseRef": "General List No. 178",
    "summary": "甘比亞指控緬甸對羅興亞人的行為違反《防止及懲治種族滅絕罪公約》。",
-   "status": "法院已於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸實施種族滅絕並命其賠償、兩年內提出報告；緬甸總統敏昂萊 11 月下旬表示將不履行其認為不適當的要求。"
+   "status": "法院已於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸實施種族滅絕並命其賠償、兩年內提出報告；緬甸表示將不履行其認為不適當的要求，聯合國人權理事會 12 月 7 日決議促其完全履行判決。"
   },
   {
    "id": "drc-v-rwanda",
