@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-08T07:30:04+08:00",
-  "lastRunLocal": "2026-12-08 07:30",
+  "lastRun": "2026-12-08T23:30:08+08:00",
+  "lastRunLocal": "2026-12-08 23:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（司法案件 1、監理指引 1）、英國 1（政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 1（政策動態 1）、歐盟 1（政策動態 1）"
  },
  "items": [
   {
@@ -8453,7 +8453,8 @@
    ],
    "related": [
     "2026-11-19-fin-senate-banking-sec-nominees-hearing",
-    "2026-11-30-fin-senate-ag-advances-cftc-nominees"
+    "2026-11-30-fin-senate-ag-advances-cftc-nominees",
+    "2026-12-08-fin-senate-confirms-sec-cftc-commissioners"
    ],
    "sources": [
     {
@@ -14301,7 +14302,8 @@
    ],
    "related": [
     "2026-11-12-fin-white-house-sec-cftc-nominations",
-    "2026-12-01-fin-senate-banking-advances-sec-nominees"
+    "2026-12-01-fin-senate-banking-advances-sec-nominees",
+    "2026-12-08-fin-senate-confirms-sec-cftc-commissioners"
    ],
    "sources": [
     {
@@ -14462,7 +14464,8 @@
    "editorNote": "本網頁助理 註：本則依 The Block 及 CoinDesk 報導，本網頁助理未找到參議院銀行委員會之官方表決紀錄。",
    "related": [
     "2026-11-19-fin-senate-banking-sec-nominees-hearing",
-    "2026-11-30-fin-senate-ag-advances-cftc-nominees"
+    "2026-11-30-fin-senate-ag-advances-cftc-nominees",
+    "2026-12-08-fin-senate-confirms-sec-cftc-commissioners"
    ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 1,
@@ -16939,6 +16942,146 @@
     }
    ],
    "addedAt": "2026-12-08T07:30:04+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-senate-confirms-sec-cftc-commissioners",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "動區動趨（BlockTempo）",
+   "outletCode": "BT",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "author": "",
+   "title": "美國參議院以 51 比 43 確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，兩機關各增一名民主黨委員",
+   "shortTitle": "參院確認 SEC、CFTC 四名新委員",
+   "point": "12 月 7 日以 51 比 43 包裹通過，CFTC 結束主席一人在任狀態",
+   "titleOriginal": "加密監管兩會補人：SEC、CFTC 各新增 1 名民主黨委員；U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
+   "caseRef": "S.Res.979",
+   "tldr": "美國參議院 12 月 7 日把四位金融監理委員一次表決通過：SEC 新增 Johnson、Levine，CFTC 新增 Anonick、Rowland。CFTC 長期只有主席一人做決定的情況將結束，兩個機關也各有一位民主黨委員，之後加密資產、代幣化和預測市場規則可能出現更多不同意見。",
+   "memo": "依動區動趨 2026 年 12 月 8 日及 CoinDesk 2026 年 12 月 7 日報導，美國參議院於 2026 年 12 月 7 日以 51 票對 43 票通過 S.Res.979 所列 103 名非司法人事包裹同意案，確認 Kristin Johnson（民主黨，任期至 2029 年 6 月 5 日）及 Steven Levine（共和黨，任期至 2030 年 6 月 5 日）為證券交易委員會（SEC）委員，Nathan Anonick（共和黨，任期至 2031 年 6 月 19 日）及 Matthew Rowland（民主黨，任期至 2028 年 4 月 13 日）為商品期貨交易委員會（CFTC）委員。宣誓就職日期尚未公布。",
+   "context": "白宮於 2026 年 11 月 12 日提名四人；參議院農業委員會 11 月 30 日通過 CFTC 兩名提名，參議院銀行委員會 12 月 1 日以 24 比 0 通過 SEC 兩名提名。\n依報導，CFTC 主席 Selig 自 2025 年 12 月宣誓就職後長期為唯一委員，期間通過預測市場公共利益認定最終規則等多項規則；SEC 則僅有主席 Atkins 與委員 Uyeda 兩人。",
+   "facts": [
+    "表決日期：2026 年 12 月 7 日（美東時間），51 票贊成、43 票反對，以 S.Res.979 包裹確認 103 名非司法人事；包裹案終結辯論已於 12 月 3 日以 51 比 36 通過（依動區動趨報導）。",
+    "SEC：Kristin Johnson（民主黨，前 CFTC 委員）接替 Caroline Crenshaw 席次，任期至 2029 年 6 月 5 日；Steven Levine（共和黨）接替 Hester Peirce 席次，任期至 2030 年 6 月 5 日。",
+    "CFTC：Nathan Anonick（共和黨）任期至 2031 年 6 月 19 日；Matthew Rowland（民主黨）補足剩餘任期至 2028 年 4 月 13 日。",
+    "依報導，宣誓後 SEC 將有四名委員（共和黨三、民主黨一），仍有一席民主黨懸缺；CFTC 將有三名委員。",
+    "依 CoinDesk 報導，參議員 Schiff 批評 Selig 在新委員到任前一週通過預測市場新規則。",
+    "截至報導時，兩機關均未公布新委員宣誓就職日期。"
+   ],
+   "issues": [
+    "CFTC 由單一委員轉為三人合議後，已通過之預測市場規則及進行中之 Regulation CTX／CAM、永續期貨政策是否面臨調整？",
+    "SEC 新增民主黨委員對代幣化證券規則、創新豁免及加密資產保管規則之表決影響？"
+   ],
+   "holding": "・確認結果：參議院院會以 51 比 43 通過人事包裹案，確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland。\n・組成變化：SEC 將由四名委員組成；CFTC 由主席 Selig 與兩名新委員組成，結束主席一人在任之狀態。\n・後續：新委員須宣誓就職後始得參與表決，日期尚未公布。",
+   "significance": "兩機關恢復多人合議並各有一名民主黨委員，未來加密資產、代幣化及預測市場規則之表決可能出現異議意見，單一委員決策之正當性爭議亦將降低。應留意宣誓就職日期，以及 CFTC 預測市場規則生效、Regulation CTX／CAM 意見期（12 月 14 日截止）後之後續程序。",
+   "editorNote": "本網頁助理 註：本則依動區動趨及 CoinDesk（經 cryptonews.net 轉載）報導撰寫；S.Res.979 條文連結係取自動區動趨報導，本網頁助理未能直接開啟國會網站及 SEC、CFTC 官方公告核對任期等細節。",
+   "tags": [
+    "SEC",
+    "CFTC",
+    "人事提名",
+    "美國國會",
+    "加密資產",
+    "預測市場",
+    "代幣化",
+    "美國"
+   ],
+   "related": [
+    "2026-11-12-fin-white-house-sec-cftc-nominations",
+    "2026-11-30-fin-senate-ag-advances-cftc-nominees",
+    "2026-12-01-fin-senate-banking-advances-sec-nominees"
+   ],
+   "sources": [
+    {
+     "label": "美國國會 S.Res.979 條文頁面",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/979/text",
+     "official": true
+    },
+    {
+     "label": "動區動趨報導",
+     "url": "https://blocktempo.com/senate-confirms-sec-cftc-commissioners-johnson-levine-anonick-rowland-package",
+     "official": false
+    },
+    {
+     "label": "CoinDesk 報導（cryptonews.net 轉載）",
+     "url": "https://cryptonews.net/news/legal/33865005/",
+     "official": false
+    },
+    {
+     "label": "Bloomingbit 報導",
+     "url": "https://en.bloomingbit.io/feed/news/126129",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T23:30:08+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-eu-22nd-sanctions-kucoin",
+   "court": "EU",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "歐盟；奧地利",
+   "outlet": "crypto.news",
+   "outletCode": "CNWS",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "歐盟執委會擬於第 22 輪對俄制裁將 KuCoin 等加密及支付業者納入交易禁令；奧地利 FMA 12 月 7 日禁止 KuCoin 歐盟子公司繼續營業",
+   "shortTitle": "歐盟擬將 KuCoin 納對俄制裁交易禁令",
+   "point": "依報導草案點名 KuCoin 等 17 家業者；奧地利 FMA 已命其歐盟子公司即刻停業",
+   "titleOriginal": "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations",
+   "caseRef": "",
+   "tldr": "根據路透社消息，歐盟執委會在新一輪對俄制裁草案中，打算禁止歐盟境內與加密貨幣交易所 KuCoin 往來，理由是它們協助規避制裁。同時，奧地利金融市場監理局已下令 KuCoin 在歐盟取得 MiCA 執照的子公司立即停止營業。制裁草案仍須 27 個會員國一致同意。",
+   "memo": "依 crypto.news 2026 年 12 月 8 日引述路透社報導，歐盟執委會於第 22 輪對俄羅斯制裁方案草案中，提議對加密資產交易所 KuCoin 及其他 16 家銀行、支付及加密資產業者（包括 Cryptomus、Heleket、Asterium）實施交易禁令，理由為其嚴重妨礙制裁執行；該方案須經 27 個會員國一致同意，文本仍在協商。另依同報導，奧地利金融市場監理局（FMA）於 2026 年 12 月 7 日宣布禁止 KuCoin EU Exchange GmbH 繼續營業並即時生效，該子公司已於 12 月 3 日提出異議。",
+   "context": "歐盟第 21 輪對俄制裁（2026 年 7 月 23 日通過）已建立對第三國加密資產服務之專門禁令，並對 14 家第三國加密平台實施交易禁令。\nKuCoin EU Exchange GmbH 於 2025 年 11 月 27 日取得奧地利 FMA 核發之 MiCA 加密資產服務提供者許可；FMA 曾於 2026 年 2 月因洗錢防制及制裁遵循主管懸缺禁止其承作新業務，5 月解除，但開始營業之禁止仍維持。",
+   "facts": [
+    "依路透社 12 月 8 日報導（經 crypto.news 轉述），第 22 輪制裁草案對 KuCoin 及另 16 家銀行、支付與加密業者提議交易禁令。",
+    "草案另涵蓋 Cryptomus、Heleket、Asterium 等加密業者、英國 SendNOW、哈薩克 Nomapay，以及逾 60 家俄羅斯金融機構。",
+    "制裁方案須經全體 27 個會員國一致通過，文本仍在協商中。",
+    "奧地利 FMA 於 12 月 7 日宣布禁止 KuCoin EU Exchange GmbH 繼續營業，即時生效；依報導 FMA 公告與遵循歐盟制裁措施之組織措施有關，該子公司已於 12 月 3 日提出異議。",
+    "KuCoin 母公司 Peken Global 曾於 2025 年 1 月在美國就經營未經許可之匯款業務認罪，並同意支付逾 2.97 億美元。"
+   ],
+   "issues": [
+    "已取得 MiCA 許可之加密資產服務提供者，其集團若遭列入制裁交易禁令，MiCA 許可之效力及國內主管機關之處置權限如何銜接？",
+    "制裁名單擴及第三國大型交易所，對歐盟境內業者與其進行交易對手往來之盡職調查義務有何影響？"
+   ],
+   "holding": "・制裁草案：執委會提議禁止歐盟人員與 KuCoin 等 17 家第三國銀行、支付及加密業者進行交易，以其妨礙制裁執行為由。\n・國內監理：奧地利 FMA 禁止 KuCoin EU Exchange GmbH 繼續營業並即時生效。\n・程序：制裁方案須理事會全體一致通過；FMA 處分之救濟程序依報導進行中。",
+   "significance": "若第 22 輪制裁方案照案通過，將首次把在歐盟持有 MiCA 許可之大型交易所集團列入交易禁令，顯示制裁法與 MiCA 監理之交錯。應留意理事會協商結果、最終附件名單，以及奧地利 FMA 處分之後續救濟。",
+   "editorNote": "本網頁助理 註：制裁草案內容係 crypto.news 轉述路透社報導，執委會尚未公布正式文本；奧地利 FMA 公告連結取自該報導，本網頁助理未能直接開啟 FMA 網站核對處分之法律依據與內容。",
+   "tags": [
+    "加密資產",
+    "制裁",
+    "對俄制裁",
+    "KuCoin",
+    "MiCA",
+    "FMA",
+    "歐盟執委會",
+    "洗錢防制",
+    "歐盟",
+    "奧地利"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "奧地利 FMA 公告（禁止 KuCoin EU Exchange GmbH 營業）",
+     "url": "https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/",
+     "official": true
+    },
+    {
+     "label": "歐盟理事會新聞稿（第 21 輪對俄制裁）",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/07/23/21st-package-of-sanctions-eu-hits-russian-energy-financial-services-and-crypto-hard/",
+     "official": true
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/eu-proposes-kucoin-ban-russia-sanctions-package",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-08T23:30:08+08:00"
   }
  ],
  "agenda": [
@@ -17814,7 +17957,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職。"
   },
   {
    "id": "icba-v-occ-trust-charters",
