@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-08T23:30:08+08:00",
-  "lastRunLocal": "2026-12-08 23:30",
+  "lastRun": "2026-12-09T07:28:17+08:00",
+  "lastRunLocal": "2026-12-09 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 1（政策動態 1）、歐盟 1（政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 1（草案諮詢 1）、歐盟 1（立法動態 1）"
  },
  "items": [
   {
@@ -1559,7 +1559,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-10-21-fin-ecb-cipollone-pontes-appia"
+    "2026-10-21-fin-ecb-cipollone-pontes-appia",
+    "2026-12-08-fin-econ-misp-esma-supervision-vote"
    ],
    "sources": [
     {
@@ -6693,7 +6694,8 @@
     "美國"
    ],
    "related": [
-    "2026-10-01-fin-sec-crypto-custody-proposal"
+    "2026-10-01-fin-sec-crypto-custody-proposal",
+    "2026-12-08-fin-sec-broker-dealer-crypto-proposal"
    ],
    "sources": [
     {
@@ -17082,6 +17084,155 @@
     }
    ],
    "addedAt": "2026-12-08T23:30:08+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-sec-broker-dealer-crypto-proposal",
+   "court": "SEC",
+   "kind": "草案諮詢",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 提案修正券商財務責任規則，明定券商保管代幣化證券及非證券加密資產之客戶保護與淨資本處理",
+   "shortTitle": "SEC 提案開放券商保管加密資產",
+   "point": "擬新增 Rule 15c3-6，合規支付穩定幣淨資本折減 2%，意見期 60 日",
+   "titleOriginal": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "caseRef": "SEC Press Release 2026-126",
+   "tldr": "美國證券交易委員會（SEC）12 月 8 日提出規則草案，讓一般證券券商可以在同一家公司裡，同時替客戶保管傳統股票、代幣化證券，以及比特幣這類「不是證券」的加密資產，並訂出這些資產在券商資本計算上要打幾折。這還只是草案，要等公開徵詢意見後才可能定案。",
+   "memo": "美國證券交易委員會（SEC）於 2026 年 12 月 8 日提出證券經紀自營商財務責任規則之加密資產修正草案（新聞稿 2026-126）。依 The Block 及 The Coin Republic 報導，草案擬修正客戶資產保護規則（Rule 15c3-3）以涵蓋代幣化證券，增訂 Rule 15c3-6 規範非證券加密資產之實質持有或控制及另設客戶準備金，並於淨資本規則中就符合 GENIUS Act 之支付穩定幣適用 2% 扣減、符合客觀標準之非證券加密資產適用現貨商品 20% 扣減；意見徵詢期間為刊登聯邦公報後 60 日。",
+   "context": "美國券商之財務責任規則包括淨資本規則（Rule 15c3-1）與客戶資產保護規則（Rule 15c3-3），原係為傳統證券設計。SEC 交易及市場部先前以員工聲明及常見問答處理券商持有加密資產證券之「實質持有」問題，並於 2026 年 2 月准許券商自有支付穩定幣部位適用 2% 扣減。\n本草案於 11 月初依報導送交白宮資訊及法規事務辦公室（OIRA）審查；SEC 另於 2026 年 10 月 1 日提出投資顧問加密資產保管規則草案。國會市場結構立法（CLARITY Act）仍未完成。",
+   "facts": [
+    "SEC 於 2026 年 12 月 8 日公布草案（新聞稿編號 2026-126）。",
+    "依 The Coin Republic 報導，草案擬修正 Rule 15c3-3、淨資本規則扣減規定，新增 Rule 15c3-6 及配套 Rule 15c3-6a，並擴大 Rule 17a-13 季度盤點及 Form Custody、FOCUS 報表。",
+    "依報導，符合 GENIUS Act 之支付穩定幣淨資本扣減 2%；符合客觀標準之非證券加密資產適用現貨商品 20% 扣減；不符合者依 Cryptonomist 報導扣減 100%。",
+    "依報導，非證券加密資產之客戶保護以統一商法典（UCC）第 8 編之財產權為基礎，不受 SIPC 保障。",
+    "意見徵詢期間為刊登聯邦公報後 60 日，刊登日尚未確定。"
+   ],
+   "issues": [
+    "非證券加密資產應以何種客觀標準認定具「現成市場」而適用 20% 扣減。",
+    "券商以私鑰控制或透過第三方建立「控制」時，客戶資產之隔離與破產保護是否充分。",
+    "非證券加密資產不受 SIPC 保障，投資人保護缺口如何揭露與因應。",
+    "SEC 規則與 CFTC 管轄、國會市場結構立法之分工。"
+   ],
+   "holding": "・允許單一登記券商同時保管傳統證券、代幣化證券及非證券加密資產（依報導）。\n・修正 Rule 15c3-3，明定券商保管代幣化證券之客戶保護要求。\n・新增 Rule 15c3-6：券商須對客戶非證券加密資產維持實質持有或控制，並另設客戶準備金；得透過合格第三方建立控制。\n・淨資本：符合 GENIUS Act 之支付穩定幣扣減 2%；符合客觀標準之非證券加密資產比照現貨商品扣減 20%。\n・帳簿紀錄：須記錄錢包及智慧合約地址、交易雜湊值，並擴大季度盤點及申報表格。",
+   "significance": "本草案是 SEC 首次以正式規則將券商財務責任規範延伸至非證券加密資產，若定案，傳統券商可直接提供加密資產保管服務。意見期自聯邦公報刊登起算 60 日，值得留意刊登日、20% 扣減客觀標準之具體內容，以及業界對 SIPC 保障缺口之意見。",
+   "editorNote": "本網頁助理 註：SEC 新聞稿與 Atkins 主席聲明頁面本次未能開啟，連結取自 The Coin Republic 報導所附連結；規則條號、扣減比例及意見期係依 The Block、The Coin Republic 及 Cryptonomist 報導，委員表決情形未見報導。Cryptonomist 所附文件連結之路徑日期與公布日不符，未予採用。",
+   "tags": [
+    "加密資產",
+    "代幣化",
+    "穩定幣",
+    "證券經紀自營商",
+    "淨資本",
+    "客戶資產保護",
+    "GENIUS Act",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-05-fin-sec-broker-dealer-crypto-rule-oira",
+    "2026-10-01-fin-sec-crypto-custody-proposal"
+   ],
+   "sources": [
+    {
+     "label": "SEC 新聞稿（2026-126）",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+     "official": true
+    },
+    {
+     "label": "SEC 主席 Atkins 聲明",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+     "official": false
+    },
+    {
+     "label": "The Coin Republic 報導",
+     "url": "https://www.thecoinrepublic.com/2026/12/08/crypto-regulation-us-sec-proposes-new-crypto-custody-rules-for-broker-dealers/",
+     "official": false
+    },
+    {
+     "label": "Cryptonomist 報導",
+     "url": "https://en.cryptonomist.ch/2026/12/08/sec-crypto-custody-rules-3",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-09T07:28:17+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-econ-misp-esma-supervision-vote",
+   "court": "EU",
+   "kind": "立法動態",
+   "caseId": "eu-misp",
+   "jurisdiction": "歐盟",
+   "outlet": "Genfinity",
+   "outletCode": "GF",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "author": "",
+   "title": "歐洲議會經濟及貨幣事務委員會通過市場整合與監理套案立場，支持 ESMA 直接監理重大加密資產服務業者及 DLT 市場基礎設施",
+   "shortTitle": "歐洲議會 ECON 通過 MISP 立場",
+   "point": "12 月 7 日以 38 比 8 通過，ESMA 直接監理重大 CASP，明年初啟動三方協商",
+   "titleOriginal": "Economics committee backs EU-level supervision for and integration of financial markets",
+   "caseRef": "",
+   "tldr": "歐洲議會負責金融的委員會 12 月 7 日表決通過對「市場整合與監理套案」的立場：大型加密資產業者、區塊鏈交易與結算系統，以及所有結算機構，將改由歐盟層級的 ESMA 直接監理。接下來還要和歐盟理事會談判，才會成為法律。",
+   "memo": "依 Genfinity 及 OneSafe 2026 年 12 月 8 日引述歐洲議會新聞稿之報導，歐洲議會經濟及貨幣事務委員會（ECON）於 2026 年 12 月 7 日就市場整合與監理套案（MISP）通過立場，主規則及主指令均以 38 票對 8 票通過，清算終局性規則以 40 票對 3 票、2 票棄權通過；立場支持由 ESMA 直接監理全部中央對手方、集中保管機構、重大交易場所、重大加密資產服務業者及 DLT 交易與結算系統，並要求跨境多重發行之電子貨幣代幣於各法域備足準備金及確保持有人平等贖回權。協商授權待全會確認，三方協商依報導自 2027 年 1 月展開。",
+   "context": "執委會於 2025 年 12 月 4 日提出 MISP，擬將重要交易場所、中央對手方、集中保管機構及加密資產服務業者（CASP）移由 ESMA 直接監理，並擴大 DLT 試行制度。\n理事會於 2026 年 10 月 9 日達成立場，僅最重要之跨境 CASP 立即移由 ESMA 監理。歐洲議會立場確定後，即可與理事會展開三方協商。",
+   "facts": [
+    "ECON 於 2026 年 12 月 7 日表決。",
+    "主規則 38 票對 8 票、主指令 38 票對 8 票、清算終局性規則 40 票對 3 票、2 票棄權通過（依報導）。",
+    "主責議員為 Markus Ferber（EPP），清算終局性規則報告人為 Giovanni Crosetto（ECR）（依報導）。",
+    "依報導，DLT 試行制度門檻擬提高至 3,000 億歐元。",
+    "依報導，協商授權將於 12 月全會開議時宣布，三方協商自 2027 年 1 月展開。"
+   ],
+   "issues": [
+    "「重大」CASP 之認定標準尚未見公布，與理事會版本如何調和。",
+    "中央對手方與集中保管機構是否全面移由 ESMA 監理，與理事會僅移轉最重要跨境業者之立場差異。",
+    "跨境多重發行穩定幣之準備金與贖回權要求，與 MiCA 現行規定及 EBA 意見之關係。",
+    "DLT 試行制度之退場時程。"
+   ],
+   "holding": "・ESMA 直接監理：全部中央對手方及集中保管機構（刪除重要性門檻）、重大交易場所、新設泛歐市場經營者、重大 CASP 及 DLT 交易與結算系統（依報導）。\n・DLT：簡化 DLT 業者許可程序，試行制度門檻提高至 3,000 億歐元，並要求執委會提出試行制度退場時程。\n・多重發行電子貨幣代幣：發行人須於各法域備足準備金、具備健全治理，並確保所有持有人享有平等贖回權。\n・集中保管機構護照：議會主張歐盟層級護照，理事會則傾向選擇性制度。",
+   "significance": "議會立場確定後，MISP 進入與理事會之三方協商；兩院在 CASP 移轉範圍、重大性標準及集中保管機構監理上仍有差距。結果將決定歐盟大型加密資產業者是否由各國主管機關改由 ESMA 單一監理，並影響 MiCA 下多重發行穩定幣之處理。",
+   "editorNote": "本網頁助理 註：歐洲議會新聞稿頁面本次未能開啟，連結取自 OneSafe 報導；表決票數及立場內容依 Genfinity 及 OneSafe 報導，報導指委員會摘要未列出重大 CASP 之門檻。",
+   "tags": [
+    "加密資產",
+    "MiCA",
+    "MISP",
+    "ESMA",
+    "DLT 試行制度",
+    "穩定幣",
+    "多重發行",
+    "歐洲議會",
+    "歐盟"
+   ],
+   "related": [
+    "2026-10-09-fin-council-misp-esma-supervision"
+   ],
+   "sources": [
+    {
+     "label": "歐洲議會新聞稿",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/economics-committee-backs-eu-level-supervision-for-and-integration-of-financial-markets",
+     "official": true
+    },
+    {
+     "label": "Genfinity 報導",
+     "url": "https://genfinity.io/2026/12/08/esma-crypto-supervision-econ-vote-dlt-market-infrastructure/",
+     "official": false
+    },
+    {
+     "label": "OneSafe 報導",
+     "url": "https://www.onesafe.io/blog/eu-parliament-econ-multi-issuance-stablecoins-december-7",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-09T07:28:17+08:00"
   }
  ],
  "agenda": [
@@ -17934,6 +18085,26 @@
    "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-60.html",
    "relatedId": "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
    "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "2026-12-10-fdic-board-meeting-stablecoin",
+   "date": "2026-12-10",
+   "court": "FDIC",
+   "title": "FDIC 理事會公開會議（依報導將表決資本規則與穩定幣規範）",
+   "note": "美東時間；議程依 ABA Banking Journal 標題，FDIC 會議通知本次未能開啟，具體議案待確認。",
+   "url": "https://www.fdic.gov/news/board-matters/2026/december-10-2026-sunshine-act-meeting-notice",
+   "relatedId": "",
+   "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "tbd-sec-broker-dealer-crypto-comments",
+   "date": "",
+   "court": "SEC",
+   "title": "SEC 券商加密資產財務責任規則草案意見徵詢截止",
+   "note": "刊登聯邦公報後 60 日，刊登日未定。",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "relatedId": "2026-12-08-fin-sec-broker-dealer-crypto-proposal",
+   "caseId": "us-crypto-market-structure"
   }
  ],
  "cases": [
@@ -17957,7 +18128,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -17990,7 +18161,7 @@
    "nameOriginal": "Market Integration and Supervision Package",
    "caseRef": "",
    "summary": "執委會 2025 年 12 月 4 日提出，擬由 ESMA 直接監理重要交易場所、結算機構與加密資產服務業者，並擴大 DLT 試行制度。",
-   "status": "理事會 10 月 9 日達成立場要點，僅最重要跨境 CASP 立即移由 ESMA 監理；待歐洲議會立場後展開三方協商。"
+   "status": "理事會 10 月 9 日達成立場；歐洲議會 ECON 12 月 7 日以 38 比 8 通過立場，支持 ESMA 直接監理重大 CASP 及 DLT 基礎設施，協商授權待全會確認後，依報導 2027 年 1 月展開三方協商。"
   },
   {
    "id": "eu-psd3-psr",
