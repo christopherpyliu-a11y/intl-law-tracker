@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-09T07:28:17+08:00",
-  "lastRunLocal": "2026-12-09 07:28",
+  "lastRun": "2026-12-09T23:28:00+08:00",
+  "lastRunLocal": "2026-12-09 23:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 1（草案諮詢 1）、歐盟 1（立法動態 1）"
+  "lastRunNote": "新增 3 則：美國 2（法規發布 1、立法動態 1）、亞太與其他 1（立法動態 1）"
  },
  "items": [
   {
@@ -6882,7 +6882,9 @@
     "勞工部",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-08-fin-dol-401k-alternative-assets-final-rule"
+   ],
    "sources": [
     {
      "label": "Unchained 報導",
@@ -11329,7 +11331,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-20-fin-senate-passes-death-bets-act"
+    "2026-11-20-fin-senate-passes-death-bets-act",
+    "2026-12-09-fin-ndaa-prediction-markets-insider-ban"
    ],
    "sources": [
     {
@@ -14125,7 +14128,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-13-fin-house-oversight-prediction-markets-insider-memo"
+    "2026-11-13-fin-house-oversight-prediction-markets-insider-memo",
+    "2026-12-09-fin-ndaa-prediction-markets-insider-ban"
    ],
    "sources": [
     {
@@ -15373,7 +15377,8 @@
    ],
    "related": [
     "2026-11-26-fin-korea-daba-bill-introduced",
-    "2026-11-24-fin-korea-daba-government-bill"
+    "2026-11-24-fin-korea-daba-government-bill",
+    "2026-12-09-fin-korea-daba-not-tabled-subcommittee"
    ],
    "sources": [
     {
@@ -17233,6 +17238,203 @@
     }
    ],
    "addedAt": "2026-12-09T07:28:17+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-dol-401k-alternative-assets-final-rule",
+   "court": "US",
+   "kind": "法規發布",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "美國勞工部（DOL）",
+   "outletCode": "DOL",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "美國勞工部發布確定提撥制計畫選擇投資標的受託義務最終規則，設安全港，401(k) 得納入加密資產等另類資產",
+   "shortTitle": "勞工部發布 401(k) 另類資產最終規則",
+   "point": "六項因素安全港，依循者「視為」審慎，刊登聯邦公報後 65 日生效",
+   "titleOriginal": "Fiduciary Duties in Selecting Designated Investment Alternatives (Final Rule)",
+   "caseRef": "",
+   "tldr": "美國勞工部 12 月 8 日公布最終規則，說明 401(k) 等退休計畫的受託人挑選投資選項時應考量哪些因素，並提供「安全港」：照規定流程評估的受託人即視為已盡審慎義務。規則對資產類別保持中立，依報導勞工部說明資料將加密資產列為另類資產之一，因此被視為替 401(k) 納入加密投資鋪路。",
+   "memo": "美國勞工部於 2026 年 12 月 8 日依 2025 年 8 月第 14330 號行政命令發布 ERISA 確定提撥制計畫選擇指定投資選項（DIA）受託義務之最終規則，規定受託人應就績效、費用、流動性、評價、績效基準及複雜度等六項因素審慎評估，依循該流程者視為已履行審慎義務（草案原為「推定」）；規則對資產及投資策略保持中立，不適用於經紀帳戶窗口，並於刊登聯邦公報後 65 日生效。依 HR Dive 報導，勞工部說明資料將加密貨幣列為另類資產之一。",
+   "context": "川普總統 2025 年 8 月簽署第 14330 號行政命令，要求勞工部檢討 ERISA 指引，使確定提撥制計畫參與人得接觸私募股權、不動產、加密資產等另類資產。勞工部 2026 年 3 月提出規則草案，11 月送白宮資訊及法規事務辦公室審查（見相關條目）。\n勞工部 2022 年曾發布合規協助公告，對 401(k) 納入加密資產表達嚴重疑慮，該公告已於 2025 年撤回。",
+   "facts": [
+    "勞工部於 2026 年 12 月 8 日公布最終規則，依報導尚待刊登聯邦公報。",
+    "規則就參與人自主投資之確定提撥制計畫選擇指定投資選項（含持有另類資產之資產配置基金）提供六項考量因素：績效、費用、流動性、評價、績效基準、複雜度。",
+    "依 Proskauer 分析，依循安全港之受託人「視為」審慎，較草案之「推定」更強；規則不涵蓋經紀帳戶窗口。",
+    "依 HR Dive 報導，草案期間收到逾 4.7 萬件意見；參議員 Sanders 與 Warren 質疑其中約 1.2 萬件可能為假意見。",
+    "生效日為刊登聯邦公報後 65 日。"
+   ],
+   "issues": [
+    "安全港由「推定」改為「視為」審慎，是否實質限縮參與人依 ERISA 訴請受託人責任之空間？",
+    "加密資產之評價、流動性與複雜度如何依六項因素評估？"
+   ],
+   "holding": "・適用範圍：參與人自主投資之確定提撥制計畫（如 401(k)）選擇指定投資選項，包括持有另類資產之資產配置基金；不含經紀帳戶窗口。\n・六項考量因素：績效、費用、流動性、評價、績效基準、複雜度。\n・安全港：受託人依規定流程客觀、充分考量相關因素者，視為已履行審慎義務。\n・中立原則：不限制任何合法投資選項，對資產類別及投資策略保持中立。\n・生效：刊登聯邦公報後 65 日。",
+   "significance": "規則為加密資產、私募股權等另類資產進入美國退休金市場提供法律安全港，可能降低計畫受託人訴訟風險。後續觀察聯邦公報刊登日（據以起算生效日）、業者推出含加密資產之目標日期基金等產品，以及是否有團體提起行政訴訟。",
+   "editorNote": "本網頁助理 註：勞工部新聞稿與說明資料連結取自 HR Dive 報導，本網頁助理未能直接開啟；規則內容依 Proskauer（ERISA Practice Center）及 HR Dive 整理。Proskauer 分析未提及加密資產，「加密資產列為另類資產」依 HR Dive 引述勞工部說明資料。",
+   "tags": [
+    "加密資產",
+    "退休金",
+    "401(k)",
+    "勞工部",
+    "ERISA",
+    "美國"
+   ],
+   "related": [
+    "2026-11-09-fin-dol-401k-alternatives-final-rule-oira"
+   ],
+   "sources": [
+    {
+     "label": "勞工部新聞稿",
+     "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+     "official": true
+    },
+    {
+     "label": "勞工部最終規則全文（PDF）",
+     "url": "https://www.dol.gov/sites/dolgov/files/EBSA/laws-and-regulations/laws/erisa/selecting-designated-investment-alternatives/investment-final-rule.pdf",
+     "official": true
+    },
+    {
+     "label": "Proskauer（ERISA Practice Center）分析",
+     "url": "https://www.erisapracticecenter.com/2026/12/dol-releases-final-regulation-on-the-inclusion-of-alternative-assets-in-401k-plans/",
+     "official": false
+    },
+    {
+     "label": "HR Dive 報導",
+     "url": "https://www.hrdive.com/news/dol-finalizes-401k-rule-clearing-the-way-for-cryptocurrency-private-equi/876719/",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-09T23:28:00+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-korea-daba-not-tabled-subcommittee",
+   "court": "KR",
+   "kind": "立法動態",
+   "caseId": "kr-digital-asset-basic-act",
+   "jurisdiction": "南韓",
+   "outlet": "Blockmedia",
+   "outletCode": "BM",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "南韓國會政務委員會法案審查小組未將《數位資產基本法》列入審議，定期會閉會前未能通過，臨時國會處理亦有困難",
+   "shortTitle": "南韓數位資產法定期會未過小組",
+   "point": "12 月 8 日小組未排入審議，臨時國會 10 日開議，依報導年內通過機會低",
+   "titleOriginal": "결국 해 넘기나…디지털자산법, 임시국회 처리도 '가시밭길'",
+   "caseRef": "",
+   "tldr": "南韓國會 12 月 8 日開會審查法案時，沒有把加密資產第二階段立法排進議程，因此在 12 月 9 日定期會結束前沒有進展。依報導，12 月 10 日起的臨時國會要通過也不容易，爭議條文是否拆分處理正在討論。",
+   "memo": "依 Newspim 2026 年 12 月 8 日及 Blockmedia 2026 年 12 月 9 日報導，南韓國會政務委員會第一法案審查小組於 12 月 8 日審查 40 件法案，未將政務委員會主席柳東秀 11 月 26 日所提《數位資產基本法》等數位資產法案列入審議，該法於 12 月 9 日定期會閉會前未能完成小組審查。臨時國會訂於 12 月 10 日開議，執政黨規劃 12 月 15 日、22 日及 29 日召開院會；交易所大股東持股上限及銀行過半持股財團發行韓元穩定幣等條文仍有爭議，依報導年內通過可能性低，各方正研議將爭議條文分離處理。",
+   "context": "《數位資產基本法》為南韓繼《虛擬資產使用者保護法》後之第二階段立法。金融委員會 11 月 24 日公布政府版法案，柳東秀 11 月 26 日領銜提出，政務委員會 12 月 3 日舉行公聽會（見相關條目）。\n執政黨先前設定 2027 年 1 月 9 日前完成立法之目標。",
+   "facts": [
+    "2026 年 12 月 8 日政務委員會第一法案審查小組審查 40 件法案，《數位資產基本法》未列入議程。",
+    "同次會議中，將金融業資安違規罰鍰上限由 50 億韓元提高至營收 3% 之《電子金融交易法》修正案因朝野歧見再度未通過（首次為 11 月 24 日）。",
+    "定期會於 12 月 9 日閉會；臨時國會 12 月 10 日開議，執政黨共同民主黨規劃 12 月 15 日、22 日、29 日召開院會。",
+    "爭議條文：交易所大股東持股原則上限 20%（經金融委員會核准得至 34%），以及由銀行持股 50%+1 股之財團發行韓元穩定幣；金融委員會仍堅持該二條文。"
+   ],
+   "issues": [
+    "爭議條文是否分離處理，以先行通過共識部分？",
+    "立法延宕對韓元穩定幣制度建置及與美國 GENIUS Act 施行時程之比較有何影響？"
+   ],
+   "holding": "・程序：法案未經小組審查，須待臨時國會或明年會期再排審。\n・爭點：交易所大股東持股上限、銀行主導之韓元穩定幣發行結構。\n・展望：依 Blockmedia 報導，年內通過可能性低，正討論將爭議條文分離之折衷方案。",
+   "significance": "南韓第二階段加密資產立法確定未能於定期會取得進展，執政黨 2027 年 1 月 9 日之目標面臨壓力。後續觀察臨時國會期間政務委員會小組是否排審、爭議條文是否分離，以及金融委員會提出之授權子法方向。",
+   "editorNote": "本網頁助理 註：本則依 Newspim 及 Blockmedia 報導撰寫，未見國會官方會議紀錄。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "數位資產基本法",
+    "交易所治理",
+    "金融委員會",
+    "南韓"
+   ],
+   "related": [
+    "2026-12-03-fin-korea-daba-assembly-hearing"
+   ],
+   "sources": [
+    {
+     "label": "Blockmedia 報導",
+     "url": "https://www.blockmedia.co.kr/archives/1176812",
+     "official": false
+    },
+    {
+     "label": "Newspim 報導",
+     "url": "https://www.newspim.com/news/view/20261208001133",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-09T23:28:00+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-ndaa-prediction-markets-insider-ban",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "美國 2027 財政年度國防授權法妥協版本擬禁止軍人、國防部人員及承包商以非公開資訊交易預測市場",
+   "shortTitle": "國防授權法擬禁軍方人員預測市場內線交易",
+   "point": "12 月 8 日公布妥協文本，禁令延續至離職或合約終止後兩年",
+   "titleOriginal": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+   "caseRef": "FY2027 NDAA",
+   "tldr": "美國參議院軍事委員會 12 月 8 日公布 2027 財政年度國防授權法的妥協文本，依報導其中一條禁止軍人、國防部員工和國防承包商利用未公開資訊在預測市場下注，離職後兩年內也不行。法案把運動、軍事行動和選舉相關合約都算進「預測市場」。",
+   "memo": "依 The Block 2026 年 12 月 9 日報導，美國參議院軍事委員會於 2026 年 12 月 8 日公布 2027 財政年度國防授權法（NDAA）妥協文本，其中規定受規範之軍人、國防部員工及國防承包商與分包商，不得利用非公開資訊於預測市場從事交易，禁止期間延續至服役、任職或合約終止後兩年；法案就「預測市場」之定義涵蓋運動、軍事行動及選舉相關合約。該法案尚待參眾兩院表決通過及總統簽署。",
+   "context": "美國預測市場交易量擴大後，國會陸續提出防止內線交易之法案，包括眾議員提出之預測市場內線交易吹哨法案、眾院民主黨禁止高層官員交易預測市場之法案，以及參議院上月通過之「Death Bets Act」。CFTC 亦於 12 月 4 日通過預測市場公共利益認定最終規則。\n國防授權法為每年必須通過之法案，常被用作納入其他政策條文之載體。",
+   "facts": [
+    "參議院軍事委員會於 2026 年 12 月 8 日（週二）公布 2027 財政年度國防授權法妥協文本。",
+    "受規範對象：軍人、國防部員工、國防承包商及分包商。",
+    "禁止以非公開資訊交易預測市場，期間延續至服役或合約終止後兩年。",
+    "法案就「預測市場」之定義包括運動、軍事行動及選舉相關合約。",
+    "依報導，參議院上月已通過「Death Bets Act」。"
+   ],
+   "issues": [
+    "國防授權法之預測市場定義與 CFTC 事件合約規範如何銜接？",
+    "非公開資訊之認定與執行機制為何？"
+   ],
+   "holding": "・禁止行為：受規範人員利用非公開資訊於預測市場交易。\n・對象：軍人、國防部員工、國防承包商及分包商。\n・期間：服役、任職或合約關係存續期間及終止後兩年。\n・定義：預測市場涵蓋運動、軍事行動及選舉相關合約。",
+   "significance": "若國防授權法通過，將是聯邦法律首次以明文禁止特定公職人員從事預測市場內線交易，並在法律中定義預測市場。後續觀察兩院表決時程、條文最終內容，以及其他禁止官員交易預測市場之法案進度。",
+   "editorNote": "本網頁助理 註：參議院軍事委員會新聞稿及法案全文連結取自 The Block 報導，本網頁助理未能直接開啟，條次未經核對；本則內容依 The Block 報導撰寫。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "內線交易",
+    "國防授權法",
+    "國會",
+    "美國"
+   ],
+   "related": [
+    "2026-12-01-fin-house-dems-protect-democracy-prediction-markets",
+    "2026-11-20-fin-house-prediction-markets-whistleblower-bill"
+   ],
+   "sources": [
+    {
+     "label": "參議院軍事委員會新聞稿",
+     "url": "https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text",
+     "official": true
+    },
+    {
+     "label": "國防授權法妥協文本全文（PDF）",
+     "url": "https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-09T23:28:00+08:00"
   }
  ],
  "agenda": [
@@ -18105,6 +18307,26 @@
    "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
    "relatedId": "2026-12-08-fin-sec-broker-dealer-crypto-proposal",
    "caseId": "us-crypto-market-structure"
+  },
+  {
+   "id": "2026-12-10-kr-extraordinary-session-daba",
+   "date": "2026-12-10",
+   "court": "KR",
+   "title": "南韓臨時國會開議（《數位資產基本法》待政務委員會小組審查）",
+   "note": "韓國時間；依報導執政黨規劃 12 月 15 日、22 日、29 日召開院會，法案是否排審未定",
+   "url": "",
+   "relatedId": "2026-12-09-fin-korea-daba-not-tabled-subcommittee",
+   "caseId": "kr-digital-asset-basic-act"
+  },
+  {
+   "id": "tbd-us-dol-401k-alternatives-effective",
+   "date": "",
+   "court": "US",
+   "title": "美國勞工部 401(k) 另類資產受託義務最終規則生效（刊登聯邦公報後 65 日）",
+   "note": "聯邦公報刊登日未定",
+   "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+   "relatedId": "2026-12-08-fin-dol-401k-alternative-assets-final-rule",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -18315,7 +18537,7 @@
    "nameOriginal": "Digital Asset Basic Act (South Korea)",
    "caseRef": "",
    "summary": "南韓第二階段加密資產立法，規範數位資產發行、流通、交易所治理及韓元穩定幣發行人資格。",
-   "status": "國會政務委員會 12 月 3 日就柳東秀所提政府版法案等 13 案舉行公聽會，朝野質疑交易所持股上限、銀行主導穩定幣發行及大量授權子法，依報導 12 月 9 日定期會閉會前通過困難；執政黨目標 2027 年 1 月 9 日完成立法。"
+   "status": "國會政務委員會 12 月 3 日舉行公聽會後，法案審查小組 12 月 8 日未將其列入審議，定期會 12 月 9 日閉會前未能通過；臨時國會 12 月 10 日開議，依報導年內通過可能性低，正研議分離爭議條文；執政黨目標 2027 年 1 月 9 日完成立法。"
   },
   {
    "id": "kenya-vasp-act",
