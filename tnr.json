@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-09T23:08:02+08:00",
-  "lastRunLocal": "2026-12-09 23:08",
+  "lastRun": "2026-12-10T07:08:29+08:00",
+  "lastRunLocal": "2026-12-10 07:08",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：中國 1（司法案件 1）"
+  "lastRunNote": "新增 1 則：俄羅斯 1（事件 1）"
  },
  "items": [
   {
@@ -10378,7 +10378,8 @@
     "資產凍結"
    ],
    "related": [
-    "2026-12-01-tnr-russia-civic-death-registry-46"
+    "2026-12-01-tnr-russia-civic-death-registry-46",
+    "2026-12-07-tnr-russia-mongait-in-absentia"
    ],
    "sources": [
     {
@@ -10726,6 +10727,70 @@
     }
    ],
    "addedAt": "2026-12-09T23:08:02+08:00"
+  },
+  {
+   "id": "2026-12-07-tnr-russia-mongait-in-absentia",
+   "court": "RU",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Mediazona",
+   "outletCode": "MZ",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "依俄媒報導，莫斯科法院以未標示「外國代理人」為由，再缺席判決流亡的雨電視台記者 Anna Mongait，合併刑期增至 5 年 6 月",
+   "shortTitle": "俄再缺席判決流亡記者 Mongait",
+   "point": "因 9 則 Telegram 貼文未標示外國代理人，合併刑期增至 5 年 6 月",
+   "titleOriginal": "Журналистке «Дождя» Анне Монгайт заочно увеличили срок до пяти с половиной лет из-за публикаций без «иноагентской» маркировки",
+   "caseRef": "",
+   "tldr": "俄羅斯法院在本人不在場的情況下，又判了已離開俄國的雨電視台（Dozhd）記者 Anna Mongait 一次罪，理由是她在 Telegram 頻道發了 9 則貼文卻沒標示「外國代理人」。加上她 2025 年因批評戰爭貼文被判的 5 年，合計刑期變成 5 年半，並禁止她 3 年內經營網站或在網路發文。",
+   "memo": "依 Mediazona 2026 年 12 月 7 日報導並引莫斯科檢察署聲明，莫斯科治安法院以規避外國代理人義務為由，缺席判決雨電視台記者 Anna Mongait 有罪，與其前案刑期合併後處一般管理監獄 5 年 6 月，並禁止其 3 年內經營網站、頻道及於網路發布內容；據以論罪者為其 Telegram 頻道 9 則未標示「外國代理人」之貼文。Mongait 前於 2025 年 10 月遭莫斯科 Presnensky 區法院以散布「假訊息」罪判處 5 年，其辯護人稱 Mongait 於案件立案前即已離開俄羅斯。",
+   "context": "Anna Mongait 是獨立電視台雨電視台（Dozhd，現於境外播出）記者，2022 年 11 月遭俄羅斯司法部列為「外國代理人」。\n俄羅斯「外國代理人」制度要求被列名者在所有發布內容加註標示，未遵守者先處行政罰，再犯可依刑法追訴；近年大量用於已出境的記者、藝人與批評者，並以缺席審判定罪。",
+   "facts": [
+    "依 Mediazona，莫斯科一處治安法院缺席認定 Mongait 規避外國代理人義務，與前案合併後處一般管理監獄 5 年 6 月，另禁止其 3 年內經營網站與頻道及於網路發文。",
+    "依 Mediazona，論罪依據為其 Telegram 頻道「Вся такая Монгайт」9 則未加註外國代理人標示的貼文；此前她已因同類違規遭行政處分。",
+    "依 Mediazona，2025 年 10 月莫斯科 Presnensky 區法院以散布俄軍「假訊息」罪判處其 5 年，起因為兩則談及俄軍攻擊敖德薩造成平民死亡及主顯聖容大教堂受損的貼文。",
+    "依 Mediazona，Mongait 於 2025 年 8 月遭缺席羈押並列入通緝；辯護人稱她在立案前已離開俄羅斯，也未隱匿行蹤。",
+    "Mediazona 所引判決消息來自莫斯科檢察署聲明；Forbes 俄文版、RAPSI 亦報導此判決。報導未載 Mongait 本人的回應。"
+   ],
+   "issues": [
+    "以未加註「外國代理人」標示為由，對身在國外的記者疊加缺席判決，是否構成以刑事程序打壓境外新聞與言論？",
+    "他國接到俄方依此類判決提出的通緝、引渡或司法互助請求時，應如何審查其政治性？"
+   ],
+   "holding": "・莫斯科治安法院缺席認定 Mongait 違反外國代理人義務，合併前案後處 5 年 6 月並禁止網路發文 3 年。\n・論罪基礎為 9 則未加標示的 Telegram 貼文；前案則為 2025 年 10 月的「假訊息」罪 5 年判決。\n・辯護人稱其於立案前已出境；報導未見 Mongait 本人或其他官方另有說明。",
+   "significance": "本案與同月 Slepakov 跨國通緝等案件相同，顯示俄羅斯以外國代理人罪疊加缺席判決，持續追訴流亡記者。可留意俄方是否據此發布跨國通緝或將其列入「公民死亡」限制名單。",
+   "editorNote": "本網頁助理 註：Mediazona 未載判決的確切日期，僅於 12 月 7 日報導並引檢察署聲明，故 eventDate 留空；報導亦未載 Mongait 現居國家，故發生地留空。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "外國代理人",
+    "缺席判決",
+    "記者",
+    "雨電視台"
+   ],
+   "related": [
+    "2026-12-05-tnr-russia-slepakov-interstate-wanted"
+   ],
+   "sources": [
+    {
+     "label": "Mediazona 報導",
+     "url": "https://zona.media/news/2026/12/07/mongait",
+     "official": false
+    },
+    {
+     "label": "Forbes 俄文版報導",
+     "url": "https://www.forbes.ru/society/573970-zurnalistku-dozda-mongajt-zaocno-prigovorili-k-5-5-godam-kolonii",
+     "official": false
+    },
+    {
+     "label": "RAPSI 報導",
+     "url": "https://rapsinews.ru/moscourts_news/20261207/312442677.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T07:08:29+08:00"
   }
  ],
  "agenda": [
