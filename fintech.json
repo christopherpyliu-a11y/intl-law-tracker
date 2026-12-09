@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-09T23:28:00+08:00",
-  "lastRunLocal": "2026-12-09 23:28",
+  "lastRun": "2026-12-10T07:29:45+08:00",
+  "lastRunLocal": "2026-12-10 07:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（法規發布 1、立法動態 1）、亞太與其他 1（立法動態 1）"
+  "lastRunNote": "新增 3 則：美國 3（法規發布 1、政策動態 2）"
  },
  "items": [
   {
@@ -10954,7 +10954,8 @@
    "related": [
     "2026-10-21-fin-occ-genius-act-final-rule",
     "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
-    "2026-12-04-fin-ncua-genius-final-rule-oira"
+    "2026-12-04-fin-ncua-genius-final-rule-oira",
+    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers"
    ],
    "sources": [
     {
@@ -15836,7 +15837,8 @@
     "2026-12-03-fin-cftc-dco-customer-protection-nprm",
     "2026-12-04-fin-utah-court-denies-cftc-tro",
     "2026-12-04-fin-spain-dgoj-kalshi-fine-ban",
-    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition"
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+    "2026-12-09-fin-cftc-prediction-rule-federal-register"
    ],
    "sources": [
     {
@@ -16799,7 +16801,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+    "2026-12-09-fin-cftc-prediction-rule-federal-register"
    ],
    "sources": [
     {
@@ -16934,7 +16937,8 @@
     "美國"
    ],
    "related": [
-    "2026-10-21-fin-occ-genius-act-final-rule"
+    "2026-10-21-fin-occ-genius-act-final-rule",
+    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers"
    ],
    "sources": [
     {
@@ -17435,6 +17439,181 @@
     }
    ],
    "addedAt": "2026-12-09T23:28:00+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-cftc-prediction-rule-federal-register",
+   "court": "CFTC",
+   "kind": "法規發布",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "聯邦公報（Federal Register）",
+   "outletCode": "FR",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 2,
+   "author": "",
+   "title": "CFTC 預測市場「公共利益認定」最終規則刊登聯邦公報，訂於 2027 年 2 月 8 日生效",
+   "shortTitle": "CFTC 預測市場最終規則刊登聯邦公報",
+   "point": "12 月 9 日刊登（91 FR 80646），2027 年 2 月 8 日生效",
+   "titleOriginal": "Prediction Markets; Public Interest Determinations",
+   "caseRef": "91 FR 80646；FR Doc. 2026-25000；RIN 3038-AF65；17 CFR Part 40",
+   "tldr": "CFTC 12 月 4 日通過的預測市場規則，已在 12 月 9 日正式刊登於美國聯邦公報，生效日因此確定為 2027 年 2 月 8 日。這套規則說明 CFTC 如何判斷涉及博弈、戰爭等活動的事件合約是否違反公共利益而不得上市。",
+   "memo": "美國商品期貨交易委員會（CFTC）「預測市場；公共利益認定」最終規則（RIN 3038-AF65）業於 2026 年 12 月 9 日刊登聯邦公報（91 FR 80646，FR Doc. 2026-25000），修正 17 CFR Part 40，就商品交易法第 5c(c)(5)(C) 條所列活動之事件合約，訂定違反公共利益之考量因素、「博弈」之定義及合約「涉及」列舉活動之判斷標準，並設 90 日審查及書面認定程序。本規則自 2027 年 2 月 8 日生效。",
+   "context": "CFTC 於 2026 年 12 月 4 日通過本最終規則（Release No. 9334-26，見本站 12 月 4 日條目），規則自聯邦公報刊登後 60 日生效。本規則源於 2026 年 6 月之草案；各州與 Kalshi 等業者就運動事件合約是否受州賭博法規範之訴訟仍在多個法院進行，Kalshi 已在最高法院紐澤西州案中援引本規則。",
+   "facts": [
+    "聯邦公報頁面顯示，本規則於 2026 年 12 月 8 日上午送公開檢閱，12 月 9 日正式刊登，頁碼 91 FR 80646 至 80773，共 128 頁。",
+    "生效日為 2027 年 2 月 8 日；文件編號 2026-25000，RIN 3038-AF65，修正 17 CFR Part 40。",
+    "規則前言稱，2026 年 6 月之草案收到約 1,450 份意見，其中約 280 份為內容詳盡之意見。",
+    "前言並引述截至 2026 年 10 月，CFTC 登記之預測市場年初至今交易量約 4,100 億美元。"
+   ],
+   "issues": [
+    "生效日確定後，各州對 Kalshi 等業者之訴訟與執法是否會因本規則而調整或暫緩？",
+    "新國會是否依國會審查法（Congressional Review Act）推翻本規則？"
+   ],
+   "holding": "・就事件合約是否涉及商品交易法第 5c(c)(5)(C) 條列舉活動（恐怖主義、暗殺、戰爭、博弈、依聯邦或州法屬違法之行為），增訂判斷標準及「博弈」定義。\n・訂定 CFTC 認定合約違反公共利益之考量因素；CFTC「得」為此認定。\n・設 90 日審查程序並作成書面認定，部分職權授權市場監理處處長行使。\n・生效日：2027 年 2 月 8 日。",
+   "significance": "刊登後生效日已可確定，州法院與聯邦法院之訴訟、國會審查法期間及交易所自行認證新合約之實務，均將以 2027 年 2 月 8 日為重要時點。應留意 Kalshi 於各巡迴法院援引本規則之情形及國會民主黨之推翻動作。",
+   "editorNote": "本網頁助理 註：本網頁助理僅閱讀聯邦公報頁面前段原文，其餘條文內容取自該頁面摘要；90 日審查程序與授權規定之細節待以規則全文核對。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "博弈",
+    "公共利益認定",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition"
+   ],
+   "sources": [
+    {
+     "label": "聯邦公報最終規則全文頁面（91 FR 80646）",
+     "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-10T07:29:45+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "CoinDesk",
+   "outletCode": "CD",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 2,
+   "author": "",
+   "title": "OCC 署長 Gould：GENIUS Act 穩定幣發行人洗錢防制規則將於 2027 年 1 月 18 日生效前完成，OCC 自同日起受理既有發行人豁免申請",
+   "shortTitle": "Gould：穩定幣洗錢防制規則生效前完成",
+   "point": "1 月 18 日起受理既有發行人豁免申請，申請表格仍待 OMB 核准",
+   "titleOriginal": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+   "caseRef": "",
+   "tldr": "美國貨幣監理署（OCC）署長 Gould 在華府一場加密產業會議上表示，OCC 與財政部會在 GENIUS Act 2027 年 1 月 18 日生效前，完成穩定幣發行人洗錢防制部分的規則；OCC 也會從生效日起，開始處理已在營運的發行人申請暫時豁免。",
+   "memo": "依 CoinDesk 2026 年 12 月 9 日報導，美國貨幣監理署（OCC）署長 Jonathan Gould 同日於 Blockchain Association 政策峰會表示，OCC 與財政部將於 GENIUS Act 2027 年 1 月 18 日生效前完成穩定幣發行人銀行保密法（BSA）及洗錢防制規則；OCC 自生效日起受理許可審查期間已營運發行人之豁免申請，其申請表格現由 OMB 審查中。另依 The Block 報導，Gould 稱 OCC 自 2025 年起受理 56 件新設執照申請，核准 28 件、駁回 2 件。",
+   "context": "GENIUS Act 及 OCC 施行最終規則將於 2027 年 1 月 18 日生效。FinCEN 與 OFAC 於 2026 年 4 月提出穩定幣發行人洗錢防制及制裁遵循規則草案，依報導已於 11 月送白宮 OIRA 審查。OCC 近月大量核發加密業者信託銀行執照，並面臨國會民主黨要求暫緩 World Liberty Financial 執照之壓力。",
+   "facts": [
+    "依 CoinDesk 報導，Gould 於 12 月 9 日在華府 Blockchain Association 活動中表示，BSA 部分規則「當然會」在 1 月 18 日法定生效日前完成。",
+    "依同報導，OCC 之申請表格正由 OMB 審查；OCC 將自 1 月 18 日起處理許可申請審查期間已營運發行人之豁免申請。",
+    "依 The Block 報導，Gould 稱 OCC 正在「恢復信譽」，並稱過去之政治壓力曾抑制新銀行設立。",
+    "依 The Block 引述 OCC 網站資料，截至 11 月 23 日，OCC 自 2025 年起收到 56 件新設執照申請，核准 28 件、駁回 2 件，以往平均每年不到 4 件。",
+    "The Block 報導並指出，民主黨將於期中選舉後掌握參眾兩院，對 OCC 之監督預期將增加。"
+   ],
+   "issues": [
+    "洗錢防制規則若於生效日前倉促定案，發行人是否有足夠時間建置凍結、封鎖交易之能力？",
+    "豁免機制下既有發行人於許可審查期間之營運範圍與監理要求為何？"
+   ],
+   "holding": "・OCC 與財政部預定於 2027 年 1 月 18 日前完成 GENIUS Act 發行人 BSA／洗錢防制規則（依報導）。\n・OCC 自 1 月 18 日起受理已營運發行人之豁免申請；申請表格待 OMB 核准。\n・Gould 強調 OCC 將提高對申請人期待之透明度並及時處理申請。",
+   "significance": "顯示 GENIUS Act 生效前尚有多項規則待定案。應留意 FinCEN／OFAC 規則何時完成白宮審查並刊登、OCC 申請表格之核准，以及新國會對 OCC 執照核發之監督。",
+   "editorNote": "本網頁助理 註：本則依 CoinDesk 及 The Block 報導撰寫，未能取得 Gould 演講之官方講稿。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "洗錢防制",
+    "信託執照",
+    "OCC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
+    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira"
+   ],
+   "sources": [
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T07:29:45+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-cftc-selig-developer-framework",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "The Cryptonomist",
+   "outletCode": "CN",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "CFTC 主席 Selig：將提出規則保護區塊鏈軟體開發者免於登記為中介機構，並盼 2027 年完成加密資產市場規則",
+   "shortTitle": "Selig：CFTC 將立規保護區塊鏈開發者",
+   "point": "將自託管錢包豁免入規，Regulation CTX／CAM 盼 2027 年定案",
+   "titleOriginal": "CFTC Crypto Developer Rules Outline Wallet Protection Framework",
+   "caseRef": "",
+   "tldr": "美國商品期貨交易委員會（CFTC）主席 Selig 表示，CFTC 將提出規則，讓只提供軟體開發服務的區塊鏈開發者不必登記為期貨中介機構，並把過去給自託管錢包的個案豁免寫成正式規則。",
+   "memo": "依 The Cryptonomist 及 Wisevoter 2026 年 12 月 9 日報導，美國商品期貨交易委員會（CFTC）主席 Michael Selig 於同年 12 月 8 日 Blockchain Association 年度峰會晚宴表示，CFTC 擬提出規則，使僅提供技術開發服務之軟體開發者無須登記為中介機構，並將既有自託管錢包之幕僚豁免予以法規化；另盼於 2027 年完成 Regulation CTX 及 Regulation CAM 加密資產市場規則。",
+   "context": "CFTC 於 2026 年 10 月發布 Regulation CTX（加密資產交易）及 Regulation CAM（加密資產市場）之預先規則制定通知，意見徵詢至 12 月 14 日。CFTC 幕僚曾以不採取行動函等方式，對連結自託管錢包使用者與受監理衍生性商品市場之軟體提供者給予豁免。CLARITY Act 未能於本屆國會通過。",
+   "facts": [
+    "依報導，Selig 於 12 月 8 日在華府 Blockchain Association 年度峰會晚宴發表談話。",
+    "依 The Cryptonomist 報導，Selig 稱 CFTC 希望將整套開發者架構法規化，並將納入先前對 Phantom 等自託管錢包之豁免；CFTC 擬完成一份對 Phantom 未登記為經紀商不建議執法之不採取行動函。",
+    "依 Cryptometer 報導，Selig 盼於 2027 年完成加密資產市場規則，但此僅為目標，非正式期限。",
+    "依 Wisevoter 報導，Selig 稱 CFTC 已核准 Backpack 為去中心化結算機構，並首度於法定 180 日內完成相關申請之審查。"
+   ],
+   "issues": [
+    "以規則豁免軟體開發者登記義務，與商品交易法中介機構定義之界線如何劃定？",
+    "在無 CLARITY Act 授權下，CFTC 以行政規則建構加密市場監理之範圍與法律風險。"
+   ],
+   "holding": "・擬提出規則，使僅提供開發服務之軟體開發者無須登記為中介機構（依報導）。\n・將既有自託管錢包幕僚豁免納入規則，並擬就 Phantom 作成不採取行動函。\n・目標於 2027 年完成 Regulation CTX／CAM。",
+   "significance": "若提出，將是美國首次以規則層級界定加密軟體開發者之衍生性商品法責任。應留意 Regulation CTX／CAM 預先通知 12 月 14 日意見截止後之草案進度，以及新任委員就職後委員會之立場。",
+   "editorNote": "本網頁助理 註：本則依媒體報導撰寫，未能取得 CFTC 官方講稿；各報導對 10 月 Regulation CTX／CAM 文件之性質描述不一（預先通知或草案），本站依 CFTC 先前公告採「預先規則制定通知」。",
+   "tags": [
+    "加密資產",
+    "DeFi",
+    "自託管錢包",
+    "Regulation CTX",
+    "CFTC",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "The Cryptonomist 報導",
+     "url": "https://en.cryptonomist.ch/2026/12/09/cftc-crypto-developer-rules/",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導",
+     "url": "https://wisevoter.com/world/us/2026/12/09/cftc-software-developer-relief-framework",
+     "official": false
+    },
+    {
+     "label": "Cryptometer 報導",
+     "url": "https://www.cryptometer.io/news/cftc-chair-targets-2027-crypto-rules-and-protections-for-developers/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T07:29:45+08:00"
   }
  ],
  "agenda": [
@@ -18219,12 +18398,12 @@
    "caseId": "taiwan-vasp-act"
   },
   {
-   "id": "tbd-cftc-event-contracts-public-interest-effective",
-   "date": "",
+   "id": "2027-02-08-cftc-event-contracts-public-interest-effective",
+   "date": "2027-02-08",
    "court": "CFTC",
    "title": "CFTC 事件合約公共利益認定最終規則生效",
-   "note": "聯邦公報刊登後 60 日生效，刊登日未定",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+   "note": "規則 12 月 9 日刊登聯邦公報（91 FR 80646）",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
    "relatedId": "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
    "caseId": "us-prediction-markets-preemption"
   },
@@ -18339,7 +18518,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。OCC 12 月 1 日依報導公布 2027 年評費，穩定幣準備資產評費折減 35%，2027 年 9 月 30 日首次收取。"
+   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。OCC 12 月 1 日依報導公布 2027 年評費，穩定幣準備資產評費折減 35%，2027 年 9 月 30 日首次收取。；OCC 署長 12 月 9 日依報導稱發行人洗錢防制規則將於生效日前完成，OCC 自 1 月 18 日起受理既有發行人豁免申請。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -18350,7 +18529,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -18471,7 +18650,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，於聯邦公報刊登後 60 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。"
   },
   {
    "id": "kr-tokenised-securities",
