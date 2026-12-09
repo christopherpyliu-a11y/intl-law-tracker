@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-09T22:56:26+08:00",
-  "lastRunLocal": "2026-12-09 22:56",
+  "lastRun": "2026-12-10T06:56:33+08:00",
+  "lastRunLocal": "2026-12-10 06:56",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未新增：各法院官網及 EJIL:Talk!、Opinio Juris 均無法讀取（網頁讀取權限未獲核准），新聞搜尋僅得標題、無法核實內容，故未撰寫新條目"
+  "lastRunNote": "本次未新增：各法院官網及 EJIL:Talk!、Opinio Juris 仍無法讀取（網頁讀取權限未獲核准），新聞搜尋僅得標題、無法核實內容，故未撰寫新條目"
  },
  "items": [
   {
