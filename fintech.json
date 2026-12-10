@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-10T23:27:23+08:00",
-  "lastRunLocal": "2026-12-10 23:27",
+  "lastRun": "2026-12-11T07:28:07+08:00",
+  "lastRunLocal": "2026-12-11 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 6 則：歐盟 1（立法動態 1）、英國 1（立法動態 1）、台灣 2（政策動態 2）、美國 1（監理指引 1）、國際組織 1（政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 1（法規發布 1）、亞太與其他 1（立法動態 1）"
  },
  "items": [
   {
@@ -5161,7 +5161,8 @@
     "香港"
    ],
    "related": [
-    "2026-11-25-fin-swiss-carf-57-partner-jurisdictions"
+    "2026-11-25-fin-swiss-carf-57-partner-jurisdictions",
+    "2026-12-09-fin-hk-legco-fund-tax-regime-digital-assets"
    ],
    "sources": [
     {
@@ -10956,7 +10957,8 @@
     "2026-10-21-fin-occ-genius-act-final-rule",
     "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
     "2026-12-04-fin-ncua-genius-final-rule-oira",
-    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers"
+    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
+    "2026-12-10-fin-fdic-genius-act-final-rule"
    ],
    "sources": [
     {
@@ -14388,7 +14390,8 @@
    "related": [
     "2026-11-30-fin-nydfs-fed-genius-state-return",
     "2026-12-02-fin-occ-gould-usd1-issuer-review",
-    "2026-12-02-fin-fed-genius-proposal-comments-close"
+    "2026-12-02-fin-fed-genius-proposal-comments-close",
+    "2026-12-10-fin-fdic-genius-act-final-rule"
    ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 2,
@@ -16941,7 +16944,8 @@
    ],
    "related": [
     "2026-10-21-fin-occ-genius-act-final-rule",
-    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers"
+    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
+    "2026-12-10-fin-fdic-genius-act-final-rule"
    ],
    "sources": [
     {
@@ -17987,6 +17991,146 @@
     }
    ],
    "addedAt": "2026-12-10T23:27:23+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-fdic-genius-act-final-rule",
+   "court": "FDIC",
+   "kind": "法規發布",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "CoinDesk",
+   "outletCode": "CD",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 3,
+   "author": "",
+   "title": "FDIC 理事會一致通過 GENIUS Act 施行最終規則，規範受其監理銀行之穩定幣子公司，準備資產存款不適用轉付存款保險",
+   "shortTitle": "FDIC 通過 GENIUS Act 穩定幣最終規則",
+   "point": "12 月 10 日一致通過，準備資產存款不轉付保險予持有人，申請 120 日內決定",
+   "titleOriginal": "FDIC approves final rule to govern stablecoin issuers (as reported); Board memo: GENIUS Act – PPSI",
+   "caseRef": "",
+   "tldr": "美國聯邦存款保險公司（FDIC）12 月 10 日通過 GENIUS Act 的施行規則，管的是 FDIC 監理銀行旗下發行穩定幣的子公司。發行人把準備金存在銀行，只算發行人自己的存款（最高保 25 萬美元），不會延伸保障到每位穩定幣持有人；內容大致與 OCC 10 月的規則一致。",
+   "memo": "依 CoinDesk 及 American Banker 2026 年 12 月 10 日報導，美國聯邦存款保險公司（FDIC）理事會於 2026 年 12 月 10 日一致通過《GENIUS Act》施行最終規則，規範其監理之要保機構所屬支付型穩定幣發行子公司。依報導，發行人存放於銀行之準備資產視為發行人之存款，以 25 萬美元為限受保障，不適用轉付存款保險；就實質完整之發行申請，FDIC 應於 120 日內作成決定；收益安排則保留個案判斷空間。該規則大致與通貨監理署（OCC）2026 年 10 月最終規則一致，GENIUS Act 定於 2027 年 1 月 18 日生效。",
+   "context": "GENIUS Act 於 2025 年 7 月 18 日簽署，要求聯邦監理機關訂定支付型穩定幣發行人之施行規則，並於 2027 年 1 月 18 日生效。FDIC 於 2025 年 12 月提出申請程序草案，2026 年 4 月 7 日提出要求與標準草案；OCC 於 2026 年 10 月 21 日發布最終規則。\nFDIC 與 FinCEN 之最終規則依報導於 11 月 20 日送白宮審查；FDIC 並於 12 月初請國會修正 GENIUS Act 之清理規定（見本站條目）。",
+   "facts": [
+    "依 CoinDesk 及 American Banker 報導，FDIC 理事會於 2026 年 12 月 10 日（週四）公開會議通過最終規則；American Banker 稱三名理事一致通過。",
+    "依報導，發行人存放於銀行之準備資產視為發行人之存款，受保至 25 萬美元，不轉付予穩定幣持有人。",
+    "依 CoinDesk 報導，就實質完整之申請，FDIC 將於 120 日內作成最終回應。",
+    "依 American Banker 報導，規則對非「僅因持有、使用或保留支付型穩定幣」而支付之收益安排，保留個案判斷空間。",
+    "依報導，規則與 OCC 協調訂定，大致比照 OCC 10 月最終規則；聯準會 9 月提出之草案尚未定案。",
+    "FDIC 主席 Travis Hill 稱此為推進美國支付型穩定幣領導地位之重要一步，並表示 FDIC 持續考慮是否就代幣化存款提供更多規範明確性或指引。"
+   ],
+   "issues": [
+    "準備資產不適用轉付存款保險，對穩定幣持有人之保障及銀行承接準備資產之意願有何影響？",
+    "收益安排之個案判斷空間，與 GENIUS Act 禁止發行人支付利息之規定如何劃界？",
+    "聯準會規則未定案前，各聯邦監理機關規則是否一致？"
+   ],
+   "holding": "・適用對象：FDIC 監理之要保機構所屬支付型穩定幣發行子公司。\n・存款保險：準備資產存款視為發行人之公司存款，受保 25 萬美元，不適用轉付保險。\n・申請程序：實質完整之申請，FDIC 應於 120 日內作成決定。\n・收益：非僅因持有、使用或保留穩定幣而支付之安排，個案判斷。\n・整體架構大致比照 OCC 最終規則。",
+   "significance": "FDIC 定案後，依 CoinDesk 報導，多數聯邦監理機關已就 GENIUS Act 施行規則完成準備，僅餘聯準會等。應留意規則全文刊登聯邦公報之時間與生效日、NCUA 及聯準會規則進度，以及 FDIC 是否就代幣化存款另發指引。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟 FDIC 會議通知、理事會備忘錄或新聞稿，內容取自 CoinDesk 及 American Banker 報導；規則正式名稱、生效日、準備資產、資本與流動性等細節及與草案之差異，報導未說明，待以 FDIC 原文核對。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "存款保險",
+    "FDIC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius",
+    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount"
+   ],
+   "sources": [
+    {
+     "label": "FDIC 理事會備忘錄（GENIUS Act，PDF）",
+     "url": "https://www.fdic.gov/board/board-memo-genius-ppsi.pdf",
+     "official": true
+    },
+    {
+     "label": "FDIC 理事會會議通知",
+     "url": "https://www.fdic.gov/news/board-matters/2026/december-10-2026-sunshine-act-meeting-notice",
+     "official": true
+    },
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+     "official": false
+    },
+    {
+     "label": "American Banker 報導",
+     "url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+     "official": false
+    },
+    {
+     "label": "ABA Banking Journal 報導",
+     "url": "http://bankingjournal.aba.com/2026/12/fdic-finalizes-its-genius-act-implementation-framework/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T07:28:07+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-hk-legco-fund-tax-regime-digital-assets",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "香港",
+   "outlet": "香港稅務局",
+   "outletCode": "IRD-HK",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "",
+   "title": "香港立法會通過稅務（修訂）條例草案，基金及單一家族辦公室稅務優惠擴及數字資產等合資格投資，追溯自 2025/26 課稅年度",
+   "shortTitle": "香港基金稅務優惠擴及數字資產",
+   "point": "立法會 12 月 9 日通過，追溯自 2025 年 4 月 1 日起之課稅年度適用",
+   "titleOriginal": "Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026",
+   "caseRef": "",
+   "tldr": "香港立法會通過修法，讓私募基金和單一家族辦公室管理的投資工具，投資數字資產（含港元穩定幣）等新增「合資格投資」的利潤，也能享有利得稅優惠，並往前追溯到 2025/26 課稅年度。",
+   "memo": "依香港稅務局 2026 年 12 月 9 日新聞稿及 The Block 2026 年 12 月 10 日報導，香港立法會於 2026 年 12 月 9 日通過《2026 年稅務（修訂）（基金、家族擁有投資控權工具及附帶權益的優惠稅制）條例草案》，擴大私人提供之基金及合資格單一家族辦公室所管理投資工具之利得稅優惠範圍，將數字資產、貴金屬及大宗商品交易等納入合資格投資；依報導，數字資產定義涵蓋港元穩定幣，但排除表彰港元或合資格投資以外標的權益之代幣。相關修訂追溯自 2025 年 4 月 1 日起之課稅年度生效。",
+   "context": "香港對私人提供之基金、單一家族辦公室管理之家族投資控權工具及附帶權益設有利得稅優惠制度。本草案於 2026 年 6 月提出，6 月 24 日於立法會首讀。香港另於 11 月通過加密資產稅務申報（CARF）相關修法，並於 12 月 2 日將《2026年虛擬資產服務法例（修訂）條例草案》提交立法會（見本站條目）。",
+   "facts": [
+    "香港稅務局 2026 年 12 月 9 日發布新聞稿，稱條例草案獲立法會通過，強化基金及合資格單一家族辦公室所管理工具之優惠稅制。",
+    "依 The Block 報導，合資格投資範圍擴及數字資產，以及貴金屬與大宗商品交易。",
+    "依報導，數字資產涵蓋港元穩定幣，但排除表彰港元或合資格投資以外標的權益之代幣。",
+    "依報導，相關修訂追溯自 2025 年 4 月 1 日開始之課稅年度（2025/26）。",
+    "財經事務及庫務局局長許正宇稱，措施將進一步提高優惠稅制對投資經理之吸引力。"
+   ],
+   "issues": [
+    "「數字資產」之定義範圍及排除類型如何認定，是否涵蓋外幣穩定幣與其他加密資產？",
+    "稅務優惠與證監會虛擬資產發牌制度如何銜接？"
+   ],
+   "holding": "・擴大基金及單一家族辦公室利得稅優惠之合資格投資範圍，納入數字資產、貴金屬及大宗商品交易。\n・數字資產涵蓋港元穩定幣，排除表彰其他標的權益之代幣（依報導）。\n・追溯自 2025/26 課稅年度適用。",
+   "significance": "本修法以稅制配合香港數字資產政策，降低基金與家族辦公室持有數字資產之稅務不確定性。應留意條例刊憲及稅務局就數字資產範圍之釋例。",
+   "editorNote": "本網頁助理 註：條例草案中文名稱係依香港稅制慣用譯名整理，數字資產範圍等細節取自 The Block 報導，本網頁助理未開啟稅務局新聞稿及立法會文件全文，待核對。",
+   "tags": [
+    "加密資產",
+    "稅務",
+    "基金",
+    "穩定幣",
+    "香港"
+   ],
+   "related": [
+    "2026-11-04-fin-hk-legco-passes-carf-bill"
+   ],
+   "sources": [
+    {
+     "label": "香港稅務局新聞稿（英文）",
+     "url": "https://www.ird.gov.hk/eng/ppr/archives/26120905.htm",
+     "official": true
+    },
+    {
+     "label": "立法會條例草案全文（PDF）",
+     "url": "https://www.legco.gov.hk/yr2026/english/bills/b202606122.pdf",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T07:28:07+08:00"
   }
  ],
  "agenda": [
@@ -18845,9 +18989,9 @@
    "date": "2026-12-10",
    "court": "FDIC",
    "title": "FDIC 理事會公開會議（依報導將表決資本規則與穩定幣規範）",
-   "note": "美東時間；議程依 ABA Banking Journal 標題，FDIC 會議通知本次未能開啟，具體議案待確認。",
+   "note": "美東時間；理事會依報導一致通過 GENIUS Act 施行最終規則。",
    "url": "https://www.fdic.gov/news/board-matters/2026/december-10-2026-sunshine-act-meeting-notice",
-   "relatedId": "",
+   "relatedId": "2026-12-10-fin-fdic-genius-act-final-rule",
    "caseId": "genius-act-implementation"
   },
   {
@@ -18911,7 +19055,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日發布最終規則，GENIUS Act 與該規則於 2027 年 1 月 18 日生效；FDIC 預計生效前完成最終規則並請國會修正清理規定；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期 11 月 30 日屆滿，銀行業與 Coinbase 就共同發行、資本處理及持有回饋意見分歧，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定。OCC 12 月 1 日依報導公布 2027 年評費，穩定幣準備資產評費折減 35%，2027 年 9 月 30 日首次收取。；OCC 署長 12 月 9 日依報導稱發行人洗錢防制規則將於生效日前完成，OCC 自 1 月 18 日起受理既有發行人豁免申請。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期已屆滿，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定；OCC 自 1 月 18 日起受理既有發行人豁免申請，2027 年 9 月 30 日首次收取穩定幣評費。"
   },
   {
    "id": "us-crypto-market-structure",
