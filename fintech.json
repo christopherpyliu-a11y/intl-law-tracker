@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-10T07:29:45+08:00",
-  "lastRunLocal": "2026-12-10 07:29",
+  "lastRun": "2026-12-10T23:27:23+08:00",
+  "lastRunLocal": "2026-12-10 23:27",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 3（法規發布 1、政策動態 2）"
+  "lastRunNote": "新增 6 則：歐盟 1（立法動態 1）、英國 1（立法動態 1）、台灣 2（政策動態 2）、美國 1（監理指引 1）、國際組織 1（政策動態 1）"
  },
  "items": [
   {
@@ -10734,7 +10734,8 @@
    ],
    "related": [
     "2026-11-10-fin-ecb-cipollone-econ-digital-euro-deadline",
-    "2026-12-02-fin-ecb-digital-euro-progress-report"
+    "2026-12-02-fin-ecb-digital-euro-progress-report",
+    "2026-12-10-fin-eu-digital-euro-political-agreement"
    ],
    "sources": [
     {
@@ -11145,7 +11146,8 @@
    ],
    "related": [
     "2026-11-15-fin-uk-crypto-misc-amendments-lords",
-    "2026-12-01-fin-mayer-brown-uk-stablecoin-payments-perimeter"
+    "2026-12-01-fin-mayer-brown-uk-stablecoin-payments-perimeter",
+    "2026-12-10-fin-uk-stablecoins-excluded-from-emr"
    ],
    "sources": [
     {
@@ -15241,7 +15243,8 @@
    "related": [
     "2026-11-30-fin-ecb-cipollone-digital-euro-tokenisation-interviews",
     "2026-11-19-fin-digital-euro-seventh-trilogue-no-deal",
-    "2026-12-03-fin-ecb-epc-digital-euro-standards"
+    "2026-12-03-fin-ecb-epc-digital-euro-standards",
+    "2026-12-10-fin-eu-digital-euro-political-agreement"
    ],
    "sources": [
     {
@@ -17614,6 +17617,376 @@
     }
    ],
    "addedAt": "2026-12-10T07:29:45+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-eu-digital-euro-political-agreement",
+   "court": "EU",
+   "kind": "立法動態",
+   "caseId": "eurosystem-digital-euro-tokenisation",
+   "jurisdiction": "歐盟",
+   "outlet": "歐盟理事會（Council of the EU）",
+   "outletCode": "EU",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 3,
+   "author": "",
+   "title": "歐盟理事會與歐洲議會就「單一貨幣法案包」達成政治協議，確立數位歐元法律框架並保障現金法償地位",
+   "shortTitle": "歐盟就數位歐元立法達成政治協議",
+   "point": "含三部規則；基本使用免費，持有上限由 ECB 在理事會總額內訂定",
+   "titleOriginal": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+   "caseRef": "2023/0212(COD)；2023/0211(COD)；2023/0208(COD)",
+   "tldr": "歐盟兩大立法機關談妥數位歐元的法律規則：民眾可免費開立和使用數位歐元錢包，也能離線付款；同時規定現金仍是法定貨幣，商家原則上不得拒收現金。條文還要正式通過，何時發行由歐洲央行決定。",
+   "memo": "歐盟理事會與歐洲議會於 2026 年 12 月 10 日就「單一貨幣法案包」達成政治協議，內容包括數位歐元發行法律框架、非歐元區會員國支付服務業者分銷數位歐元，以及保障現金普遍收受與取得等三部規則。依理事會新聞稿，消費者持有及收付數位歐元之基本服務免費；過渡期間商家手續費以可比數位支付工具為基準設上限；個人持有上限由歐洲央行於理事會執行決定所定總額內訂定，必要時每兩年調整；商家應於數位歐元首次供公眾使用後 18 個月內於實體通路受理；歐元紙鈔及硬幣仍為唯一法償貨幣，原則禁止拒收現金。協議文本尚待雙方正式通過，首次發行時程由歐洲央行決定。",
+   "context": "執委會於 2023 年 6 月提出單一貨幣法案包，包括數位歐元規則、非歐元區支付服務業者提供數位歐元服務規則，以及歐元紙鈔與硬幣法償地位規則。理事會於 2025 年 12 月 19 日通過談判立場，歐洲議會於 2026 年 7 月通過立場後展開三方協商。\n第七輪三方協商於 2026 年 11 月未達協議；歐洲央行於 12 月 2 日進度報告中將發行日期改為待立法通過後公布，並規劃 2027 年下半年試行。",
+   "facts": [
+    "依理事會新聞稿，協議於 2026 年 12 月 10 日達成，由輪值主席國愛爾蘭代表理事會與歐洲議會談判。",
+    "法案包由三部新規則組成：數位歐元發行法律框架、非歐元區會員國設立之支付服務業者分銷數位歐元，以及保障現金之收受與取得。",
+    "數位歐元可線上及離線使用，錢包可由一般銀行帳戶儲值及補足；消費者之基本持有、付款及收款服務免費，支付服務業者得就附加服務收費。",
+    "過渡期間跨行手續費及商家服務費以可比數位支付工具為基準設上限，其後改依數位歐元實際成本訂定。",
+    "持有上限由歐洲央行在理事會依歐洲央行建議以執行決定所定之總額內訂定，必要時每兩年調整；新聞稿未列具體金額。",
+    "商家應於數位歐元首次供公眾使用後 18 個月內，開始於實體銷售據點受理。",
+    "歐元紙鈔及硬幣仍為唯一法償貨幣，除少數特定情形外不得拒收現金，並禁止張貼「不收現金」告示；會員國須確保境內現金取得並訂定現金韌性計畫。",
+    "依 Eunews 報導，協議另規定歐洲央行無法取得使用者身分資料，僅收受現金之自僱者及微型企業得不受理數位歐元。",
+    "執委會發布新聞稿表示歡迎此項政治協議。"
+   ],
+   "issues": [
+    "持有上限之具體金額及調整機制，如何兼顧銀行存款流失風險與數位歐元之可用性？",
+    "商家手續費上限之計算基準，對既有卡組織及支付業者之商業模式有何影響？",
+    "強制收受數位歐元及禁止拒收現金之例外範圍如何界定？",
+    "數位歐元之隱私保護設計能否回應議會及民間對監控之疑慮？"
+   ],
+   "holding": "・數位歐元為由歐洲央行直接支持之公共支付工具，可線上及離線使用，基本服務對消費者免費。\n・商家手續費：過渡期以可比數位支付工具為基準設上限，其後依實際成本設定。\n・持有上限：歐洲央行在理事會執行決定所定總額內訂定，必要時每兩年檢討。\n・受理義務：商家於首次供公眾使用後 18 個月內須於實體通路受理（依報導，僅收現金之自僱者及微型企業除外）。\n・現金：歐元紙鈔及硬幣為唯一法償貨幣，原則禁止拒收現金及「不收現金」告示，會員國應確保現金取得並訂定韌性計畫。\n・發行時程由歐洲央行自行決定；理事會新聞稿稱試行預計於 2027 年進行。",
+   "significance": "這是數位歐元自 2023 年提案以來最關鍵的立法進展，為歐洲央行發行數位歐元提供法律基礎，也是全球主要經濟體首次就零售型央行數位貨幣完成實質立法協商。後續應留意協議文本之技術定稿、歐洲議會全會與理事會正式通過、刊登公報及生效日期，以及歐洲央行就持有上限金額與首次發行日期之決定。",
+   "editorNote": "本網頁助理 註：執委會新聞稿頁面僅取得標題與摘要。部分媒體轉述歐洲央行總裁曾提及每人約 3,000 歐元之持有上限，但理事會新聞稿未列具體金額，本則不予採用。程序編號係依理事會新聞稿所附 EU Law Tracker 連結對應。",
+   "tags": [
+    "數位歐元",
+    "CBDC",
+    "現金法償",
+    "支付服務",
+    "歐盟理事會",
+    "歐洲議會",
+    "歐洲央行",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-19-fin-digital-euro-seventh-trilogue-no-deal",
+    "2026-12-02-fin-ecb-digital-euro-progress-report"
+   ],
+   "sources": [
+    {
+     "label": "歐盟理事會新聞稿全文",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+     "official": true
+    },
+    {
+     "label": "歐盟執委會新聞稿（IP/26/2481）",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+     "official": true
+    },
+    {
+     "label": "Eunews 報導",
+     "url": "https://www.eunews.it/en/2026/12/10/european-parliament-and-council-reach-agreement-on-the-digital-euro/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:27:23+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-uk-stablecoins-excluded-from-emr",
+   "court": "HMT",
+   "kind": "立法動態",
+   "caseId": "uk-cryptoasset-regime",
+   "jurisdiction": "英國",
+   "outlet": "Trade Finance Global",
+   "outletCode": "TFG",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 1,
+   "author": "",
+   "title": "英國穩定幣自 2026 年 12 月 10 日起不再適用《2011 年電子貨幣規則》，合格穩定幣準備資產不視為集合投資計畫",
+   "shortTitle": "英國穩定幣 12 月 10 日起脫離電子貨幣規則",
+   "point": "SI 2026/102 第 46 條提前生效，增訂 EMR 第 3ZA 條排除穩定幣及其準備資產",
+   "titleOriginal": "Stablecoins are no longer covered by e-money regulation in the UK",
+   "caseRef": "SI 2026/102 reg. 43, 46, 47；SI 2026/1219",
+   "tldr": "英國從 12 月 10 日起，穩定幣及支撐穩定幣的資金不再被當成「電子貨幣」管理，改等 2027 年 10 月加密資產新制上路後由 FCA 依新規則監理；不付利息、可按面額贖回的穩定幣，其準備資產也不會被當成基金。",
+   "memo": "依 Trade Finance Global 及 OneSafe 2026 年 12 月 10 日說明，英國《2000 年金融服務與市場法（加密資產）規則 2026》（SI 2026/102）第 43、46 及 47 條經 SI 2026/1219 提前，自 2026 年 12 月 10 日施行。第 46 條於《2011 年電子貨幣規則》增訂第 3ZA 條，明定「貨幣價值」不包括穩定幣及為穩定或支撐穩定幣而持有之資金或資產；第 43 及 47 條規定，發行人不支付收益且持有人於通常情形得按面額贖回之合格穩定幣，其準備資產不構成集合投資計畫或另類投資基金。穩定幣專屬規範隨加密資產新制於 2027 年 10 月 25 日全面施行。",
+   "context": "英國財政部於 2026 年 2 月制定《2000 年金融服務與市場法（加密資產）規則 2026》（SI 2026/102），新制原定 2027 年 10 月 25 日全面施行。財政部於 11 月 18 日制定雜項修正規則（SI 2026/1219），將穩定幣不適用電子貨幣規則及準備資產不視為集合投資計畫之規定提前施行。",
+   "facts": [
+    "依 OneSafe 說明，SI 2026/102 第 43、46、47 條自 2026 年 12 月 10 日施行，即 SI 2026/1219 生效後 21 日。",
+    "第 46 條於《2011 年電子貨幣規則》增訂第 3ZA 條，「貨幣價值」不包括穩定幣及為穩定或支撐穩定幣而持有之資金或資產。",
+    "依 OneSafe 說明，排除範圍涵蓋符合定義之法幣連結穩定幣（含非英國發行人），不及於黃金連結代幣、央行數位貨幣及封閉型代幣。",
+    "合格穩定幣之發行人不支付收益且持有人通常得按面額贖回者，其準備資產不構成集合投資計畫或另類投資基金。",
+    "FCA 加密資產新制授權申請期間至 2027 年 2 月 28 日；新制 2027 年 10 月 25 日全面施行。"
+   ],
+   "issues": [
+    "電子貨幣規則排除後至 2027 年 10 月新制施行前，現行以電子貨幣機構身分發行穩定幣之業者，其持有人保護如何銜接？",
+    "「合格穩定幣」不支付收益之要件，對生息型穩定幣在英國之發展有何影響？"
+   ],
+   "holding": "・增訂 EMR 第 3ZA 條：穩定幣及其準備資金或資產不屬電子貨幣之「貨幣價值」。\n・合格穩定幣準備資產不視為集合投資計畫或另類投資基金（要件：不付收益、通常得按面額贖回）。\n・上述規定經 SI 2026/1219 提前自 12 月 10 日施行，其餘穩定幣規範仍於 2027 年 10 月 25 日施行。",
+   "significance": "英國穩定幣正式脫離電子貨幣框架，為 2027 年 10 月 FCA 穩定幣專屬規範鋪路，並消除準備資產可能被認定為基金之法律不確定性。應留意英格蘭銀行系統性穩定幣發行人實務守則之定稿，以及 FCA 審查申請之進度。",
+   "editorNote": "本網頁助理 註：本則依 Trade Finance Global 及 OneSafe 之說明撰寫，未能取得英國財政部就施行日之公告；legislation.gov.uk 條文頁面係依上述來源所引連結列出，本網頁助理未開啟核對。前則（SI 2026/1219 制定）所記生效日為 11 月 20 日，OneSafe 稱 11 月 19 日，兩者略有出入。",
+   "tags": [
+    "穩定幣",
+    "電子貨幣",
+    "加密資產",
+    "英國財政部",
+    "FCA",
+    "英國"
+   ],
+   "related": [
+    "2026-11-20-fin-uk-crypto-misc-amendments-made"
+   ],
+   "sources": [
+    {
+     "label": "SI 2026/102 第 46 條條文（legislation.gov.uk）",
+     "url": "https://www.legislation.gov.uk/uksi/2026/102/regulation/46",
+     "official": true
+    },
+    {
+     "label": "Trade Finance Global 分析",
+     "url": "https://www.tradefinanceglobal.com/posts/stablecoins-are-no-longer-covered-by-e-money-regulation-in-the-uk/",
+     "official": false
+    },
+    {
+     "label": "OneSafe 分析",
+     "url": "https://www.onesafe.io/blog/uk-stablecoins-leave-e-money-rules-december-10",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:27:23+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-tw-fsc-rwa-gold-bond-token-simulation",
+   "court": "TW",
+   "kind": "政策動態",
+   "caseId": "taiwan-rwa-tokenisation",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "金管會：RWA 代幣化平台黃金代幣擬真交易年底前啟動，債券代幣明年第一季跟進，暫不對外開放",
+   "shortTitle": "金管會：黃金代幣年底前啟動擬真交易",
+   "point": "4 家機構參與黃金、10 家參與債券；債券明年首季跟進，暫不開放投資人",
+   "titleOriginal": "黃金代幣擬真交易年底前啟動 債券明年首季跟進",
+   "caseRef": "",
+   "tldr": "金管會表示，把黃金、債券等實體資產變成代幣交易的測試平台，黃金部分年底前開始模擬交易，債券明年第一季開始；目前只是金融機構之間的內部測試，一般投資人還不能參加。",
+   "memo": "依中央社及聯合報 2026 年 12 月 10 日報導，金融監督管理委員會金融市場發展及創新處官員於記者會表示，周邊單位所設 RWA 代幣平台專案小組採聯盟鏈架構，黃金代幣擬真交易預計於同年底前啟動，計有 4 家機構表達參與意願；債券代幣擬真交易預計於 2027 年第一季啟動，計有 10 家機構表達意願。擬真交易不對外開放，將俟測試結果評估投資人保護、法規及資安等事項後，再研議開放投資人參與。",
+   "context": "金管會推動實體資產（RWA）代幣化，由周邊單位成立 RWA 代幣平台專案小組，以聯盟鏈建置治理、節點與共識機制。中央銀行亦表示將與金管會共同推動代幣化平台治理（見相關則）。另臺灣銀行與 8 家銀行進行「貴金屬業務運用 RWA 代幣化技術跨行應用聯合實證」，依報導與本案為不同計畫。",
+   "facts": [
+    "依中央社報導，金管會官員於 12 月 10 日記者會說明，黃金代幣擬真交易預計年底前啟動，4 家機構表達參與意願。",
+    "債券代幣擬真交易預計 2027 年第一季啟動，10 家機構表達參與意願。",
+    "依聯合報報導，集保結算所及櫃買中心將於年底進行測試；中央銀行亦共同推動擬真計畫。",
+    "擬真交易不對外開放，將依測試結果調整系統；投資人參與須待評估投資人保護、法規及資安後再議。",
+    "依聯合報報導，金管會官員表示未來可考慮不動產、基金或藝術品等其他標的。"
+   ],
+   "issues": [
+    "代幣化黃金及債券之法律性質（有價證券、虛擬資產或其他）及適用法規如何定位？",
+    "開放一般投資人參與前，投資人保護、資安與結算安排需具備哪些條件？"
+   ],
+   "holding": "・平台：周邊單位 RWA 代幣平台專案小組，採聯盟鏈架構。\n・黃金代幣：年底前啟動擬真交易，4 家機構參與。\n・債券代幣：2027 年第一季啟動擬真交易，10 家機構參與。\n・擬真交易僅限參與機構內部測試，不對外開放。",
+   "significance": "台灣代幣化資產從政策規劃進入實際測試階段。應留意擬真交易結果、代幣化資產之法律定性與監理規範，以及央行跨行結算代幣之規劃。",
+   "editorNote": "本網頁助理 註：各報導未具名發言官員。聯合報摘要稱「至少 10 家」，內文則為債券 10 家，本則依內文。",
+   "tags": [
+    "代幣化",
+    "RWA",
+    "黃金代幣",
+    "債券代幣",
+    "金管會",
+    "台灣"
+   ],
+   "related": [
+    "2026-12-10-fin-tw-cbc-yang-tokenisation-risks"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/afe/202612100350.aspx",
+     "official": false
+    },
+    {
+     "label": "聯合報報導",
+     "url": "https://udn.com/news/story/7239/9932860",
+     "official": false
+    },
+    {
+     "label": "經濟日報轉載中央社報導",
+     "url": "https://money.udn.com/money/story/5613/9933092",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:27:23+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-tw-cbc-yang-tokenisation-risks",
+   "court": "TW",
+   "kind": "政策動態",
+   "caseId": "taiwan-rwa-tokenisation",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 1,
+   "author": "",
+   "title": "央行總裁楊金龍示警代幣化金融之營運、智慧合約與流動性風險，將規劃跨行結算代幣並與金管會共促平台治理",
+   "shortTitle": "央行示警代幣化風險、規劃結算代幣",
+   "point": "金融聯盟鏈明年試行黃金代幣，央行規劃以跨行結算代幣提供最終清算",
+   "titleOriginal": "央行示警代幣化金融潛在風險 將與金管會共促平台治理",
+   "caseRef": "",
+   "tldr": "央行總裁楊金龍提醒，資產代幣化可能帶來系統連鎖故障、智慧合約設計不良及自動執行造成流動性壓力等風險；央行打算推出銀行間結算用的代幣，讓代幣化交易能用央行貨幣完成最後清算。",
+   "memo": "依中央社 2026 年 12 月 10 日報導，中央銀行總裁楊金龍於財金資訊公司 115 年度金融資訊系統年會以「代幣化金融與央行貨幣的角色」為題致詞，指出全球代幣化資產規模由 2023 年底 17.2 億美元增至 2026 年 10 月底 390.7 億美元，並提示營運、智慧合約與驗證節點或預言機設計，以及自動化執行引發流動性壓力等風險。楊金龍表示，金融聯盟鏈將於 2027 年試行黃金代幣，央行規劃發行跨行結算代幣，並將與金管會及證券周邊機構共同推動平台治理。",
+   "context": "財金資訊公司與銀行共同建置金融聯盟鏈代幣化平台。金管會同日表示黃金代幣擬真交易年底前啟動（見相關則）。國際上，BIS 及多國央行主張代幣化交易應以央行貨幣作為結算資產。",
+   "facts": [
+    "楊金龍於 12 月 10 日財金公司 115 年度金融資訊系統年會致詞。",
+    "全球代幣化資產市場由 2023 年底 17.2 億美元增至 2026 年 10 月底 390.7 億美元（依報導引述）。",
+    "所列風險：單一功能失效波及其他功能之營運風險；智慧合約、驗證節點或預言機設計不良；自動化執行造成流動性壓力。",
+    "金融聯盟鏈將於 2027 年試行黃金代幣，初期量可能不大；央行規劃跨行結算代幣，並與 4 家證券周邊機構合作。",
+    "央行預期扮演之角色：提供最終清算與信任基礎、代幣化金融基礎設施及平台治理。"
+   ],
+   "issues": [
+    "跨行結算代幣之法律性質及與現行央行同資系統之關係為何？",
+    "智慧合約與預言機風險應由何者承擔，監理上如何分配責任？"
+   ],
+   "holding": "・風險：營運連鎖、智慧合約與節點／預言機設計、自動化執行之流動性壓力。\n・規劃：跨行結算代幣，以央行貨幣提供代幣化交易最終清算。\n・治理：與金管會及證券周邊機構共同推動平台治理。",
+   "significance": "央行首次較完整說明其在台灣代幣化金融中之角色定位，跨行結算代幣若推動，將成為台灣批發型央行貨幣代幣化之起點。應留意央行就結算代幣之具體設計與時程。",
+   "editorNote": "本網頁助理 註：中央社報導稱黃金代幣「明年」試行，金管會同日表示擬真交易年底前啟動，兩者所指階段或有不同。",
+   "tags": [
+    "代幣化",
+    "RWA",
+    "央行貨幣",
+    "結算代幣",
+    "中央銀行",
+    "金管會",
+    "台灣"
+   ],
+   "related": [
+    "2026-12-10-fin-tw-fsc-rwa-gold-bond-token-simulation"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/afe/202612100085.aspx",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:27:23+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-sec-fiat-chain-wit-no-action",
+   "court": "SEC",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-09",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 公司財務部對 Fiat Chain 治理代幣 WIT 發出不採取行動函，不建議就未依證券法第 5 條註冊之發行採取執法",
+   "shortTitle": "SEC 對 Fiat Chain 治理代幣發不行動函",
+   "point": "WIT 僅具投票功能、「不用即失效」，不建議依證券法第 5 條及第 12(g) 條執法",
+   "titleOriginal": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token",
+   "caseRef": "",
+   "tldr": "美國 SEC 幕僚同意，Fiat Chain 發行的 WIT 代幣只用來投票決定區塊鏈發展、不能當投資，只要照申請時說的方式銷售，就不會建議對它採取執法行動。",
+   "memo": "依 The Block 及 Crypto Briefing 2026 年 12 月 9 日報導，美國證券交易委員會（SEC）公司財務部幕僚就 Fiat Chain Holdings, LLC 之申請發出不採取行動函，表示若 Fiat Chain Foundation 依申請函所述方式發行及銷售治理代幣 WIT，將不建議委員會依《1933 年證券法》第 5 條或《1934 年證券交易法》第 12(g) 條採取執法行動。依報導，WIT 僅賦予持有人就區塊鏈發展之投票權，不代表所有權或股權，具「不用即失效」設計，且不以投資方式行銷。該函僅基於申請所述事實。",
+   "context": "SEC 自 2025 年起改採以不採取行動函等方式就特定代幣提供個案指引，公司財務部曾對 DePIN 代幣分配等發出類似函件。依報導，Fiat Chain 自稱為首條無需原生代幣之公鏈，以非屬證券之合格穩定幣運作。",
+   "facts": [
+    "依 The Block 報導，Fiat Chain Holdings 於 12 月 8 日致函公司財務部，幕僚於 12 月 9 日回覆；Crypto Briefing 則稱函件於 12 月 8 日發出。",
+    "WIT（Work and Influence token）賦予持有人投票權，不代表所有權或股權。",
+    "申請人表示 WIT 不以投資方式行銷，僅以支持 Fiat Chain 生態系發展之「不用即失效」功能行銷。",
+    "申請人主張購買者無合理獲利預期，不符 Howey 測試。",
+    "幕僚表示係基於申請所述事實，並依賴申請人律師意見。"
+   ],
+   "issues": [
+    "以「不用即失效」設計排除獲利預期，是否足以使治理代幣不構成投資契約？",
+    "個案不採取行動函對其他治理代幣之參考價值及其限制。"
+   ],
+   "holding": "・幕僚立場：依申請所述方式發行及銷售 WIT，不建議依證券法第 5 條及證券交易法第 12(g) 條執法。\n・申請人陳述：WIT 不以投資行銷；僅具投票及「不用即失效」功能；不代表所有權或股權。\n・限制：僅適用於申請所述事實。",
+   "significance": "SEC 幕僚就治理代幣再發個案不採取行動函，顯示在 CLARITY Act 未通過下，SEC 持續以個案指引界定代幣之證券屬性。應留意 SEC 是否將類似標準納入正式規則或豁免。",
+   "editorNote": "本網頁助理 註：本則依媒體報導撰寫，未能取得 SEC 網站上之函件全文；各報導就申請人名稱（Holdings 或 Foundation）及函件日期描述不一。",
+   "tags": [
+    "加密資產",
+    "治理代幣",
+    "不採取行動函",
+    "證券屬性",
+    "SEC",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+     "official": false
+    },
+    {
+     "label": "Crypto Briefing 報導",
+     "url": "https://cryptobriefing.com/sec-no-action-letter-fiat-chain-tokenless/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:27:23+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-fsb-moloney-tokenisation-remarks",
+   "court": "FSB",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "金融穩定委員會（FSB）",
+   "outletCode": "FSB",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "",
+   "title": "FSB 副秘書長 Moloney 於全球金融監理高峰會致詞：產業協調與互通性為代幣化擴大規模之關鍵挑戰",
+   "shortTitle": "FSB 副秘書長：互通性是代幣化關鍵",
+   "point": "代幣化仍不構成金融穩定疑慮；建議檢視貨幣市場基金及附買回擔保品",
+   "titleOriginal": "Opening remarks on tokenisation at the Global Financial Regulators Summit",
+   "caseRef": "",
+   "tldr": "金融穩定委員會副秘書長 Moloney 表示，目前代幣化規模仍小，還不會威脅金融穩定；真正的難題是業者之間要怎麼協調、系統要能互通。",
+   "memo": "金融穩定委員會（FSB）副秘書長 Martin Moloney 於 2026 年 12 月 9 日阿布達比全球金融監理高峰會發表代幣化開幕致詞（未親自出席，並聲明為個人意見）。其指出 FSB 2024 年報告所列流動性與擠兌、相互關聯與集中風險仍為主要脆弱性，惟現階段代幣化規模尚不構成金融穩定疑慮；FSB 2026 年內部檢視顯示代幣化存款多處於沙盒或試行階段。Moloney 認為產業協調與互通性為擴大規模之關鍵挑戰，並建議檢視貨幣市場基金份額及附買回擔保品之代幣化。",
+   "context": "FSB 於 2024 年 10 月發布《代幣化之金融穩定影響》報告。近月英國、歐盟、新加坡等陸續推出代幣化路線圖或試點，FSB 與 IOSCO 亦檢視加密資產建議之執行落差。",
+   "facts": [
+    "致詞日期為 12 月 9 日，地點為阿布達比全球金融監理高峰會；Moloney 表示未能親自出席。",
+    "FSB 2024 年報告所列脆弱性：流動性與擠兌（24 小時市場及自動觸發加劇）、相互關聯與集中風險（含依賴第三方業者）。",
+    "FSB 2026 年內部檢視：代幣化存款多處於沙盒或試行階段，已上線者多限於單一銀行內部，跨行者仍經既有支付管道結算。",
+    "附買回市場中，至少一個平台之擔保品代幣化 10 月平均日交易量約 3,450 億美元，累計結算逾 7 兆美元。",
+    "提出六項待解問題，包括何種資產先達臨界規模、先代幣化現金端或證券端、是否須國際化、由誰訂定互通標準及可程式性是否關鍵。"
+   ],
+   "issues": [
+    "代幣化互通標準應由公部門或產業主導訂定？",
+    "附買回與擔保品代幣化規模擴大後，是否需調整現行流動性與集中風險監理？"
+   ],
+   "holding": "・代幣化現階段規模尚不構成金融穩定疑慮，2024 年報告所列脆弱性仍適用。\n・產業協調與互通性為擴大規模之關鍵挑戰。\n・建議檢視貨幣市場基金份額及附買回擔保品之代幣化。",
+   "significance": "反映 FSB 對代幣化之監理重心由風險辨識轉向擴大規模之條件。應留意 FSB 後續是否就代幣化或代幣化存款發布正式報告。",
+   "editorNote": "本網頁助理 註：致詞稿載明內容為講者個人見解，不必然代表 FSB 或其會員立場。",
+   "tags": [
+    "代幣化",
+    "代幣化存款",
+    "互通性",
+    "附買回",
+    "FSB",
+    "國際"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "FSB 致詞全文",
+     "url": "https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/",
+     "official": true
+    },
+    {
+     "label": "WION 報導",
+     "url": "https://www.wionews.com/business-economy/fsb-flags-industry-coordination-interoperability-as-key-hurdles-to-scaling-tokenisation-1796914536618",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:27:23+08:00"
   }
  ],
  "agenda": [
@@ -18506,6 +18879,26 @@
    "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
    "relatedId": "2026-12-08-fin-dol-401k-alternative-assets-final-rule",
    "caseId": ""
+  },
+  {
+   "id": "tbd-eu-digital-euro-formal-adoption",
+   "date": "",
+   "court": "EU",
+   "title": "單一貨幣法案包（數位歐元、現金法償）由歐洲議會及理事會正式通過",
+   "note": "12 月 10 日政治協議後尚待文本定稿及雙方正式通過；日期未定",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+   "relatedId": "2026-12-10-fin-eu-digital-euro-political-agreement",
+   "caseId": "eurosystem-digital-euro-tokenisation"
+  },
+  {
+   "id": "tbd-tw-rwa-bond-token-simulation",
+   "date": "",
+   "court": "TW",
+   "title": "台灣 RWA 代幣化平台債券代幣擬真交易啟動",
+   "note": "依金管會說明預定 2027 年第一季；確切日期未定",
+   "url": "",
+   "relatedId": "2026-12-10-fin-tw-fsc-rwa-gold-bond-token-simulation",
+   "caseId": "taiwan-rwa-tokenisation"
   }
  ],
  "cases": [
@@ -18584,7 +18977,7 @@
    "nameOriginal": "Digital euro; Pontes and Appia",
    "caseRef": "",
    "summary": "歐元體系推動數位歐元立法與試點，並以 Pontes、Appia 建構代幣化交易的央行貨幣結算基礎設施。",
-   "status": "歐洲央行 12 月 2 日發布數位歐元進度報告，2027 年下半年與 36 家支付業者展開試行，發行日期改待立法通過後公布，12 月 3 日與 EPC 簽署備忘錄沿用其 QR Code 及收款人驗證標準；數位歐元立法第七輪三方協商 11 月 18 日未達協議，依報導 12 月 3 日、16 日續議；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施），11 月 24 日發布代幣化參考模型。"
+   "status": "歐盟理事會與歐洲議會 12 月 10 日就單一貨幣法案包（數位歐元及現金法償）達成政治協議，文本待雙方正式通過，首次發行時程由歐洲央行決定；歐洲央行 12 月 2 日進度報告規劃 2027 年下半年與 36 家支付業者試行，12 月 3 日與 EPC 簽署備忘錄沿用其支付標準；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施），11 月 24 日發布代幣化參考模型。"
   },
   {
    "id": "uk-cryptoasset-regime",
@@ -18595,7 +18988,7 @@
    "nameOriginal": "UK cryptoasset regulatory regime",
    "caseRef": "",
    "summary": "依《2000 年金融服務與市場法（加密資產）規則 2026》，新的加密資產活動自 2027 年 10 月 25 日起納入監理，FCA 陸續發布政策聲明與指引。",
-   "status": "申請期間 2026 年 9 月 30 日至 2027 年 2 月 28 日；加密資產規則雜項修正（SI 2026/1219）11 月 18 日制定，多數條文 11 月 20 日生效；CP26/36 與 GC26/7 意見徵詢已於 11 月 18 日截止，金融犯罪指南修正（CP26/38）至 12 月 24 日；HMRC 確認合格穩定幣自 2027 年 4 月起免徵資本利得稅（待財政法案通過）；新制 2027 年 10 月 25 日全面施行。 依《金融時報》11 月 26 日報導，FCA 擬要求 DeFi 平台取得授權並禁止受監理交易所為散戶於 DeFi 執行交易，GC26/7 最終指引預計 2027 年 1 月發布。"
+   "status": "申請期間 2026 年 9 月 30 日至 2027 年 2 月 28 日；加密資產規則雜項修正（SI 2026/1219）11 月 18 日制定，多數條文 11 月 20 日生效，穩定幣不適用電子貨幣規則之規定 12 月 10 日施行；CP26/36 與 GC26/7 意見徵詢已於 11 月 18 日截止，金融犯罪指南修正（CP26/38）至 12 月 24 日；HMRC 確認合格穩定幣自 2027 年 4 月起免徵資本利得稅（待財政法案通過）；新制 2027 年 10 月 25 日全面施行。 依《金融時報》11 月 26 日報導，FCA 擬要求 DeFi 平台取得授權並禁止受監理交易所為散戶於 DeFi 執行交易，GC26/7 最終指引預計 2027 年 1 月發布。"
   },
   {
    "id": "hk-stablecoin-tokenisation",
@@ -18739,6 +19132,17 @@
    "caseRef": "Bill No. 10225-d",
    "summary": "烏克蘭制定虛擬資產專法，建立虛擬資產服務業者發照、監理分工與課稅制度。",
    "status": "最高拉達 2026 年 11 月 25 日以 271 票通過，依報導預定 2027 年 7 月 1 日施行，尚待總統簽署公布及證券委員會訂定子法。"
+  },
+  {
+   "id": "taiwan-rwa-tokenisation",
+   "type": "議題",
+   "court": "TW",
+   "forum": "金管會、中央銀行、證券周邊單位",
+   "name": "台灣實體資產（RWA）代幣化",
+   "nameOriginal": "Taiwan real-world asset tokenisation",
+   "caseRef": "",
+   "summary": "金管會與中央銀行推動以聯盟鏈建置實體資產代幣化平台，先以黃金及債券代幣進行擬真交易，央行並規劃跨行結算代幣。",
+   "status": "金管會 12 月 10 日表示黃金代幣擬真交易年底前啟動、債券代幣 2027 年第一季跟進，暫不對外開放；央行同日表示將規劃跨行結算代幣並共促平台治理。"
   }
  ],
  "archives": []
