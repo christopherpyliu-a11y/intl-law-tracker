@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-10T22:56:23+08:00",
-  "lastRunLocal": "2026-12-10 22:56",
+  "lastRun": "2026-12-11T07:01:46+08:00",
+  "lastRunLocal": "2026-12-11 07:01",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未新增：各法院官網及 EJIL:Talk!、Opinio Juris 仍無法讀取（網頁讀取權限未獲核准），新聞搜尋僅得標題（如杜特蒂案審判第 9 日），無法核實內容，故未撰寫新條目"
+  "lastRunNote": "新增 6 則：ICC 2、IACtHR 1、其他 1、EJIL 評論 1、Opinio Juris 評論 1"
  },
  "items": [
   {
@@ -8512,7 +8512,9 @@
     "2026-12-07-ejil-gambia-myanmar-selectively-criminal",
     "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
-    "2026-12-08-other-hrc-myanmar-special-session"
+    "2026-12-08-other-hrc-myanmar-special-session",
+    "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference",
+    "2026-12-10-oj-gambia-myanmar-symposium-part2"
    ]
   },
   {
@@ -11863,7 +11865,8 @@
    ],
    "related": [
     "2026-12-04-icc-asp25-general-debate-sanctions",
-    "2026-11-27-oj-asp25-guide"
+    "2026-11-27-oj-asp25-guide",
+    "2026-12-10-other-pillay-nobel-icc-sanctions"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -11921,7 +11924,8 @@
    "related": [
     "2026-12-04-icc-duterte-ressa-alston-testimony",
     "2026-12-05-icc-duterte-defence-ressa-expert",
-    "2026-12-08-icc-duterte-ressa-expert-ruling"
+    "2026-12-08-icc-duterte-ressa-expert-ruling",
+    "2026-12-09-icc-duterte-iglesias-ends-lerma"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -12282,7 +12286,8 @@
    ],
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-08-ejil-gambia-myanmar-genocide-or-war"
+    "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
+    "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference"
    ],
    "addedAt": "2026-12-08T23:00:21+08:00"
   },
@@ -12344,7 +12349,8 @@
    ],
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-07-ejil-gambia-myanmar-selectively-criminal"
+    "2026-12-07-ejil-gambia-myanmar-selectively-criminal",
+    "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference"
    ],
    "addedAt": "2026-12-08T23:00:21+08:00"
   },
@@ -12409,7 +12415,8 @@
    ],
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-06-oj-gambia-myanmar-historic-who-served"
+    "2026-12-06-oj-gambia-myanmar-historic-who-served",
+    "2026-12-10-oj-gambia-myanmar-symposium-part2"
    ],
    "addedAt": "2026-12-08T23:00:21+08:00"
   },
@@ -12480,6 +12487,405 @@
     "2026-12-06-oj-gambia-myanmar-asean-manila-review"
    ],
    "addedAt": "2026-12-09T06:58:41+08:00"
+  },
+  {
+   "id": "2026-12-09-icc-duterte-iglesias-ends-lerma",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "title": "杜特蒂案審判第七、八天：學者證人 Iglesias 結束作證，攝影記者 Lerma 出庭描述掃毒現場與警方「拒捕」說法",
+   "shortTitle": "杜特蒂案：攝影記者 Lerma 出庭作證",
+   "point": "Lerma 稱半年內記錄約 100 人死亡，警方曾要記者簽署不實的在場文件",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – trial hearings, 8–9 December 2026",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂審判 12 月 8 日（第七天）由辯方結束對統計學者 Iglesias 的詰問，主要質疑她資料庫的重複與錯誤紀錄。檢方接著傳喚第四名證人、攝影記者 Raffy Lerma，他描述 2016 年起在馬尼拉拍攝掃毒命案現場的經過，並於 12 月 9 日續行作證。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 12 月 8 日及 9 日續行檢察官訴杜特蒂案審判。辯方完成對檢方第三名證人 Iglesias 之交互詰問，質疑其資料庫有重複及誤列死亡者等情形，審判長命辯方應事先告知證人擬提出之具體資料。檢方第四名證人攝影記者 Raffy Lerma（P-1263）證稱，其於 2016 年 7 月起半年內記錄約 100 人死亡，警方多以嫌犯拒捕為由，並曾要求記者簽署不實之在場文件。",
+   "context": "杜特蒂被控 2011 年 11 月至 2019 年 3 月間謀殺及謀殺未遂之危害人類罪，審判於 2026 年 11 月 30 日開始。12 月 7 日菲律賓大學教授 Iglesias 以統計分析說明殺害模式（見本站前則）。",
+   "facts": [
+    "12 月 8 日（審判第七天）開庭時，Iglesias 先就前一日法官 Guillou 所提統計模型問題及報告穩健性作補充說明，並稱其自有資料庫的內容多於提交法院的簡化版本。",
+    "首席辯護律師 Peter Haynes 交互詰問時，質疑資料庫有重複紀錄，以及列為死亡者實際上倖存等情形；檢方指出辯方僅舉出數千筆中約六筆。",
+    "審判長 Joanna Korner 同意辯方日後應事先告知證人其擬提出的具體資料；報導稱此程序已於先前狀態會議中定下。",
+    "檢方第四名證人、攝影記者 Raffy Lerma（P-1263）於當日最後一節開始作證，由檢方 Erasmus Lovell-Jones 主詰問。",
+    "Lerma 稱自 2016 年 7 月起為報社在馬尼拉大都會採訪掃毒行動，第一個現場是 2016 年 7 月 15 日三人遇害案，半年內記錄約 100 人死亡（並非 100 個現場，有的現場有五、六人死亡）。",
+    "他描述屍體被棄置各處、頭部纏膠帶並放置標語，現場多在貧困、昏暗地區或橋下，警方說法多為嫌犯「拒捕」（nanlaban）；並稱在場有人咒罵屍體，令他震驚。",
+    "Lerma 於 12 月 9 日續行作證，稱警方曾要求記者簽署文件，不實聲明其目擊緝毒行動，部分記者雖未在場仍簽署；並稱多數在「拒捕」情境中死亡的嫌犯並未持有槍枝。"
+   ],
+   "issues": [
+    "證人證詞與統計資料作為證明「廣泛或系統性攻擊」（《羅馬規約》第7條）的證據價值。",
+    "辯方質疑證人資料庫時的事前告知程序。"
+   ],
+   "holding": "本兩日為證據調查程序，分庭未作成實體裁判；程序上，審判長命辯方就擬質疑的資料事先告知證人。",
+   "significance": "Lerma 的證詞從現場目擊角度補充檢方的模式證據，尤其是警方「拒捕」說法與記者在場文件的問題；辯方則持續攻擊統計資料的可靠性。",
+   "editorNote": "本網頁助理 註：本則依 GMA News、Manila Bulletin、OneNews 及 Inquirer 報導撰寫，未能取得法院官方紀錄；各報導未載明辯方對 Lerma 交互詰問的內容。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "證據",
+    "記者"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "GMA News 報導（12 月 8 日庭期）",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012061/rodrigo-duterte-icc-trial-dec-8-2026-third-prosecution-witness-concludes-testimony-fourth-takes-stand/story/",
+     "official": false
+    },
+    {
+     "label": "Manila Bulletin 報導",
+     "url": "https://mb.com.ph/2026/12/09/i-felt-there-was-no-empathy-for-the-victims-says-icc-witness-lerma",
+     "official": false
+    },
+    {
+     "label": "OneNews 報導",
+     "url": "https://www.onenews.ph/articles/photojournalist-testifies-in-icc-trial-versus-duterte",
+     "official": false
+    },
+    {
+     "label": "Inquirer 即時報導（12 月 10 日）",
+     "url": "https://www.inquirer.net/498624/live-updates-rodrigo-duterte-on-icc-trial-dec-10-2026/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-08-icc-duterte-p1400-iglesias",
+    "2026-12-10-icc-duterte-go-recess"
+   ],
+   "addedAt": "2026-12-11T07:01:46+08:00"
+  },
+  {
+   "id": "2026-12-10-icc-duterte-go-recess",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "title": "杜特蒂案審判第九天：攝影記者 Vincent Go 作證後，審判進入年終休庭，2027 年 1 月 12 日續行",
+   "shortTitle": "杜特蒂案年終休庭，1 月 12 日續審",
+   "point": "第五名證人 Go 一日內作證完畢；審判長要求雙方提出切實的詰問時間估計",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – trial hearing, 10 December 2026",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "12 月 10 日檢方第五名證人、攝影記者 Vincent Go 出庭，說他在 2017 至 2022 年間記錄了 900 多個命案現場，並認為殺害是有系統的。他一天就作證完畢，法院隨即宣布今年審判告一段落，明年 1 月 12 日繼續。審判長批評雙方高估詰問時間，以致原本可以再多聽一名證人。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 12 月 10 日續行檢察官訴杜特蒂案審判，檢方第五名證人攝影記者 Vincent Go 證稱其於 2017 年至 2022 年間記錄逾 900 處命案現場，並認殺害具系統性且多針對貧民。證人於同日作證完畢後，分庭宣布年終休庭，審判定於 2027 年 1 月 12 日續行；審判長並命雙方就下一批證人提出切實之詰問時間估計。",
+   "context": "審判於 2026 年 11 月 30 日開始，至本日共開庭九天，先後由瑞薩、奧爾斯頓、Iglesias、Lerma 及 Go 作證（見本站前則）。檢方第一批證據原預計進行至 12 月 14 日左右。",
+   "facts": [
+    "12 月 10 日為審判第九天，檢方第五名證人為攝影記者 Vincent Go（部分報導稱代號 P-0009），由檢方 Robynne Croft 主詰問。",
+    "Go 稱其於 2017 年至 2022 年間在手機中記錄逾 900 處命案現場；檢方並提出其拍攝的照片及 Benjamin Visda 遭警方上銬帶走的影片。",
+    "Go 形容殺害具系統性，多集中於貧民，且多數有殘酷跡象。",
+    "辯護律師 Havneet Sethi 交互詰問時指出，Go 先前曾提及已故馬尼拉市長 Alfredo Lim 任內也有類似殺害手法，並指其另次受訪稱馬可仕任內仍有死亡；Go 回應馬可仕時期的殺害似為幫派對警方線民的報復。",
+    "檢方原規劃四小時，實際使用約兩小時；辯方預估一小時，實際約十分鐘。",
+    "審判長 Korner 宣布年終休庭，審判於 2027 年 1 月 12 日續行，並要求雙方就 1 月的下一批證人提出切實估計，指出估計若較準確，休庭前原可再聽取一名證人。"
+   ],
+   "issues": [
+    "審判管理：證人詰問時間的估計與庭期安排。",
+    "證人證詞作為證明系統性攻擊（《羅馬規約》第7條）的證據。"
+   ],
+   "holding": "本日為證據調查程序，分庭未作成實體裁判；分庭宣布休庭至 2027 年 1 月 12 日。",
+   "significance": "檢方第一批以背景、模式證據為主的證人已全部作證完畢；1 月續審後將進入下一批證人。審判長對時間估計的告誡顯示分庭將更嚴格管理庭期。",
+   "editorNote": "本網頁助理 註：本則依 Philstar、GMA News 及 Inquirer 報導撰寫，未能取得法院官方紀錄。Inquirer 即時報導稱第五名證人原預定 12 月 9 日出庭但因準備未完成而提前散庭，Philstar 則稱法院冬季休庭自 12 月 18 日開始；與「12 月 14 日」之原定進度表述不同，並列供參考。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "證據",
+    "記者"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "Philstar 報導",
+     "url": "https://www.philstar.com/headlines/2026/12/10/2576049/duterte-icc-trial-breaks-year-hearings-resume-january-12",
+     "official": false
+    },
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012281/rodrigo-duterte-icc-trial-december-10-2026-killings-relived-through-photos/story/",
+     "official": false
+    },
+    {
+     "label": "Philstar 即時報導",
+     "url": "https://philstar.com/headlines/2026/12/10/2575928/live-dutertes-trial-international-criminal-court-dec-10",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-09-icc-duterte-iglesias-ends-lerma"
+   ],
+   "addedAt": "2026-12-11T07:01:46+08:00"
+  },
+  {
+   "id": "2026-12-10-other-pillay-nobel-icc-sanctions",
+   "court": "OTHER",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "title": "前國際刑事法院法官皮萊於奧斯陸領取諾貝爾和平獎，受獎演說譴責美國制裁及俄羅斯缺席審判法院官員",
+   "shortTitle": "皮萊受獎演說譴責美俄打壓 ICC",
+   "point": "皮萊稱美國制裁意在「摧毀」法院；諾貝爾委員會主席呼籲解除對法官的制裁",
+   "titleOriginal": "Navi Pillay Nobel Peace Prize acceptance speech, Oslo, 10 December 2026",
+   "caseRef": "",
+   "tldr": "南非籍前國際刑事法院法官、前聯合國人權事務高級專員皮萊 12 月 10 日在奧斯陸領取諾貝爾和平獎。她在演說中批評美國 10 月對法院的整體制裁是要擊垮法院，也批評俄羅斯缺席判處多名法院法官和檢察官有罪。諾貝爾委員會主席也公開呼籲停止攻擊國際法律機構、解除對法官的制裁。",
+   "memo": "2026 年諾貝爾和平獎得主、前國際刑事法院法官皮萊（Navi Pillay）於 2026 年 12 月 10 日在奧斯陸受獎演說中，譴責美國於同年 10 月對國際刑事法院實施之機構性制裁意在摧毀法院，並批評俄羅斯因法院對普丁等人核發逮捕令而缺席判處多名法官及檢察官有罪；諾貝爾委員會主席亦呼籲各國停止攻擊國際法律機構並解除對法官之制裁。",
+   "context": "美國於 2026 年 10 月 9 日，即皮萊獲諾貝爾和平獎宣布次日，將制裁擴及國際刑事法院整體；締約國大會 12 月 7 日決議設立聯絡小組因應（見本站前則）。皮萊曾任盧安達問題國際刑事法庭庭長、國際刑事法院法官及聯合國人權事務高級專員。",
+   "facts": [
+    "皮萊於 12 月 10 日在奧斯陸市政廳領取獎章、證書及約 110 萬歐元獎金。",
+    "她稱美國 10 月的制裁明確意在擊垮法院，並稱俄羅斯為報復法院對普丁及其他俄國官員核發逮捕令，缺席判處數名法官及一名檢察官有罪。",
+    "她稱美俄兩國曾協助建立二戰後的國際司法體系，如今卻以保護國家官員豁免為優先；並承認法院仍在發展初期、並不完美。",
+    "她表示曾因其主持的聯合國調查委員會報告指控以色列實施種族滅絕而遭「妖魔化」，但仍堅持該評估。",
+    "諾貝爾委員會主席 Jørgen Watne Frydnes 呼籲領袖停止攻擊最重要的法律機構、解除對法官的制裁。",
+    "川普稱自己才應得獎，並以輕蔑言詞評論皮萊。"
+   ],
+   "issues": [
+    "國家對國際法院及其官員實施制裁或刑事追訴，與法院司法獨立及《羅馬規約》第70條妨害司法罪的關係。"
+   ],
+   "holding": "本則非司法裁判。皮萊的演說及諾貝爾委員會的表態，延續各國與國際社會對美國制裁的批評；美方未改變立場。",
+   "significance": "和平獎頒予前國際刑事法院法官並由受獎人直接批評制裁，提高了美國制裁議題的國際能見度；制裁預定於 2027 年 4 月 7 日全面生效，締約國大會的聯絡小組正尋求與美方對話。",
+   "editorNote": "本網頁助理 註：本則依美聯社（經 ClickOrlando 轉載）及 NL Times 報導撰寫，未取得演說全文。US News 刊出的路透標題稱皮萊敦促歐洲對法院提供實際支持，但該頁無法讀取，內容未予採用。NL Times 另報導荷蘭加入締約國代表團尋求與美方就制裁對話（12 月 8 日），本網頁助理未讀取。",
+   "tags": [
+    "國際刑事法院",
+    "美國制裁",
+    "皮萊",
+    "諾貝爾和平獎",
+    "俄羅斯",
+    "美國",
+    "司法獨立"
+   ],
+   "sources": [
+    {
+     "label": "美聯社報導（ClickOrlando 轉載）",
+     "url": "https://www.clickorlando.com/news/world/2026/12/10/nobel-peace-prize-winner-pillay-condemns-us-and-russian-attacks-on-the-international-criminal-court/",
+     "official": false
+    },
+    {
+     "label": "NL Times 報導",
+     "url": "https://nltimes.nl/2026/12/10/former-icc-judge-navi-pillay-receives-nobel-peace-prize-norway",
+     "official": false
+    },
+    {
+     "label": "路透報導（US News 轉載，未能讀取）",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-10/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-icc-facing-us-sanctions",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-07-icc-asp25-concludes-contact-group"
+   ],
+   "addedAt": "2026-12-11T07:01:46+08:00"
+  },
+  {
+   "id": "2026-12-10-iacthr-nicaragua-release-22",
+   "court": "IACtHR",
+   "kind": "裁定",
+   "caseId": "",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-02",
+   "importance": 2,
+   "title": "美洲人權法院以臨時措施命尼加拉瓜立即釋放 22 名被拘禁者，並說明 15 人下落",
+   "shortTitle": "美洲人權法院命尼加拉瓜立即釋放 22 人",
+   "point": "法院認定受益人處於「持續藐視與完全無保護」狀態，將向美洲國家組織常設理事會報告",
+   "titleOriginal": "Medidas provisionales: Juan Sebastián Chamorro y otros; Cuatro Indígenas Mayangna Privados de Libertad; Brooklyn Rivera Bryan y Nancy Elizabeth Henríquez James y sus núcleos familiares respecto de Nicaragua",
+   "caseRef": "",
+   "tldr": "美洲人權法院 12 月 2 日作成臨時措施決議（12 月 9、10 日公布報導），要求尼加拉瓜立即釋放 22 名受保護人並說明另 15 人的下落。法院指出，尼加拉瓜多年來一再不遵守法院的保護命令，將把此事提交美洲國家組織常設理事會。",
+   "memo": "美洲人權法院於 2026 年 12 月 2 日就 Juan Sebastián Chamorro 等人、四名遭拘禁之 Mayangna 原住民及 Brooklyn Rivera Bryan 等人之臨時措施作成決議，認定尼加拉瓜持續不遵守法院 2021 年以來之臨時措施，受益人處於持續藐視與完全無保護狀態，命尼加拉瓜立即釋放 22 人並說明 15 人下落，於釋放前應告知拘禁處所並確保家屬聯繫、律師會見及醫療；尼加拉瓜應於 2027 年 1 月 4 日前提出報告，法院並將依《美洲人權公約》第 65 條向美洲國家組織報告。",
+   "context": "美洲人權法院自 2021 年起就尼加拉瓜政治犯、反對派人士及原住民領袖等多次發布臨時措施，尼加拉瓜長期未予遵守。尼加拉瓜已於 2021 年退出美洲國家組織（2023 年生效），但仍為《美洲人權公約》締約國。",
+   "facts": [
+    "決議日期為 2026 年 12 月 2 日，相關報導於 12 月 9 日至 10 日刊出。",
+    "決議涉及三項臨時措施：Juan Sebastián Chamorro 等人、四名遭拘禁之 Mayangna 原住民，以及 Brooklyn Rivera Bryan 與 Nancy Elizabeth Henríquez James 及其家屬。",
+    "法院列舉 2021 年 6 月 24 日至 2026 年 10 月 9 日間的多項臨時措施決議，認定尼加拉瓜均未遵守。",
+    "法院命立即釋放 22 人並說明 15 人下落；釋放前須向家屬及受信任律師告知拘禁處所，允許家屬聯繫、律師會見及身心醫療、藥品與適當飲食，且不得以此拖延釋放。",
+    "法院並命國家不得因家屬或代理人向法院提供資訊而追訴或報復，受信任律師應可完整查閱卷宗。",
+    "尼加拉瓜應於 2027 年 1 月 4 日前提出報告；代理人與美洲人權委員會分別於收受報告後一週、兩週內提出意見；法院院長將親赴美洲國家組織常設理事會報告。"
+   ],
+   "issues": [
+    "國家不遵守臨時措施的效果；《美洲人權公約》第 63 條第 2 項（臨時措施）及第 65 條（向美洲國家組織大會報告不遵守情形）。"
+   ],
+   "holding": "法院認定尼加拉瓜持續不遵守臨時措施，命立即釋放 22 人、說明 15 人下落，並為拘禁期間的待遇設定具體義務；不遵守情形將列入法院年度報告並向常設理事會報告。",
+   "significance": "法院再度動用第 65 條的政治報告機制施壓；尼加拉瓜過去多次無視命令，實際效果取決於美洲國家組織成員國的回應。下一步為 2027 年 1 月 4 日的國家報告期限。",
+   "editorNote": "本網頁助理 註：本則依 Infobae 及 Nicaragua Investiga 報導撰寫，未能取得法院決議原文或新聞稿。Infobae 所列「立即釋放」與「說明下落」名單有八人重複出現，報導未說明兩份名單的關係，22 人與 15 人是否部分重疊無法確認。以下為本網頁助理補充，非來源內容：context 中有關尼加拉瓜退出美洲國家組織的背景為本網頁助理補充。",
+   "tags": [
+    "美洲人權法院",
+    "臨時措施",
+    "尼加拉瓜",
+    "政治犯",
+    "原住民",
+    "第65條"
+   ],
+   "sources": [
+    {
+     "label": "Infobae 報導",
+     "url": "https://www.infobae.com/nicaragua/2026/12/10/la-corte-interamericana-ordena-a-nicaragua-liberar-de-inmediato-a-22-personas-detenidas-bajo-medidas-provisionales/",
+     "official": false
+    },
+    {
+     "label": "Nicaragua Investiga 報導",
+     "url": "https://nicaraguainvestiga.com/politica/176154-desacato-permanente-corte-interamericana-ordena-liberaciones-inmediatas-en-nicaragua",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T07:01:46+08:00"
+  },
+  {
+   "id": "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-09",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Raphael Van Steenberghe（比利時國家科學研究基金、魯汶大學）、Antoine Schouteten（魯汶大學）",
+   "title": "緬甸案的「唯一合理推論」標準應理解為單一測試：其他意圖只能就部分事實與種族滅絕意圖並存",
+   "shortTitle": "緬甸案「唯一合理推論」與意圖並存",
+   "point": "作者主張其他意圖僅就部分事實並存，整體證據仍須只能推論出種族滅絕意圖",
+   "titleOriginal": "The Gambia v. Myanmar: Rethinking the 'Only Reasonable Inference' Test and the Coexistence of Intents?",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院在緬甸案說，種族滅絕意圖可以和其他不相容的意圖並存，又說推論必須能解釋全部證據，但沒有說明兩者關係。作者建議把它們看成同一測試的兩面：反恐、驅逐等其他意圖可能解釋部分事實，但只要無法解釋全部證據，種族滅絕仍是整體證據的唯一合理推論。他們認為這種做法可能讓種族滅絕在武裝衝突中更容易被證明。",
+   "memo": "Raphael Van Steenberghe 與 Antoine Schouteten 於 EJIL:Talk! 撰文主張，國際法院於甘比亞訴緬甸案就「唯一合理推論」標準提出之兩項要素，即種族滅絕意圖得與不相容以外之其他意圖並存，及推論須能解釋全部證據，應理解為單一測試：其他意圖僅能就部分事實與種族滅絕意圖並存，就整體證據而言種族滅絕意圖仍須為唯一合理推論。作者並指出此一方法門檻雖高，但結合法院其他認定方法，可能使武裝衝突中之種族滅絕較易成立。",
+   "context": "國際法院於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸對羅興亞人實施種族滅絕（見本站前則）。「唯一合理推論」標準源自波士尼亞訴塞爾維亞案及克羅埃西亞訴塞爾維亞案，是本案意圖認定的核心爭點，EJIL:Talk! 先前已刊出多篇相關評論。",
+   "facts": [
+    "法院在判決中表示，種族滅絕意圖得與其他非不相容的意圖並存（第 443、464 段），又表示推論須能解釋整體證據（第 443、456 段），但未說明兩者關係。",
+    "法院逐一檢驗緬甸提出的反恐、強迫遷徙及懲罰等替代意圖，均認不足以解釋全部證據或無法推論。",
+    "六名法官的聯合不同意見認為「解釋全部證據」的表述在先前判例中並無依據。",
+    "作者之一曾於本案擔任比利時的代理人（比利時為參加國），文章聲明不代表比利時立場。"
+   ],
+   "issues": [
+    "《防止及懲治種族滅絕罪公約》第2條特定意圖的推論標準。",
+    "種族滅絕意圖與其他意圖（反恐、驅逐、懲罰）能否並存。"
+   ],
+   "holding": "・兩項要素：法院一方面容許意圖並存，一方面要求推論解釋全部證據，但未說明其關係。\n・法院的適用：反恐意圖因清剿行動諸多特徵與反叛亂不符而遭排除；驅逐意圖可解釋部分證據，但其他證據只能以種族滅絕意圖解釋；懲罰意圖則根本無法推論，未觸及兩項要素。\n・作者偏好的解讀：第二項要素是適用第一項的方法；無法解釋全部證據的替代意圖可與種族滅絕意圖並存，但僅限於部分事實，整體而言種族滅絕意圖仍是唯一推論。此解讀可調和學界對「並存」的分歧。\n・作者不採的解讀：將兩項要素視為獨立累積要件，雖能真正容許並存，但判決中並無適用實例、「相容」難以抽象界定，且結果仍回到唯一推論。法院稱種族滅絕與懲罰意圖可能「交織」，其依據並不清楚。\n・是否創新：作者承認法院先前未明示採用「全部證據」表述，但認為前南刑庭 Krstić、Popović 案已有部分支持；門檻很高，少數無法解釋的證據即可推翻替代意圖，而不同意見則將其視為例外。\n・影響：結合法院的兩階段方法與開放性因素，此方法可能使種族滅絕在各類武裝衝突中較易證明，作者認為可能包括加薩。",
+   "significance": "作者回應批評者，認為種族滅絕應與其他國際罪行一樣可以被證明，同時保留其特有的意圖要件；本文對南非訴以色列案的意圖爭點具參考價值。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：作者之一的單位名稱於原文作者簡介中顯示不完整。",
+   "tags": [
+    "種族滅絕公約",
+    "特定意圖",
+    "唯一合理推論",
+    "證據",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人",
+    "比利時"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "國際法院六名法官聯合不同意見（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-03-en.pdf",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-rethinking-the-only-reasonable-inference-test-and-the-coexistence-of-intents/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
+    "2026-12-07-ejil-gambia-myanmar-selectively-criminal"
+   ],
+   "addedAt": "2026-12-11T07:01:46+08:00"
+  },
+  {
+   "id": "2026-12-10-oj-gambia-myanmar-symposium-part2",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Gerhard Kemp（西英格蘭大學、斯泰倫博斯大學）；Kingsley Abbott（倫敦大學大英國協研究所）、Daniel Aguirre（Blue Ventures）；Atilla Kisla（南部非洲訴訟中心）",
+   "title": "Opinio Juris 緬甸案判決專題續篇：個別行為與「真實的」滅絕意圖、國際社會預防失靈，以及南非對緬軍售的防止與懲治義務",
+   "shortTitle": "緬甸案專題續篇：預防失靈與南非軍售",
+   "point": "作者們分別檢討單一行為能否構成種族滅絕、各國未盡預防，以及南非軍售的責任",
+   "titleOriginal": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar (posts of 9–10 December 2026)",
+   "caseRef": "General List No. 178",
+   "tldr": "Opinio Juris 的緬甸案判決專題 12 月 9、10 日再刊出三篇：Kemp 認為除了「施加生活條件」外，單一個人的行為只要有真實可行的滅絕意圖就能構成種族滅絕；Abbott 與 Aguirre 以親身經驗指出各國早已收到警訊卻因經濟利益未加預防；Kisla 則主張南非曾在 2017 至 2021 年核准對緬甸出口軍品，應依判決對自己的防止與調查義務認真檢討。",
+   "memo": "Opinio Juris 甘比亞訴緬甸案判決專題於 2026 年 12 月 9 日至 10 日續刊三文。Gerhard Kemp 主張僅公約第 2 條(c)款須有集體或系統性脈絡，其餘各款個別行為具「真實」滅絕意圖即可成立；Kingsley Abbott 與 Daniel Aguirre 指出國際社會早獲警訊卻因經濟及戰略利益未盡預防；Atilla Kisla 主張依判決防止義務不以種族滅絕發生為要件，南非 2017 年至 2021 年核准對緬甸軍售應受防止及調查義務檢驗。",
+   "context": "Opinio Juris 與亞洲正義聯盟合辦的緬甸案判決專題於 12 月 8 日推出（見本站前則），國際法院判決於 2026 年 11 月 19 日作成。",
+   "facts": [
+    "12 月 9 日刊出 Kemp〈Composite Crimes, the Commission of a Single Genocidal Act, and the Question of a ‘Realistic Genocidal Intent’〉。",
+    "12 月 10 日刊出 Abbott 與 Aguirre〈The Rohingya Genocide – A Failure of Multilateral Cooperation and Prevention〉，兩位作者自 2014 年 1 月起擔任國際法學家委員會駐緬甸法律顧問。",
+    "12 月 10 日刊出 Kisla〈Consequences for South Africa?〉，以南非國際關係與合作部 11 月 19 日呼籲全面履行判決的聲明為起點。",
+    "Kisla 指出南非國家常規武器管制委員會於 2017 至 2021 年間核准對緬甸出口管制品項；南部非洲訴訟中心訴請審查後，比勒陀利亞高等法院於 2024 年 7 月撤銷相關許可。"
+   ],
+   "issues": [
+    "公約第2條各款行為是否須有集體或系統性脈絡；「真實」滅絕意圖。",
+    "防止種族滅絕義務的觸發時點與盡職調查標準。",
+    "軍售與共犯責任；第三國的調查與懲治義務。"
+   ],
+   "holding": "・Gerhard Kemp（12 月 9 日）：同意多數意見僅就第 2 條(c)款要求規模或系統性脈絡，並依 Kress 專案法官個別意見，認為緬甸對克羅埃西亞案的解讀有誤；單一行為若行為人知其屬於明顯的同類行為模式，即可具備真實滅絕意圖，集體行動仍是判斷意圖是否真實的參照；並將此複合罪行結構延伸至種族隔離罪。\n・Kingsley Abbott、Daniel Aguirre（12 月 10 日）：緬甸軍方不受文人與司法監督、歧視性法律剝奪少數族群權利，2017 年作者等人已警告存在種族滅絕條件，但各國以民主轉型為由持續經貿往來；依公約各國在知悉或應知重大風險時即負預防義務，國際社會集體行動來得太遲，個別國家是否違反預防義務有待檢討；呼籲落實判決並檢討警訊為何遭忽視。\n・Atilla Kisla（12 月 10 日）：南非一面表態關切羅興亞人、2021 年支持聯合國大會呼籲停止對緬軍售的決議，一面核准軍售；判決第 487 段確認防止義務不以種族滅絕實際發生為條件，結合 Cleveland 與 Kress 法官聯合個別意見，增加風險的軍售可能違反防止義務，核准機關於核准時即可能負責；判決第 515 段的調查義務至遲已因判決而觸發，調查應及於私人企業。",
+   "significance": "三文顯示判決的影響已延伸至第三國責任：防止義務的盡職調查標準及對軍售的適用，可能成為後續國內訴訟與國家責任主張的依據；Kemp 的分析則關係個人刑事責任中單一行為的定性。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則合併 Opinio Juris 專題 12 月 9 日至 10 日刊出之三篇文章撰寫，各篇均已讀取。專題頁面另列〈The Expressive and Stigmatising Effects of The Gambia v. Myanmar〉及〈Remedying Genocide〉兩篇，本網頁助理未能確認其刊出日期亦未讀取，未予摘要，將於後續更新時另行處理。",
+   "tags": [
+    "種族滅絕公約",
+    "特定意圖",
+    "防止義務",
+    "懲治義務",
+    "軍售",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "南非",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "南非國際關係與合作部聲明",
+     "url": "https://dirco.gov.za/south-africa-calls-for-the-full-implementation-of-the-icj-judgment-in-the-gambia-v-myanmar-under-the-genocide-convention/",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文（Kemp，12 月 9 日）",
+     "url": "https://opiniojuris.org/2026/12/09/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-composite-crimes-the-commission-of-a-single-genocidal-act-and-the-question-of-a-realistic-genocidal-intent/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Abbott、Aguirre，12 月 10 日）",
+     "url": "https://opiniojuris.org/2026/12/10/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-the-rohingya-genocide-a-failure-of-multilateral-cooperation-and-prevention/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Kisla，12 月 10 日）",
+     "url": "https://opiniojuris.org/2026/12/10/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-consequences-for-south-africa/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-08-oj-gambia-myanmar-symposium-intro",
+    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+   ],
+   "addedAt": "2026-12-11T07:01:46+08:00"
   }
  ],
  "agenda": [
@@ -12775,6 +13181,26 @@
    "url": "https://www.icc-cpi.int/philippines/duterte",
    "relatedId": "2026-12-05-icc-duterte-defence-ressa-expert",
    "caseId": "icc-duterte"
+  },
+  {
+   "id": "2027-01-12-icc-duterte-trial-resumes",
+   "date": "2027-01-12",
+   "court": "ICC",
+   "title": "杜特蒂案審判休庭後續行",
+   "note": "海牙國際刑事法院第三審判分庭；檢方下一批證人。",
+   "url": "https://www.icc-cpi.int/philippines/duterte",
+   "relatedId": "2026-12-10-icc-duterte-go-recess",
+   "caseId": "icc-duterte"
+  },
+  {
+   "id": "2027-01-04-iacthr-nicaragua-report",
+   "date": "2027-01-04",
+   "court": "IACtHR",
+   "title": "尼加拉瓜臨時措施：國家報告期限",
+   "note": "美洲人權法院命尼加拉瓜就 22 人釋放及 15 人下落提出報告。",
+   "url": "https://www.infobae.com/nicaragua/2026/12/10/la-corte-interamericana-ordena-a-nicaragua-liberar-de-inmediato-a-22-personas-detenidas-bajo-medidas-provisionales/",
+   "relatedId": "2026-12-10-iacthr-nicaragua-release-22",
+   "caseId": ""
   }
  ],
  "archives": [],
@@ -12865,7 +13291,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "審判進行中，12 月 8 日辯方續行詰問學者證人 Iglesias（P-1400），檢方傳喚第四名證人攝影記者 Lerma（P-1263）；分庭已駁回辯方限制瑞薩專家證詞的聲請。"
+   "status": "檢方第一批五名證人（瑞薩、奧爾斯頓、Iglesias、Lerma、Go）已作證完畢，審判於 2026 年 12 月 10 日年終休庭，2027 年 1 月 12 日續行。"
   },
   {
    "id": "icc-afghanistan",
@@ -12887,7 +13313,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "締約國大會 12 月 7 日一致通過決議，設立至多 11 國的聯絡小組與非締約國對話、爭取解除妨礙法院運作的措施，但拒絕限縮法院權限；制裁將於 2027 年 4 月 7 日全面生效。"
+   "status": "締約國大會 12 月 7 日設立至多 11 國的聯絡小組尋求與美方對話；諾貝爾和平獎得主皮萊 12 月 10 日受獎時公開譴責制裁；制裁將於 2027 年 4 月 7 日全面生效。"
   },
   {
    "id": "icc-governance",
