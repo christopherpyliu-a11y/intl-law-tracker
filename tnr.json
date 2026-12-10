@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-10T07:08:29+08:00",
-  "lastRunLocal": "2026-12-10 07:08",
+  "lastRun": "2026-12-10T23:13:29+08:00",
+  "lastRunLocal": "2026-12-10 23:13",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：俄羅斯 1（事件 1）"
+  "lastRunNote": "新增 2 則：巴基斯坦 1（政府措施 1）、綜合 1（倡議 1）"
  },
  "items": [
   {
@@ -4277,7 +4277,9 @@
     "立法",
     "參議院"
    ],
-   "related": [],
+   "related": [
+    "2026-12-10-tnr-canada-pakistan-petition-response"
+   ],
    "sources": [
     {
      "label": "加拿大國會 LEGISinfo 法案資訊",
@@ -6252,7 +6254,9 @@
     "家屬施壓",
     "註銷護照"
    ],
-   "related": [],
+   "related": [
+    "2026-12-10-tnr-canada-pakistan-petition-response"
+   ],
    "sources": [
     {
      "label": "Northeast News 報導（亞洲人權中心報告）",
@@ -10791,6 +10795,133 @@
     }
    ],
    "addedAt": "2026-12-10T07:08:29+08:00"
+  },
+  {
+   "id": "2026-12-10-tnr-canada-pakistan-petition-response",
+   "court": "PK",
+   "kind": "政府措施",
+   "caseId": "",
+   "jurisdiction": "加拿大",
+   "outlet": "Zee News",
+   "outletCode": "ZEE",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "author": "",
+   "title": "加拿大政府回覆國會請願：已就外國干預與跨國鎮壓向巴基斯坦傳達具體訊息",
+   "shortTitle": "加拿大就跨國鎮壓警告巴基斯坦",
+   "point": "回覆請願稱已向巴國高層表達關切，但未回應以停止騷擾家屬作為合作條件的訴求",
+   "titleOriginal": "'No place in Canada': Ottawa warns Islamabad over interference, repression",
+   "caseRef": "請願案 e-7622",
+   "tldr": "有旅加巴基斯坦裔人士發起國會請願，指巴國政府騷擾加拿大公民在巴基斯坦的家人。加拿大政府書面回覆說，外國干預和跨國鎮壓在加拿大「沒有容身之地」，並已透過高層管道向巴國傳達具體訊息；但沒有宣布制裁，也沒有答應把停止騷擾當作雙方安全合作的條件。",
+   "memo": "依 Zee News 2026 年 12 月 10 日及 Wisevoter 同年 12 月 9 日報導，加拿大外交部長國會秘書 Rob Oliphant 就眾議院請願案 e-7622 提出書面回覆，表示外國干預及跨國鎮壓在加拿大無容身之地，政府已透過高層外交接觸就外國干預及不可接受之行為向巴基斯坦政府傳達具體訊息，並重視加拿大公民在巴家屬遭恐嚇騷擾之指控；惟回覆未回應請願人要求以停止騷擾作為與巴國內政部安全合作前提之訴求，亦未宣布制裁措施。",
+   "context": "巴基斯坦近年被多個研究機構列為跨國鎮壓加害國，手法包括對海外批評者在國內的家屬施壓、註銷護照等（參見本站 10 月 27 日 ACHR 報告一則）。\n依 Wisevoter 引述，加拿大安全情報局（CSIS）2026 年 5 月公開報告曾指巴基斯坦干預加國聯邦及省級選舉，並壓制在加異議者與批評者。\n加拿大眾議院的電子請願達到法定連署門檻後，政府須提出書面回覆。",
+   "facts": [
+    "請願案由安大略省 Woodbridge 居民 Ahmed Ali Khan 發起，保守黨議員 Michael Kram 提出；依 IndiaBlooms 報導，請願編號 e-7622、獲 1,352 人連署。",
+    "請願要求眾議院明確譴責巴基斯坦政府的跨國鎮壓，並以「立即停止騷擾加拿大公民家屬」作為日後與巴國內政部安全或機構合作的前提；依 IndiaBlooms，請願並點名內政部轄下聯邦調查局（FIA）。",
+    "政府回覆由外交部長國會秘書 Rob Oliphant 簽署，Wisevoter 稱回覆日期為 2026 年 12 月 7 日。",
+    "回覆稱外國干預與跨國鎮壓在加拿大沒有容身之地，政府已透過資深官員與外交官的直接高層接觸，向巴國政府就外國干預及不可接受的做法傳達具體訊息。",
+    "回覆稱政府嚴肅看待家屬遭騷擾的指控，任何對在海外加拿大人的恐嚇或騷擾都令人關切，當事人可透過駐伊斯蘭堡高級專員公署或渥太華緊急監測應變中心求助。",
+    "依各報導，回覆未說明是否將以停止騷擾作為合作條件，亦未宣布制裁；各報導均未見巴基斯坦政府回應。"
+   ],
+   "issues": [
+    "以騷擾國內家屬向海外公民施壓（代理脅迫）時，居住國可採取哪些外交、執法與領事措施？",
+    "與被指控實施跨國鎮壓的國家進行安全合作，是否應附加人權條件？"
+   ],
+   "holding": "・加拿大政府表示已向巴基斯坦高層傳達關於外國干預與「不可接受做法」的具體訊息。\n・政府表示反對任何試圖脅迫、影響或阻止加拿大公民及居民行使權利的惡意行為。\n・對於身在巴基斯坦的家屬，政府指出可經領事管道求助；回覆並列舉加國因應跨國鎮壓的方式包括外交接觸、執法、支援被害人、資訊分享與公眾宣導（依 IndiaBlooms）。\n・回覆未承諾以停止騷擾作為合作條件，亦未提及制裁。",
+   "significance": "加拿大政府以書面方式公開確認曾就跨國鎮壓向巴基斯坦交涉，是少見的公開表態；但未採取具體制裁或附條件措施。後續可觀察巴國是否公開回應，以及加國參議院審議中的反跨國鎮壓制裁法案（C-219）進度。",
+   "editorNote": "本網頁助理 註：本則依印度及其他媒體轉述政府回覆內容整理，未能取得眾議院網站上的回覆原文；回覆日期 12 月 7 日僅見於 Wisevoter 報導，請願編號與 FIA 僅見於 IndiaBlooms 報導。",
+   "tags": [
+    "跨國鎮壓",
+    "巴基斯坦",
+    "加拿大",
+    "家屬施壓",
+    "外國干預",
+    "國會請願"
+   ],
+   "related": [
+    "2026-10-27-tnr-achr-pakistan-report",
+    "2026-11-05-tnr-canada-c219-senate"
+   ],
+   "sources": [
+    {
+     "label": "Zee News 報導",
+     "url": "https://english.zeenews.com/world/article-canada-tells-pakistan-interference-transnational-repression-have-no-place-in-canada-3164402",
+     "official": false
+    },
+    {
+     "label": "IndiaBlooms 報導",
+     "url": "https://www.indiablooms.com/world/canada-warns-pakistan-against-harassment-of-citizens-after-intelligence-agency-flags-foreign-interference/details",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導",
+     "url": "https://wisevoter.com/world/ca/2026/12/09/canada-conveys-messages-pakistan-interference-harassment",
+     "official": false
+    },
+    {
+     "label": "NationPress 報導",
+     "url": "https://www.nationpress.com/international/canada-warns-pakistan-on-transnational-repression",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:13:29+08:00"
+  },
+  {
+   "id": "2026-12-10-tnr-fh-g20-miami-tnr",
+   "court": "MULTI",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "自由之家",
+   "outletCode": "FH",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Katie LaRoque（自由之家）",
+   "title": "自由之家：邁阿密 G20 峰會將考驗美國防範境內跨國鎮壓的能力",
+   "shortTitle": "自由之家籲防範 G20 期間跨國鎮壓",
+   "point": "指習近平 9 月訪華府時反習示威者遭毆、至今未見起訴，促執法機關調查並驅逐涉案外交官",
+   "titleOriginal": "The G20 Summit Will Test Efforts to Counter Transnational Repression on US Soil",
+   "caseRef": "",
+   "tldr": "G20 領袖峰會 12 月 14 至 15 日在邁阿密舉行，中國、沙烏地阿拉伯、俄羅斯、土耳其等被認為實施跨國鎮壓的國家領袖可能出席。自由之家提醒，習近平 9 月訪問華府時，反習示威者仍遭親北京人士攻擊，呼籲美國政府這次事先防範、事後追究。",
+   "memo": "依自由之家 2026 年 12 月 10 日發表之分析，2026 年 G20 領袖峰會將於同年 12 月 14 日至 15 日在美國邁阿密舉行，出席國包括中國、沙烏地阿拉伯、俄羅斯及土耳其等跨國鎮壓主要加害國。該文引述中國人權（HRIC）紀錄，指習近平同年 9 月訪問華府期間反習示威者遭搶奪布條、噴灑胡椒噴霧及毆打，迄未見對涉嫌之親北京人士起訴，並建議美國官方公開表明不容忍跨國鎮壓、與僑民社群溝通、擴大安全規劃範圍，及調查攻擊事件並驅逐涉案外交官。",
+   "context": "2023 年習近平出席舊金山 APEC 期間，親北京團體攻擊抗議者並致數人送醫，曾引發外界對美國防範跨國鎮壓能力的質疑。\n2026 年 9 月 23 至 25 日習近平訪問華府前，美國國務院與聯邦調查局曾事先接觸僑民社群，國務卿與司法部亦公開警告訪客須遵守美國法律。",
+   "facts": [
+    "G20 領袖峰會訂於 2026 年 12 月 14 日至 15 日在邁阿密舉行。",
+    "文章依自由之家研究，將出席的中國、沙烏地阿拉伯、俄羅斯與土耳其列為主要跨國鎮壓加害國，並預期習近平出席將吸引和平抗議者。",
+    "依中國人權（HRIC）紀錄，習近平 9 月訪華府期間，反習示威者在安德魯斯聯合基地附近、習的下榻飯店周邊及中國駐美使館外遭搶奪布條、噴胡椒噴霧、以雨傘與旗桿毆打。",
+    "HRIC 稱查無對涉嫌攻擊之親北京人士提起告訴的公開紀錄，並提及一宗據稱因外交豁免而未拘留嫌犯的情形。",
+    "文章另提及中國新通過的民族團結法主張對境外人士（包括外國人）行使管轄權。"
+   ],
+   "issues": [
+    "主辦國際峰會的國家如何保障抗議者免受外國政府或其支持者的攻擊？",
+    "涉及外交豁免時，地主國可如何追究使館人員參與攻擊抗議者的責任？"
+   ],
+   "holding": "・作者主張：美國資深官員應公開表明不容忍跨國鎮壓及干擾和平抗議。\n・聯邦機關應事先與僑民社群溝通，並將安全規劃延伸至機場、飯店與車隊路線。\n・對已通報的攻擊事件應確實調查，並驅逐涉案外交官。\n・以 9 月華府事件為例，說明事前準備不足以防止暴力，須輔以事後追責。",
+   "significance": "G20 峰會期間是否發生針對流亡者及抗議者的攻擊、美國執法機關如何處理，可檢驗美國防範境內跨國鎮壓的實效；亦可與倫敦中國使館警衛電擊棍案等外交豁免爭議對照。",
+   "editorNote": "本則為自由之家政策倡議分析，內容代表該組織及作者見解，非官方立場；文中未載各被指控國家的回應。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "沙烏地阿拉伯",
+    "俄羅斯",
+    "土耳其",
+    "美國",
+    "G20",
+    "抗議者遭襲",
+    "外交豁免",
+    "民族團結進步促進法"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "自由之家分析原文",
+     "url": "https://freedomhouse.org/article/g20-summit-will-test-efforts-counter-transnational-repression-us-soil",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-10T23:13:29+08:00"
   }
  ],
  "agenda": [
