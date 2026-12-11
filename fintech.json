@@ -1,13 +1,233 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-11T23:25:19+08:00",
-  "lastRunLocal": "2026-12-11 23:25",
+  "lastRun": "2026-12-12T07:24:42+08:00",
+  "lastRunLocal": "2026-12-12 07:24",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：美國 2（立法動態 1、政策動態 1）、台灣 1（監理指引 1）、亞太與其他 1（政策動態 1）"
+  "lastRunNote": "新增 3 則：美國 2（執法案件 1、政策動態 1）、亞太與其他 1（執法案件 1）"
  },
  "items": [
+  {
+   "id": "2026-12-10-fin-washington-oah-coinbase-staking-not-security",
+   "court": "US",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "美國華盛頓州",
+   "outlet": "Cointelegraph",
+   "outletCode": "CT",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "華盛頓州行政法官認定 Coinbase 質押服務非證券，撤銷金融機構廳 400 萬美元罰鍰及停止令請求",
+   "shortTitle": "華盛頓州裁定 Coinbase 質押非證券",
+   "point": "行政法官 12 月 10 日初步裁定撤銷 400 萬美元罰鍰，州方得於 20 日內聲請覆審",
+   "titleOriginal": "Washington State Judge Rules Coinbase Staking Is Not a Security; Initial Order Granting Coinbase's Motion for Summary Judgment (DFI v. Coinbase)",
+   "caseRef": "DFI Statement of Charges S-23-3540-23-SC01；OAH 122023DFI00163",
+   "tldr": "華盛頓州 2023 年指控 Coinbase 的加密資產質押（staking）服務是未註冊證券，要求停業並罰 400 萬美元。州行政法官 12 月 10 日判 Coinbase 勝訴，理由是州證券法須與聯邦規範協調解釋，而 SEC 已明確表示協定質押不屬證券；不過這只是初步裁定，州政府仍可聲請覆審。",
+   "memo": "依 Cointelegraph 等 2026 年 12 月 11 日報導，美國華盛頓州行政聽證處（Office of Administrative Hearings）行政法官 Terry A. Schuh 於 2026 年 12 月 10 日作成初步裁定（initial order），准許 Coinbase 之簡易判決聲請、駁回華盛頓州金融機構廳（DFI）之交叉聲請，認定 Coinbase 協定質押服務非屬《華盛頓州證券法》之投資契約，撤銷 DFI 於 2023 年 6 月 6 日指控書所請求之 400 萬美元罰鍰、停止令及調查費用。依報導，裁定援引州法應與聯邦規範協調解釋之規定（RCW 21.20.900），並參酌 SEC 2025 年 5 月協定質押幕僚聲明及 2026 年 3 月 SEC 與 CFTC 之解釋性規則。當事人得於裁定寄送後 20 日內向 DFI 首長聲請覆審。",
+   "context": "2023 年 6 月 SEC 起訴 Coinbase 時，加州等 10 州同步對其質押服務採取行動，華盛頓州 DFI 於 2023 年 6 月 6 日發布指控書，主張該服務屬未註冊證券。SEC 已於 2025 年 2 月撤回對 Coinbase 之訴訟。\nSEC 公司財務部於 2025 年 5 月發布協定質押幕僚聲明，認為特定協定質押活動不涉證券發行；2026 年 3 月 SEC 與 CFTC 發布加密資產適用聯邦證券法之解釋（刊登 2026 年 3 月 23 日聯邦公報）。阿拉巴馬、肯塔基、伊利諾、南卡羅來納、佛蒙特等州已於 2025 年撤回或終結，紐澤西州於 2026 年 10 月 29 日表示將撤銷其處分（見本站條目）。",
+   "facts": [
+    "依報導，華盛頓州行政聽證處行政法官 Terry A. Schuh 之初步裁定日期為 2026 年 12 月 10 日（週四），並於同日寄送；Coinbase 於 12 月 11 日公開。",
+    "裁定准許 Coinbase 之簡易判決聲請，駁回 DFI 之交叉聲請，原訂 2027 年 1 月之八日證據聽審及其餘期限一併取消。",
+    "DFI 2023 年 6 月 6 日指控書請求 400 萬美元罰鍰、命停止未經註冊提供質押服務，並請求至少 1 萬美元調查及聽審費用，均遭撤銷。",
+    "依報導，法官認定用戶保有質押資產之所有權與控制權，可自行決定質押及解除質押；Coinbase 未以客戶資產支應自身業務；獎勵由協定決定而非 Coinbase 保證。",
+    "依 Crypto Times 報導，裁定依 RCW 21.20.900 協調解釋規定，對 SEC 之立場給予「適當尊重」而非拘束性尊重。",
+    "依報導，當事人得於裁定寄送後 20 日內向 DFI 首長聲請覆審，其後由首長作成最終裁定；報導未見 DFI 回應。",
+    "報導所引用戶數與金額不一：Crypto Times 引 DFI 資料稱 2023 年 3 月 29 日華盛頓州有 111,800 名居民、約 2.33 億美元；Unchained 引 Coinbase 9 月 25 日聲請狀稱 158,549 名用戶、約 3.46 億美元。"
+   ],
+   "issues": [
+    "州證券法之「協調解釋」條款，是否使州監理機關須依循 SEC 對加密資產之解釋與幕僚聲明？",
+    "託管型協定質押服務於 Howey 測試下是否構成投資契約？",
+    "加州、馬里蘭州、威斯康辛州等仍限制 Coinbase 質押之州，是否會比照調整？"
+   ],
+   "holding": "・程序：簡易判決，准許 Coinbase 聲請、駁回 DFI 交叉聲請，屬可聲請覆審之初步裁定。\n・實體：DFI 所引案例均係類推，未涉及與 Coinbase 相同之服務；用戶保有資產控制權、獎勵由協定產生，難認構成投資契約。\n・解釋方法：依 RCW 21.20.900，州證券法應與聯邦規範協調解釋；SEC 規則及幕僚聲明已具體處理協定質押。\n・效果：撤銷 400 萬美元罰鍰、停止令及費用請求；Coinbase 毋須停止在華盛頓州提供質押服務。",
+   "significance": "這是州層級少數以實體理由認定託管型質押不構成證券之裁定，並明確以聯邦解釋作為州法解釋依據。應留意 DFI 是否於期限內聲請覆審及首長最終裁定，以及其餘仍維持限制之州是否撤回。",
+   "editorNote": "本網頁助理 註：本網頁助理未開啟裁定原文，內容取自 Cointelegraph、Unchained（經 Yahoo Finance 轉載）及 Crypto Times 報導；裁定 PDF 由報導連結至 Coinbase 使用之檔案空間，非 DFI 網站，文號取自其檔名。以下為本網頁助理補充，非來源內容：依報導所稱寄送日 12 月 10 日起算 20 日，覆審聲請期限約為 2026 年 12 月 30 日。",
+   "tags": [
+    "加密資產",
+    "質押",
+    "州證券監理",
+    "Coinbase",
+    "SEC",
+    "美國華盛頓州",
+    "美國"
+   ],
+   "related": [
+    "2026-10-30-fin-new-jersey-rescinds-coinbase-staking-order"
+   ],
+   "sources": [
+    {
+     "label": "華盛頓州 DFI 2023 年指控書（PDF）",
+     "url": "https://dfi.wa.gov/sites/default/files/S-23-3540-23-SC01.pdf",
+     "official": true
+    },
+    {
+     "label": "SEC 協定質押幕僚聲明（2025 年 5 月）",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/statement-certain-protocol-staking-activities-052925",
+     "official": true
+    },
+    {
+     "label": "行政法官初步裁定全文（PDF，Coinbase 提供）",
+     "url": "https://assets.ctfassets.net/sygt3q11s4a9/7eNWoBTPrjuZDVHYrI7yIE/ff67992219f8d7b0a1fe87e50feee7ba/122023DFI00163.OGrantDenyM4SJ_CoinbaseGlobal_Coinbase_11.10.26__1_.pdf",
+     "official": false
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+     "official": false
+    },
+    {
+     "label": "Unchained 報導（Yahoo Finance 轉載）",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/federal-staking-rule-sinks-washington-093012733.html",
+     "official": false
+    },
+    {
+     "label": "Crypto Times 報導",
+     "url": "https://www.cryptotimes.io/2026/12/11/coinbase-wins-washington-staking-case-judge-sets-aside-4m-fine/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T07:24:42+08:00"
+  },
+  {
+   "id": "2026-12-11-fin-osc-polymarket-undertaking-breach-settlement",
+   "court": "OTHER",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "加拿大安大略省",
+   "outlet": "安大略證券委員會（OSC）",
+   "outletCode": "OSC",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-11",
+   "importance": 2,
+   "author": "",
+   "title": "Polymarket 營運公司違反對安大略證券委員會之承諾仍在省內行銷，與 OSC 和解支付 82.5 萬加元並延長禁業期間",
+   "shortTitle": "Polymarket 違反承諾與安大略 OSC 和解",
+   "point": "支付 82.5 萬加元，安大略禁業延至 2027 年 7 月 17 日，再違約視同違反證券法",
+   "titleOriginal": "OSC reaches settlement relating to prediction-market platform, Polymarket",
+   "caseRef": "Ontario Securities Commission v. Blockratize Inc.",
+   "tldr": "預測市場 Polymarket 去年與安大略證券委員會（OSC）和解時承諾不在安大略省做行銷，但 OSC 指控它仍委託多倫多社群行銷公司發文、在藍鳥隊主場外發傳單。資本市場法庭 12 月 11 日核准新和解：付 82.5 萬加元、禁業再延三個月，而且日後再違反承諾，將被當成違反證券法處理。",
+   "memo": "依加拿大安大略證券委員會（OSC）2026 年 12 月 11 日新聞稿及 Investment Executive 同日報導，安大略資本市場法庭（Capital Markets Tribunal）於 2026 年 12 月 11 日核准 OSC 與 Polymarket 營運公司 Blockratize Inc. 及 Adventure One QSS Inc. 之和解。OSC 指稱該二公司違反 2025 年和解時所為不針對安大略居民行銷之承諾，委託多倫多社群行銷業者並於 2026 年 3 月藍鳥隊主場開幕戰場外發放附交易誘因之傳單。依和解，二公司支付 82.5 萬加元（含 2.5 萬加元費用），安大略市場參與禁令自 2027 年 4 月 17 日延長至 7 月 17 日，並另為不受理安大略投資人交易及不在省內推廣之承諾；核准命令並明定日後違反該承諾得視為違反安大略證券法。二公司未承認亦未否認指控。",
+   "context": "Polymarket 為以加密資產結算之預測市場平台。OSC 於 2025 年與其營運公司達成和解，該公司承諾不向安大略居民提供服務並不在省內行銷，並受市場參與禁令拘束（依報導原訂至 2027 年 4 月 17 日）。\n2026 年 12 月 8 日依 Investment Executive 報導，OSC 向資本市場法庭提出申請，主張違反對委員會之承諾屬違反公共利益之行為，並提出和解方案。各國對預測市場之定性分歧：美國 CFTC 已訂定事件合約最終規則，西班牙博弈監理機關則對 Kalshi 裁罰（見本站條目）。",
+   "facts": [
+    "OSC 新聞稿日期為 2026 年 12 月 11 日；依 Investment Executive 報導，資本市場法庭於同日（週五）聽審並核准和解。",
+    "被申請人為 Blockratize Inc. 及 Adventure One QSS Inc.，均為 Polymarket 營運公司。",
+    "OSC 指稱二公司聘請多倫多社群行銷公司對安大略受眾發文，並委託第三方於 2026 年 3 月藍鳥隊主場開幕戰 Rogers Centre 場外發放附交易誘因之傳單。",
+    "依報導，OSC 並未指稱安大略居民實際得以使用該平台；二公司未承認亦未否認指控。",
+    "和解金額合計 82.5 萬加元：依 Investment Executive，為 80 萬加元自願支付加計 2.5 萬加元費用，已付訖。",
+    "安大略市場參與禁令延長三個月，自 2027 年 4 月 17 日延至 2027 年 7 月 17 日。",
+    "二公司另承諾限制安大略投資人交易、不在安大略推廣平台並遵守證券法；核准命令明定日後違反新承諾得視為違反安大略證券法，依報導法庭表示此作法前所未見。"
+   ],
+   "issues": [
+    "違反對監理機關之和解承諾，是否構成違反公共利益而得另為制裁？",
+    "將「違反承諾」直接擬制為違反證券法，於執法效果與程序保障上有何影響？",
+    "未經許可之境外預測市場平台在地行銷（含委外第三方）之責任界線。"
+   ],
+   "holding": "・違規事實（OSC 指稱）：違反 2025 年不在安大略行銷之承諾，委託在地社群行銷及場外發放傳單。\n・制裁：支付 82.5 萬加元（含 2.5 萬加元費用）；市場參與禁令延長至 2027 年 7 月 17 日。\n・新承諾：限制安大略投資人交易、不在省內推廣、遵守證券法。\n・法庭見解（依報導）：違反對委員會之承諾屬嚴重且違反公共利益之不當行為；承諾具有拘束力；法庭對命令附加條件有廣泛裁量。",
+   "significance": "本案顯示加拿大監理機關以證券法框架處理境外預測市場，並以「違反承諾視同違法」強化和解拘束力。應留意禁令屆期前 Polymarket 是否申請在安大略合法營運，以及其他省份或國家是否採取類似作法。",
+   "editorNote": "本網頁助理 註：OSC 新聞稿後段內容本網頁助理僅取得摘要，承諾原文、金額分配及法庭見解主要依 Investment Executive 報導；兩來源就總額 82.5 萬加元一致，惟分項表述不同。報導未引用安大略證券法具體條文。",
+   "tags": [
+    "預測市場",
+    "Polymarket",
+    "執法",
+    "承諾",
+    "OSC",
+    "加拿大安大略省",
+    "加拿大"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "OSC 新聞稿（經 CNW 發布）",
+     "url": "https://www.newswire.ca/news-releases/osc-reaches-settlement-relating-to-prediction-market-platform-polymarket-845876773.html",
+     "official": true
+    },
+    {
+     "label": "Investment Executive 報導（和解核准）",
+     "url": "https://www.investmentexecutive.com/news/regulation/polymarket-settles-with-osc-for-800k/",
+     "official": false
+    },
+    {
+     "label": "Investment Executive 報導（OSC 指控違反承諾）",
+     "url": "https://www.investmentexecutive.com/news/regulation/polymarket-breached-our-deal-osc/",
+     "official": false
+    },
+    {
+     "label": "Canadian Gaming Business 報導",
+     "url": "https://www.canadiangamingbusiness.com/2026/12/11/polymarket-osc-settle/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T07:24:42+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-fdic-affirm-bank-ilc-deposit-insurance",
+   "court": "FDIC",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "美國內華達州",
+   "outlet": "Affirm（Business Wire）",
+   "outletCode": "AFRM",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "FDIC 附條件核准先買後付業者 Affirm 設立之內華達州產業貸款公司 Affirm Bank 存款保險申請",
+   "shortTitle": "FDIC 附條件核准 Affirm Bank 存款保險",
+   "point": "內華達州產業貸款公司，預計 2027 年 7 月起之 2028 會計年度開業",
+   "titleOriginal": "Affirm receives FDIC approval to establish Affirm Bank",
+   "caseRef": "",
+   "tldr": "先買後付（BNPL）業者 Affirm 12 月 10 日宣布，美國聯邦存款保險公司（FDIC）附條件核准其擬設立的內華達州產業貸款公司（ILC）「Affirm Bank」的存款保險申請。滿足條件後，Affirm Bank 可以收存款、放貸款，預計 2027 年 7 月 1 日起的會計年度開業，現有合作銀行仍會繼續使用。",
+   "memo": "依 Affirm 2026 年 12 月 10 日新聞稿，美國聯邦存款保險公司（FDIC）附條件核准其擬設立之內華達州產業貸款公司（industrial loan company）Affirm Bank 之存款保險申請。Affirm Bank 為 Affirm 百分之百持有之子公司，將受 FDIC 及內華達州金融機構處監理，得收受存款及承作放款，預計於符合核准條件後，於 2028 會計年度（自 2027 年 7 月 1 日起）開業。依新聞稿，Affirm 現有合作銀行及資本市場資金來源仍將維持。核准條件內容未經公開說明。",
+   "context": "產業貸款公司（ILC）為部分州（如猶他、內華達）核發之州特許金融機構，經 FDIC 核准存款保險後，其母公司毋須依《銀行控股公司法》受聯準會監理，因此成為商業與金融科技公司取得銀行功能之途徑，亦長期受銀行業團體批評。\n2025 年以來多家金融科技及加密業者申請銀行執照或 OCC 信託銀行執照；Affirm 於 2026 年初提出 ILC 申請，目前其貸款係透過合作銀行及約 200 家資本市場投資人提供資金。",
+   "facts": [
+    "Affirm 新聞稿日期為 2026 年 12 月 10 日（美東時間 13:06）。",
+    "FDIC 核准擬設立之內華達州產業貸款公司 Affirm Bank 之存款保險申請，並附有特定條件；新聞稿未列出條件內容。",
+    "Affirm Bank 將受 FDIC 及內華達州金融機構處（Nevada Financial Institutions Division）監理，為 Affirm 百分之百持有之子公司，具獨立治理及內部控制。",
+    "Affirm Bank 將收受存款並承作放款；Affirm 稱現有合作銀行及約 200 家資本市場投資人仍為業務核心。",
+    "預計於符合核准條件後，於 2028 會計年度（自 2027 年 7 月 1 日起）開業。",
+    "新聞稿稱 Affirm Bank 總裁 John Marion 將著手建置人員、系統與內控，以經營安全穩健之銀行。"
+   ],
+   "issues": [
+    "FDIC 對金融科技業者 ILC 存款保險申請之審查標準與附加條件（資本、母公司協議等）為何？",
+    "ILC 使商業母公司免受聯準會合併監理之問題，是否再度引發銀行業及國會關注？",
+    "先買後付業者取得存款保險銀行後，對消費者保護與合作銀行模式之影響。"
+   ],
+   "holding": "・核准內容：FDIC 附條件核准 Affirm Bank 存款保險申請。\n・機構型態：內華達州產業貸款公司，受 FDIC 及內華達州金融機構處監理。\n・業務：收受存款、承作放款，補充現有合作銀行及資本市場資金來源。\n・時程：符合條件後，預計 2027 年 7 月 1 日起之會計年度開業。",
+   "significance": "本案為近年金融科技業者取得 ILC 存款保險之代表案例，反映 FDIC 對 ILC 申請態度轉趨開放。應留意 FDIC 核准命令及條件是否公開、內華達州特許程序，以及其他申請中之金融科技 ILC 案件進展。",
+   "editorNote": "本網頁助理 註：本網頁助理未找到 FDIC 就本案之新聞稿或核准命令，內容取自 Affirm 新聞稿及 StreetInsider、PaymentExpert 報導；內華達州特許是否已核發，來源未說明。",
+   "tags": [
+    "銀行執照",
+    "產業貸款公司",
+    "先買後付",
+    "存款保險",
+    "FDIC",
+    "Affirm",
+    "美國內華達州",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Affirm 新聞稿",
+     "url": "https://investors.affirm.com/news-releases/news-release-details/affirm-receives-fdic-approval-establish-affirm-bank",
+     "official": false
+    },
+    {
+     "label": "StreetInsider 報導",
+     "url": "https://www.streetinsider.com/Corporate+News/FDIC+approves+deposit+insurance+for+Affirm+Bank,+set+for+2028+launch/27461932.html",
+     "official": false
+    },
+    {
+     "label": "PaymentExpert 報導",
+     "url": "https://paymentexpert.com/2026/12/11/affirm-bank-fdic-nod-to-launch-2027",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T07:24:42+08:00"
+  },
   {
    "id": "2026-11-27-fin-boj-kamiyama-stablecoin-singleness",
    "court": "JP",
@@ -5862,7 +6082,9 @@
     "美國紐澤西州",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-10-fin-washington-oah-coinbase-staking-not-security"
+   ],
    "sources": [
     {
      "label": "紐澤西州證券局撤銷通知（PDF）",
@@ -19297,6 +19519,16 @@
    "url": "",
    "relatedId": "2026-12-10-fin-tw-fsc-rwa-gold-bond-token-simulation",
    "caseId": "taiwan-rwa-tokenisation"
+  },
+  {
+   "id": "2027-07-17-other-osc-polymarket-ban-ends",
+   "date": "2027-07-17",
+   "court": "OTHER",
+   "title": "安大略證券委員會對 Polymarket 營運公司之市場參與禁令屆期（延長後）",
+   "note": "依 2026 年 12 月 11 日核准之和解延長三個月；加拿大安大略省",
+   "url": "https://www.newswire.ca/news-releases/osc-reaches-settlement-relating-to-prediction-market-platform-polymarket-845876773.html",
+   "relatedId": "2026-12-11-fin-osc-polymarket-undertaking-breach-settlement",
+   "caseId": ""
   }
  ],
  "cases": [
