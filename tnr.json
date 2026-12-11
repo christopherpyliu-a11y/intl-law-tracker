@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-11T23:12:49+08:00",
-  "lastRunLocal": "2026-12-11 23:12",
+  "lastRun": "2026-12-12T07:15:18+08:00",
+  "lastRunLocal": "2026-12-12 07:15",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：中國 1（政府措施 1）、印度 1（政府措施 1）"
+  "lastRunNote": "新增 2 則：俄羅斯 1（政府措施 1）、伊朗 1（倡議 1）"
  },
  "items": [
   {
@@ -369,7 +369,8 @@
    ],
    "related": [
     "2026-10-23-tnr-russia-civil-death-registry",
-    "2026-12-05-tnr-russia-slepakov-interstate-wanted"
+    "2026-12-05-tnr-russia-slepakov-interstate-wanted",
+    "2026-12-11-tnr-russia-civic-death-registry-61"
    ],
    "sources": [
     {
@@ -2945,7 +2946,8 @@
     "2026-10-06-tnr-london-iran-international-trial",
     "2026-11-06-tnr-aidinidis-iran-intl-not-guilty",
     "2026-11-16-tnr-uk-pm-iran-journalists-warning",
-    "2026-11-19-tnr-irgc-iran-international-military-target"
+    "2026-11-19-tnr-irgc-iran-international-military-target",
+    "2026-12-11-tnr-lfi-report-iran-tnr-uk"
    ],
    "sources": [
     {
@@ -10389,7 +10391,8 @@
    ],
    "related": [
     "2026-12-01-tnr-russia-civic-death-registry-46",
-    "2026-12-07-tnr-russia-mongait-in-absentia"
+    "2026-12-07-tnr-russia-mongait-in-absentia",
+    "2026-12-11-tnr-russia-civic-death-registry-61"
    ],
    "sources": [
     {
@@ -11224,6 +11227,124 @@
     }
    ],
    "addedAt": "2026-12-11T23:12:49+08:00"
+  },
+  {
+   "id": "2026-12-11-tnr-russia-civic-death-registry-61",
+   "court": "RU",
+   "kind": "政府措施",
+   "caseId": "russia-civil-death-law",
+   "jurisdiction": "",
+   "outlet": "Meduza",
+   "outletCode": "MDZ",
+   "date": "2026-12-11",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "Meduza：俄羅斯司法部再將 10 名流亡者列入「暫時限制措施」名單，歌手 Monetochka、影評人 Dolin、記者 Kurmasheva 等遭凍結在俄資產，名單增至 61 人",
+   "shortTitle": "俄「公民死亡」名單再增 10 人",
+   "point": "Monetochka、Dolin、Kurmasheva、CIT 創辦人等入列，名單累計 61 人",
+   "titleOriginal": "Russia freezes assets of exiled pop star Monetochka and film critic Anton Dolin",
+   "caseRef": "",
+   "tldr": "俄羅斯司法部又把 10 名住在國外的批評者加進「逃避處罰者」名單，包括流行歌手 Monetochka、影評人 Anton Dolin 和記者 Alsu Kurmasheva，名單總數達 61 人。被列名的人在俄羅斯銀行的帳戶會被凍結，也不能賣房賣車、委託他人辦事，領事服務也受限。",
+   "memo": "依 Meduza 2026 年 12 月 11 日報導，俄羅斯司法部將歌手 Elizaveta Gyrdymova（Monetochka）、影評人 Anton Dolin、律師 Ilya Novikov、記者 Alsu Kurmasheva、Conflict Intelligence Team 創辦人 Ruslan Leviev 等 10 名居留國外者列入受「暫時限制措施」者名單，名單累計 61 人。該名單適用於經俄國法院缺席判決有罪並被認定逃避行政或刑事處罰之出境者，列名者在俄銀行帳戶遭凍結、領事服務受限，且不得出售不動產或車輛及以授權書進行交易。",
+   "context": "俄羅斯 2026 年 7 月通過被稱為「公民死亡」的法律，針對遭缺席定罪或處罰而居留國外的批評者，凍結其資產、限制財產交易並拒絕領事服務。司法部 10 月底公布首批 12 人名單，11 月三度增列至 46 人，12 月 4 日再列入流亡諧星 Semyon Slepakov。\n本次列名者多已因未標示「外國代理人」或散布軍隊「不實資訊」等罪名遭缺席判刑；例如 Monetochka 2026 年 7 月遭莫斯科法院缺席判處一年徒刑（依莫斯科時報報導）。",
+   "facts": [
+    "依 Meduza，司法部新增 10 人：烏克蘭記者 Arkady Babchenko、歌手 Elizaveta Gyrdymova（Monetochka）、影評人 Anton Dolin、律師 Ilya Novikov、運動者 Radzhana Dugarova、前新西伯利亞議員 Sergey Boyko、烏克蘭記者 Dmitry Gordon、記者 Alexander Kushnar、記者 Alsu Kurmasheva、Conflict Intelligence Team 創辦人 Ruslan Karpuk（Leviev）。",
+    "依 Meduza，增列後名單共 61 人。",
+    "依 Meduza，名單適用於身在俄羅斯境外、經俄國法院缺席判決有罪並被指「逃避」行政或刑事處罰者。",
+    "依 Meduza，列名者俄國銀行帳戶遭凍結、領事服務受限，不得出售不動產或車輛，亦不得以授權書進行交易。",
+    "Meduza 報導未載俄國官方對列名的說明，亦未載列名者回應。"
+   ],
+   "issues": [
+    "以缺席判決為基礎凍結資產並限制領事服務，是否符合公民權利和政治權利國際公約對公平審判、遷徙自由與財產權的保障？",
+    "居留國是否應為無法取得俄國證件的流亡者提供替代旅行文件或其他保護？"
+   ],
+   "holding": "・司法部再增列 10 名流亡記者、藝人、律師與運動者，名單累計 61 人。\n・列名效果：在俄銀行帳戶凍結、領事服務受限、禁止出售不動產與車輛及以授權書交易。\n・列名前提為經俄國法院缺席定罪並被認定逃避處罰。",
+   "significance": "名單自 10 月底的 12 人增至 61 人，且開始擴及外國籍記者與調查團體創辦人，顯示該法正被持續用作向流亡批評者施壓的工具；可留意名單是否持續按週增列，以及歐洲國家是否為受影響者提供證件。",
+   "editorNote": "本網頁助理 註：Meduza 頁面顯示發布時間為 2026 年 12 月 11 日，網址日期為 12 月 12 日，本則採頁面所示日期；報導未載司法部增列的確切日期，故 eventDate 留空。Meduza 已被俄羅斯列為「不受歡迎組織」。前次名單人數（46 人）與本次增列前人數之間的差額，本站未逐一收錄。Monetochka 2026 年 7 月缺席判刑一事見莫斯科時報報導。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "公民死亡",
+    "缺席判決",
+    "資產凍結",
+    "領事服務",
+    "外國代理人"
+   ],
+   "related": [
+    "2026-12-01-tnr-russia-civic-death-registry-46",
+    "2026-12-05-tnr-russia-slepakov-interstate-wanted"
+   ],
+   "sources": [
+    {
+     "label": "Meduza 報導",
+     "url": "https://meduza.io/en/news/2026/12/12/russia-freezes-assets-of-exiled-pop-star-monetochka-and-film-critic-anton-dolin",
+     "official": false
+    },
+    {
+     "label": "莫斯科時報報導（Monetochka 缺席判刑）",
+     "url": "https://www.themoscowtimes.com/2026/07/07/moscow-judge-sentences-singer-monetochka-to-year-in-prison-in-absentia-a93187/pdf",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T07:15:18+08:00"
+  },
+  {
+   "id": "2026-12-11-tnr-lfi-report-iran-tnr-uk",
+   "court": "IR",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "伊朗國際台（Iran International）",
+   "outletCode": "IINTL",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "Roger Macmillan（前伊朗國際台安全總監）",
+   "title": "英國工黨以色列之友發布報告，指伊朗透過犯罪分子與受脅迫的僑民對在英異議人士與記者進行恐嚇、監視與暴力，促英國驅逐伊朗大使並將伊朗情報部列管",
+   "shortTitle": "英國智庫報告促驅逐伊朗大使",
+   "point": "指伊朗以「零工經濟式恐怖主義」外包行動，針對在英異議人士與記者",
+   "titleOriginal": "UK urged to expel Iran's ambassador over escalating security threats",
+   "caseRef": "",
+   "tldr": "與英國執政工黨關係密切的倡議團體「工黨以色列之友」發表報告，說伊朗越來越常雇用罪犯、網路招募者，甚至施壓在英伊朗僑民，去恐嚇、監視和攻擊在英國的伊朗異議人士和記者。報告建議英國驅逐伊朗大使、把伊朗情報部列入國安法管制，並制裁相關官員與官媒。",
+   "memo": "依伊朗國際台 2026 年 12 月 11 日報導，英國倡議團體工黨以色列之友（Labour Friends of Israel）於同年 12 月 9 日前後發布由前伊朗國際台安全總監 Roger Macmillan 撰寫之政策報告，指伊朗政權透過犯罪分子、網路招募者及受脅迫之僑民，對在英伊朗異議人士及記者進行恐嚇、監視與潛在致命暴力，並建議英國依《2026 年國家安全（國家威脅）法》將伊朗情報部列管、驅逐伊朗大使及最高領袖駐英代表、制裁五名伊朗官員及 Press TV 等官方媒體。報導未載伊朗方面回應。",
+   "context": "英國近年多起案件涉及伊朗針對在英伊朗裔記者與異議人士：2026 年 11 月 12 日，倫敦中央刑事法院陪審團裁定 Mostafa Sepahvand 與 Farhad Javadi Manesh 協助外國情報機關等罪成立，被害人包括伊朗國際台記者，量刑訂於 12 月 17 日。\n英國軍情五處處長 2026 年 10 月稱，過去 12 個月與伊朗有關的行動導致逾 50 人被捕（依報導引述）。報告作者曾任伊朗國際台安全總監，該台本身即為伊朗威脅的對象。",
+   "facts": [
+    "依伊朗國際台報導，報告由工黨以色列之友發布，作者為 Roger Macmillan，前言由 Lord Walney 撰寫；報導稱報告於「週三」發布。",
+    "依報告所述，在英伊朗異議人士與記者遭受恐嚇、監視、脅迫與潛在致命暴力，伊朗透過代理人執行。",
+    "依報告所述，一個名為「Alaj」的網路平台似鼓勵民眾指認海外的伊朗政權批評者。",
+    "依報告所述，伊朗日益將行動外包給罪犯、弱勢者、網路招募者及受施壓的僑民，報告稱之為「零工經濟式恐怖主義」。",
+    "依報導，同一週英國以涉嫌替伊朗監視外交部職員起訴 Siavash Rastinifard，並召見伊朗大使。",
+    "報告建議：依《2026 年國家安全（國家威脅）法》將伊朗情報部列管、驅逐最高領袖駐英代表與伊朗大使、成立跨部會專案小組、制裁 Mohsen Rezaei 等五名官員及 Press TV、Tasnim、Fars 等媒體、強化慈善委員會權限。",
+    "報導未載伊朗政府回應。"
+   ],
+   "issues": [
+    "英國《國家安全（國家威脅）法》的列管機制能否有效遏止透過犯罪中介進行的跨國鎮壓？",
+    "驅逐外交人員與制裁等外交手段，對保護在英伊朗僑民的實際效果為何？"
+   ],
+   "holding": "・報告主張伊朗對在英異議人士與記者的威脅持續升高，手法轉向外包給罪犯與受脅迫僑民。\n・指出網路平台「Alaj」被用於指認海外批評者。\n・建議驅逐伊朗大使與最高領袖代表、列管伊朗情報部、制裁官員與官方媒體。",
+   "significance": "報告發布於伊朗國際台記者遭監視案量刑（12 月 17 日）前夕，並與英國起訴另一名涉嫌替伊朗監視外交部職員者同週，可留意英國政府是否回應列管伊朗情報部或驅逐外交官的訴求。",
+   "editorNote": "本網頁助理 註：本則依 Shabtabnews 轉載之伊朗國際台報導撰寫，未能取得報告原文；工黨以色列之友為親以色列的倡議團體，作者曾任伊朗國際台安全總監，報告立場宜一併考量。eventDate 係依報導稱報告於「週三」發布、並以報導日期 12 月 11 日（週五）推算為 12 月 9 日。Rastinifard 案涉及監視英國政府職員，非針對僑民，本站未另行收錄。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "英國",
+    "伊朗國際台",
+    "國家安全（國家威脅）法",
+    "犯罪代理人",
+    "驅逐外交官"
+   ],
+   "related": [
+    "2026-11-12-tnr-iran-intl-trial-verdict"
+   ],
+   "sources": [
+    {
+     "label": "伊朗國際台報導（Shabtabnews 轉載）",
+     "url": "https://english.shabtabnews.com/2026/12/11/uk-urged-to-expel-irans-ambassador-over-escalating-security-threats/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T07:15:18+08:00"
   }
  ],
  "agenda": [
@@ -11456,7 +11577,7 @@
    "nameOriginal": "Russia's 'civic death' law and registry of exiles under restrictive measures",
    "caseRef": "",
    "summary": "俄羅斯 2026 年 7 月通過法律，對被缺席定罪或處罰而居留國外的批評者凍結資產、限制財產交易並拒絕領事服務，並由司法部公布名單。",
-   "status": "司法部 10 月底公布首批 12 人名單，經 11 月三度增列，至 12 月初已達 46 人；12 月 4 日再列入流亡諧星 Slepakov，其次日並遭列跨國通緝。"
+   "status": "司法部 10 月底公布首批 12 人名單，經 11 月至 12 月多次增列，依 Meduza 12 月 11 日報導再增 10 人（含 Monetochka、Anton Dolin、Alsu Kurmasheva）後累計 61 人。"
   },
   {
    "id": "thailand-uyghur-detainees",
