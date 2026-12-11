@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-11T22:56:27+08:00",
-  "lastRunLocal": "2026-12-11 22:56",
+  "lastRun": "2026-12-12T06:58:28+08:00",
+  "lastRunLocal": "2026-12-12 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未新增：法院與部落格網頁讀取未獲授權，無法核對來源，待下次更新補上"
+  "lastRunNote": "新增 2 則：EJIL 評論 1、Opinio Juris 評論 1；多數法院官網本次無法讀取，以新聞搜尋補查"
  },
  "items": [
   {
@@ -2639,7 +2639,8 @@
    ],
    "addedAt": "2026-10-14T12:30:00+08:00",
    "related": [
-    "2026-10-02-oj-nicaragua-germany-symposium"
+    "2026-10-02-oj-nicaragua-germany-symposium",
+    "2026-12-09-ejil-gambia-myanmar-third-state-prevention"
    ]
   },
   {
@@ -8514,7 +8515,9 @@
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
     "2026-12-08-other-hrc-myanmar-special-session",
     "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference",
-    "2026-12-10-oj-gambia-myanmar-symposium-part2"
+    "2026-12-10-oj-gambia-myanmar-symposium-part2",
+    "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
+    "2026-12-10-oj-gambia-myanmar-symposium-part3"
    ]
   },
   {
@@ -12416,7 +12419,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-06-oj-gambia-myanmar-historic-who-served",
-    "2026-12-10-oj-gambia-myanmar-symposium-part2"
+    "2026-12-10-oj-gambia-myanmar-symposium-part2",
+    "2026-12-10-oj-gambia-myanmar-symposium-part3"
    ],
    "addedAt": "2026-12-08T23:00:21+08:00"
   },
@@ -12883,9 +12887,146 @@
    ],
    "related": [
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
-    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
+    "2026-12-10-oj-gambia-myanmar-symposium-part3"
    ],
    "addedAt": "2026-12-11T07:01:46+08:00"
+  },
+  {
+   "id": "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-09",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Catalina Hierro Hernandez-Mora（劍橋大學博士候選人）",
+   "title": "緬甸案判決不再以種族滅絕已發生為違反防止義務的前提，第三國（含尼加拉瓜訴德國案）的防止責任因而擴大",
+   "shortTitle": "緬甸案後第三國的防止種族滅絕義務",
+   "point": "作者指出判決放棄波士尼亞案「須已發生種族滅絕」的前提，第三國不能再以此抗辯",
+   "titleOriginal": "The Duty of Third States to Prevent Genocide after The Gambia v. Myanmar: From ‘No Finding? No Problem!’ to ‘No Finding, No Problem!’",
+   "caseRef": "General List No. 178",
+   "tldr": "作者指出，國際法院在緬甸案判決中改變了 2007 年波士尼亞案的見解：國家是否違反「防止種族滅絕」的義務，不再取決於種族滅絕是否真的發生。這讓第三國（例如被控向以色列供應武器的德國、英國等）較難以「尚未認定種族滅絕」為由推卸責任，也將影響正在進行的尼加拉瓜訴德國案及各國國內訴訟。",
+   "memo": "Catalina Hierro Hernandez-Mora 於 EJIL:Talk! 撰文指出，國際法院於甘比亞訴緬甸案判決第 487 段明示違反防止種族滅絕義務之責任不以種族滅絕業已發生為要件，偏離波士尼亞案判決第 431 段及克羅埃西亞案之見解；此一轉變使第三國無從再以種族滅絕未經認定為抗辯，將影響尼加拉瓜訴德國案先決性抗辯之判斷及各國關於對以色列軍售之國內訴訟，惟法院未充分說明偏離先例之理由，且與國家責任條款第 14 條第 3 項之預防義務架構有所出入。",
+   "context": "國際法院於 2026 年 11 月 19 日就甘比亞訴緬甸案作成實體判決，認定緬甸安全部隊實施種族滅絕，並認定緬甸未防止私人參與。2007 年波士尼亞訴塞爾維亞案曾表示，國家須在種族滅絕實際發生時才會因未盡防止義務而負責，2015 年克羅埃西亞訴塞爾維亞案亦循此見解。\n尼加拉瓜訴德國案的先決性抗辯已於 2026 年 9 月言詞辯論完畢，判決宣示日期尚未公布。",
+   "facts": [
+    "判決將甘比亞的「未防止」主張與緬甸自身實施種族滅絕的主張分別處理，並就無法歸屬緬甸的私人參與行為認定緬甸未盡防止義務。",
+    "判決沿用波士尼亞案：國家知悉或應知種族滅絕的嚴重風險時，防止義務即告發生（第 431、432 段）。",
+    "判決第 487 段表示，違反防止義務的責任不以認定種族滅絕發生為條件；第 475 段將防止義務定性為獨立的、以盡職調查判斷的行為義務。",
+    "德國在尼加拉瓜訴德國案的先決性抗辯中主張，須先認定以色列實施種族滅絕；德國同時是緬甸案依規約第 63 條參加訴訟的國家。",
+    "作者指出，緬甸案 11 個第 63 條參加國中至少 7 國（含比利時、加拿大、丹麥、法國、德國、荷蘭、英國）在國內面臨未防止種族滅絕的訴訟，多與對以色列軍售有關；英國高等法院 2025 年 6 月 30 日在 Al-Haq 案以不可審查為由拒絕受理。"
+   ],
+   "issues": [
+    "種族滅絕公約第1條：防止義務的違反是否以種族滅絕實際發生為要件。",
+    "第三國防止義務的範圍；規約第63條參加國受法院公約解釋之拘束。",
+    "國家責任條款第14條第3項與預防義務的一般架構。"
+   ],
+   "holding": "・作者認為舊規則自相矛盾：種族滅絕常有預警（如盧安達 RTLM 電台的煽動），若須等滅絕完成才可究責，防止義務在最需要時失去作用；判決第 487 段明示放棄此要件。\n・作者肯定法院將防止義務定性為獨立的盡職調查義務，並指出此見解部分源自剛果民主共和國參加訴訟時的論點。\n・對第三國而言，「尚未認定種族滅絕即無違反」的抗辯已不成立；德國作為第 63 條參加國受法院對公約解釋之拘束，即將作成的尼加拉瓜訴德國案先決性抗辯判決是釐清此點的機會。\n・在國內訴訟上，英國政府在 Al-Haq 案曾援引波士尼亞案主張須以色列實際實施種族滅絕；作者認為判決提供第 1 條的權威解釋，英國應調整立場，原告亦可改聚焦於措施是否足以因應嚴重風險。\n・法院雖稱此見解不及於其他預防義務（第 476 段），但作者認為其與國家責任條款第 14 條第 3 項的架構不一致，將引發其他條約預防義務的疑問。",
+   "significance": "作者認為此一未充分說明理由的轉向，將影響第三國義務、國內訴訟及其他預防義務的理解，尼加拉瓜訴德國案將是下一個關鍵檢驗。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：作者所屬機構依文末作者簡介；文中引用之判決段落與國內訴訟情形均為作者所述，本網頁助理未逐一核對判決原文。",
+   "tags": [
+    "種族滅絕公約",
+    "防止義務",
+    "第三國責任",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "德國",
+    "英國",
+    "以色列",
+    "軍售",
+    "第63條參加"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-duty-of-third-states-to-prevent-genocide-after-the-gambia-v-myanmar-from-no-finding-no-problem-to-no-finding-no-problem/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T06:58:28+08:00",
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-09-10-icj-nicaragua-germany",
+    "2026-12-10-oj-gambia-myanmar-symposium-part2"
+   ]
+  },
+  {
+   "id": "2026-12-10-oj-gambia-myanmar-symposium-part3",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Juliette McIntyre；Cheah W.L.（新加坡國立大學法學院）",
+   "title": "Opinio Juris 緬甸案專題：甘比亞代羅興亞人請求賠償的地位欠缺說明，判決的污名效應恐引發緬甸反制",
+   "shortTitle": "緬甸案專題：賠償請求地位與污名效應",
+   "point": "作者們質疑甘比亞代羅興亞人求償的法律依據，並主張東協應以判決為基礎持續交往",
+   "titleOriginal": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Remedying Genocide; The Expressive and Stigmatising Effects of The Gambia v. Myanmar (posts of 9–10 December 2026)",
+   "caseRef": "General List No. 178",
+   "tldr": "Opinio Juris 緬甸案專題另兩篇：McIntyre 指出法院這次不再只宣告違法，而是命緬甸讓羅興亞人返鄉、歸還財產並賠償，但法院沒有說清楚為何不是受害國的甘比亞可以替羅興亞人請求賠償；Cheah 則認為判決對緬甸的「點名譴責」有重要意義，但緬甸可能以對抗方式回應而傷及平民，東協應以判決為依據持續與緬甸交往。",
+   "memo": "Opinio Juris 甘比亞訴緬甸案判決專題另刊二文。Juliette McIntyre 指出法院不同於波士尼亞案僅以宣告為滿足，命緬甸提供不重犯保證、五項回復原狀措施並於後續程序確定金錢賠償，惟法院依氣候變遷諮詢意見援引國家責任條款第 48 條第 2 項(b)款，肯認甘比亞得為羅興亞人請求賠償，卻未說明其代表權之法律依據；Cheah W.L. 主張判決具表意及污名化效果，緬甸可能以反污名化回應而加劇對平民之危害，東協應依憲章第 2 條第 2 項以判決為基礎持續交往。",
+   "context": "Opinio Juris 與亞洲正義聯盟合辦的緬甸案判決專題於 12 月 8 日推出，本站已就導言及 12 月 9 日至 10 日刊出的 Kemp、Abbott 與 Aguirre、Kisla 三文撰寫前則；本則補充同期另兩篇。國際法院判決於 2026 年 11 月 19 日作成，緬甸須於兩年內提出履行報告。",
+   "facts": [
+    "12 月 9 日刊出 McIntyre〈Remedying Genocide〉；12 月 10 日刊出 Cheah〈The Expressive and Stigmatising Effects of The Gambia v. Myanmar〉。",
+    "判決認定緬甸違反公約第 2 條(a)(b)(d)款及第 1、4、5、6 條；對 2017 年的行為不命停止（第 595 段），但命緬甸停止持續中的煽動、立法並調查懲治。",
+    "甘比亞請求的九項回復原狀措施中，法院准許五項（返鄉與家庭團聚、返還或替代財產、搜尋失蹤者、復健、免受歧視與迫害），拒絕命緬甸賦予所有羅興亞人公民身分；未能以回復原狀彌補的損害，於後續程序確定賠償。",
+    "判決後，緬甸發言人稱緬甸是不公義的受害者，軍方領導人表示不會遵守其認為不適當的要求，外交部否認具有滅絕意圖；新加坡、馬來西亞、菲律賓等東協國家公開表示尊重判決。"
+   ],
+   "issues": [
+    "種族滅絕的救濟：宣告判決、不重犯保證、回復原狀與金錢賠償。",
+    "國家責任條款第48條第2項(b)款：非受害國為受害者利益請求賠償的地位與代表權。",
+    "判決的表意與污名效果；東協憲章第2條第2項(h)(j)款與區域組織的履行角色。"
+   ],
+   "holding": "・Juliette McIntyre（12 月 9 日）：法院擺脫波士尼亞案只以宣告為滿足的做法，命不重犯保證、五項回復原狀措施並保留賠償程序；但法院援引 2025 年氣候變遷諮詢意見所重述的國家責任條款第 48 條第 2 項(b)款，認甘比亞得為羅興亞人求償且無須其授權（第 589、624 段），此可能是法院首次在訴訟案件適用該條款，國際法委員會原視之為法律的逐漸發展；岩澤院長及 Aurescu、Nolte、Hmoud 法官的個別意見亦質疑甘比亞的代表權，Kress 專案法官則支持；作者呼籲法院在賠償階段確保羅興亞人能表達意見。\n・Cheah W.L.（12 月 10 日）：判決首次認定國家違反種族滅絕公約，承認羅興亞人為受害者並記錄其受害歷史，可助普遍管轄等司法行動；但依國際關係的污名理論，緬甸可能以否認與反制回應，判決後軍方持續攻擊並出現民族主義抗議；東協不應孤立緬甸，而應以判決重新詮釋 2021 年「五點共識」，並依東協憲章第 2 條第 2 項(h)(j)款不得削弱判決。",
+   "significance": "兩文分別從救濟與履行角度檢視判決：賠償階段如何讓受害群體參與，以及區域組織能否促成緬甸履行，將決定判決的實際效果。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則合併 Opinio Juris 專題 12 月 9 日至 10 日刊出之上述兩篇撰寫，兩篇均已讀取；McIntyre 一文頁面未載明作者所屬機構。專題另於 12 月 11 日刊出〈Who is Myanmar? The Gambia v. Myanmar and the Judgment all States Must Implement〉、〈The Gender of Genocidal Intent〉等文，本次無法讀取，未予摘要，將於後續更新時另行處理。",
+   "tags": [
+    "種族滅絕公約",
+    "國家責任",
+    "賠償",
+    "回復原狀",
+    "對締約國全體義務",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人",
+    "東協"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文（McIntyre，12 月 9 日）",
+     "url": "https://opiniojuris.org/2026/12/09/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-remedying-genocide/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Cheah，12 月 10 日）",
+     "url": "https://opiniojuris.org/2026/12/10/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-the-expressive-and-stigmatising-effects-of-the-gambia-v-myanmar/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T06:58:28+08:00",
+   "related": [
+    "2026-12-10-oj-gambia-myanmar-symposium-part2",
+    "2026-12-08-oj-gambia-myanmar-symposium-intro",
+    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+   ]
   }
  ],
  "agenda": [
