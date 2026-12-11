@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-11T07:28:07+08:00",
-  "lastRunLocal": "2026-12-11 07:28",
+  "lastRun": "2026-12-11T23:25:19+08:00",
+  "lastRunLocal": "2026-12-11 23:25",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 1（法規發布 1）、亞太與其他 1（立法動態 1）"
+  "lastRunNote": "新增 4 則：美國 2（立法動態 1、政策動態 1）、台灣 1（監理指引 1）、亞太與其他 1（政策動態 1）"
  },
  "items": [
   {
@@ -6049,7 +6049,8 @@
     "奈及利亞"
    ],
    "related": [
-    "2026-11-02-fin-ghana-stablecoin-directive"
+    "2026-11-02-fin-ghana-stablecoin-directive",
+    "2026-12-10-fin-nigeria-sec-first-full-exchange-registrations"
    ],
    "sources": [
     {
@@ -17426,7 +17427,8 @@
    ],
    "related": [
     "2026-12-01-fin-house-dems-protect-democracy-prediction-markets",
-    "2026-11-20-fin-house-prediction-markets-whistleblower-bill"
+    "2026-11-20-fin-house-prediction-markets-whistleblower-bill",
+    "2026-12-09-fin-ndaa-cbdc-ban-extension-2031"
    ],
    "sources": [
     {
@@ -18131,6 +18133,258 @@
     }
    ],
    "addedAt": "2026-12-11T07:28:07+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-nigeria-sec-first-full-exchange-registrations",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "奈及利亞",
+   "outlet": "TheCable",
+   "outletCode": "TCNG",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "奈及利亞證券交易委員會首度核發數位資產交易所正式登記，Quidax、Luno 及 Blockchain 之在地公司獲准",
+   "shortTitle": "奈及利亞 SEC 首發數位資產交易所正式登記",
+   "point": "Quidax 等 3 家從原則核准轉為正式登記，結束僅有附條件核准之階段",
+   "titleOriginal": "SEC licenses first digital assets trading firm in Nigeria",
+   "caseRef": "",
+   "tldr": "奈及利亞證管會 12 月 10 日宣布，本地交易所 Quidax 取得正式登記，成為該國第一家「完整」獲准的數位資產交易所。依報導，該會公開名冊另列 Luno 與 Blockchain 的奈及利亞公司為已核准之數位資產交易所。過去業者只拿到可隨時撤回的「原則核准」。",
+   "memo": "依 TheCable 2026 年 12 月 10 日報導，奈及利亞證券交易委員會（SEC）於同日宣布授予 Quidax 數位資產交易所正式登記，為該國首家完成正式登記之數位資產交易所，前於 2024 年依加速監理育成計畫（ARIP）取得原則核准。依 Crypto News 同日報導，SEC 公開名冊並列 BC Access (Nigeria) Limited、Luno Fintech Nigeria Limited 及 Quidax Technologies Limited 為核准之數位資產交易所。另依 Nairametrics 2026 年 12 月 11 日報導，Blockchain 已宣布其在地公司取得正式登記。",
+   "context": "奈及利亞 SEC 自 2024 年起以「加速監理育成計畫」（ARIP）作為數位資產業者合法營運之途徑，並於同年 8 月授予 Quidax 及 Busha 原則核准（approval in principle），表明原則核准為正式登記之前階段，且僅經核准之平台得合法從事加密資產交易。\nSEC 於 2026 年 10 月下旬表示尚無業者取得 ARIP 下之正式登記，原則核准附有持續遵循、不得擴張業務及不得促銷等條件，且得撤回；當時 ARIP 參與業者已達 14 家。另奈及利亞中央銀行於 2026 年 11 月發布虛擬資產與穩定幣執照規則。",
+   "facts": [
+    "依 TheCable 報導，SEC 於 2026 年 12 月 10 日（週四）發布聲明，宣布授予 Quidax 正式登記，稱其為奈及利亞首家完成正式登記之數位資產交易所。",
+    "Quidax 於 2024 年取得 SEC 原則核准。",
+    "依 Crypto News（轉載 bsc.news）報導，SEC 公開名冊列有 3 家功能為「數位資產交易所」且狀態為核准之業者：BC Access (Nigeria) Limited（2026 年 12 月 7 日，檔號 3268）、Luno Fintech Nigeria Limited（12 月 8 日，檔號 3269）、Quidax Technologies Limited（12 月 8 日，檔號 3271）。",
+    "依 Nairametrics 報導，Blockchain 於 12 月 11 日宣布其奈及利亞營運公司 BC Access 取得正式登記；該公司於 2026 年 8 月納入 ARIP。",
+    "依同一報導，Busha 雖已納入 ARIP，尚未列為已核准之數位資產交易所。"
+   ],
+   "issues": [
+    "ARIP 原則核准轉為正式登記之具體審查標準為何？",
+    "未取得正式登記之 ARIP 參與業者可繼續營運之範圍與期限？",
+    "SEC 交易所登記與中央銀行穩定幣、虛擬資產執照規則如何分工？"
+   ],
+   "holding": "・SEC 授予 Quidax 數位資產交易所正式登記，由原則核准轉為正式登記。\n・依報導，SEC 名冊另列 BC Access (Nigeria) Limited 及 Luno Fintech Nigeria Limited 為核准之數位資產交易所。\n・SEC 局長 Emomotimi Agama 表示，此舉可強化透明度與投資人信心。",
+   "significance": "此為奈及利亞 ARIP 制度下首批正式登記，標示該國數位資產交易所監理由試行育成階段進入正式許可階段。後續觀察其他 ARIP 業者（如 Busha）之登記進度、SEC 是否公布正式登記條件，以及與中央銀行新規之銜接。",
+   "editorNote": "本網頁助理 註：本網頁助理未能直接開啟 SEC 新聞稿或公開名冊；名冊所列 3 家業者及日期係依 Crypto News 對名冊之查閱報導，未經核對。各報導對「首家」之描述不一（名冊所示 BC Access 登記日期早於 Quidax），故 eventDate 留空。BusinessDay 報導未能開啟。",
+   "tags": [
+    "加密資產",
+    "交易所",
+    "執照",
+    "ARIP",
+    "奈及利亞證券交易委員會",
+    "奈及利亞"
+   ],
+   "related": [
+    "2026-11-06-fin-nigeria-cbn-virtual-asset-regulations"
+   ],
+   "sources": [
+    {
+     "label": "TheCable 報導",
+     "url": "https://www.thecable.ng/sec-licenses-first-digital-assets-trading-firm-in-nigeria/",
+     "official": false
+    },
+    {
+     "label": "Crypto News 報導（SEC 名冊查閱）",
+     "url": "https://cryptonews.net/news/market/33881680/",
+     "official": false
+    },
+    {
+     "label": "Nairametrics 報導（Blockchain 取得正式登記）",
+     "url": "https://nairametrics.com/2026/12/11/sec-grants-blockchain-full-approval-to-operate-digital-assets-exchange-in-nigeria",
+     "official": false
+    },
+    {
+     "label": "Nairametrics 報導（10 月：尚無業者取得正式登記）",
+     "url": "https://nairametrics.com/2026/10/29/sec-says-no-digital-asset-operator-has-secured-final-registration-under-arip/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T23:25:19+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-ndaa-cbdc-ban-extension-2031",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "Crypto Briefing",
+   "outletCode": "CB",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "美國參議院 2027 財政年度國防授權法文本擬將聯準會發行 CBDC 之禁令延長至 2031 年 6 月",
+   "shortTitle": "國防授權法擬延長聯準會 CBDC 禁令",
+   "point": "禁令期限由 2030 年底延至 2031 年 6 月 12 日，眾院版本無此條文",
+   "titleOriginal": "Senate's FY2027 defense bill would extend Fed CBDC ban to 2031",
+   "caseRef": "S. 4784（119th Congress）",
+   "tldr": "依報導，美國參議院軍事委員會 12 月 8 日公布的國防授權法文本，把「聯準會不得發行數位美元（CBDC）」的禁令延長半年，到 2031 年 6 月 12 日。眾議院版本沒有這條，最後是否保留要看兩院協商。",
+   "memo": "依 Crypto Briefing 及 TFTC 2026 年 12 月 9 日報導，美國參議院軍事委員會於 2026 年 12 月 8 日公布 2027 財政年度國防授權法（S. 4784）文本，擬將現行禁止聯邦準備體系發行央行數位貨幣（CBDC）之期限，由 2030 年 12 月 31 日延長至 2031 年 6 月 12 日；同法並授權國防部試行以區塊鏈管理庫存。依 TFTC 報導，眾議院版本無相應條文，該條能否保留取決於兩院協商結果，法案尚待通過及總統簽署。",
+   "context": "依報導，現行聯準會 CBDC 發行禁令（至 2030 年 12 月 31 日）係由 2026 年制定之「21 世紀 ROAD to Housing Act」納入。美國國會共和黨人長期主張禁止零售型 CBDC，川普政府亦反對發行。\n國防授權法為每年必須通過之法案，同一文本另含禁止國防人員以非公開資訊交易預測市場之條文（見相關條目）。",
+   "facts": [
+    "參議院軍事委員會於 2026 年 12 月 8 日公布 2027 財政年度國防授權法文本（依 TFTC 為 S. 4784）。",
+    "CBDC 禁令期限擬由 2030 年 12 月 31 日延至 2031 年 6 月 12 日。",
+    "依 TFTC 報導，眾議院版本無此條文，須於協商中決定。",
+    "法案另授權國防部於 2027 年 7 月 1 日前試行區塊鏈庫存管理，並於 2027 年 12 月 1 日前向國會提出報告。",
+    "依 Crypto Briefing 報導，法案並指示國務院就蘇丹內戰相關資金之報告納入加密資產交易。"
+   ],
+   "issues": [
+    "以國防授權法延長 CBDC 禁令之立法技術與期限設計理由為何？",
+    "眾院版本無此條文，協商結果如何？"
+   ],
+   "holding": "・延長聯準會發行 CBDC 之禁令至 2031 年 6 月 12 日。\n・授權國防部試行區塊鏈庫存追蹤。\n・要求國防部採用 NIST 核可之後量子密碼演算法之期限（依 TFTC 報導）。",
+   "significance": "若條文保留，聯準會發行零售型 CBDC 之法律障礙將延續至 2031 年中。後續觀察兩院協商版本與表決時程。",
+   "editorNote": "本網頁助理 註：本則依 Crypto Briefing 及 TFTC 報導撰寫，本網頁助理未能核對法案條次；兩報導對 ROAD to Housing Act 之制定月份記載不一（6 月或 7 月）。",
+   "tags": [
+    "CBDC",
+    "國防授權法",
+    "國會",
+    "聯準會",
+    "美國"
+   ],
+   "related": [
+    "2026-12-09-fin-ndaa-prediction-markets-insider-ban"
+   ],
+   "sources": [
+    {
+     "label": "參議院軍事委員會新聞稿",
+     "url": "https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text",
+     "official": true
+    },
+    {
+     "label": "Crypto Briefing 報導",
+     "url": "https://cryptobriefing.com/senate-fy2027-defense-bill-cbdc-ban-2031/",
+     "official": false
+    },
+    {
+     "label": "TFTC 報導",
+     "url": "https://www.tftc.io/senate-ndaa-fy2027-cbdc-ban-extension-post-quantum-cryptography",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T23:25:19+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-sec-abero-onchain-lending-remarks",
+   "court": "SEC",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "美國證券交易委員會（SEC）",
+   "outletCode": "SEC",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "SEC 公司財務部副主任 Gomez Abero 就鏈上借貸池之證券法定性發表演說",
+   "shortTitle": "SEC 官員談鏈上借貸池證券定性",
+   "point": "以「控制」為 Howey 判斷核心，質疑不可變更之借貸池構成投資契約",
+   "titleOriginal": "What Changes When Lending Moves Onchain?",
+   "caseRef": "",
+   "tldr": "SEC 公司財務部副主任 12 月 8 日演講討論 DeFi 借貸池的存款人權益是不是證券。他認為關鍵在於有沒有人能「控制」並實質影響收益：如果合約寫死、無人能改，他懷疑不算投資契約；有管理人能改參數的則要個案判斷。他強調這是個人看法，不是 SEC 指引。",
+   "memo": "美國證券交易委員會（SEC）公司財務部副主任 Sebastian Gomez Abero 於 2026 年 12 月 8 日在 Blockchain Association 政策高峰會發表「What Changes When Lending Moves Onchain?」演說，就鏈上借貸池提供者權益之證券法定性提出分析：權益是否屬「票據」，不因名稱而定；依 Howey 測試，「控制」為判斷他人經營努力之主要依據，對不可變更之智能合約，其質疑是否成立投資契約；可由管理人變更條件者，應視其能否實質影響報酬。演說聲明僅代表個人意見，非委員會或幕僚指引。",
+   "context": "SEC 自 2025 年起由加密資產專案小組推動釐清加密資產之證券法適用，2026 年 3 月發布解釋性公告，並陸續發出不行動函。前委員 Peirce 於 2026 年 7 月曾就加密金庫（vault）發表看法。\n鏈上借貸池係無需許可之智能合約資金池，提供者按比例分享借款利息，借款人須超額擔保，擔保不足時自動清算；部分合約不可變更，部分設有管理人得在時間鎖後調整參數。",
+   "facts": [
+    "演說日期：2026 年 12 月 8 日，地點為華盛頓特區 Blockchain Association 政策高峰會。",
+    "演說聲明其觀點僅代表個人，非委員會或幕僚指引，不產生法律義務。",
+    "演說指出「上鏈」本身不使活動脫離證券法，SEC 亦不得逾越國會劃定之界線。",
+    "演說表示正考慮能否及在何範圍提供一般性指引，未提出時程。"
+   ],
+   "issues": [
+    "借貸池提供者權益是否屬證券法上之「票據」？",
+    "不可變更與可由管理人調整之借貸池，於 Howey 測試下應否區別處理？",
+    "管理人之時間鎖、治理權限達何程度構成「實質影響報酬」？"
+   ],
+   "holding": "・票據：提供者權益欠缺明確承諾人、本金及票面利率，且按比例分擔損益，是否屬票據有疑問；名稱不能決定定性。\n・Howey 測試：「控制」為判斷他人經營努力最有用之觀點。\n・不可變更之借貸池：報酬取決於程式碼與參與者行為，演說者質疑是否成立投資契約。\n・可變更之借貸池：關鍵在擁有變更權限者能否實質形塑報酬，演說未作結論。\n・指引：一般性指引難涵蓋所有變化，業者可參考 2026 年 3 月解釋性公告、近期不行動函，或洽詢首席法律顧問室。",
+   "significance": "此為 SEC 幕僚首次較完整闡述 DeFi 借貸池之證券法分析框架，可能預示後續一般性指引之方向。後續觀察 SEC 是否發布借貸相關指引或不行動函。",
+   "editorNote": "本網頁助理 註：部分媒體（引述 Crypto Briefing）報導 SEC 可能於年底假期前後發布初步加密借貸指引，演說本身未提及時程，本網頁助理未能核實。",
+   "tags": [
+    "DeFi",
+    "借貸",
+    "證券定性",
+    "Howey 測試",
+    "SEC",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "SEC 演說全文",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/abero-remarks-blockchain-association-120826",
+     "official": true
+    },
+    {
+     "label": "Wisevoter 報導",
+     "url": "https://wisevoter.com/world/us/2026/12/08/sec-questions-onchain-lending-securities-status",
+     "official": false
+    },
+    {
+     "label": "Lowenstein Sandler Crypto Brief（2026 年 12 月 10 日）",
+     "url": "https://www.lowenstein.com/news-insights/newsletters/crypto-brief-december-10-2026",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T23:25:19+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-tw-fsc-2027-exam-priorities-ai-vasp",
+   "court": "TW",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "台灣",
+   "outlet": "旺得富理財網（工商時報）",
+   "outletCode": "CTEE",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "金管會公布 116 年度金融檢查重點，首度納入 AI 管理，並將虛擬資產服務商納入防詐聯防",
+   "shortTitle": "金管會 116 年金檢重點納 AI 管理",
+   "point": "11 類業別 111 項，虛擬資產業者納入異常帳戶交易聯防",
+   "titleOriginal": "2027年金檢重點曝光！緊盯負責人兼職、四貸同堂、資安",
+   "caseRef": "",
+   "tldr": "金管會 12 月 8 日公布明年（116 年）金融檢查重點，第一次把 AI 管理列入，要求金融機構在導入 AI 前評估風險、建立 AI 資安治理；打詐方面則把虛擬資產業者和銀行一起納入可疑帳戶與交易的聯防。",
+   "memo": "依工商時報旺得富理財網及商傳媒 2026 年 12 月 8 日至 9 日報導，金融監督管理委員會於 2026 年 12 月 8 日公布 116 年度金融檢查重點，涵蓋 11 類業別、111 項，分為資安韌性、防詐及防制洗錢、金融消費者保護、公司治理及槓桿與信用風險五大面向；其中首度納入 AI 管理，查核金融機構導入前之風險評估及 AI 資安治理，並將虛擬資產服務商與本國銀行、信用合作社共同納入異常帳戶及交易之防詐聯防。",
+   "context": "金管會每年公布次年度金融檢查重點，作為金融機構自我檢視之依據。金管會已於 2024 年發布「金融業運用人工智慧（AI）指引」，並推動《虛擬資產服務法》立法，預計於 2027 年第一季與子法同步施行。",
+   "facts": [
+    "公布日期：2026 年 12 月 8 日，由檢查局副局長郭文龍說明。",
+    "涵蓋 11 類業別、111 項檢查重點。",
+    "五大面向：資安韌性（含 AI 管理）、防詐及防制洗錢、金融消費者保護、公司治理（新增）、槓桿與信用風險（新增）。",
+    "AI 管理為首度納入，包括導入前風險評估及 AI 資安治理。",
+    "防詐聯防對象擴及虛擬資產服務商，與本國銀行及信用合作社共同查核異常帳戶及交易。"
+   ],
+   "issues": [
+    "AI 管理之檢查標準與《金融業運用 AI 指引》如何銜接？",
+    "虛擬資產服務商在《虛擬資產服務法》施行前後之受檢範圍？"
+   ],
+   "holding": "・資安韌性：新增 AI 管理，查核 AI 導入前風險評估與 AI 資安治理。\n・防詐及防制洗錢：強化跨業別聯防，虛擬資產服務商納入異常帳戶與交易之查核。\n・公司治理（新增）：負責人兼職及利益衝突控管。\n・槓桿與信用風險（新增）：銀行多重貸款預警、證券信用交易、壽險借款投保控管。\n・金融消費者保護：利變型商品資訊揭露與業務員監督。",
+   "significance": "AI 管理首度成為金融檢查項目，金融機構運用 AI 將面臨實地查核；虛擬資產業者亦在專法施行前即納入防詐聯防檢查範圍。後續觀察金管會是否公布檢查手冊細項。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟金管會新聞稿，本則依旺得富理財網及商傳媒報導撰寫。",
+   "tags": [
+    "人工智慧",
+    "洗錢防制",
+    "虛擬資產",
+    "金融檢查",
+    "金管會",
+    "台灣"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "旺得富理財網報導",
+     "url": "https://wantrich.chinatimes.com/news/20261208900502-420501",
+     "official": false
+    },
+    {
+     "label": "商傳媒報導",
+     "url": "https://sunmedia.tw/news/Industry-information/1796769915-%E9%87%91%E7%AE%A1%E6%9C%83%E5%85%AC%E5%B8%83116%E5%B9%B4%E5%BA%A6%E9%87%91%E6%AA%A2%E9%87%8D%E9%BB%9E%E3%80%80%E6%96%B0%E5%A2%9EAI%E7%AE%A1%E7%90%86%E8%88%87%E8%99%9B%E6%93%AC%E8%B3%87%E7%94%A2%E9%98%B2%E8%A9%90%E8%81%AF%E9%98%B2",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-11T23:25:19+08:00"
   }
  ],
  "agenda": [
