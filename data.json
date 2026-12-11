@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-11T07:01:46+08:00",
-  "lastRunLocal": "2026-12-11 07:01",
+  "lastRun": "2026-12-11T22:56:27+08:00",
+  "lastRunLocal": "2026-12-11 22:56",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 6 則：ICC 2、IACtHR 1、其他 1、EJIL 評論 1、Opinio Juris 評論 1"
+  "lastRunNote": "本次未新增：法院與部落格網頁讀取未獲授權，無法核對來源，待下次更新補上"
  },
  "items": [
   {
