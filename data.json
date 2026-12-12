@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-12T22:58:10+08:00",
-  "lastRunLocal": "2026-12-12 22:58",
+  "lastRun": "2026-12-13T06:57:23+08:00",
+  "lastRunLocal": "2026-12-13 06:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：Opinio Juris 評論 1；多數法院官網與部落格首頁本次無法讀取，以新聞搜尋補查"
+  "lastRunNote": "新增 1 則：其他 1（緬甸成立判決履行委員會）；法院官網與部落格首頁本次無法讀取，以新聞搜尋補查"
  },
  "items": [
   {
@@ -8518,7 +8518,8 @@
     "2026-12-10-oj-gambia-myanmar-symposium-part2",
     "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
     "2026-12-10-oj-gambia-myanmar-symposium-part3",
-    "2026-12-12-oj-gambia-myanmar-symposium-part4"
+    "2026-12-12-oj-gambia-myanmar-symposium-part4",
+    "2026-12-12-other-myanmar-icj-steering-committee"
    ]
   },
   {
@@ -12490,7 +12491,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-26-icj-gambia-myanmar-partial-noncompliance",
-    "2026-12-06-oj-gambia-myanmar-asean-manila-review"
+    "2026-12-06-oj-gambia-myanmar-asean-manila-review",
+    "2026-12-12-other-myanmar-icj-steering-committee"
    ],
    "addedAt": "2026-12-09T06:58:41+08:00"
   },
@@ -13120,6 +13122,79 @@
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
     "2026-11-19-icj-gambia-myanmar-merits-judgment"
    ]
+  },
+  {
+   "id": "2026-12-12-other-myanmar-icj-steering-committee",
+   "court": "OTHER",
+   "kind": "其他",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-12",
+   "eventDate": "2026-12-09",
+   "importance": 2,
+   "title": "緬甸軍政府成立 15 人指導委員會，負責檢討並執行國際法院種族滅絕判決",
+   "shortTitle": "緬甸成立委員會因應種族滅絕判決",
+   "point": "委員會負責立法、調查、賠償及向法院提出報告，但須以國家主權與利益為前提",
+   "titleOriginal": "Myanmar forms 15-member high-level steering committee to review and implement the ICJ ruling (President's Office, 9 December 2026)",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院 11 月判決緬甸對羅興亞人實施種族滅絕後，緬甸總統府於 12 月 9 日核准成立 15 人的「高層指導委員會」，負責檢討並執行判決，包括修法、調查 2017 年涉案人員、賠償與準備向法院提交的報告。不過委員會須以不損害國家主權與利益為前提，評論者批評其以軍方人員為主、沒有起訴懲治的任務，較像對外展示合規。",
+   "memo": "據 2026 年 12 月 12 日媒體報導，緬甸總統府於同年 12 月 9 日核准成立 15 人高層指導委員會，以檢討並執行國際法院於甘比亞訴緬甸案之判決，由總統府部長 U Tin Aung San 擔任主席，外交部長及檢察總長任副主席；其任務涵蓋為完全遵守種族滅絕公約之國內立法、調查 2017 年涉嫌違反公約之人員、不重犯保證、回復原狀、損失評估與賠償，以及準備提交法院之報告，惟須顧及國家主權與利益。",
+   "context": "國際法院於 2026 年 11 月 19 日就甘比亞訴緬甸案作成本案判決，以 9 票對 6 票認定緬甸違反《防止及懲治種族滅絕罪公約》，命其立法有效處罰種族滅絕、調查追訴並懲治行為人、提出不重犯保證、回復原狀並賠償，且於兩年內（2028 年 11 月 19 日前）提出履行報告。\n判決後，緬甸外交部強調判決非一致通過並稱屬內政，軍方領導人表示不會遵守其認為不適當的要求；聯合國安全理事會於 12 月 6 日開會討論，人權理事會於 12 月 7 日特別會議決議促緬甸完全履行判決（本站已有前則）。",
+   "facts": [
+    "據孟加拉 Daily Times（轉引 Narinjara News）報導，緬甸總統府於 2026 年 12 月 9 日核准成立 15 人「高層指導委員會」，以檢討並執行國際法院判決。",
+    "主席為總統府聯邦部長 U Tin Aung San，第一副主席為外交部長 U Tin Maung Swe，第二副主席為聯邦部長兼檢察總長 Thida Oo。",
+    "依政府公布內容，委員會任務涵蓋六項：為完全遵守種族滅絕公約之國內立法、調查被控於 2017 年違反公約之人員、不重犯之措施與保證、受影響者之回復原狀、評估損失與適當賠償，以及賠償金額、支付方式與準備提交法院之報告；首要工作為確立政府立場並制定政策。",
+    "委員會於檢討判決或採取行動時，須顧及國家主權與利益；政府文件仍以「孟加拉人」稱呼羅興亞人。",
+    "Asia Times 刊出的評論指出，成立依據為第 158/2026 號命令，15 名成員中有 5 名現役軍官（包括陸軍副官長及總司令辦公室軍法署長），無羅興亞人、被害人代表或獨立法律專家，且任務僅有調查而無追訴懲治。"
+   ],
+   "issues": [
+    "判決的履行：國際法院規約第 59、60 條；聯合國憲章第 94 條第 1、2 項。",
+    "種族滅絕公約第 1、4、5 條的懲治與立法義務，以及判決所命調查、追訴、懲治、回復原狀與賠償義務之履行。"
+   ],
+   "holding": "緬甸總統府核准成立委員會，名義上負責檢討並執行判決，任務項目大致對應判決主文（立法、調查、不重犯保證、回復原狀、賠償及提出報告），但未提及起訴與懲治，並附加以國家主權與利益為前提的限制。\n報導未見甘比亞、民族團結政府（NUG）或聯合國對委員會的回應。Asia Times 評論認為委員會是對外展示合規、對內拒絕履行的雙面手法，並主張甘比亞與參加訴訟的國家應公布履行基準，必要時依憲章第 94 條第 2 項提請安理會處理。",
+   "significance": "這是緬甸在判決後首次公布具體的履行機制，未來 2028 年 11 月前的履行報告與賠償程序，可能由此委員會主導；其組成與「以國家主權為前提」的限制，將成為第三國與聯合國評估緬甸是否誠信履行判決的觀察重點。",
+   "editorNote": "本網頁助理 註：本則僅依媒體報導及評論撰寫，未取得緬甸政府公告原文或第 158/2026 號命令；委員會成員、任務項目依 Daily Times 及 Wisevoter 報導（兩者均轉引 Narinjara News），命令編號及軍方成員人數僅見於 Asia Times 評論與 Particle 彙整，本網頁助理未能另行查證。來源發布日期以 12 月 12 日報導為準。",
+   "tags": [
+    "種族滅絕公約",
+    "國際法院",
+    "判決履行",
+    "聯合國憲章第94條",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人",
+    "賠償"
+   ],
+   "sources": [
+    {
+     "label": "Daily Times of Bangladesh 報導",
+     "url": "https://tob.news/myanmar-junta-sets-up-committee-to-review-icj-ruling-on-rohingya-genocide/",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導",
+     "url": "https://wisevoter.com/world/2026/12/12/myanmar-committee-review-icj-rohingya-ruling",
+     "official": false
+    },
+    {
+     "label": "Asia Times 評論",
+     "url": "https://asiatimes.com/2026/12/min-aung-hlaings-two-faces-on-myanmars-genocide-ruling/",
+     "official": false
+    },
+    {
+     "label": "Particle 新聞彙整",
+     "url": "https://particle.news/story/myanmar-sets-up-militaryrun-committee-after-icj-finds-genocide",
+     "official": false
+    },
+    {
+     "label": "國際法院甘比亞訴緬甸案頁面",
+     "url": "https://www.icj-cij.org/case/178",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-13T06:57:23+08:00",
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-08-other-hrc-myanmar-special-session"
+   ]
   }
  ],
  "agenda": [
@@ -13470,7 +13545,7 @@
    "nameOriginal": "Application of the Convention on the Prevention and Punishment of the Crime of Genocide (The Gambia v. Myanmar)",
    "caseRef": "General List No. 178",
    "summary": "甘比亞指控緬甸對羅興亞人的行為違反《防止及懲治種族滅絕罪公約》。",
-   "status": "法院已於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸實施種族滅絕並命其賠償、兩年內提出報告；緬甸表示將不履行其認為不適當的要求，聯合國人權理事會 12 月 7 日決議促其完全履行判決。"
+   "status": "法院已於 2026 年 11 月 19 日以 9 票對 6 票判決緬甸實施種族滅絕並命其賠償、兩年內提出報告；緬甸於 12 月 9 日成立 15 人委員會檢討並執行判決，但以國家主權與利益為前提。"
   },
   {
    "id": "drc-v-rwanda",
