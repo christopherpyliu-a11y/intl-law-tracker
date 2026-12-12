@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-12T06:58:28+08:00",
-  "lastRunLocal": "2026-12-12 06:58",
+  "lastRun": "2026-12-12T22:58:10+08:00",
+  "lastRunLocal": "2026-12-12 22:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 2 則：EJIL 評論 1、Opinio Juris 評論 1；多數法院官網本次無法讀取，以新聞搜尋補查"
+  "lastRunNote": "新增 1 則：Opinio Juris 評論 1；多數法院官網與部落格首頁本次無法讀取，以新聞搜尋補查"
  },
  "items": [
   {
@@ -8517,7 +8517,8 @@
     "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference",
     "2026-12-10-oj-gambia-myanmar-symposium-part2",
     "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
-    "2026-12-10-oj-gambia-myanmar-symposium-part3"
+    "2026-12-10-oj-gambia-myanmar-symposium-part3",
+    "2026-12-12-oj-gambia-myanmar-symposium-part4"
    ]
   },
   {
@@ -12420,7 +12421,8 @@
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-06-oj-gambia-myanmar-historic-who-served",
     "2026-12-10-oj-gambia-myanmar-symposium-part2",
-    "2026-12-10-oj-gambia-myanmar-symposium-part3"
+    "2026-12-10-oj-gambia-myanmar-symposium-part3",
+    "2026-12-12-oj-gambia-myanmar-symposium-part4"
    ],
    "addedAt": "2026-12-08T23:00:21+08:00"
   },
@@ -12889,7 +12891,8 @@
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
-    "2026-12-10-oj-gambia-myanmar-symposium-part3"
+    "2026-12-10-oj-gambia-myanmar-symposium-part3",
+    "2026-12-12-oj-gambia-myanmar-symposium-part4"
    ],
    "addedAt": "2026-12-11T07:01:46+08:00"
   },
@@ -13023,6 +13026,96 @@
    ],
    "addedAt": "2026-12-12T06:58:28+08:00",
    "related": [
+    "2026-12-10-oj-gambia-myanmar-symposium-part2",
+    "2026-12-08-oj-gambia-myanmar-symposium-intro",
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-12-oj-gambia-myanmar-symposium-part4"
+   ]
+  },
+  {
+   "id": "2026-12-12-oj-gambia-myanmar-symposium-part4",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-12",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Kate Vigneswaran（國際法學家委員會）；Sebastiaan Verelst（聯合國人權事務高級專員辦事處工商企業與人權組）；Priya Pillai",
+   "title": "Opinio Juris 緬甸案專題：法院迴避「誰代表緬甸」問題，判決的履行重擔落在各國與聯合國身上",
+   "shortTitle": "緬甸案專題：誰代表緬甸與判決履行",
+   "point": "作者們指出軍政府難以履行判決，主張第三國依防止義務停止軍售、制裁並配合問責",
+   "titleOriginal": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Who is Myanmar? The Gambia v. Myanmar and the Judgment all States Must Implement; Beyond State Responsibility – What the ICJ Myanmar Judgment Means for Business and Human Rights; Implementation of the Judgment (posts of 11–12 December 2026)",
+   "caseRef": "General List No. 178",
+   "tldr": "Opinio Juris 緬甸案專題 12 月 11 日至 12 日再刊數文：Vigneswaran 指出出庭代表緬甸的是未獲聯合國承認、又失去若開邦控制的軍政府，法院卻未處理代表權問題，判決實際上只能靠各國履行；Verelst 認為判決雖不涉企業責任，但其對防止義務的解釋支持企業做風險盡職調查；Pillai 整理判決主文與憲章第 94 條，主張緬甸拒不履行屬持續違法，第三國負有合作終止違法的義務。",
+   "memo": "Opinio Juris 甘比亞訴緬甸案判決專題於 2026 年 12 月 11 日至 12 日續刊數文。Kate Vigneswaran 主張法院未處理緬甸政府代表權爭議，而軍政府既未獲聯合國大會接受其代表資格，又已失去若開邦大部分控制，判決難由緬甸自行履行，各國應依公約第 1 條及國家責任條款第 41 條停止軍售、實施制裁、配合國際刑事法院等問責機制，並不得以判決為名強制遣返羅興亞人；Sebastiaan Verelst 指出判決第 487 段就防止義務觸發時點之解釋，可支持企業採行以風險為基礎之人權盡職調查；Priya Pillai 依聯合國憲章第 94 條整理判決主文，認緬甸拒絕履行構成持續違法，第三國負合作終止違法之義務。",
+   "context": "國際法院於 2026 年 11 月 19 日就甘比亞訴緬甸案作成本案判決，認定緬甸違反種族滅絕公約，命其立法、追訴懲治、提出不重犯保證、回復原狀並於後續程序確定賠償，且須於 2028 年 11 月 19 日前提出履行報告。Opinio Juris 與亞洲正義聯盟合辦的判決專題自 12 月 8 日推出，本站已就 12 月 8 日至 10 日的文章撰寫前則；本則續就 12 月 11 日至 12 日刊出的文章撰寫。\n緬甸自 2021 年 2 月政變後，軍政府與民族團結政府（NUG）爭奪聯合國代表權，聯合國大會每年延後決定；2022 年 NUG 曾撤回緬甸的先決性抗辯，但法院仍由軍政府委任的代理人出庭審理。",
+   "facts": [
+    "12 月 11 日刊出 Vigneswaran〈Who is Myanmar?〉、Verelst〈Beyond State Responsibility〉及〈The Gender of Genocidal Intent〉；12 月 12 日刊出 Pillai〈Implementation of the Judgment〉及〈Third-Party Fact-Finding Reports in The Gambia v Myanmar – A Missed Opportunity?〉。",
+    "判決命緬甸立法有效處罰種族滅絕、調查追訴並懲治行為人、提出不重犯保證、回復原狀（包括安全有尊嚴地返鄉、家庭團聚、返還財產、復健及搜尋失蹤者），無法回復原狀者另定賠償，並於兩年內提出報告。",
+    "判決後，緬甸外交部強調判決非一致通過並稱屬內政；據文中所述，軍方領導人於 11 月 26 日表示不會遵守其認為不適當的要求。",
+    "英國已正式承認種族滅絕、驅逐緬甸國防武官並制裁五名軍官；安全理事會於 12 月 6 日應英國要求開會，人權理事會於 12 月 7 日特別會議通過決議促緬甸履行判決。"
+   ],
+   "issues": [
+    "國家在國際法院的代表：政府代表權爭議下由誰代表國家出庭與履行判決；聯合國大會第 396(V) 號決議。",
+    "判決的履行：國際法院規約第 59、60 條，聯合國憲章第 94 條第 1、2 項。",
+    "第三國義務：種族滅絕公約第 1 條的防止與懲治義務、國家責任條款第 40、41 條（嚴重違反強制規範的合作與不承認、不協助義務）。",
+    "判決第 487 段防止義務的觸發標準對企業人權盡職調查的意涵。"
+   ],
+   "holding": "・Kate Vigneswaran（12 月 11 日）：判決忽略兩項現實——出庭代表緬甸的軍政府未獲聯合國大會接受其代表資格且普遍不被承認，又已失去若開邦九成以上的控制；法院在先決性抗辯階段僅表示當事方是國家而非政府，本案判決對代表權亦未置一詞，只有 Kress 專案法官的個別意見提出疑慮；作者認為依大會第 396(V) 號決議應由大會決定代表權，法院至少應說明其立場；在此情況下判決幾乎不可能由緬甸履行，且馬來西亞、孟加拉已以判決為名推動遣返，不符安全有尊嚴的標準；各國應依公約第 1 條及國家責任條款第 41 條停止軍售與軍事協助、實施制裁、提供人道援助、配合聯合國緬甸獨立調查機制及國際刑事法院並移交嫌疑人；作者預期中俄將阻擋安理會依憲章第 94 條行動，建議改由大會依憲章第 10 至 14 條提出建議。\n・Sebastiaan Verelst（12 月 11 日）：判決處理的是國家責任，並未就 Meta、Telenor 等企業的責任作出認定，但其確認的事實紀錄正是緬甸工商人權討論的基礎；判決第 487 段指出國家知悉或應知嚴重風險時即負防止義務，且不以種族滅絕實際發生為前提，作者認為此支持以風險為基礎的盡職調查，並呼籲檢討企業問責機制是否足夠（作者聲明僅代表個人意見）。\n・Priya Pillai（12 月 12 日）：國際法院判決有拘束力但無執行機制，憲章第 94 條第 2 項授權安理會採取措施但從未使用；作者逐項整理判決主文，認為立法、追訴與保全證據等義務屬持續性義務，緬甸拒絕履行及判決後的空襲可能構成持續違法；第三國依國家責任條款第 41 條負合作終止違法及不承認、不協助義務，並依判決第 487 段負防止義務；東協的五點共識成效有限，交往應以緬甸履行判決為條件。",
+   "significance": "三文共同指出，判決的實效不取決於緬甸自身，而取決於第三國、聯合國大會與安理會及區域組織的行動；代表權問題也將影響 2028 年履行報告與後續賠償程序由誰參與。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則合併 Opinio Juris 專題 12 月 11 日至 12 日刊出之 Vigneswaran、Verelst、Pillai 三篇撰寫，三篇均已讀取；同期另刊〈The Gender of Genocidal Intent〉（12 月 11 日）及〈Third-Party Fact-Finding Reports in The Gambia v Myanmar – A Missed Opportunity?〉（12 月 12 日）兩篇，本次無法讀取，未予摘要，僅列為來源。Pillai 一文頁面未載明作者所屬機構。文中所述遣返人數、軍方 11 月 26 日表態等事實，本網頁助理未另行查證。",
+   "tags": [
+    "種族滅絕公約",
+    "國際法院",
+    "國家責任",
+    "對締約國全體義務",
+    "防止義務",
+    "判決履行",
+    "聯合國憲章第94條",
+    "政府代表權",
+    "工商企業與人權",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人",
+    "東協"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文（Vigneswaran，12 月 11 日）",
+     "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-who-is-myanmar-the-gambia-v-myanmar-and-the-judgment-all-states-must-implement/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Verelst，12 月 11 日）",
+     "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-state-responsibility-what-the-icj-myanmar-judgment-means-for-business-and-human-rights/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Pillai，12 月 12 日）",
+     "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-implementation-of-the-judgment/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（The Gender of Genocidal Intent，12 月 11 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-the-gender-of-genocidal-intent/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Third-Party Fact-Finding Reports，12 月 12 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-third-party-fact-finding-reports-in-the-gambia-v-myanmar-a-missed-opportunity/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T22:58:10+08:00",
+   "related": [
+    "2026-12-10-oj-gambia-myanmar-symposium-part3",
     "2026-12-10-oj-gambia-myanmar-symposium-part2",
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
     "2026-11-19-icj-gambia-myanmar-merits-judgment"
