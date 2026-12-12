@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-12T23:27:08+08:00",
-  "lastRunLocal": "2026-12-12 23:27",
+  "lastRun": "2026-12-13T07:24:04+08:00",
+  "lastRunLocal": "2026-12-13 07:24",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：歐盟 2（政策動態 2）、亞太與其他 2（立法動態 1、政策動態 1）"
+  "lastRunNote": "新增 3 則：美國 1（法規發布 1）、歐盟 1（政策動態 1）、英國 1（政策動態 1）"
  },
  "items": [
   {
@@ -17098,7 +17098,8 @@
    ],
    "related": [
     "2026-10-06-fin-uk-digit-lead-managers",
-    "2026-10-29-fin-boe-ccp-tokenised-collateral-cp"
+    "2026-10-29-fin-boe-ccp-tokenised-collateral-cp",
+    "2026-12-08-fin-boe-cleartoken-ccp-authorisation"
    ],
    "sources": [
     {
@@ -18267,7 +18268,8 @@
    "related": [
     "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
     "2026-12-01-fin-house-fsc-prudential-regulators-genius",
-    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount"
+    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
+    "2026-12-11-fin-fdic-genius-final-rule-federal-register"
    ],
    "sources": [
     {
@@ -18854,6 +18856,196 @@
     }
    ],
    "addedAt": "2026-12-12T23:27:08+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-boe-cleartoken-ccp-authorisation",
+   "court": "BOE",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "The TRADE",
+   "outletCode": "TRADE",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "英格蘭銀行依英國 EMIR 授權 ClearToken CCP 為中央交易對手，為 2014 年以來首家新設英國清算所，並將清算加密資產衍生性商品",
+   "shortTitle": "英格蘭銀行授權 ClearToken 為 CCP",
+   "point": "2014 年後首家新 CCP，可清算加密資產與穩定幣交易，預計 2027 年第二季上線",
+   "titleOriginal": "ClearToken secures first Bank of England CCP authorisation in 12 years",
+   "caseRef": "",
+   "tldr": "英國央行核准一家專做數位資產的清算所 ClearToken CCP 營運。它是英國 12 年來第一家新的中央交易對手，可為加密資產、穩定幣與外匯的現貨、期貨等交易提供 24 小時清算。",
+   "memo": "依 The TRADE 及 Securities Finance Times 2026 年 12 月 8 日報導，英格蘭銀行依英國《歐洲市場基礎設施規則》（UK EMIR）授權 ClearToken CCP 擔任中央交易對手，為 2014 年以來首家新獲授權之英國 CCP，與 LCH、ICE Clear Europe 及 LME Clear 並列。其 CT Clear 服務擬就加密資產、穩定幣及外匯之現貨、期貨、永續期貨及附買回交易提供全天候跨交易場所清算，依報導預計 2027 年第二季開始實際清算。",
+   "context": "ClearToken 集團先前已取得 FCA 對其保管子公司之授權，並經英格蘭銀行核准其 ClearToken CSD 於數位證券沙盒（Digital Securities Sandbox）第二階段營運數位證券存託機構。\n英國 2027 年 10 月 25 日起施行之加密資產監理新制，將加密資產交易平台等活動納入 FCA 監理；CCP 則仍由英格蘭銀行依 UK EMIR 授權及監理。",
+   "facts": [
+    "依報導，英格蘭銀行授權 ClearToken CCP 為 UK EMIR 下之中央交易對手，報導日期為 2026 年 12 月 8 日；授權之確切日期未見報導載明。",
+    "依報導，ClearToken CCP 為 2014 年以來首家新授權之英國 CCP，亦為英格蘭銀行授權之第四家英國 CCP。",
+    "CT Clear 涵蓋加密資產、穩定幣及外匯之現貨、期貨、永續期貨與附買回交易，採 24/7 運作並可清算多個交易場所之交易。",
+    "依 Securities Finance Times 報導，實際清算預計 2027 年第二季展開；公司另規劃尋求歐盟、阿布達比國際金融中心（ADGM）及 2027 年美國之認可。"
+   ],
+   "issues": [
+    "現行 CCP 審慎規範如何適用於全天候運作及以加密資產、穩定幣為標的或擔保品之清算。",
+    "數位資產衍生性商品清算納入受監理金融市場基礎設施後之系統性風險管理。"
+   ],
+   "holding": "・英格蘭銀行依 UK EMIR 授權 ClearToken CCP 為中央交易對手。\n・業務範圍依報導為加密資產、穩定幣及外匯之現貨、期貨、永續期貨與附買回交易之清算。\n・採全天候、跨交易場所之水平清算模式。\n・預計 2027 年第二季開始實際清算，並尋求其他法域之認可。",
+   "significance": "此為英國首家專注數位資產之受監理清算所，使加密資產衍生性商品可經由受 EMIR 監理之 CCP 清算，與英格蘭銀行及 FCA 12 月 7 日公布之批發市場代幣化路線圖方向一致。後續應觀察英格蘭銀行是否公布授權文件、實際上線時程及歐美認可進度。",
+   "editorNote": "本網頁助理 註：本網頁助理未找到英格蘭銀行之官方公告，內容依 The TRADE 及 Securities Finance Times 報導；授權確切日期未見來源載明，故 eventDate 留空。前次執行時未收錄本則，本次補錄。",
+   "tags": [
+    "中央交易對手",
+    "清算",
+    "加密資產",
+    "穩定幣",
+    "代幣化",
+    "UK EMIR",
+    "英格蘭銀行",
+    "英國"
+   ],
+   "related": [
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap"
+   ],
+   "sources": [
+    {
+     "label": "The TRADE 報導",
+     "url": "https://www.thetradenews.com/cleartoken-secures-first-bank-of-england-ccp-authorisation-in-12-years/",
+     "official": false
+    },
+    {
+     "label": "Securities Finance Times 報導",
+     "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229210",
+     "official": false
+    },
+    {
+     "label": "FinTech Futures 報導",
+     "url": "https://fintechfutures.com/regulatory-actions/cleartoken-clearing-house-bank-of-england-approval",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-13T07:24:04+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-qivalis-eurqi-rollout",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "mica-stablecoin-supervision",
+   "jurisdiction": "歐盟、荷蘭",
+   "outlet": "Cointelegraph",
+   "outletCode": "CT",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "歐洲 37 家銀行合資之 Qivalis 於以太坊分階段推出歐元電子貨幣代幣 EURqi，先限合作夥伴使用",
+   "shortTitle": "銀行聯盟 Qivalis 推出歐元穩定幣",
+   "point": "12 月 8 日起限合作夥伴測試發行與贖回，2027 年初公開上架",
+   "titleOriginal": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "caseRef": "",
+   "tldr": "由歐洲 15 國、37 家銀行共同持有的 Qivalis，已開始在以太坊上推出歐元穩定幣 EURqi，先讓少數合作夥伴整合並測試發行、贖回，預計 2027 年初才公開上架。",
+   "memo": "依 Cointelegraph 2026 年 12 月 8 日報導，設址阿姆斯特丹、由 15 國 37 家歐洲銀行共同持有之 Qivalis 於同日開始在以太坊分階段推出歐元電子貨幣代幣 EURqi，初期僅限特定合作夥伴整合並測試發行及贖回流程，預計 2027 年初公開上架。Qivalis 已發布白皮書，並於 2026 年 10 月經荷蘭中央銀行（DNB）許可為電子貨幣機構，得發行歐元電子貨幣代幣。",
+   "context": "依 MiCA，電子貨幣代幣（EMT）僅得由信用機構或電子貨幣機構發行，並須公告白皮書。Qivalis 為歐洲銀行聯盟之合資事業，2026 年 10 月取得 DNB 電子貨幣機構許可。\n歐元穩定幣市占極低；依報導引述 KfW Research 資料，11 月底歐元穩定幣約占全球穩定幣市場 0.28%。",
+   "facts": [
+    "依報導，EURqi 於 2026 年 12 月 8 日（週二）開始於以太坊推出，初期僅限特定合作夥伴。",
+    "Qivalis 由 15 個歐洲國家之 37 家銀行共同持有，設址阿姆斯特丹。",
+    "Qivalis 已公布 EURqi 白皮書；2026 年 10 月經 DNB 許可為電子貨幣機構。",
+    "公開上架預計 2027 年初。"
+   ],
+   "issues": [
+    "銀行聯盟發行之 EMT 與代幣化存款、數位歐元之競合。",
+    "MiCA 檢討中有關穩定幣付息禁令、準備金存款比例及多重發行之爭議對銀行系 EMT 之影響。"
+   ],
+   "holding": "・EURqi 為依 MiCA 發行之歐元電子貨幣代幣，發行人為經 DNB 許可之電子貨幣機構。\n・採分階段推出：先限合作夥伴整合及測試發行、贖回，2027 年初公開上架。",
+   "significance": "此為歐洲大型銀行聯盟首度依 MiCA 推出之歐元穩定幣，可觀察銀行體系能否擴大歐元穩定幣占比；應留意公開上架時程、各會員國 CASP 上架情形及 MiCA 檢討結果。",
+   "editorNote": "本網頁助理 註：內容依 Cointelegraph 報導及 Qivalis 白皮書頁面；未見 DNB 就本次推出之官方公告。報導未直接提及 MiCA，EMT 性質係依 DNB 電子貨幣機構許可及白皮書推知。",
+   "tags": [
+    "穩定幣",
+    "電子貨幣代幣",
+    "MiCA",
+    "銀行聯盟",
+    "DNB",
+    "歐盟",
+    "荷蘭"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Qivalis EURqi 白皮書頁面",
+     "url": "https://qivalis.eu/trust-center/white-paper",
+     "official": false
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+     "official": false
+    },
+    {
+     "label": "Crypto Briefing 報導",
+     "url": "https://cryptobriefing.com/qivalis-euro-stablecoin-eurqi-ethereum-rollout/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-13T07:24:04+08:00"
+  },
+  {
+   "id": "2026-12-11-fin-fdic-genius-final-rule-federal-register",
+   "court": "FDIC",
+   "kind": "法規發布",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "聯邦公報（Federal Register）",
+   "outletCode": "FR",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-11",
+   "importance": 1,
+   "author": "",
+   "title": "FDIC 之 GENIUS Act 穩定幣發行人審查及審慎規範最終規則送聯邦公報，12 月 14 日刊登，2027 年 1 月 18 日生效",
+   "shortTitle": "FDIC 穩定幣最終規則送聯邦公報",
+   "point": "91 FR 82356，12 月 14 日刊登，2027 年 1 月 18 日與 GENIUS Act 同步生效",
+   "titleOriginal": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "caseRef": "FR Doc. 2026-25361；91 FR 82356；RIN 3064-AG19、3064-AG20；12 CFR Parts 303, 324, 330, 350",
+   "tldr": "FDIC 12 月 10 日通過的穩定幣規則已送聯邦公報，12 月 11 日公開閱覽、12 月 14 日正式刊登，並確定 2027 年 1 月 18 日生效，與 GENIUS Act 施行日相同。",
+   "memo": "美國聯邦存款保險公司（FDIC）依 GENIUS Act 訂定之受其監理存款機構子公司發行支付穩定幣之核准程序及許可支付穩定幣發行人審慎規範最終規則，於 2026 年 12 月 11 日送聯邦公報公開閱覽，定於同年 12 月 14 日刊登（91 FR 82356，FR Doc. 2026-25361），新增 12 CFR Part 350 並修正 Parts 303、324、330，自 2027 年 1 月 18 日生效；洗錢防制相關規則另行訂定。",
+   "context": "FDIC 理事會於 2026 年 12 月 10 日通過本規則（見相關條目）。GENIUS Act 於 2025 年 7 月 18 日制定，2027 年 1 月 18 日施行。FDIC 先後於 2025 年 12 月 19 日（申請程序）、2026 年 4 月 10 日（審慎規範）、6 月 5 日（銀行保密法適用）及 6 月 22 日（與其他機關聯合之客戶身分識別計畫）提出草案。",
+   "facts": [
+    "聯邦公報文件編號 2026-25361，2026 年 12 月 11 日上午 8 時 45 分公開閱覽，12 月 14 日刊登於 91 FR 82356–82452。",
+    "規則自 2027 年 1 月 18 日生效。",
+    "涉及 12 CFR Parts 303、324、330、350；RIN 3064-AG19 及 3064-AG20。",
+    "申請程序草案收到 39 份公眾意見。"
+   ],
+   "issues": [
+    "支付穩定幣準備金存款及代幣化存款之存款保險處理。",
+    "銀行保密法／洗錢防制規則尚未定稿，生效時之規範完整性。"
+   ],
+   "holding": "・新增 12 CFR Part 350：子部分 A 規範 FDIC 監理之許可支付穩定幣發行人，子部分 B 規範保管人。\n・於 12 CFR 303.252 新增受 FDIC 監理之存款機構子公司申請發行支付穩定幣之核准程序。\n・修正 Part 324（資本）及 Part 330（存款保險）相關規定，並處理代幣化存款。\n・銀行保密法相關規範不在本規則內，另行訂定。",
+   "significance": "FDIC 規則正式刊登後，OCC、FDIC 等主要聯邦銀行監理機關之 GENIUS Act 施行規則大致到位，均於 2027 年 1 月 18 日生效。後續應觀察聯準會及財政部／FinCEN 之洗錢防制規則與州監理機關之配套。",
+   "editorNote": "本網頁助理 註：聯邦公報頁面全文甚長，本網頁助理僅逐字核對前段（含日期、CFR 部分及背景），其餘規則內容摘要係概括描述。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "代幣化存款",
+    "存款保險",
+    "FDIC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-10-fin-fdic-genius-act-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "聯邦公報文件頁面（2026-25361）",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+     "official": true
+    },
+    {
+     "label": "聯邦公報公開閱覽版全文（PDF）",
+     "url": "https://public-inspection.federalregister.gov/2026-25361.pdf",
+     "official": true
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/fdic-finalizes-genius-act-stablecoin-rules/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-13T07:24:04+08:00"
   }
  ],
  "agenda": [
@@ -19122,7 +19314,7 @@
    "date": "2027-01-18",
    "court": "OCC",
    "title": "GENIUS Act 與 OCC 施行規則生效",
-   "note": "洗錢防制與制裁規則另訂。",
+   "note": "OCC 與 FDIC（91 FR 82356）施行規則同日生效；洗錢防制與制裁規則另訂。",
    "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
    "relatedId": "2026-10-21-fin-occ-genius-act-final-rule",
    "caseId": "genius-act-implementation"
@@ -19821,7 +20013,7 @@
    "nameOriginal": "Stablecoin supervision under MiCA",
    "caseRef": "Regulation (EU) 2023/1114",
    "summary": "MiCA 過渡期結束後，歐盟監理機關對穩定幣發行與相關服務採取具體監理措施。",
-   "status": "ESMA 要求 CASP 於 2027 年 1 月 8 日前處理不合規穩定幣曝險；EBA 將 USDC 列為重大電子貨幣代幣，11 月 12 日起雙重監理；執委會 12 月 10 日公布 MiCA 檢討諮詢意見摘要（335 份回覆），穩定幣付息、存款下限及多重發行意見分歧。"
+   "status": "ESMA 要求 CASP 於 2027 年 1 月 8 日前處理不合規穩定幣曝險；EBA 將 USDC 列為重大電子貨幣代幣，11 月 12 日起雙重監理；執委會 12 月 10 日公布 MiCA 檢討諮詢意見摘要（335 份回覆），穩定幣付息、存款下限及多重發行意見分歧。 歐洲銀行聯盟 Qivalis 12 月 8 日起分階段推出歐元 EMT EURqi，2027 年初公開上架。"
   },
   {
    "id": "eu-misp",
