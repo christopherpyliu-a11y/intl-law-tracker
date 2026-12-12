@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-12T07:24:42+08:00",
-  "lastRunLocal": "2026-12-12 07:24",
+  "lastRun": "2026-12-12T23:27:08+08:00",
+  "lastRunLocal": "2026-12-12 23:27",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（執法案件 1、政策動態 1）、亞太與其他 1（執法案件 1）"
+  "lastRunNote": "新增 4 則：歐盟 2（政策動態 2）、亞太與其他 2（立法動態 1、政策動態 1）"
  },
  "items": [
   {
@@ -12709,7 +12709,9 @@
     "EBA",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-10-fin-ec-mica-review-consultation-summary"
+   ],
    "sources": [
     {
      "label": "EBA 新聞稿",
@@ -15214,7 +15216,9 @@
     "EBA",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-10-fin-ec-mica-review-consultation-summary"
+   ],
    "sources": [
     {
      "label": "EBA 穩定幣市場發展報告全文（PDF）",
@@ -16774,7 +16778,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-12-02-fin-ecb-digital-euro-progress-report"
+    "2026-12-02-fin-ecb-digital-euro-progress-report",
+    "2026-12-11-fin-ecb-digital-euro-cryptoagility"
    ],
    "sources": [
     {
@@ -18607,6 +18612,248 @@
     }
    ],
    "addedAt": "2026-12-11T23:25:19+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-ec-mica-review-consultation-summary",
+   "court": "EU",
+   "kind": "政策動態",
+   "caseId": "mica-stablecoin-supervision",
+   "jurisdiction": "歐盟",
+   "outlet": "歐盟執委會（European Commission）",
+   "outletCode": "EC",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "歐盟執委會公布 MiCA 檢討目標性諮詢意見摘要，業界對穩定幣存款比例、利息禁令及多重發行看法分歧",
+   "shortTitle": "執委會公布 MiCA 檢討諮詢意見摘要",
+   "point": "收 335 份意見；穩定幣利息禁令、存款下限與多重發行看法分歧",
+   "titleOriginal": "Summary report of the targeted consultation on the review of the Regulation on Markets in Crypto-Assets (MiCA)",
+   "caseRef": "",
+   "tldr": "歐盟執委會整理了今年 5 月至 9 月 MiCA 檢討諮詢收到的意見。多數意見支持把集中式加密借貸納管、DeFi 以入口端為監理對象，但對穩定幣能否付息、準備金須存放銀行的比例及跨境多重發行，各方立場不一。摘要只反映意見，不代表執委會立場。",
+   "memo": "歐盟執委會於 2026 年 12 月 10 日公布《加密資產市場規則》（MiCA）檢討目標性諮詢之意見摘要報告。該諮詢期間為 2026 年 5 月 20 日至 9 月 30 日，共收 335 份問卷回覆。意見重點包括：對電子貨幣代幣準備資產之銀行存款最低比例多有質疑、穩定幣利息禁令存廢意見分歧、多數支持保留多重發行但強化防護措施、多數支持將集中式加密借貸納管，並主張 DeFi 監理應以使用入口為對象。報告明示僅彙整利害關係人意見，不代表執委會立場或政策選擇。",
+   "context": "MiCA 第 140 條等規定執委會應檢討該規則之施行情形並向歐洲議會及理事會提出報告，必要時附修法提案。執委會於 2026 年 5 月啟動目標性諮詢及公眾諮詢，EBA、ESMA、ECB 及 ESRB 等機關亦先後提出回應。\nEBA 於 11 月發布報告建議考慮將加密借貸納入 MiCA，並於 12 月初發布穩定幣市場發展報告，指 USDC 占歐盟可觀察 EMT 市值逾 95%。",
+   "facts": [
+    "摘要報告涵蓋 2026 年 5 月 20 日至 9 月 30 日之目標性諮詢，共 335 份問卷回覆。",
+    "回覆者組成：企業約 43.3%、業界公會約 23.6%、公部門約 10.1%、個人約 7.5%、學術界約 5.7%、非政府組織約 4.2%；約 73.4% 來自歐盟境內。",
+    "報告註明另收到逾 25,000 份以制式信函主張開放穩定幣付息之意見，部分內容高度雷同，執委會已將此情形納入考量。",
+    "報告聲明僅彙整利害關係人意見，不代表執委會立場或未來政策選擇。"
+   ],
+   "issues": [
+    "電子貨幣代幣準備資產應存放銀行之固定最低比例（30%／60%）是否改採風險基礎之流動性架構。",
+    "穩定幣利息禁令應否維持或附條件放寬。",
+    "MiCA 是否允許歐盟與第三國之多重發行。",
+    "DeFi 及加密借貸應如何納入監理範圍。"
+   ],
+   "holding": "・範圍：混合型代幣、治理代幣、包裝資產、流動質押代幣、代幣化基金及孳息型穩定幣等邊界案例仍有不確定性，多數要求 ESMA 提供更多指引及問答。\n・穩定幣：多數認為其最大潛力在跨境支付及代幣化證券結算；固定銀行存款下限廣受質疑；重大代幣門檻中 50 億歐元標準被點名可能調高；利息禁令方面，銀行與監理機關傾向維持，加密及金融科技業者主張在防護措施下放寬；表態者多數支持保留多重發行並強化防護。\n・CASP：多數反映第三國未經許可業者招攬歐盟客戶，要求強化主管機關及 ESMA 權限（含封鎖網站、公開名冊）並釐清反向招攬。\n・DeFi：主要疑慮為智慧合約漏洞、治理集中及救濟不足；多數主張以使用入口而非協定本身為監理對象。\n・質押與借貸：質押意見分歧；較明確多數支持規範集中式、託管型及中介型加密借貸。\n・其他：多數反對另訂 NFT 專法；預測市場及永續期貨符合衍生性商品者傾向適用 MiFID；代幣化存款無須新制；廣泛支持歐盟就代幣之私法效力及準據法另訂規則。",
+   "significance": "摘要顯示 MiCA 修法之主要爭點集中於穩定幣準備資產、付息及多重發行，以及加密借貸與 DeFi 之納管方式。依 BeInCrypto 報導，執委會須於 2027 年 6 月 30 日前提出 MiCA 施行報告並得附修法提案，後續應觀察執委會報告是否採納 EBA、ESRB 等機關之建議。",
+   "editorNote": "本網頁助理 註：摘要報告 PDF 本文未載明發布日期，發布日 12 月 10 日係依 BeInCrypto 報導（其引用執委會新聞頁面，該頁本網頁助理未能開啟）；執委會提出報告之期限亦依該報導，未與法條核對。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "DeFi",
+    "MiCA",
+    "歐盟執委會",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-25-fin-eba-stablecoins-defi-report",
+    "2026-12-02-fin-eba-stablecoin-market-developments-report"
+   ],
+   "sources": [
+    {
+     "label": "歐盟執委會 MiCA 檢討諮詢意見摘要報告全文（PDF）",
+     "url": "https://finance.ec.europa.eu/document/download/998f4e33-4be3-406e-a322-aad52bc5cc0d_en?filename=2026-mica-review-targeted-summary-of-responses_en_1.pdf",
+     "official": true
+    },
+    {
+     "label": "BeInCrypto 報導",
+     "url": "https://beincrypto.com/dollar-stablecoins-eu-survey-mica-usdc/",
+     "official": false
+    },
+    {
+     "label": "Behind Fintech 每日彙整（12 月 11 日）",
+     "url": "https://behindfintech.substack.com/p/behind-fintech-daily-11-december",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T23:27:08+08:00"
+  },
+  {
+   "id": "2026-12-11-fin-ecb-digital-euro-cryptoagility",
+   "court": "ECB",
+   "kind": "政策動態",
+   "caseId": "eurosystem-digital-euro-tokenisation",
+   "jurisdiction": "歐盟",
+   "outlet": "路透社（Reuters，經 Euronext 轉載）",
+   "outletCode": "RTRS",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-11",
+   "importance": 1,
+   "author": "",
+   "title": "歐洲央行執行委員 Cipollone：數位歐元將自始具抗量子防護，並研議「密碼敏捷」架構",
+   "shortTitle": "ECB 研議數位歐元密碼敏捷架構",
+   "point": "Cipollone 稱法律約 4 至 6 個月生效，2027 年 9 月試行、2029 年全面推出",
+   "titleOriginal": "ECB considers 'cryptographic agility' to protect digital euro",
+   "caseRef": "",
+   "tldr": "依路透社報導，歐洲央行執行委員 Cipollone 表示，數位歐元一開始就會採用能抵抗量子電腦破解的加密技術，並考慮把系統設計成可以經常、輕易更換加密演算法，以因應 AI 帶來的資安威脅。",
+   "memo": "依路透社 2026 年 12 月 11 日報導，歐洲央行執行理事會成員 Piero Cipollone 同日於米蘭一場會議中表示，數位歐元將自始採用抗量子加密，並研議「密碼敏捷」（cryptoagility）架構，使其資訊基礎設施得頻繁且簡便地更換加密演算法，以因應人工智慧使破解加密成為反覆發生之風險。其並表示，數位歐元立法經法律語文審查及歐洲議會、理事會通過後，約需四至六個月生效，試行階段預定 2027 年 9 月開始，全面推出預定 2029 年。",
+   "context": "歐盟理事會與歐洲議會於 2026 年 12 月 10 日就數位歐元及現金法償之單一貨幣法案包達成政治協議，文本尚待雙方正式通過。歐洲央行已就數位歐元準備階段之技術設計及支付標準進行多項工作。",
+   "facts": [
+    "報導日期：2026 年 12 月 11 日，路透社米蘭電。",
+    "Cipollone 表示數位歐元自始採抗量子加密，另研議密碼敏捷作為額外防護。",
+    "其稱立法生效約需四至六個月；試行階段預定 2027 年 9 月，全面推出預定 2029 年。",
+    "報導未載明會議名稱，亦未附歐洲央行講稿。"
+   ],
+   "issues": [
+    "央行數位貨幣如何因應 AI 及量子運算對加密技術之威脅。",
+    "數位歐元技術架構之演算法更替機制與治理。"
+   ],
+   "holding": "・數位歐元將自始採用抗量子加密。\n・歐洲央行研議密碼敏捷架構，使加密演算法得頻繁且容易更換。\n・Cipollone 指 AI 使破解加密保護演算法可能成為反覆發生之事件，系統須內建持續更新能力。\n・立法正式通過後約四至六個月生效；2027 年 9 月試行，2029 年全面推出。",
+   "significance": "顯示歐洲央行在立法政治協議達成後，開始公開數位歐元之資安設計方向；後續應觀察歐洲議會及理事會正式通過法案之時程，以及歐洲央行是否就試行階段發布技術文件。",
+   "editorNote": "本網頁助理 註：本則依路透社報導（經 Euronext 轉載），本網頁助理未能找到歐洲央行官方講稿；其他報導另稱試行為期 12 個月、於 2027 年下半年進行，與本報導所稱 9 月開始尚屬相符。",
+   "tags": [
+    "數位歐元",
+    "CBDC",
+    "資訊安全",
+    "人工智慧",
+    "歐洲央行",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-03-fin-ecb-epc-digital-euro-standards"
+   ],
+   "sources": [
+    {
+     "label": "路透社報導（Euronext 轉載）",
+     "url": "https://live.euronext.com/en/financial-news/ecb-considers-cryptographic-agility-protect-digital-euro",
+     "official": false
+    },
+    {
+     "label": "路透社報導（The Star 轉載）",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/11/ecb-considers-039cryptographic-agility039-to-protect-digital-euro",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導",
+     "url": "https://wisevoter.com/world/2026/12/12/ecb-cryptoagility-digital-euro-design",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T23:27:08+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-canada-c31-senate-carf",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "加拿大",
+   "outlet": "加拿大國會（LEGISinfo）",
+   "outletCode": "PARL-CA",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "",
+   "title": "加拿大參議院三讀通過 C-31 號預算施行法案，依報導納入加密資產申報框架（CARF）",
+   "shortTitle": "加拿大參院通過含 CARF 之預算法案",
+   "point": "12 月 9 日以 68 比 13 三讀未修正通過，待御准；CARF 依報導自 2027 年適用",
+   "titleOriginal": "Bill C-31, Budget 2025 Implementation Act, No. 2",
+   "caseRef": "Bill C-31 (45-1)",
+   "tldr": "加拿大參議院通過第二部 2025 年預算施行法案，只差御准即成為法律。依整理網站說明，法案要求加密資產服務業者依 OECD 的 CARF 標準，自 2027 年起每年向稅務機關申報客戶交易資訊。",
+   "memo": "加拿大參議院於 2026 年 12 月 9 日三讀通過 C-31 號法案（Budget 2025 Implementation Act, No. 2），國家財政委員會同日提出未修正之審查報告，法案現待御准。依 cryptoregulations.net 整理，該法案要求加密資產服務提供者依經濟合作暨發展組織《加密資產申報框架》（CARF）自 2027 曆年起申報，年度申報應於翌年 5 月 2 日前提出。",
+   "context": "CARF 為 OECD 制定之加密資產稅務資訊申報及自動交換標準，多國承諾自 2027 年起蒐集資料、2028 年起交換。C-31 為施行 2025 年 11 月 4 日預算案之第二部法案，眾議院已於 2026 年 11 月 30 日三讀通過。加拿大另以《穩定幣法》建立穩定幣監理制度，財政部已預告其子法草案。",
+   "facts": [
+    "C-31 全名為施行 2025 年 11 月 4 日預算部分條文之第二部法律，由財政部長提出。",
+    "眾議院 2026 年 11 月 30 日三讀通過（168 比 153）。",
+    "參議院國家財政委員會 2026 年 12 月 9 日提出未修正報告，參議院同日三讀通過；依 cryptoregulations.net，票數為 68 比 13。",
+    "LEGISinfo 顯示法案狀態為待御准。"
+   ],
+   "issues": [
+    "加密資產服務業者之稅務申報義務範圍及與 OECD CARF 之一致性。"
+   ],
+   "holding": "・C-31 經參議院三讀未修正通過，待御准。\n・依 cryptoregulations.net，加密資產服務提供者須依 CARF 自 2027 曆年起申報，年度申報於 5 月 2 日前提出。",
+   "significance": "法案經御准後，加拿大加密資產業者須於 2027 年起建置 CARF 客戶盡職調查及申報系統，與其他採行 CARF 之法域同步。",
+   "editorNote": "本網頁助理 註：LEGISinfo 頁面僅載法案名稱及審議階段，CARF 相關內容及參議院票數取自 cryptoregulations.net 整理，本網頁助理未核對法案條文及參議院議事錄。",
+   "tags": [
+    "加密資產",
+    "稅務申報",
+    "CARF",
+    "加拿大國會",
+    "加拿大"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "加拿大國會 LEGISinfo 法案頁面（C-31）",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "official": true
+    },
+    {
+     "label": "加拿大參議院議事錄（2026 年 12 月 9 日）",
+     "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/112jr_2026-12-09-e",
+     "official": true
+    },
+    {
+     "label": "cryptoregulations.net 整理",
+     "url": "https://cryptoregulations.net/news",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T23:27:08+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-nz-fma-custody-review",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "紐西蘭",
+   "outlet": "紐西蘭金融市場管理局（FMA）",
+   "outletCode": "FMA-NZ",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "",
+   "title": "紐西蘭金融市場管理局完成資產保管法制檢討，指支付及數位資產保管活動存在監理缺口",
+   "shortTitle": "紐西蘭 FMA 促強化資產保管法制",
+   "point": "收 30 份意見，指現制零散不一，支付與數位資產保管多未受規範",
+   "titleOriginal": "FMA identifies need for stronger, more streamlined custody settings",
+   "caseRef": "",
+   "tldr": "紐西蘭金融市場管理局檢討客戶資產保管的法規後認為，現行制度太寬鬆、零散，而且支付服務和數位資產衍生的新型保管活動大多沒被規範，支持進一步修法強化。",
+   "memo": "紐西蘭金融市場管理局（FMA）於 2026 年 12 月 9 日公布客戶資產保管法制檢討之意見回饋報告。FMA 於 2026 年 6 月諮詢，收 30 份意見，認定現行保管法制屬低度監理且複雜、零散、不一致，並指出支付及數位資產發展所生之新型保管活動鮮受現行規範涵蓋。FMA 支持進一步強化並簡化相關規範，惟具體修正內容尚待研議，未提出時程。",
+   "context": "紐西蘭之客戶資產保管規範散見於多部金融市場法規，大型機構保管業者多位於境外。FMA 於 2026 年 6 月就保管法制及實務進行諮詢。",
+   "facts": [
+    "FMA 於 2026 年 12 月 9 日發布新聞稿及《Submissions report: Review of law and practices relating to custody of assets》。",
+    "2026 年 6 月之諮詢共收 30 份意見。",
+    "FMA 法務長 Liam Mason 指出，KiwiSaver 等資產多由少數機構保管業者保管，其中許多位於境外且在紐西蘭大致未受監理。"
+   ],
+   "issues": [
+    "數位資產及支付服務之保管活動應否及如何納入保管監理。",
+    "境外批發保管業者之監理與系統性風險。"
+   ],
+   "holding": "・現行保管法制被評為低度監理、複雜、零散且不一致。\n・意見指向簡化制度、提升透明度與問責、強化保管人義務，並處理支付服務及數位資產相關缺口。\n・FMA 支持進一步工作，具體修正尚待研議。",
+   "significance": "紐西蘭尚無完整之數位資產保管監理制度，本次檢討可能成為後續將數位資產保管納管之基礎；應觀察 FMA 或政府是否提出具體修法建議。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟 FMA 官網頁面，內容依 mediarelease.co 轉載之 FMA 新聞稿全文；新聞稿列明之 FMA 官網網址列為第一來源。",
+   "tags": [
+    "數位資產",
+    "資產保管",
+    "支付服務",
+    "紐西蘭 FMA",
+    "紐西蘭"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "FMA 新聞稿頁面",
+     "url": "https://www.fma.govt.nz/news/all-releases/media-releases/fma-identifies-need-for-stronger-more-streamlined-custody-settings/",
+     "official": true
+    },
+    {
+     "label": "FMA 新聞稿全文（mediarelease.co 轉載）",
+     "url": "https://mediarelease.co/nz/mr03658-fma-identifies-need-for-stronger-more-09122026.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T23:27:08+08:00"
   }
  ],
  "agenda": [
@@ -19574,7 +19821,7 @@
    "nameOriginal": "Stablecoin supervision under MiCA",
    "caseRef": "Regulation (EU) 2023/1114",
    "summary": "MiCA 過渡期結束後，歐盟監理機關對穩定幣發行與相關服務採取具體監理措施。",
-   "status": "ESMA 要求 CASP 於 2027 年 1 月 8 日前處理不合規穩定幣曝險；EBA 將 USDC 列為重大電子貨幣代幣，11 月 12 日起雙重監理。 EBA 11 月 25 日發布穩定幣於 DeFi 運用報告，建議執委會評估 CASP 介接 DeFi 借貸之要求並考慮將加密借貸納入 MiCA。"
+   "status": "ESMA 要求 CASP 於 2027 年 1 月 8 日前處理不合規穩定幣曝險；EBA 將 USDC 列為重大電子貨幣代幣，11 月 12 日起雙重監理；執委會 12 月 10 日公布 MiCA 檢討諮詢意見摘要（335 份回覆），穩定幣付息、存款下限及多重發行意見分歧。"
   },
   {
    "id": "eu-misp",
@@ -19607,7 +19854,7 @@
    "nameOriginal": "Digital euro; Pontes and Appia",
    "caseRef": "",
    "summary": "歐元體系推動數位歐元立法與試點，並以 Pontes、Appia 建構代幣化交易的央行貨幣結算基礎設施。",
-   "status": "歐盟理事會與歐洲議會 12 月 10 日就單一貨幣法案包（數位歐元及現金法償）達成政治協議，文本待雙方正式通過，首次發行時程由歐洲央行決定；歐洲央行 12 月 2 日進度報告規劃 2027 年下半年與 36 家支付業者試行，12 月 3 日與 EPC 簽署備忘錄沿用其支付標準；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施），11 月 24 日發布代幣化參考模型。"
+   "status": "歐盟理事會與歐洲議會 12 月 10 日就單一貨幣法案包（數位歐元及現金法償）達成政治協議，文本待雙方正式通過；依路透社報導，Cipollone 12 月 11 日稱法律約 4 至 6 個月後生效，2027 年 9 月試行、2029 年全面推出；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施）。"
   },
   {
    "id": "uk-cryptoasset-regime",
