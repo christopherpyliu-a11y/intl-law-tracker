@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-12T23:15:08+08:00",
-  "lastRunLocal": "2026-12-12 23:15",
+  "lastRun": "2026-12-13T07:08:41+08:00",
+  "lastRunLocal": "2026-12-13 07:08",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：中國 1（評論 1）"
+  "lastRunNote": "新增 1 則：印度 1（政府措施 1）"
  },
  "items": [
   {
@@ -11111,7 +11111,8 @@
    "related": [
     "2026-11-20-tnr-nikhil-gupta-sentenced-235-months",
     "2026-10-29-tnr-surrey-sikh-activist-arson",
-    "2026-12-11-tnr-modi-canada-visit-nijjar"
+    "2026-12-11-tnr-modi-canada-visit-nijjar",
+    "2026-12-12-tnr-carney-modi-ottawa-sikh-protest"
    ],
    "sources": [
     {
@@ -11291,7 +11292,8 @@
    ],
    "related": [
     "2026-12-10-tnr-groups-urge-carney-confront-modi",
-    "2026-11-20-tnr-nikhil-gupta-sentenced-235-months"
+    "2026-11-20-tnr-nikhil-gupta-sentenced-235-months",
+    "2026-12-12-tnr-carney-modi-ottawa-sikh-protest"
    ],
    "sources": [
     {
@@ -11424,6 +11426,74 @@
     }
    ],
    "addedAt": "2026-12-12T07:15:18+08:00"
+  },
+  {
+   "id": "2026-12-12-tnr-carney-modi-ottawa-sikh-protest",
+   "court": "IN",
+   "kind": "政府措施",
+   "caseId": "",
+   "jurisdiction": "加拿大",
+   "outlet": "加拿大通訊社（經 CP24 刊載）；半島電視台",
+   "outletCode": "CP",
+   "date": "2026-12-12",
+   "eventDate": "2026-12-12",
+   "importance": 1,
+   "author": "",
+   "title": "加拿大與印度於渥太華完成全面經濟夥伴協定談判並簽署國防合作協議；兩國總理公開發言未提 Nijjar 案，錫克團體於國會山莊抗議、社群稱有「背叛感」",
+   "shortTitle": "加印完成貿易談判 錫克團體抗議",
+   "point": "公開發言未提 Nijjar 案或跨國鎮壓；錫克社群稱未究責即修好令人有「背叛感」",
+   "titleOriginal": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa; 'Sense of betrayal' for some Sikhs as Canada seeks to improve India ties",
+   "caseRef": "",
+   "tldr": "印度總理莫迪 12 月 12 日在渥太華與加拿大總理卡尼會面，兩國宣布完成貿易協定談判、簽署國防與創新合作協議。依報導，兩人公開發言沒有提到 2023 年錫克運動者 Nijjar 遭殺害案或跨國鎮壓；錫克團體在國會山莊抗議，部分社群成員說政府未追究責任就修好，讓他們有被背叛的感覺。",
+   "memo": "依加拿大通訊社 2026 年 12 月 12 日報導，加拿大總理卡尼與印度總理莫迪於同日在渥太華會晤，宣布完成全面經濟夥伴協定（CEPA）談判，並簽署國防產業及創新合作協議；報導所載兩國領袖公開發言未提及外國干預、跨國鎮壓或 2023 年 Hardeep Singh Nijjar 遭殺害案，錫克團體於國會山莊抗議。依半島電視台同日報導，加拿大世界錫克組織法律顧問 Balpreet Singh 等人稱未究責即改善關係令社群有「背叛感」，逾 60 個團體曾於 12 月 8 日聯名要求印度先行負責；印度一貫否認涉案。",
+   "context": "錫克運動者 Hardeep Singh Nijjar 2023 年 6 月在卑詩省素里遭槍殺，時任總理杜魯道同年 9 月在國會表示有可信指控連結印度政府人員，印度否認，兩國關係一度降至谷底、貿易談判中斷。\n卡尼上任後自 2025 年 6 月邀莫迪出席 G7 起修復關係，並於 2026 年 3 月訪問新德里。本站 12 月 10、11 日已收錄民團促卡尼就跨國鎮壓質問莫迪，以及莫迪抵加訪問的報導。",
+   "facts": [
+    "依加拿大通訊社，加印兩國 12 月 12 日（週六）完成全面經濟夥伴協定談判，卡尼稱協定將降低或取消逾 95% 貿易的關稅。",
+    "兩國另簽署國防產業合作（涵蓋國防交易所需的資訊安全交換）及聯合人才與創新策略協議。",
+    "卡尼稱兩國正為「世代相傳的深度戰略夥伴關係」奠基；莫迪感謝卡尼邀請。加拿大通訊社報導所載公開發言未涉及外國干預或 Nijjar 案。",
+    "加拿大通訊社報導指錫克團體在國會山莊舉行「規模可觀」的抗議，未載人數與主辦者。",
+    "依半島電視台，加拿大世界錫克組織法律顧問 Balpreet Singh 稱社群有「背叛感」，並表示貿易之外國家安全與主權不能被忽視；素里 Guru Nanak 錫克廟秘書長 Bhupinder Singh Hothi 要求加拿大政府究責。",
+    "依半島電視台，加拿大全國穆斯林委員會 Steven Zhou 主張對印度人民黨政府相關人士實施制裁；前卑詩省省長 Ujjal Dosanjh 則稱反彈來自「少數發聲者」。",
+    "依半島電視台，逾 60 個團體於 12 月 8 日聯名致函，要求在強化關係前先讓印度負責。"
+   ],
+   "issues": [
+    "居住國與被指控從事跨國鎮壓的國家恢復經貿與國防合作時，是否及如何以問責或停止相關活動為條件。",
+    "政府未公開處理跨國鎮壓議題，對受影響僑民社群的信任與保護有何影響。"
+   ],
+   "holding": "・加拿大與印度：完成全面經濟夥伴協定談判，簽署國防與創新合作協議；報導所載公開發言未提跨國鎮壓。\n・錫克及其他社群團體：於國會山莊抗議，稱未究責即修好令人有「背叛感」，部分團體主張制裁。\n・支持者：前卑詩省省長 Dosanjh 稱反對聲音屬少數。\n・印度：一貫否認涉及 Nijjar 案。",
+   "significance": "兩國關係正常化已進入簽約階段，Nijjar 案在加拿大的刑事程序與加拿大安全情報局對印度的威脅評估，將是觀察加方是否仍追究跨國鎮壓的指標；後續可留意國會或公民團體是否要求公開會談中有關安全議題的內容。",
+   "editorNote": "本網頁助理 註：本則依加拿大通訊社（經 CP24 刊載）及半島電視台報導；CBC 相關報導無法讀取。兩則報導均未說明卡尼與莫迪閉門會談是否討論外國干預或跨國鎮壓，亦未載印度政府就本次抗議的回應。CP24 頁面所示首次發布時間與更新時間不一致，本站以 12 月 12 日為發布日期。",
+   "tags": [
+    "跨國鎮壓",
+    "印度",
+    "加拿大",
+    "錫克",
+    "Nijjar 案",
+    "外國干預",
+    "莫迪"
+   ],
+   "related": [
+    "2026-12-11-tnr-modi-canada-visit-nijjar",
+    "2026-12-10-tnr-groups-urge-carney-confront-modi"
+   ],
+   "sources": [
+    {
+     "label": "加拿大通訊社報導（CP24 刊載）",
+     "url": "https://www.cp24.com/local/toronto/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/",
+     "official": false
+    },
+    {
+     "label": "半島電視台報導",
+     "url": "https://aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties",
+     "official": false
+    },
+    {
+     "label": "加拿大通訊社報導（Lethbridge Herald 刊載）",
+     "url": "https://lethbridgeherald.com/news/national-news/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-13T07:08:41+08:00"
   }
  ],
  "agenda": [
