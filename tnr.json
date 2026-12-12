@@ -1,13 +1,90 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-12T07:15:18+08:00",
-  "lastRunLocal": "2026-12-12 07:15",
+  "lastRun": "2026-12-12T23:15:08+08:00",
+  "lastRunLocal": "2026-12-12 23:15",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：俄羅斯 1（政府措施 1）、伊朗 1（倡議 1）"
+  "lastRunNote": "新增 1 則：中國 1（評論 1）"
  },
  "items": [
+  {
+   "id": "2026-12-12-tnr-ethnic-unity-law-diaspora-coalition",
+   "court": "CN",
+   "kind": "評論",
+   "caseId": "",
+   "jurisdiction": "台灣",
+   "outlet": "The Diplomat（Charter97.org 編譯轉載）",
+   "outletCode": "",
+   "date": "2026-12-12",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Illia Kravets（Charter97.org，編譯自 The Diplomat）",
+   "title": "評論：中國《民族團結進步促進法》第 63 條域外條款反促藏、維、蒙、港、台及民運團體聯合因應，台北雪域論壇提出監測與通報計畫",
+   "shortTitle": "評論：民族團結法促海外群體結盟",
+   "point": "雪域論壇與會者議定監測法律執行、建安全通報管道，並促各國審慎對待中方引渡請求",
+   "titleOriginal": "China's Law Targeting Ethnic Minorities Has United Beijing's Opponents（原刊 The Diplomat：China's 'Ethnic Unity' Law Is Uniting the Very Groups It Wants to Suppress）",
+   "caseRef": "",
+   "tldr": "一篇刊於 The Diplomat、12 月 12 日由 Charter97 編譯轉載的分析指出，中國《民族團結進步促進法》第 63 條宣稱可追究境外個人與組織的責任，結果反而讓藏人、維吾爾人、蒙古人、港人、中國民運人士與台灣人開始協調行動。文章說，11 月下旬在台北舉行的雪域論壇上，與會者同意一起監測這部法律怎麼被執行、加強數位安全、建立安全的威脅通報管道，並呼籲各國審慎處理北京的引渡與遣返請求。",
+   "memo": "依 Charter97.org 2026 年 12 月 12 日編譯轉載 The Diplomat 之分析文章，中國《民族團結進步促進法》第 63 條規定境外組織及個人從事經北京認定破壞民族團結或製造分裂之行為者應負法律責任，作者認為此域外條款促使藏人、維吾爾人、蒙古人、港人、中國民運人士及台灣人協調因應；2026 年 11 月下旬於台北舉行之雪域論壇與會者議定監測該法執行、強化數位安全、建立威脅通報安全管道，並呼籲各國審慎處理北京之引渡及遣返請求，要求廢止該法。文章未載中國政府回應。",
+   "context": "《民族團結進步促進法》2026 年 3 月 12 日通過、7 月 1 日施行；第 63 條規定境外組織與個人從事破壞民族團結等行為須負法律責任，被批評為跨國鎮壓的法律工具。\n「雪域論壇 2026——尋找共同點」由達賴喇嘛西藏宗教基金會主辦，2026 年 11 月 22 日至 23 日在國立政治大學舉行；陸委會主委邱垂正、台灣民主基金會副執行長陳婉宜（Tsuni Cheng）、藏人行政中央新聞與國際關係部秘書長 Karma Rinchen 等人出席。\n美國等 13 國 12 月在聯大第三委員會的聯合聲明亦關切該法域外條款恐助長跨國鎮壓。",
+   "facts": [
+    "依 Charter97 編譯之 The Diplomat 文章，第 63 條使北京主張可對居住於其他國家者適用該法。",
+    "文章稱，藏人、維吾爾人、蒙古人、港人、中國民運人士與台灣人代表 11 月下旬於台北雪域論壇會面，過去此類會議多以西藏議題為主。",
+    "依該文，與會者議定：監測該法的執行、強化數位安全、建立通報威脅的安全管道，並促請各國政府審慎對待北京的引渡與遣返請求；與會者並要求廢止該法，主張北京無權在境外適用其法律。",
+    "藏人行政中央網站報導，主辦方代表格桑堅參（Kelsang Gyaltsen Bawa）批評以立法包裝壓迫政策；陳婉宜稱條文模糊且由北京獨攬解釋權，可能使研究者、記者與海外社群自我審查。",
+    "依 2026 年 11 月 23 日 Yahoo 奇摩新聞刊出之報導（記者廖珉朔），中國異議人士張毅 7 月 1 日在拉薩因向藏人展示達賴喇嘛照片被拘、後以涉嫌「煽動分裂國家」被捕；其子張弘遠在論壇上稱，國保人員多次要求其在中國的叔叔停止向海外傳遞案情，並警告可能危及叔叔及其子女。",
+    "文章未舉出依第 63 條在境外追訴的具體個案，亦未載中國政府回應。"
+   ],
+   "issues": [
+    "國內法明文規定域外適用以追究海外批評者，是否構成跨國鎮壓的法制化。",
+    "東道國如何審查中國以此類法律為據提出的引渡、遣返或司法協助請求。",
+    "受影響的海外群體如何建立跨族群的監測與威脅通報機制。"
+   ],
+   "holding": "・作者論點：第 63 條原意在嚇阻海外批評，實際效果卻是讓過去各自行動的藏、維、蒙、港、台及民運團體形成共同陣線。\n・雪域論壇的共同行動：監測法律執行、數位安全、建立安全通報管道、促各國審慎處理北京引渡與遣返請求。\n・訴求：廢止該法，北京無權域外適用其法律。",
+   "significance": "此文將台北雪域論壇的成果放在國際脈絡下解讀，顯示《民族團結進步促進法》域外條款已成為海外受影響群體與台灣政府共同關注的焦點。後續應注意是否出現依第 63 條對境外人士立案或通緝的首例，以及各國在引渡審查中如何看待此法。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。本網頁助理 註：The Diplomat 原文本網頁助理未能直接開啟，摘要依 Charter97.org 編譯版本，原文作者姓名未經查證；論壇日期與與會者發言依藏人行政中央網站，張弘遠所述依 Yahoo 奇摩新聞 11 月 23 日報導，均屬當事人陳述，未經官方證實。陸委會主委邱垂正在同一論壇的發言另見本站 2026-11-22 條目。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "民族團結進步促進法",
+    "域外效力",
+    "西藏",
+    "維吾爾",
+    "南蒙古",
+    "香港",
+    "家屬施壓",
+    "雪域論壇"
+   ],
+   "related": [
+    "2026-11-22-tnr-mac-chiu-ethnic-unity-law",
+    "2026-12-06-tnr-un-13-states-china-statement"
+   ],
+   "sources": [
+    {
+     "label": "Charter97.org 編譯原文",
+     "url": "https://charter97.org/en/news/2026/12/12/708730",
+     "official": false
+    },
+    {
+     "label": "The Diplomat 分析原文",
+     "url": "https://thediplomat.com/2026/12/chinas-ethnic-unity-law-is-uniting-the-very-groups-it-wants-to-suppress",
+     "official": false
+    },
+    {
+     "label": "藏人行政中央報導（雪域論壇開幕）",
+     "url": "https://tibet.net/snowland-forum-opens-in-taipei-with-warnings-over-chinas-ethnic-unity-law/",
+     "official": false
+    },
+    {
+     "label": "Yahoo 奇摩新聞報導（張弘遠談家屬遭施壓）",
+     "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E6%B0%91%E6%97%8F%E5%9C%98%E7%B5%90%E6%96%B0%E6%B3%95%E6%93%B4%E5%A4%A7%E5%A2%83%E5%A4%96%E7%AE%A1%E8%BD%84-%E6%B5%B7%E5%A4%96%E7%B6%AD%E6%AC%8A%E8%80%85%E6%8F%AD%E5%AE%B6%E5%B1%AC%E9%81%AD%E5%A8%81%E5%9A%87-090703509.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-12T23:15:08+08:00"
+  },
   {
    "id": "2026-12-07-tnr-thailand-kyaw-han-no-deportation",
    "court": "OTHER",
@@ -9232,7 +9309,8 @@
    ],
    "related": [
     "2026-11-17-tnr-canada-subcommittee-tibet-ethnic-unity-law",
-    "2026-12-06-tnr-un-13-states-china-statement"
+    "2026-12-06-tnr-un-13-states-china-statement",
+    "2026-12-12-tnr-ethnic-unity-law-diaspora-coalition"
    ],
    "sources": [
     {
@@ -10518,7 +10596,8 @@
    ],
    "related": [
     "2026-11-22-tnr-mac-chiu-ethnic-unity-law",
-    "2026-11-17-tnr-canada-subcommittee-tibet-ethnic-unity-law"
+    "2026-11-17-tnr-canada-subcommittee-tibet-ethnic-unity-law",
+    "2026-12-12-tnr-ethnic-unity-law-diaspora-coalition"
    ],
    "sources": [
     {
