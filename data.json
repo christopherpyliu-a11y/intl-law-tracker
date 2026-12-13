@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-13T22:57:01+08:00",
-  "lastRunLocal": "2026-12-13 22:57",
+  "lastRun": "2026-12-14T06:57:18+08:00",
+  "lastRunLocal": "2026-12-14 06:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態；法院官網與部落格首頁本次無法讀取，以新聞搜尋補查"
+  "lastRunNote": "新增 1 則：ICC 1（多數法院官網與部落格本次無法直接讀取，以新聞及網站搜尋補查）"
  },
  "items": [
   {
@@ -12633,7 +12633,8 @@
     }
    ],
    "related": [
-    "2026-12-09-icc-duterte-iglesias-ends-lerma"
+    "2026-12-09-icc-duterte-iglesias-ends-lerma",
+    "2026-12-11-icc-duterte-defence-opposes-late-evidence"
    ],
    "addedAt": "2026-12-11T07:01:46+08:00"
   },
@@ -13194,6 +13195,67 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-08-other-hrc-myanmar-special-session"
+   ]
+  },
+  {
+   "id": "2026-12-11-icc-duterte-defence-opposes-late-evidence",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "title": "杜特蒂辯方請求國際刑事法院審判分庭駁回檢方逾期追加的 10 項證據",
+   "shortTitle": "杜特蒂辯方反對檢方逾期追加證據",
+   "point": "辯方稱 10 項照片影像已逾 8 月 31 日提出期限，且與既有證據重複、來源鏈有疑",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – defence response opposing the Prosecution's request to add 10 items of evidence",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂的律師團請國際刑事法院審判分庭不要接受檢方新提出的 10 項證據（主要是犯罪現場照片與影片）。辯方認為檢方早已錯過提出期限，這些資料又和法院手上已有的照片重複，價值不大。分庭尚未裁定。",
+   "memo": "杜特蒂案辯護團隊於 2026 年 12 月 3 日向國際刑事法院審判分庭提出書狀（公開編修版於六日後公布），請求駁回檢方依法院規則第 35 條主張「例外情事」而逾期聲請追加之 10 項證據；理由為該等照片及影像係於控訴確認九個月後始取得、已逾 8 月 31 日證據清單提出期限，且與既有證據重複、證明價值有限並有保管鏈疑義，准予追加將不當損及被告程序權利。分庭尚未裁定。",
+   "context": "前菲律賓總統杜特蒂因「掃毒戰爭」期間的殺害行為，被控危害人類罪，國際刑事法院預審分庭確認控訴後，案件移由審判分庭審理。\n審判的第一階段已於 12 月 10 日結束年終休庭，檢方至此傳喚五名證人，預定 2027 年 1 月 12 日續審（見本站前則）。審判分庭先前已就證據提出設定期限，並提醒雙方避免重複或無關的證據。",
+   "facts": [
+    "檢方聲請追加 10 項證據，主要為據稱拍攝犯罪現場的照片與影片，用以佐證目擊約十年前殺害事件的證人證詞。",
+    "檢方援引法院規則（Regulations of the Court）第 35 條，主張有例外情事，請求延長期限。",
+    "辯方（首席律師 Peter Haynes）於 2026 年 12 月 3 日提出反對書狀，公開編修版於六日後公布。",
+    "據報導，原始證人與證據清單的提出期限為 8 月 31 日；辯方稱檢方在控訴確認九個月後才取得這批資料，且早在五年多前即知悉相關資訊。"
+   ],
+   "issues": [
+    "檢方逾越證據提出期限後，是否符合法院規則第 35 條「例外情事」而得延長期限",
+    "追加證據是否與既有證據重複、具證明價值，及保管鏈瑕疵對真實性與可靠性的影響",
+    "准予追加是否對被告依羅馬規約第 67 條享有的公正審判及準備辯護權利造成不當損害"
+   ],
+   "holding": "・辯方主張檢方援引第 35 條「並不恰當」，期限早已屆滿。\n・辯方稱該批資料年代久遠，與法院已有的 40 張照片重複，對紀錄沒有增益。\n・辯方另指出資料的保管鏈存在問題，影響其真實性與可靠性；逾期追加將使被告的程序權利受到不當損害。\n・辯方請求審判分庭駁回檢方聲請。截至報導時，分庭尚未作出裁定。",
+   "significance": "此爭點涉及審判進行中追加證據的時限控管，審判分庭先前已因審理進度問題要求雙方提出切實的詰問時間估計。分庭如何裁定，將影響 1 月 12 日續審後檢方舉證的範圍。依報導，辯方預期可至 2027 年底準備其辯護。",
+   "editorNote": "本網頁助理 註：本則依 Daily Tribune 兩篇報導撰寫，未能取得國際刑事法院公開的書狀原文，書狀編號及檢方聲請日期均無法核實。報導另稱檢方係於「審判前不到一週」提出聲請，與審判開始時間的關係不明，本則未採。以下為本網頁助理補充，非來源內容：第 67 條係作為相關權利依據之補充說明，報導未引述條號。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "證據",
+    "審判程序"
+   ],
+   "sources": [
+    {
+     "label": "Daily Tribune 報導：辯方反對檢方逾期追加證據",
+     "url": "https://tribune.net.ph/2026/12/11/digongs-camp-opposes-new-evidence-by-icc-prosecutors-months-past-deadline",
+     "official": false
+    },
+    {
+     "label": "Daily Tribune 報導（續）",
+     "url": "https://tribune.net.ph/2026/12/11/digongs-counsel-nixes-fresh-evidence",
+     "official": false
+    },
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012289/rodrigo-duterte-camp-urges-icc-drop-prosecution-s-bid-for-10-new-evidence-items/story/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-14T06:57:18+08:00",
+   "related": [
+    "2026-12-10-icc-duterte-go-recess"
    ]
   }
  ],
