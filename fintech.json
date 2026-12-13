@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-13T07:24:04+08:00",
-  "lastRunLocal": "2026-12-13 07:24",
+  "lastRun": "2026-12-13T23:24:28+08:00",
+  "lastRunLocal": "2026-12-13 23:24",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 1（法規發布 1）、歐盟 1（政策動態 1）、英國 1（政策動態 1）"
+  "lastRunNote": "新增 1 則：歐盟 1（研究報告 1）"
  },
  "items": [
   {
@@ -15217,7 +15217,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-12-10-fin-ec-mica-review-consultation-summary"
+    "2026-12-10-fin-ec-mica-review-consultation-summary",
+    "2026-12-03-fin-eba-innovation-trends-factsheet-ai"
    ],
    "sources": [
     {
@@ -16838,7 +16839,9 @@
     "ESMA",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-03-fin-eba-innovation-trends-factsheet-ai"
+   ],
    "sources": [
     {
      "label": "EBA 會議頁面（DORA 監理兩週年）",
@@ -19046,6 +19049,75 @@
     }
    ],
    "addedAt": "2026-12-13T07:24:04+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-eba-innovation-trends-factsheet-ai",
+   "court": "EBA",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "outlet": "歐洲銀行管理局（EBA）",
+   "outletCode": "EBA",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "EBA 發布 2026 年創新趨勢概況：99% 歐盟銀行使用 AI，代幣化結算資產升溫，促即刻準備後量子密碼遷移",
+   "shortTitle": "EBA 創新趨勢：99% 銀行已用 AI",
+   "point": "較 2023 年增 26 個百分點，警示依賴少數非歐盟 AI 供應商並促準備後量子密碼",
+   "titleOriginal": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
+   "caseRef": "EBA Innovation Trends Factsheet 2026",
+   "tldr": "歐洲銀行管理局的年度調查顯示，歐盟與歐洲經濟區幾乎所有銀行都已使用人工智慧，代理式 AI 也開始出現；代幣化存款與電子貨幣代幣等代幣化結算資產受到更多關注。EBA 提醒銀行過度依賴少數（多為非歐盟）科技供應商的風險，並要求現在就開始準備因應量子運算的加密遷移。",
+   "memo": "歐洲銀行管理局（EBA）於 2026 年 12 月 3 日依其設立規則第 9 條第 2 項之市場與創新監測職權發布《2026 年創新趨勢概況》（Innovation Trends Factsheet），指出歐盟及歐洲經濟區銀行使用人工智慧之比例達 99%，較 2023 年增加 26 個百分點，主要用於客戶服務、聊天機器人、內部流程及資安，代理式 AI 已初步出現；銀行對少數非歐盟第三方供應商之依賴形成集中及依存風險。報告另指出代幣化存款、電子貨幣代幣等代幣化結算資產及 DeFi（含加密資產借貸）之參與增加，並促請銀行即刻著手準備後量子密碼遷移。",
+   "context": "EBA 依其設立規則（Regulation (EU) No 1093/2010）第 9 條第 2 項負有監測金融創新與市場發展之職責，並定期發布創新監測報告；2025 年曾發布 AI 於銀行及支付業應用之報告與創新監測報告。\n本份概況列入 EBA 2026 年工作計畫。同月 EBA 亦發布穩定幣市場發展報告，並有歐盟監理官表示 AI 業者可能納入 DORA 關鍵第三方服務提供者直接監理。",
+   "facts": [
+    "2026 年 12 月 3 日發布新聞稿及《2026 年創新趨勢概況》PDF。",
+    "歐盟／歐洲經濟區銀行使用 AI 之比例為 99%，較 2023 年增加 26 個百分點。",
+    "AI 主要用途包括客戶支援、聊天機器人、內部流程，並日益用於資安；代理式 AI 開始出現。",
+    "銀行日益依賴少數、多為非歐盟之第三方科技供應商。",
+    "代幣化結算資產（代幣化存款、電子貨幣代幣）動能增加；銀行參與 DeFi（含加密資產借貸）亦有增加。",
+    "EBA 邀請利害關係人透過指定表單回報新興創新應用及可能之監理障礙。"
+   ],
+   "issues": [
+    "銀行 AI 應用集中於少數非歐盟供應商，是否構成集中風險及營運韌性問題，並與 DORA 第三方風險管理之關係。",
+    "代幣化存款與電子貨幣代幣在 MiCA 與銀行法規下之定位及監理分工。",
+    "後量子密碼遷移之時程與監理期待。"
+   ],
+   "holding": "・AI 已成歐盟銀行業標準配備，使用比例 99%，代理式 AI 開始出現\n・對少數非歐盟科技供應商之依賴產生集中與依存風險\n・代幣化結算資產（代幣化存款、電子貨幣代幣）動能增強，銀行參與 DeFi 及加密資產借貸增加\n・銀行應即刻開始準備後量子密碼遷移\n・除後量子準備外，未提出正式監理建議；邀請業者回報監理障礙",
+   "significance": "本報告為 EBA 對歐盟銀行業科技應用之基準數據，可作為評估 AI 法、DORA 第三方風險及 MiCA 下代幣化結算資產監理之參考；後續可留意 EBA 是否就後量子密碼及 AI 集中風險發布具體監理指引。",
+   "editorNote": "本網頁助理 註：本則於 2026 年 12 月 3 日發布，先前各次更新未收錄，經 BBVA Research 2026 年 12 月 11 日週報提及後補錄；內容依 EBA 新聞稿整理，PDF 全文未逐頁核對。",
+   "tags": [
+    "人工智慧",
+    "代幣化",
+    "電子貨幣代幣",
+    "代幣化存款",
+    "DeFi",
+    "後量子密碼",
+    "EBA",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-02-fin-eba-stablecoin-market-developments-report",
+    "2026-12-02-fin-esas-dora-ai-providers-oversight"
+   ],
+   "sources": [
+    {
+     "label": "EBA 新聞稿",
+     "url": "https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+     "official": true
+    },
+    {
+     "label": "EBA 創新趨勢概況報告（PDF）",
+     "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
+     "official": true
+    },
+    {
+     "label": "BBVA Research 金融監理週報（2026 年 12 月 11 日）",
+     "url": "https://www.bbvaresearch.com/en/publicaciones/global-financial-regulation-weekly-update-december-11-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-13T23:24:28+08:00"
   }
  ],
  "agenda": [
