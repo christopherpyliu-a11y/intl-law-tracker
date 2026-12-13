@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-13T23:24:28+08:00",
-  "lastRunLocal": "2026-12-13 23:24",
+  "lastRun": "2026-12-14T07:23:09+08:00",
+  "lastRunLocal": "2026-12-14 07:23",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：歐盟 1（研究報告 1）"
+  "lastRunNote": "新增 1 則：美國 1（司法案件 1）"
  },
  "items": [
   {
@@ -16267,7 +16267,8 @@
    "related": [
     "2026-10-27-fin-cftc-sues-utah-prediction-markets",
     "2026-11-27-fin-utah-drops-kalshi-criminal-charges",
-    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+    "2026-12-08-fin-polymarket-us-sues-utah-first-amendment"
    ],
    "sources": [
     {
@@ -17723,7 +17724,8 @@
    ],
    "related": [
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
-    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition"
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+    "2026-12-08-fin-polymarket-us-sues-utah-first-amendment"
    ],
    "sources": [
     {
@@ -19118,6 +19120,84 @@
     }
    ],
    "addedAt": "2026-12-13T23:24:28+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-polymarket-us-sues-utah-first-amendment",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國猶他州",
+   "outlet": "Deseret News",
+   "outletCode": "DN",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "Polymarket US 營運公司 QCX 於猶他州聯邦地院起訴州檢察總長等官員，主張事件合約受憲法第一修正案保護並受商品交易法優先適用，請求禁止依州賭博法執法",
+   "shortTitle": "Polymarket US 起訴猶他州檢察總長",
+   "point": "12 月 8 日提告，主張事件合約價格屬受保護言論，並請求禁止依州賭博法執法",
+   "titleOriginal": "Polymarket makes free speech case against Utah's gambling laws; QCX LLC d/b/a Polymarket US v. Brown",
+   "caseRef": "No. 2:26-cv-01221 (D. Utah)",
+   "tldr": "預測市場 Polymarket 的美國公司被猶他州檢察總長警告可能遭民事或刑事追訴，只好先在猶他州封鎖選舉、文化和運動合約。它 12 月 8 日在聯邦法院反告州官員，除了主張聯邦商品交易法優先適用，還提出新論點：預測市場的價格是在傳遞資訊，屬於憲法保護的言論，州不能用賭博法限制。",
+   "memo": "依 Deseret News 2026 年 12 月 9 日及 RG 同年 12 月 10 日報導，以 Polymarket US 名義營業之 QCX LLC 於 2026 年 12 月 8 日向美國猶他州聯邦地方法院（No. 2:26-cv-01221）起訴猶他州檢察總長 Derek Brown 等四名官員（均以職務身分），主張州政府依州賭博法對其事件合約之執法威脅違反憲法第一修正案、州賭博定義有違正當程序之明確性要求，且受商品交易法優先適用，請求確認判決及初步與永久禁制令。猶他州檢察總長辦公室對該訴訟不予置評。",
+   "context": "預測市場業者在 CFTC 指定契約市場提供運動、選舉等事件合約，多州認為違反州賭博法。猶他州 2026 年 10 月對 Kalshi 提起民事訴訟及刑事追訴（刑事部分於 Kalshi 封鎖猶他州用戶後撤回）；CFTC 其後起訴猶他州，惟猶他州聯邦地院 Shelby 法官駁回 CFTC 之暫時限制令聲請（見本站條目）。\nCFTC 於 12 月 4 日通過事件合約公共利益認定最終規則，12 月 9 日刊登聯邦公報，2027 年 2 月 8 日生效。",
+   "facts": [
+    "依 Prediction News 及 RG 報導，原告為以 Polymarket US 名義營業之 QCX LLC，於 2026 年 12 月 8 日起訴。",
+    "依 RG 報導，被告為猶他州檢察總長 Derek Brown 及 Daniel Burton、Stewart Young、Douglas Crapo 三名副檢察總長，均以職務身分被訴；案號 2:26-cv-01221，由 Howard C. Nielson Jr. 法官承審。",
+    "依 RG 報導，訴狀稱與州檢察總長辦公室協商未果，並受民事或刑事執法威脅，Polymarket US 遂於猶他州對選舉、文化及運動合約實施地理封鎖。",
+    "依 RG 報導，訴狀稱相關合約係在 CFTC 指定契約市場掛牌交易。",
+    "依 Deseret News 報導，訴狀共 47 頁；猶他州檢察總長辦公室 12 月 9 日對該訴訟不予置評。"
+   ],
+   "issues": [
+    "預測市場之事件合約交易及其價格，是否構成受憲法第一修正案保護之言論？",
+    "猶他州賭博法對「賭博」之定義是否過於模糊而違反正當程序？",
+    "商品交易法是否優先排除州賭博法對 CFTC 指定契約市場事件合約之適用？"
+   ],
+   "holding": "・依 RG 報導，訴狀提出三項請求基礎：憲法第一修正案、模糊無效（正當程序）及商品交易法優先適用。\n・原告自稱為「發行者」，主張其產生之機率資訊及交易屬受保護之言論；依 Deseret News 引述，訴狀稱州之賭博管制權不包含貶損真實資訊產生之權力。\n・請求確認判決，並請求初步及永久禁制令，禁止被告依州賭博法對 Polymarket US 執法。",
+   "significance": "本案在既有之商品交易法優先適用爭議外，另以言論自由作為預測市場對抗州賭博法之論據，屬新的法律主張。猶他州聯邦地院先前已駁回 CFTC 之暫時限制令聲請，應留意原告是否聲請初步禁制令、州政府答辯，以及 CFTC 最終規則 2027 年 2 月 8 日生效後對各州訴訟之影響。",
+   "editorNote": "本網頁助理 註：本網頁助理未開啟訴狀全文及法院案卷，當事人、案號、承審法官及請求基礎取自 Deseret News、Prediction News 及 RG 報導；Deseret News 未載明原告法人名稱。以下為本網頁助理補充，非來源內容：起訴日係依 Deseret News 所稱「週二」及其他報導所載推定為 12 月 8 日。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "Polymarket",
+    "猶他州",
+    "第一修正案",
+    "優先適用",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-04-fin-utah-court-denies-cftc-tro",
+    "2026-12-09-fin-cftc-prediction-rule-federal-register"
+   ],
+   "sources": [
+    {
+     "label": "CourtListener 案卷（QCX LLC d/b/a Polymarket US v. Brown）",
+     "url": "https://www.courtlistener.com/docket/75477085/qcx-llc-dba-polymarket-us-v-brown/",
+     "official": false
+    },
+    {
+     "label": "起訴狀全文（PDF，CourtListener 存檔）",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.169318/gov.uscourts.utd.169318.1.0.pdf",
+     "official": false
+    },
+    {
+     "label": "Deseret News 報導",
+     "url": "https://www.deseret.com/utah/2026/12/09/polymarket-sue-utah-lawsuit-claims-free-speech-event-contracts-trading-prediciton-market/",
+     "official": false
+    },
+    {
+     "label": "Prediction News 報導",
+     "url": "https://predictionnews.com/story/polymarket-us-sues-utah-over-gambling-limits-on-event-contracts",
+     "official": false
+    },
+    {
+     "label": "RG 報導",
+     "url": "https://rg.org/news/prediction-markets/polymarket-us-sues-utah-ag-brown-first-amendment-event-contracts",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-14T07:23:09+08:00"
   }
  ],
  "agenda": [
@@ -20184,7 +20264,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。"
   },
   {
    "id": "kr-tokenised-securities",
