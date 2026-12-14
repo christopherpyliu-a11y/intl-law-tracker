@@ -1,11 +1,203 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-07T08:12:10+08:00",
-  "lastRunLocal": "2026-12-07 08:12",
-  "lastRunNote": "新增每週重點（11 月 30 日至 12 月 6 日）：國際公法 17 則、國際仲裁法 7 則、跨國鎮壓 21 則、Fintech Law 46 則"
+  "lastRun": "2026-12-14T08:12:03+08:00",
+  "lastRunLocal": "2026-12-14 08:12",
+  "lastRunNote": "新增每週重點（12 月 7 日至 13 日）：國際公法 22 則、國際仲裁法 0 則、跨國鎮壓 17 則、Fintech Law 35 則"
  },
  "issues": [
+  {
+   "id": "2026-12-07",
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "published": "2026-12-14",
+   "title": "本週重點｜12 月 7 日至 13 日",
+   "lead": "本週國際公法以國際刑事法院締約國大會設聯絡小組因應美國制裁，以及緬甸種族滅絕判決的履行為主軸。跨國鎮壓方面，澳洲起訴一名涉替中國國安部蒐集在澳港人資料的男子，加拿大則同時面對巴基斯坦與印度的跨國鎮壓問題；Fintech Law 方面，歐盟就數位歐元達成政治協議，FDIC 通過 GENIUS Act 穩定幣最終規則。國際仲裁法本週未收錄新動態。",
+   "sections": [
+    {
+     "section": "pil",
+     "count": 22,
+     "summary": "本週國際公法以國際刑事法院為一軸：締約國大會閉幕並決議設聯絡小組因應美國制裁，皮萊於諾貝爾和平獎演說中亦批評制裁；杜特蒂案再有三名證人作證後進入年終休庭。緬甸種族滅絕判決的後續持續發酵，人權理事會通過決議促其履行，緬甸成立指導委員會，EJIL:Talk! 與 Opinio Juris 則刊出多篇評論。另有美洲人權法院命尼加拉瓜釋放被拘禁者。",
+     "highlights": [
+      {
+       "itemId": "2026-12-07-icc-asp25-concludes-contact-group",
+       "note": "大會一致決議設最多 11 國聯絡小組與美方對話，但拒絕限縮法院權限；距制裁全面生效約剩四個月。"
+      },
+      {
+       "itemId": "2026-12-08-other-hrc-myanmar-special-session",
+       "note": "國際法院判決後，人權理事會以決議要求緬甸善意履行判決並停止暴力；中國表示不加入共識。"
+      },
+      {
+       "itemId": "2026-12-10-icc-duterte-go-recess",
+       "note": "Iglesias、Lerma、Go 相繼作證後，檢方首批背景證人全數完畢；審判長要求雙方更準確估算詰問時間。"
+      },
+      {
+       "itemId": "2026-12-10-iacthr-nicaragua-release-22",
+       "note": "法院以臨時措施命立即釋放 22 人並說明 15 人下落，將不遵守情形提交美洲國家組織；1 月 4 日為報告期限。"
+      },
+      {
+       "itemId": "2026-12-12-other-myanmar-icj-steering-committee",
+       "note": "緬甸判決後首度公布履行機制，惟以不損害主權為前提且以軍方人員為主，評論者批評較像對外展示。"
+      },
+      {
+       "itemId": "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
+       "note": "作者認為判決不再以種族滅絕已發生為違反防止義務前提，將影響尼加拉瓜訴德國案；本週另有多篇專題評論。"
+      }
+     ]
+    },
+    {
+     "section": "arb",
+     "count": 0,
+     "summary": "本週未收錄新動態。",
+     "highlights": []
+    },
+    {
+     "section": "tnr",
+     "count": 17,
+     "summary": "本週跨國鎮壓以東道國執法與政府回應為主：澳洲起訴一名男子涉替中國國安部蒐集在澳港人資料，泰國拘留若開聯盟領導人後表示不遣返。加拿大一方面確認就跨國鎮壓向巴基斯坦交涉，一方面在 Nijjar 案未結下接待莫迪，引發錫克團體批評；聯合國專家則批評白俄羅斯與伊朗。台灣方面，陸委會稱外國代理人登記制時機未成熟、主張加重《反滲透法》刑責；俄羅斯「公民死亡」名單亦增至 61 人。",
+     "highlights": [
+      {
+       "itemId": "2026-12-08-tnr-australia-shen-yixin-mss-charges",
+       "note": "澳洲警方指控被告受中國國安部指使蒐集在澳港人資料並委託私家偵探；指控尚未經審理，2027 年 2 月續行。"
+      },
+      {
+       "itemId": "2026-12-07-tnr-thailand-kyaw-han-no-deportation",
+       "note": "持捷克難民旅行證件者過境時依緬甸逮捕令遭拘；泰國外長稱不遣返，將依泰國法律與難民規定審查。"
+      },
+      {
+       "itemId": "2026-12-08-tnr-un-experts-belarus-exiles",
+       "note": "專家指白俄羅斯以缺席起訴、通緝及向家屬施壓延伸至波蘭、捷克等地，並提醒各國勿配合政治性引渡。"
+      },
+      {
+       "itemId": "2026-12-10-tnr-canada-pakistan-petition-response",
+       "note": "巴國裔請願者指家屬遭騷擾；加國政府書面確認已向巴國傳達具體訊息，但未宣布制裁或附加合作條件。"
+      },
+      {
+       "itemId": "2026-12-11-tnr-modi-canada-visit-nijjar",
+       "note": "莫迪訪加洽簽貿易協定，卡尼稱曾坦率談外國干預；錫克等團體批評 Nijjar 案未究責即復交，印度否認涉案。"
+      },
+      {
+       "itemId": "2026-12-08-tnr-civicus-people-power-under-attack-2026",
+       "note": "年度評等列 87 國公民空間屬壓制或封閉，並設專節指各國以騷擾家屬、褫奪國籍恐嚇海外批評者。"
+      }
+     ]
+    },
+    {
+     "section": "fin",
+     "count": 35,
+     "summary": "本週 Fintech Law 以穩定幣與數位貨幣立法為主：歐盟就數位歐元達成政治協議，FDIC 通過 GENIUS Act 最終規則，英國穩定幣脫離電子貨幣規則。預測市場方面，CFTC 規則刊登聯邦公報，Kalshi 請最高法院暫緩受理，安大略則與 Polymarket 再度和解。英國另發布代幣化路線圖並授權 ClearToken，SEC 提出券商保管加密資產草案，華盛頓州行政法官認定 Coinbase 質押非證券，金管會則將啟動黃金代幣擬真交易。",
+     "highlights": [
+      {
+       "itemId": "2026-12-10-fin-eu-digital-euro-political-agreement",
+       "note": "數位歐元自 2023 年提案後最關鍵進展，並確保現金法償地位；仍待正式通過，發行時點由歐洲央行決定。"
+      },
+      {
+       "itemId": "2026-12-10-fin-fdic-genius-act-final-rule",
+       "note": "規範 FDIC 監理銀行的穩定幣子公司，準備金存款不轉付保險予持有人；12 月 11 日已送聯邦公報。"
+      },
+      {
+       "itemId": "2026-12-08-fin-boe-cleartoken-ccp-authorisation",
+       "note": "英國 2014 年以來首家新設清算所，可清算加密資產衍生性商品；前一日英國另發布批發市場代幣化路線圖。"
+      },
+      {
+       "itemId": "2026-12-09-fin-cftc-prediction-rule-federal-register",
+       "note": "生效日確定為 2027 年 2 月 8 日；Kalshi 同週即援引新規則，請最高法院暫緩受理紐澤西案。"
+      },
+      {
+       "itemId": "2026-12-10-fin-tw-fsc-rwa-gold-bond-token-simulation",
+       "note": "台灣代幣化資產由政策規劃進入測試：黃金年底、債券明年第一季，僅限金融機構內部測試，暫不對外開放。"
+      },
+      {
+       "itemId": "2026-12-11-fin-osc-polymarket-undertaking-breach-settlement",
+       "note": "OSC 指 Polymarket 違反不在省內行銷承諾；新和解付 82.5 萬加元並延長禁業，再違反將視同違反證券法。"
+      }
+     ]
+    }
+   ],
+   "ahead": [
+    {
+     "date": "2026-12-14",
+     "section": "arb",
+     "court": "LAW",
+     "title": "UNCITRAL 第二工作組第 84 屆會議：研議將投資爭端補充規定納入 UNCITRAL 仲裁規則",
+     "note": "維也納，2026 年 12 月 14–16 日及 18 日（17 日休會），14 日上午 10 時開幕",
+     "url": "https://uncitral.un.org/sites/default/files/2026-10/wp-245_advance_copy.pdf"
+    },
+    {
+     "date": "2026-12-14",
+     "section": "fin",
+     "court": "EU",
+     "title": "歐洲議會全會就 PSD3 與 PSR 二讀表決",
+     "note": "史特拉斯堡 12 月 14–17 日會期；依報導為暫定日期，可能變動；修正或否決動議期限為 12 月 8 日 13 時",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf"
+    },
+    {
+     "date": "2026-12-15",
+     "section": "tnr",
+     "court": "OTHER",
+     "title": "刑事調查局局長 Amin 到庭說明缺席及藐視法庭事由並作證（Mwaipaya 案，肯亞高等法院）",
+     "note": "上午 11 時，奈洛比米利馬尼法院，法官 Alexander Muteti；日期可能變動",
+     "url": "https://nation.africa/kenya/news/court-declines-to-order-arrest-of-dci-amin-over-missing-tanzanian-activist-5690944"
+    },
+    {
+     "date": "2026-12-17",
+     "section": "pil",
+     "court": "ICC",
+     "title": "阿富汗分案上訴：檢方答辯期限",
+     "note": "檢方就各方書狀提出答辯（依 EJIL:Talk! 轉述）",
+     "url": "https://www.ejiltalk.org/splitting-the-iccs-afghanistan-investigation-judicial-oversight-or-overreach/"
+    },
+    {
+     "date": "2026-12-21",
+     "section": "tnr",
+     "court": "IR",
+     "title": "哈倫刺殺伊朗作家 Tahmasbi 未遂案宣判（荷蘭北荷蘭地方法院）",
+     "note": "報導僅稱 12 月 21 日宣判，年份推定 2026 年；日期可能變動。",
+     "url": "https://nltimes.nl/2026/11/12/six-face-20-years-prison-attempted-assassination-iranian-activist"
+    },
+    {
+     "date": "2027-01-01",
+     "section": "arb",
+     "court": "LAW",
+     "title": "法國第 2026-741 號仲裁法修正命令施行",
+     "note": "修正民事訴訟法仲裁編，包括管轄權自決消極效力之排除約定、暫時性措施假執行、強制金結算及判斷承認等",
+     "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf"
+    },
+    {
+     "date": "2027-01-04",
+     "section": "pil",
+     "court": "IACtHR",
+     "title": "尼加拉瓜臨時措施：國家報告期限",
+     "note": "美洲人權法院命尼加拉瓜就 22 人釋放及 15 人下落提出報告。",
+     "url": "https://www.infobae.com/nicaragua/2026/12/10/la-corte-interamericana-ordena-a-nicaragua-liberar-de-inmediato-a-22-personas-detenidas-bajo-medidas-provisionales/"
+    },
+    {
+     "date": "2027-01-07",
+     "section": "fin",
+     "court": "US",
+     "title": "紐約州訴 Kalshi 案初步禁制令聽審",
+     "note": "依 Forbes 報導法官提出 1 月 7 日或 8 日；crypto.news 12 月 2 日報導稱 1 月 8 日。以排程命令為準，可能變動。",
+     "url": ""
+    },
+    {
+     "date": "2027-01-12",
+     "section": "pil",
+     "court": "ICC",
+     "title": "杜特蒂案審判休庭後續行",
+     "note": "海牙國際刑事法院第三審判分庭；檢方下一批證人。",
+     "url": "https://www.icc-cpi.int/philippines/duterte"
+    },
+    {
+     "date": "2027-01-18",
+     "section": "fin",
+     "court": "OCC",
+     "title": "GENIUS Act 與 OCC 施行規則生效",
+     "note": "OCC 與 FDIC（91 FR 82356）施行規則同日生效；洗錢防制與制裁規則另訂。",
+     "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    }
+   ],
+   "note": "本期由本網頁助理依本站 2026 年 12 月 7 日至 13 日收錄的動態整理；各則下方的短評是本網頁助理的觀察，非來源內容。完整內容與出處請點入各則。"
+  },
   {
    "id": "2026-11-30",
    "from": "2026-11-30",
