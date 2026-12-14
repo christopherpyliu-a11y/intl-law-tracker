@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-14T07:23:09+08:00",
-  "lastRunLocal": "2026-12-14 07:23",
+  "lastRun": "2026-12-14T23:31:21+08:00",
+  "lastRunLocal": "2026-12-14 23:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：美國 1（司法案件 1）"
+  "lastRunNote": "新增 3 則：美國 3（司法案件 1、研究報告 1、政策動態 1）"
  },
  "items": [
   {
@@ -17040,7 +17040,8 @@
    ],
    "related": [
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
-    "2026-12-09-fin-cftc-prediction-rule-federal-register"
+    "2026-12-09-fin-cftc-prediction-rule-federal-register",
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
    ],
    "sources": [
     {
@@ -17383,7 +17384,8 @@
    ],
    "related": [
     "2026-11-05-fin-sec-broker-dealer-crypto-rule-oira",
-    "2026-10-01-fin-sec-crypto-custody-proposal"
+    "2026-10-01-fin-sec-crypto-custody-proposal",
+    "2026-12-09-fin-sec-selway-trading-markets-agenda"
    ],
    "sources": [
     {
@@ -17725,7 +17727,8 @@
    "related": [
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
-    "2026-12-08-fin-polymarket-us-sues-utah-first-amendment"
+    "2026-12-08-fin-polymarket-us-sues-utah-first-amendment",
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
    ],
    "sources": [
     {
@@ -18274,7 +18277,8 @@
     "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
     "2026-12-01-fin-house-fsc-prudential-regulators-genius",
     "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
-    "2026-12-11-fin-fdic-genius-final-rule-federal-register"
+    "2026-12-11-fin-fdic-genius-final-rule-federal-register",
+    "2026-12-10-fin-fsoc-2026-annual-report-digital-assets"
    ],
    "sources": [
     {
@@ -18543,7 +18547,9 @@
     "SEC",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-09-fin-sec-selway-trading-markets-agenda"
+   ],
    "sources": [
     {
      "label": "SEC 演說全文",
@@ -19198,6 +19204,209 @@
     }
    ],
    "addedAt": "2026-12-14T07:23:09+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國麻薩諸塞州",
+   "outlet": "路透社（Reuters）",
+   "outletCode": "RTRS",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 3,
+   "author": "",
+   "title": "麻薩諸塞州最高法院維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，駁回 CFTC 專屬管轄主張",
+   "shortTitle": "麻州最高法院維持 Kalshi 運動合約禁令",
+   "point": "依路透報導，12 月 14 日駁回 CFTC 專屬管轄主張，為首個州最高法院維持之禁令",
+   "titleOriginal": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
+   "caseRef": "SJC-13906（依第三方案件追蹤資料）",
+   "tldr": "麻州檢察總長控告預測市場 Kalshi 未取得州博彩執照就讓民眾押注運動賽事。初審法院今年初已下令禁止，但 Kalshi 上訴期間禁令暫停。依路透報導，麻州最高法院 12 月 14 日維持禁令，不接受「只有聯邦 CFTC 能管」的說法，是第一個由州最高法院維持的同類禁令。",
+   "memo": "依路透社 2026 年 12 月 14 日報導，美國麻薩諸塞州最高法院（Supreme Judicial Court）於同日維持州檢察總長 Andrea Joy Campbell 對 KalshiEX LLC 取得之初步禁制令，禁止其於州內提供運動事件合約，認定該等合約違反州博彩法，並駁回 Kalshi 以其為 CFTC 登記之指定契約市場、運動事件合約屬 Dodd-Frank 法所稱交換（swap）而應由 CFTC 專屬管轄之主張。該禁制令於上訴期間暫停執行；CFTC 曾提出書狀支持 Kalshi。依報導，此為首件經州最高法院維持之同類禁制令。",
+   "context": "麻州檢察總長 2025 年起訴 Kalshi，主張其未取得州運動博彩執照即提供運動事件合約，並違反禁止 21 歲以下下注等規定。州高等法院於 2026 年初核發初步禁制令，Kalshi 上訴，最高法院直接受理並於 2026 年 5 月言詞辯論，禁制令於上訴期間暫停。\n聯邦層級，第三巡迴法院採有利 Kalshi 之見解，第四、第六、第九巡迴則不利 Kalshi；紐澤西州已向聯邦最高法院聲請調卷（No. 26-299）。CFTC 12 月 9 日刊登事件合約公共利益認定最終規則，2027 年 2 月 8 日生效。",
+   "facts": [
+    "依路透報導，麻州最高法院於 2026 年 12 月 14 日（週一）作成判決，維持初審法院之初步禁制令。",
+    "依路透報導，初審法院禁制令係州檢察總長 Andrea Joy Campbell 於同年 2 月取得，禁止 Kalshi 在州內提供運動事件合約，上訴期間暫停執行。",
+    "依路透報導，CFTC 曾提出書狀支持 Kalshi 之上訴。",
+    "依路透報導，此為首件經州最高法院維持之同類禁制令；路易斯安那、密西根、內華達及華盛頓等州法院亦曾對 Kalshi 施加類似限制。",
+    "路透報導未載明主筆大法官、表決結果，亦未引述判決文字。"
+   ],
+   "issues": [
+    "CFTC 登記之指定契約市場所提供之運動事件合約，是否屬商品交易法下之交換而排除州博彩法適用？",
+    "州博彩執照及年齡限制等規定，是否與聯邦商品期貨監理相衝突而受優先適用排除？"
+   ],
+   "holding": "・依路透報導，法院認定 Kalshi 在州內提供之運動事件合約違反麻州博彩法。\n・依路透報導，法院駁回 Kalshi 關於僅 CFTC 得監理其業務之主張。\n・依路透報導，法院維持初審法院之初步禁制令，禁止 Kalshi 在州內提供運動事件合約。",
+   "significance": "此為州最高法院首度就預測市場運動事件合約作成不利業者之判斷，強化各州以州博彩法對抗聯邦優先適用主張之立場，並加深聯邦與州法院間之歧異。應留意禁制令何時生效、Kalshi 是否向聯邦最高法院尋求救濟、聯邦最高法院對紐澤西州等調卷聲請之處理，以及 CFTC 新規則 2027 年 2 月 8 日生效後之影響。",
+   "editorNote": "本網頁助理 註：本網頁助理未能取得判決全文，判決內容取自路透社報導（Nate Raymond 撰）；路透報導未載案號、主筆大法官及表決結果。案號 SJC-13906 及初審法院資訊取自第三方案件追蹤網站，惟該網站截至本次查核仍顯示本案未判決，資訊未必更新。部分轉載網站稱禁令於 12 月 14 日生效，未見路透報導證實。以下為本網頁助理補充，非來源內容：判決日係依路透「BOSTON, Dec 14」電頭及「週一」之記載推定為 12 月 14 日。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "Kalshi",
+    "麻薩諸塞州",
+    "優先適用",
+    "州博彩法",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+    "2026-12-09-fin-cftc-prediction-rule-federal-register"
+   ],
+   "sources": [
+    {
+     "label": "Investing.com 轉載路透報導",
+     "url": "https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
+     "official": false
+    },
+    {
+     "label": "KELO 轉載路透報導",
+     "url": "https://kelo.com/2026/12/14/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market/",
+     "official": false
+    },
+    {
+     "label": "麻州檢察總長新聞稿（2026 年 1 月初審禁制令）",
+     "url": "https://www.mass.gov/news/ag-campbell-secures-court-order-that-will-block-kalshi-from-offering-unlawful-sports-wagers-in-massachusetts",
+     "official": true
+    },
+    {
+     "label": "Ticker Tracker 案件追蹤（SJC-13906）",
+     "url": "https://ticker-tracker.com/legal/cases/commonwealth-v-kalshi-ma",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-14T23:31:21+08:00"
+  },
+  {
+   "id": "2026-12-10-fin-fsoc-2026-annual-report-digital-assets",
+   "court": "TREAS",
+   "kind": "研究報告",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "美國財政部（金融穩定監督委員會 FSOC）",
+   "outletCode": "TREAS",
+   "date": "2026-12-10",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "美國金融穩定監督委員會通過 2026 年年報，支持依 GENIUS Act 規範穩定幣並將「超級智慧」採用列為優先事項，同日定案非銀行金融機構指定解釋指引",
+   "shortTitle": "FSOC 年報支持穩定幣、列 AI 為優先",
+   "point": "12 月 10 日通過，稱合規穩定幣可強化美元地位，並以活動為本取代逐一指定",
+   "titleOriginal": "Financial Stability Oversight Council 2026 Annual Report",
+   "caseRef": "",
+   "tldr": "美國由財政部長主持、各金融監理機關組成的金融穩定監督委員會 12 月 10 日通過年度報告。報告認為過度管制造成的停滯才是最大風險，肯定依 GENIUS Act 受監理的穩定幣有助美元地位，並把融資市場韌性、資安、AI（報告稱「超級智慧」）採用和防詐列為四大優先。",
+   "memo": "美國金融穩定監督委員會（FSOC）於 2026 年 12 月 10 日經投票委員通過 2026 年年報。主席函指「管制造成之停滯」為金融體系最大威脅，並稱受適當監理之穩定幣可強化美元之國際地位；年報列融資市場韌性、資訊安全、超級智慧（SI）採用及詐欺防制為四大優先事項，並指 GENIUS Act 施行規則將建立支付穩定幣營運架構，可能成為美國公債之新需求來源。委員會同日定案非銀行金融機構指定之解釋指引，恢復以活動為本之優先處理方式。",
+   "context": "FSOC 依 Dodd-Frank 法設立，由財政部長擔任主席，每年向國會提出年報，評估金融穩定風險並提出建議。GENIUS Act 於 2025 年 7 月簽署，2027 年 1 月 18 日生效，OCC、FDIC 等機關已陸續發布施行規則。\n非銀行金融機構指定指引於 2023 年修正為較易逐一指定之架構，FSOC 2026 年 3 月提案恢復 2019 年以活動為本之方式。",
+   "facts": [
+    "年報於 2026 年 12 月 10 日經 FSOC 投票委員通過。",
+    "年報列四大優先：融資市場韌性、資訊安全、超級智慧（SI）採用、詐欺防制；報告以「SI」指稱人工智慧相關發展。",
+    "主席函稱 FSOC 已定案非銀行金融機構指定之解釋指引，僅在風險無法以活動為本方式處理時始對個別機構指定。",
+    "年報目錄設有數位資產（4.1.5）及數位資產、支付系統與科技創新（5.3.1）等章節。",
+    "依 GSM 報導，指定指引以一致決通過，取代 2023 年指引，於刊登聯邦公報 30 日後生效。"
+   ],
+   "issues": [
+    "支付穩定幣之成長對美國公債市場與融資市場之影響如何評估？",
+    "以活動為本之指定架構是否足以處理大型非銀行機構（含數位資產業者）之系統性風險？"
+   ],
+   "holding": "・主席函將「管制造成之停滯」列為金融體系最大威脅。\n・肯定依 GENIUS Act 受監理之穩定幣可強化美元國際地位；施行規則可能使穩定幣成為美國公債新需求來源。\n・四大優先事項：融資市場韌性、資訊安全（含後量子密碼遷移）、超級智慧採用、詐欺防制。\n・定案非銀行金融機構指定解釋指引：先採活動為本方式，必要時始逐一指定，並納入成本效益分析。",
+   "significance": "年報反映美國金融監理由風險警示轉向支持創新之基調，與 GENIUS Act 施行規則陸續定案相呼應。應留意 2027 年 1 月 18 日 GENIUS Act 生效後之穩定幣規模變化，以及新指定指引刊登聯邦公報後之生效日。",
+   "editorNote": "本網頁助理 註：本網頁助理僅逐字閱讀年報前段（含主席函及優先事項），數位資產章節（4.1.5、5.3.1）未完整閱讀；指定指引之表決情形及生效日取自 GSM 轉載之財政部新聞稿內容，未能開啟財政部新聞稿原頁。Phemex 等加密媒體所引穩定幣規模數字未經本網頁助理於年報中核對，故未列入。",
+   "tags": [
+    "金融穩定",
+    "穩定幣",
+    "GENIUS Act",
+    "人工智慧",
+    "代幣化",
+    "FSOC",
+    "財政部",
+    "美國"
+   ],
+   "related": [
+    "2026-12-10-fin-fdic-genius-act-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "FSOC 2026 年年報全文（PDF）",
+     "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+     "official": true
+    },
+    {
+     "label": "GSM 轉載財政部新聞稿",
+     "url": "https://gsmglobalnews.com/article/d20261210-rt1515-fsoc1.html",
+     "official": false
+    },
+    {
+     "label": "Phemex 報導",
+     "url": "https://phemex.com/news/article/fsoc-report-stablecoins-hit-303b-after-49-growth-warns-of-regulatoryinduced-stagnation-106365",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-14T23:31:21+08:00"
+  },
+  {
+   "id": "2026-12-09-fin-sec-selway-trading-markets-agenda",
+   "court": "SEC",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "",
+   "title": "SEC 交易與市場部主管 Selway 公布兩年工作重點，優先建立區分自託管錢包與券商業務之架構，並檢討交易所定義及代幣化證券規則",
+   "shortTitle": "SEC 交易市場部將釐清自託管錢包界線",
+   "point": "12 月 9 日公布兩年議程：錢包與券商區分、檢討交易所定義、代幣化證券規則",
+   "titleOriginal": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets",
+   "caseRef": "",
+   "tldr": "SEC 負責券商與交易所監理的交易與市場部主管 Jamie Selway 12 月 9 日在華府演講，說明未來兩年的工作重點：先釐清讓使用者自己保管資產的錢包軟體何時不算券商，再檢討「交易所」定義與另類交易系統規則，並讓券商能完整處理代幣化證券。",
+   "memo": "依 The Block 及 TokenPost 2026 年 12 月 9 日報導，美國證券交易委員會（SEC）交易與市場部主管 Jamie Selway 於同日在 Blockchain Association 政策峰會說明該部未來兩年工作重點：研擬區分自託管錢包功能與券商業務之架構建議；檢討另類交易系統規則（Regulation ATS）及「交易所」定義；評估與擬議 Regulation Crypto Assets 相關資產次級市場交易之指引或豁免；修正規則使登記業者得完整參與代幣化證券。Selway 表示上述內容為其個人見解，不必然代表委員會立場。",
+   "context": "SEC 在 Atkins 主席任內推動加密資產規範，2026 年已發布代幣化指引、錢包與使用者介面指引，8 月提出 Regulation Crypto Assets，9 月通過創新豁免，12 月 8 日提出券商保管加密資產及財務責任規則草案（見本站條目）。",
+   "facts": [
+    "依 The Block 報導，Selway 於 12 月 9 日 Blockchain Association 政策峰會發表演說。",
+    "依 TokenPost 報導，議程涵蓋五大面向：自託管錢包與券商區分、Regulation ATS 及交易所定義、Regulation Crypto Assets 相關資產之次級市場交易、代幣化證券、核心技術與基礎設施原則上不納管。",
+    "依 The Block 引述記者報導，SEC 亦研議將創新豁免由 NMS 股票擴及店頭股票。",
+    "依 TokenPost 報導，Selway 表示所述為其以部門主管身分之見解，非必然為委員會立場。"
+   ],
+   "issues": [
+    "提供使用者介面或交易路由之自託管錢包，何時構成須登記之券商？",
+    "鏈上交易協定是否落入證券交易法「交易所」定義？"
+   ],
+   "holding": "・優先研擬區分自託管錢包功能與券商業務之架構建議。\n・檢討 Regulation ATS、「交易所」定義及「設施」之相關建議。\n・評估 Regulation Crypto Assets 相關資產次級市場交易之指引或豁免。\n・修正規則使登記業者得完整處理代幣化證券；核心技術與基礎設施原則上維持在監理範圍外。",
+   "significance": "顯示 SEC 將以規則與指引補足國會市場結構立法延宕之空缺，自託管錢包界線將影響錢包業者與 DeFi 前端之登記義務。應留意具體提案或指引之發布時程。",
+   "editorNote": "本網頁助理 註：本網頁助理未開啟 SEC 網站之演講全文，內容取自 The Block 及 TokenPost 報導；The Block 所引演講網址列於來源，未經本網頁助理開啟核對。本則為官員個人見解，非委員會正式立場。",
+   "tags": [
+    "自託管錢包",
+    "代幣化",
+    "交易所定義",
+    "Regulation ATS",
+    "SEC",
+    "加密資產",
+    "美國"
+   ],
+   "related": [
+    "2026-12-08-fin-sec-broker-dealer-crypto-proposal",
+    "2026-12-08-fin-sec-abero-onchain-lending-remarks"
+   ],
+   "sources": [
+    {
+     "label": "SEC 演講頁面（Selway，The Block 所引）",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/73167",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-14T23:31:21+08:00"
   }
  ],
  "agenda": [
@@ -20120,6 +20329,16 @@
    "url": "https://www.newswire.ca/news-releases/osc-reaches-settlement-relating-to-prediction-market-platform-polymarket-845876773.html",
    "relatedId": "2026-12-11-fin-osc-polymarket-undertaking-breach-settlement",
    "caseId": ""
+  },
+  {
+   "id": "2026-12-15-us-senate-banking-regulators-hearing",
+   "date": "2026-12-15",
+   "court": "US",
+   "title": "參議院銀行委員會聯邦銀行監理機關監督聽證",
+   "note": "依 CoinDesk 報導，美東時間 10 時（台北 12 月 15 日 23 時）；議程可能涉及 GENIUS Act 施行",
+   "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+   "relatedId": "",
+   "caseId": "genius-act-implementation"
   }
  ],
  "cases": [
@@ -20264,7 +20483,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。"
   },
   {
    "id": "kr-tokenised-securities",
