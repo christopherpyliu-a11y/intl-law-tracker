@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-14T22:58:51+08:00",
-  "lastRunLocal": "2026-12-14 22:58",
+  "lastRun": "2026-12-15T06:57:34+08:00",
+  "lastRunLocal": "2026-12-15 06:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 2 則：EJIL 評論 2（含補登 12 月 8 日一則；多數法院官網與 Opinio Juris 本次無法直接讀取，以新聞及網站搜尋補查）"
+  "lastRunNote": "新增 1 則：ICJ 1（多數法院官網與兩部落格本次無法直接讀取，以新聞及網站搜尋補查）"
  },
  "items": [
   {
@@ -2640,7 +2640,8 @@
    "addedAt": "2026-10-14T12:30:00+08:00",
    "related": [
     "2026-10-02-oj-nicaragua-germany-symposium",
-    "2026-12-09-ejil-gambia-myanmar-third-state-prevention"
+    "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
+    "2026-12-14-icj-nicaragua-germany-myanmar-departure"
    ]
   },
   {
@@ -8519,7 +8520,8 @@
     "2026-12-09-ejil-gambia-myanmar-third-state-prevention",
     "2026-12-10-oj-gambia-myanmar-symposium-part3",
     "2026-12-12-oj-gambia-myanmar-symposium-part4",
-    "2026-12-12-other-myanmar-icj-steering-committee"
+    "2026-12-12-other-myanmar-icj-steering-committee",
+    "2026-12-14-icj-nicaragua-germany-myanmar-departure"
    ]
   },
   {
@@ -12962,7 +12964,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-09-10-icj-nicaragua-germany",
-    "2026-12-10-oj-gambia-myanmar-symposium-part2"
+    "2026-12-10-oj-gambia-myanmar-symposium-part2",
+    "2026-12-14-icj-nicaragua-germany-myanmar-departure"
    ]
   },
   {
@@ -13365,18 +13368,88 @@
     }
    ],
    "addedAt": "2026-12-14T22:58:51+08:00"
+  },
+  {
+   "id": "2026-12-14-icj-nicaragua-germany-myanmar-departure",
+   "court": "ICJ",
+   "kind": "程序進展",
+   "caseId": "nicaragua-v-germany",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "title": "德國在尼加拉瓜訴德國案中向國際法院表示，緬甸案判決對防止種族滅絕義務的見解是「突然且根本」偏離先例，損害其防禦",
+   "shortTitle": "德國指緬甸案判決偏離先例、損其防禦",
+   "point": "德國稱違反防止義務不再以種族滅絕實際發生為前提，未經當事方辯論即改變見解",
+   "titleOriginal": "Alleged Breaches of Certain International Obligations in respect of the Occupied Palestinian Territory (Nicaragua v. Germany) – Germany's written observations of 7 December 2026 on the Gambia v. Myanmar judgment",
+   "caseRef": "General List No. 193",
+   "tldr": "國際法院 11 月在甘比亞訴緬甸案中說，一國只要知道有發生種族滅絕的嚴重風險卻不作為，就可能違反防止義務，不必等到種族滅絕真的發生。正被尼加拉瓜控告協助以色列的德國向法院表示，這是突然推翻舊判例，而且讓它的抗辯受損；尼加拉瓜則反駁說，德國只能怪自己。法院預計 2027 年 2 月前就本案能否繼續審理作出判決。",
+   "memo": "德國於 2026 年 12 月 7 日就尼加拉瓜訴德國案向國際法院提出書面意見，主張法院於 2026 年 11 月 19 日甘比亞訴緬甸案判決中，認定違反防止種族滅絕義務之國家責任不以種族滅絕實際發生為條件，係突然且根本偏離 2007 年波士尼亞案見解，且未經當事方辯論，嚴重損及其防禦；德國並重申該判決拘束力限於該案，且本案涉及非當事國以色列之行為，依 Monetary Gold 原則不應審理。尼加拉瓜反駁德國為該案參加國而受拘束。先決性抗辯判決據報預計於 2027 年 2 月前作成。",
+   "context": "尼加拉瓜於 2024 年 3 月起訴德國，指控德國對以色列的軍售及其他行為違反防止種族滅絕等義務。德國提出管轄權與可受理性的先決性抗辯，言詞辯論已於 2026 年 9 月結束（見本站前則）。\n2026 年 11 月 19 日，國際法院在甘比亞訴緬甸案的實體判決中認定緬甸對羅興亞人犯下種族滅絕並違反防止義務。德國曾與其他數國參加該案訴訟。據報導，法院其後邀請德國與尼加拉瓜就防止種族滅絕義務提出補充書面意見。",
+   "facts": [
+    "據 Middle East Eye 報導，法院在緬甸案判決後邀請本案兩造就防止種族滅絕義務補充書面意見，雙方於 12 月 1 日提出，六天後互相提出回應。",
+    "三家媒體均報導德國的書面意見日期為 2026 年 12 月 7 日；相關報導於 12 月 14 日刊出。",
+    "緬甸案判決重申波士尼亞案的見解：一國知悉或應知有發生種族滅絕之嚴重風險時，防止義務即已發生；但另表示違反防止義務的責任不以認定種族滅絕已發生為條件。",
+    "德國稱，此項變更並非緬甸或甘比亞所主張，僅由 11 個參加國之一的剛果民主共和國提出。",
+    "德國 2026 年前九個月核准對以色列出口約 9.03 億歐元軍品（Middle East Eye）。"
+   ],
+   "issues": [
+    "違反《防止及懲治殘害人群罪公約》第 1 條防止義務的國家責任，是否以種族滅絕實際發生為前提（波士尼亞案與甘比亞訴緬甸案見解的關係）",
+    "國際法院在另案判決中變更見解，未讓本案當事方表示意見，是否影響程序公平",
+    "國際法院判決依規約第 59 條僅拘束當事國及該案，參加國是否受其拘束",
+    "Monetary Gold 原則：判斷德國是否違反防止義務，是否必須先認定非當事國以色列之行為合法性"
+   ],
+   "holding": "・德國主張：緬甸案判決是對既有判例「突然、根本且明確」的偏離，嚴重損害其防禦；該變更未經當事方辯論，德國並質疑本案是否影響了緬甸案評議而兩造未獲告知。\n・德國主張該判決的拘束力限於作成判決的程序，並重申即使只認定存在「嚴重風險」，也須評價以色列行為的合法性，依 Monetary Gold 原則法院不應審理；適當的審理場域是南非訴以色列案（據報以色列最終書面答辯期限為 2029 年 5 月 22 日）。\n・尼加拉瓜回應：德國只能怪自己選擇的抗辯方式；尼加拉瓜從未、也不會請求法院認定以色列有國際不法行為，法院可以獨立評估德國知悉哪些風險及採取何種作為；且德國曾參加緬甸案，應受其拘束。\n・據報導，法院尚未對雙方書面意見作出回應；先決性抗辯判決預計 2027 年 2 月前作成。",
+   "significance": "緬甸案判決放寬了第三國違反防止義務的成立前提，直接衝擊德國主張「須先認定以色列犯下種族滅絕」的 Monetary Gold 抗辯。法院即將作出的先決性抗辯判決，將是首次檢驗緬甸案新見解對其他國家（包括武器供應國）的適用。",
+   "editorNote": "本網頁助理 註：本則依 Middle East Eye、Wisevoter 及 bdnews24 報導撰寫（後二者引述《衛報》），未能取得德國書面意見原文或國際法院相關公告，亦未能讀取國際法院官網。Wisevoter 將「只能怪自己」一語歸於德國，Middle East Eye 與 bdnews24 則歸於尼加拉瓜，本則採後者。報導未說明 12 月 7 日文件是否即為雙方互換之回應，亦未說明德國是否另有具體請求（例如重開言詞辯論）。以下為本網頁助理補充，非來源內容：第 59 條及第 1 條條號為本網頁助理所加，報導未引述。",
+   "tags": [
+    "國際法院",
+    "種族滅絕公約",
+    "防止義務",
+    "先決性抗辯",
+    "Monetary Gold",
+    "武器出口",
+    "判例變更",
+    "德國",
+    "尼加拉瓜",
+    "以色列",
+    "緬甸"
+   ],
+   "sources": [
+    {
+     "label": "國際法院本案頁面",
+     "url": "https://www.icj-cij.org/case/193",
+     "official": true
+    },
+    {
+     "label": "國際法院甘比亞訴緬甸案判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Middle East Eye 報導",
+     "url": "https://www.middleeasteye.net/news/germany-says-rohingya-genocide-ruling-undermines-its-bid-dismiss-israel-arms-sales-case",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導（引述《衛報》）",
+     "url": "https://wisevoter.com/world/2026/12/14/germany-world-court-genocide-ruling-departure",
+     "official": false
+    },
+    {
+     "label": "bdnews24 報導",
+     "url": "https://bdnews24.com/world/usf7iseatp",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-09-10-icj-nicaragua-germany",
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-09-ejil-gambia-myanmar-third-state-prevention"
+   ],
+   "addedAt": "2026-12-15T06:57:34+08:00"
   }
  ],
  "agenda": [
-  {
-   "id": "2026-10-15-ecthr-judgments",
-   "date": "2026-10-15",
-   "court": "ECtHR",
-   "title": "歐洲人權法院宣示一批判決與裁定",
-   "note": "史特拉斯堡；案件清單見法院公告。",
-   "url": "https://www.echr.coe.int/",
-   "relatedId": ""
-  },
   {
    "id": "2026-10-20-ecthr-advisory-opinion",
    "date": "2026-10-20",
@@ -13420,7 +13493,7 @@
    "date": "",
    "court": "ICJ",
    "title": "尼加拉瓜訴德國：先決性抗辯判決",
-   "note": "宣判日期尚未公布。",
+   "note": "宣判日期尚未公布；據媒體報導預計於 2027 年 2 月前作成。",
    "url": "https://www.icj-cij.org/case/193",
    "relatedId": "2026-09-10-icj-nicaragua-germany",
    "caseId": "nicaragua-v-germany"
@@ -13704,7 +13777,7 @@
    "nameOriginal": "Alleged Breaches of Certain International Obligations in respect of the Occupied Palestinian Territory (Nicaragua v. Germany)",
    "caseRef": "General List No. 193",
    "summary": "尼加拉瓜指控德國對以色列的軍售等行為，違反防止種族滅絕等國際義務；德國提出管轄權與可受理性的先決性抗辯。",
-   "status": "先決性抗辯言詞辯論已於 2026 年 9 月 10 日結束，等待宣判，日期未定。"
+   "status": "兩造已於 2026 年 12 月就甘比亞訴緬甸案判決提出補充書面意見，先決性抗辯判決據報預計於 2027 年 2 月前作成。"
   },
   {
    "id": "gambia-v-myanmar",
