@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-14T23:31:21+08:00",
-  "lastRunLocal": "2026-12-14 23:31",
+  "lastRun": "2026-12-15T07:28:27+08:00",
+  "lastRunLocal": "2026-12-15 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 3（司法案件 1、研究報告 1、政策動態 1）"
+  "lastRunNote": "新增 1 則：美國 1（政策動態 1）"
  },
  "items": [
   {
@@ -17783,7 +17783,8 @@
    ],
    "related": [
     "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
-    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira"
+    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
+    "2026-12-14-fin-occ-opens-genius-applications"
    ],
    "sources": [
     {
@@ -19037,7 +19038,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-10-fin-fdic-genius-act-final-rule"
+    "2026-12-10-fin-fdic-genius-act-final-rule",
+    "2026-12-14-fin-occ-opens-genius-applications"
    ],
    "sources": [
     {
@@ -19407,6 +19409,75 @@
     }
    ],
    "addedAt": "2026-12-14T23:31:21+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-occ-opens-genius-applications",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "author": "",
+   "title": "OCC 開始受理 GENIUS Act 支付型穩定幣發行人許可申請及既有發行人豁免申請，距 2027 年 1 月 18 日生效日約五週",
+   "shortTitle": "OCC 開放穩定幣發行人許可申請",
+   "point": "12 月 14 日起受理申請與豁免請求，Gould 促業者儘速送件以趕上 1 月 18 日生效",
+   "titleOriginal": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "caseRef": "OCC News Release 2026-115；OCC Bulletin 2026-65（依 Cointelegraph 連結）；Bulletin 2026-51",
+   "tldr": "美國貨幣監理署（OCC）12 月 14 日宣布，開始接受想依 GENIUS Act 發行美元穩定幣的業者送出許可申請；已經在美國營運的發行人，也可以申請在審查期間暫時繼續營運的豁免。法律 2027 年 1 月 18 日生效，沒有自動緩衝期，因此業者必須在年底假期前後趕件。",
+   "memo": "依 The Block 及 Cointelegraph 2026 年 12 月 14 日報導，美國貨幣監理署（OCC）於同日宣布開始受理 GENIUS Act 支付型穩定幣發行人許可申請及既有發行人豁免申請，署長 Jonathan Gould 呼籲業者儘速提出。依 OCC 第 2026-51 號公告，於 2027 年 1 月 18 日生效日前已在美國營運並提出實質完整申請之發行人，OCC 原則上將核予豁免事前核准要求，豁免期間自生效日起最長 12 個月；OCC 於收件後 30 日內認定申請是否實質完整，並以認定後 120 日內作成決定為目標。",
+   "context": "GENIUS Act 於 2025 年 7 月 18 日簽署（Pub. L. No. 119-27），自 2027 年 1 月 18 日起，發行支付型穩定幣須事先取得許可。OCC 於 2026 年 10 月 21 日通過施行最終規則，並以第 2026-51 號公告說明豁免與申請程序，但表示須待 OMB 核准申請表格之資訊蒐集後方開始受理。\nFDIC 之施行最終規則已於 12 月 14 日刊登聯邦公報；資產 100 億美元以下之發行人得選擇受州監理，惟州制度須與聯邦標準「實質相似」。",
+   "facts": [
+    "依 The Block 報導，Gould 於 12 月 14 日表示 OCC 開始受理申請，並稱 OCC 已「開門」迎接支付型穩定幣發行人，呼籲業者儘速提出申請及豁免請求。",
+    "依 Cointelegraph 報導，OCC 同時受理發行人許可申請及符合資格之既有發行人暫時豁免請求；法律未設自動緩衝期。",
+    "依 OCC 第 2026-51 號公告（2026 年 10 月 21 日），對於生效日前已在美國營運並提出實質完整申請之既有發行人，OCC 原則上預期核予豁免，除非審查發現更有力之駁回理由；未在美國營運者原則上不予豁免。",
+    "同公告載明：豁免期間依法自 2027 年 1 月 18 日起最長 12 個月；OCC 收件後 30 日內通知申請是否實質完整，不完整者得補正，仍不完整則最遲於首次通知後 60 日退件；決定目標為認定實質完整後 120 日內。",
+    "依 Cointelegraph 報導，申請遭駁回或未經決定退回者，其豁免通常於 90 日後失效；OCC 最終規則要求每 1 美元流通量至少有 1 美元準備，並原則上於兩個營業日內處理贖回。",
+    "依 The Block 報導，參議員 Lummis 與 Gillibrand 於 2026 年 11 月致函財政部，要求為受州監理之發行人設安全港。"
+   ],
+   "issues": [
+    "申請受理開始至生效日僅約五週，既有發行人能否及時提出「實質完整」申請以取得豁免？",
+    "州監理發行人之「實質相似」認定尚未完成，於過渡期間之法律地位如何？"
+   ],
+   "holding": "・OCC 自 2026 年 12 月 14 日起受理 GENIUS Act 支付型穩定幣發行人許可申請及既有發行人豁免請求（依報導）。\n・既有發行人如於生效日前已在美國營運並提出實質完整申請，OCC 原則上核予事前核准要求之豁免；豁免最長 12 個月（Bulletin 2026-51）。\n・審查時程：30 日內認定是否實質完整，目標於其後 120 日內作成決定。\n・申請須完整說明營運計畫、管理階層、準備資產、發行與贖回、風險管理、資本與流動性、BSA／洗錢防制及 OFAC 遵循等事項（Bulletin 2026-51）。",
+   "significance": "此為 GENIUS Act 聯邦許可制實際啟動之關鍵一步。應留意 2027 年 1 月 18 日生效前既有發行人（如主要美元穩定幣業者）是否提出申請及取得豁免、OCC 首批核准時程，以及財政部對州制度「實質相似」之認定與 FinCEN／OFAC 規則之完成。",
+   "editorNote": "本網頁助理 註：本則依 The Block 及 Cointelegraph 報導撰寫，並以 OCC 第 2026-51 號公告補充程序細節；Cointelegraph 所連結之 OCC 新聞稿（NR 2026-115）及第 2026-65 號公告本次未能開啟，其內容未經直接核對。另 12 月 9 日 Gould 演講時曾稱自 1 月 18 日起受理豁免申請，與本次提前受理不同，以本次報導為準。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "OCC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
+    "2026-12-11-fin-fdic-genius-final-rule-federal-register"
+   ],
+   "sources": [
+    {
+     "label": "OCC 新聞稿（NR 2026-115）",
+     "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+     "official": true
+    },
+    {
+     "label": "OCC 公告全文（Bulletin 2026-51：豁免與申請程序）",
+     "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+     "official": false
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T07:28:27+08:00"
   }
  ],
  "agenda": [
@@ -20202,10 +20273,10 @@
   },
   {
    "id": "2026-12-14-eu-psd3-psr-plenary",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "court": "EU",
    "title": "歐洲議會全會就 PSD3 與 PSR 二讀表決",
-   "note": "史特拉斯堡 12 月 14–17 日會期；依報導為暫定日期，可能變動；修正或否決動議期限為 12 月 8 日 13 時",
+   "note": "史特拉斯堡 12 月 14–17 日會期；依 OneSafe 引述歐洲議會議程排定 12 月 15 日，另有報導稱 12 月 14 日，以議會公告為準；修正或否決動議期限為 12 月 8 日 13 時",
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf",
    "relatedId": "2026-12-03-fin-econ-psd3-psr-second-reading",
    "caseId": "eu-psd3-psr"
@@ -20351,7 +20422,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案意見期已屆滿，依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定；OCC 自 1 月 18 日起受理既有發行人豁免申請，2027 年 9 月 30 日首次收取穩定幣評費。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；OCC 自 12 月 14 日起受理發行人許可申請及既有發行人豁免請求；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定；2027 年 9 月 30 日首次收取穩定幣評費。"
   },
   {
    "id": "us-crypto-market-structure",
