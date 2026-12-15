@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T06:56:05+08:00",
-  "lastRunLocal": "2026-12-15 06:56",
+  "lastRun": "2026-12-15T23:12:35+08:00",
+  "lastRunLocal": "2026-12-15 23:12",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未新增：網頁讀取權限仍未獲授權（連續第四次），來源網站無法開啟核對，12 月 3 日以後的動態將於下次更新時補收",
+  "lastRunNote": "新增 17 則：商務仲裁 8（仲裁判斷 1、法院裁判 1、評論 6）、投資仲裁 9（案件動態 4、評論 5）；補收 12 月 3 日以後動態，部分來源網站無法開啟",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -683,7 +683,9 @@
     "智利",
     "營建爭議"
    ],
-   "related": [],
+   "related": [
+    "2026-12-09-arb-kab-scms-webuild-ontario-stay"
+   ],
    "sources": [
     {
      "label": "美國第三巡迴上訴法院判決（Justia）",
@@ -2052,7 +2054,8 @@
     "常設投資法庭"
    ],
    "related": [
-    "2026-10-07-arb-ejil-runaway-interest-isds"
+    "2026-10-07-arb-ejil-runaway-interest-isds",
+    "2026-12-12-arb-kab-nyaw-2026-damages-ai"
    ],
    "sources": [
     {
@@ -3391,7 +3394,8 @@
     "英國"
    ],
    "related": [
-    "2026-11-09-arb-ddc-yukos-russia-petition-stayed"
+    "2026-11-09-arb-ddc-yukos-russia-petition-stayed",
+    "2026-12-07-arb-kab-transnational-issue-estoppel-immunity"
    ],
    "sources": [
     {
@@ -8066,7 +8070,8 @@
     "美國"
    ],
    "related": [
-    "2026-10-23-arb-brussels-rreef-spain-eurocontrol-attachment-lifted"
+    "2026-10-23-arb-brussels-rreef-spain-eurocontrol-attachment-lifted",
+    "2026-12-11-arb-dj-antin-v-spain-us-execution"
    ],
    "sources": [
     {
@@ -10442,7 +10447,9 @@
    "importance": 1,
    "author": "Yulia Levashova（Nyenrode University）",
    "caseRef": "",
-   "related": [],
+   "related": [
+    "2026-12-09-arb-cjeu-dno-yemen-sanctions-award"
+   ],
    "editorNote": "本則為學術評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
    "addedAt": "2026-12-03T23:05:45+08:00",
    "id": "2026-12-03-arb-kab-icc-art-37-3-sanctions-scrutiny",
@@ -10713,7 +10720,9 @@
    "importance": 1,
    "author": "Caroline Croft、Anna Riquetti（Enyo Law LLP）",
    "caseRef": "",
-   "related": [],
+   "related": [
+    "2026-12-15-arb-kab-ai-soft-law-sunset"
+   ],
    "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
    "addedAt": "2026-12-03T23:05:45+08:00",
    "id": "2026-12-02-arb-dj-arbitrators-ai-award-at-risk",
@@ -11093,6 +11102,1032 @@
      "official": false
     }
    ]
+  },
+  {
+   "id": "2026-12-15-arb-savannah-v-chad-icc-awards",
+   "court": "AWARD",
+   "field": "commercial",
+   "kind": "仲裁判斷",
+   "caseId": "savannah-v-chad",
+   "jurisdiction": "",
+   "outlet": "Savannah Energy 公告（依新聞報導）",
+   "outletCode": "SAVE",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "ICC 仲裁庭就查德國有化石油資產案作成判斷：Savannah 稱淨得約 1.873 億美元，查德政府則宣稱勝訴",
+   "shortTitle": "Savannah 與查德都說自己贏了 ICC 仲裁",
+   "point": "公司稱連同利息淨得約 1.873 億美元；查德強調國有化獲認有據，並獲判約 5,000 萬美元反請求",
+   "titleOriginal": "Savannah Energy subsidiaries (SCI and SMIL) v. Republic of Chad and associated entities (ICC), awards announced December 2026",
+   "caseRef": "",
+   "tldr": "英國上市公司 Savannah 向 ExxonMobil 買下查德的油田與輸油管權益後，遭查德收歸國有，因而提起仲裁。仲裁庭判給 Savannah 賠償，但也判 Savannah 這一方要付錢給查德。扣抵之後，公司說自己淨得約 1.873 億美元；查德總統則對外宣布國家勝訴。",
+   "memo": "依 Savannah Energy 2026 年 12 月 15 日公告之報導，國際商會（ICC）仲裁庭就該公司子公司 SCI、SMIL 與查德共和國間之石油資產國有化爭議作成判斷，命給付 SMIL 喪失 COTCo 股東地位之賠償 1.834 億美元，加計估計利息 4,440 萬美元及費用淨額 380 萬美元，並就 TOTCo 權益判給 490 萬美元及估計利息 130 萬美元；另就查德反請求判命約 5,050 萬美元，相抵後淨額約 1.873 億美元。查德政府則主張其國有化措施獲仲裁庭肯認，並以勝訴對外宣布。",
+   "context": "爭議源於 ExxonMobil 將其在查德多巴（Doba）油田，以及查德—喀麥隆輸油管公司 COTCo、TOTCo 的權益移轉給 Savannah。查德政府反對這項交易，其後將相關資產收歸國有。\n依查德媒體報導，案件由 ICC 仲裁庭審理，仲裁地為巴黎，程序歷時約四年。Savannah 的收購資金來自 ExxonMobil 集團公司提供的融資，截至 2026 年 6 月 30 日未償餘額約 1.59 億美元，其中 3,700 萬美元對 Savannah 有追索權。",
+   "facts": [
+    "Savannah 子公司 SMIL 喪失 COTCo 股東地位，並喪失 TOTCo 權益；子公司 SCI 持有多巴油田權益。",
+    "查德總統於 2026 年 12 月 14 日在社群媒體宣布國家在對 Savannah 及 ExxonMobil 的仲裁中勝訴。",
+    "Savannah 於 12 月 15 日公告兩項對其子公司有利的判斷金額及對 SCI 的反請求金額，並稱淨額約 1.873 億美元。",
+    "依查德媒體報導，Savannah 原求償總額逾 10 億美元。"
+   ],
+   "issues": [
+    "國有化及排除股東地位，是否使查德對投資人負賠償責任及其數額。",
+    "ExxonMobil 不顧地主國反對完成資產移轉，是否影響國有化措施的正當性。",
+    "地主國就油井除役等事項提出的反請求。"
+   ],
+   "holding": "・給付 Savannah 部分（依公司公告之報導）：COTCo 權益 1.834 億美元，自 2023 年 7 月 24 日起計息，估計利息 4,440 萬美元，另有費用淨額 380 萬美元，小計 2.316 億美元；TOTCo 權益 490 萬美元，自 2023 年 3 月 31 日起計息，估計利息 130 萬美元。\n・給付查德部分：對 SCI 的反請求約 5,050 萬美元。\n・依查德媒體報導，仲裁庭認為多巴資產的國有化有正當理由，Savannah 與 ExxonMobil 共同在查德明示反對下完成交易；並命兩公司共同給付約 5,000 萬美元，理由包括未辦理油井除役。仲裁庭也駁回 Savannah 要求 COTCo 與其股東連帶負責的請求。\n目前各來源均未公開判斷全文，無法核對仲裁庭的完整理由。",
+   "significance": "公司表示正與顧問研究判斷內容並將另行公告。仲裁地在巴黎的判斷，當事人得向巴黎上訴法院聲請撤銷；後續觀察重點是雙方是否聲請撤銷、查德是否自願給付，以及 Savannah 能否對查德海外資產執行。",
+   "editorNote": "本網頁助理 註：本則依 TipRanks、Wisevoter 對公司公告之報導及查德、非洲媒體報導撰寫，尚未取得仲裁判斷原文，亦未能開啟公司公告全文。仲裁機構與仲裁地僅見於非洲媒體報導。判斷作成日期各來源未明確記載，故裁判日期從缺。\n本網頁助理 註：淨額說法不一：公司稱約 1.873 億美元，查德媒體稱約 1.38 億美元。兩者差距看來在於後者未計入利息與費用（1.88 億減 5,000 萬），而公司數字含估計利息與費用。反請求由 SCI 單獨負擔或由 Savannah 與 ExxonMobil 共同負擔，來源說法亦不一致。\n以下為本網頁助理補充，非來源內容：關於得向巴黎上訴法院聲請撤銷之說明，係依法國國際仲裁法之一般規定。",
+   "tags": [
+    "ICC",
+    "查德",
+    "國有化",
+    "徵收",
+    "石油",
+    "國家契約",
+    "損害賠償",
+    "反請求",
+    "巴黎"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "TipRanks：Savannah Energy 判斷公告摘要",
+     "url": "https://www.tipranks.com/news/company-announcements/savannah-energy-announces-arbitration-awards-with-current-combined-net-amount-of-approximately-us187-3-million",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導（計息起日與公司說法）",
+     "url": "https://wisevoter.com/world/2026/12/15/savannah-energy-chad-arbitral-awards",
+     "official": false
+    },
+    {
+     "label": "Alwihda Info 報導（查德方說法，法文）",
+     "url": "https://www.alwihdainfo.com/savannah-et-exxonmobil-condamnees-conjointement-a-verser-environ-50-millions-au-tchad/",
+     "official": false
+    },
+    {
+     "label": "Financial Afrik 報導（公司反駁總統說法，法文）",
+     "url": "https://www.financialafrik.com/2026/12/15/tchad-savannah-energy-refute-mahamat-idriss-deby-et-annonce-1873-millions-de-dollars-dindemnisation/",
+     "official": false
+    },
+    {
+     "label": "AFREEQUE 報導（查德總統宣布勝訴）",
+     "url": "https://afreeque.com/en/news/chad-says-it-has-won-arbitration-cases-against-savannah-energy-and-exxonmobil",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-09-arb-greenx-poland-ddc-enforcement",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "greenx-v-poland",
+   "jurisdiction": "美國",
+   "outlet": "Law360",
+   "outletCode": "L360",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 2,
+   "author": "",
+   "title": "GreenX Metals 集團向美國華府聯邦法院聲請執行對波蘭的煤礦徵收仲裁判斷，據報總額約 6.35 億美元",
+   "shortTitle": "GreenX 在美國聲請執行對波蘭煤礦判斷",
+   "point": "兩份條約判斷據報合計約 6.35 億美元，但依約應相互扣抵；英、星撤銷案均未宣判",
+   "titleOriginal": "GreenX Metals Ltd v. Republic of Poland – petition to enforce treaty awards (D.D.C., December 2026)",
+   "caseRef": "",
+   "tldr": "澳洲礦業公司 GreenX 在波蘭的煤礦計畫被認定遭違法徵收，2024 年取得兩份對波蘭的仲裁判斷。波蘭仍在英國和新加坡爭取撤銷，GreenX 方面已先向美國法院聲請執行。",
+   "memo": "依 Law360 2026 年 12 月 9 日報導，澳洲 GreenX Metals 旗下公司向美國哥倫比亞特區聯邦地方法院聲請執行對波蘭共和國之投資仲裁判斷，金額據報合計約 6.35 億美元。該等判斷係仲裁庭於 2024 年 10 月一致作成，分別依澳洲—波蘭雙邊投資協定（約 2.52 億英鎊）及能源憲章條約（約 1.83 億英鎊）命波蘭賠償其對 Jan Karski 煤礦計畫之徵收，兩者給付應相互扣抵。波蘭就該等判斷於英國及新加坡提起之撤銷程序均待裁判，預計 2027 年第一季宣示。",
+   "context": "GreenX Metals（澳洲證券交易所代號 GRX）投資波蘭 Jan Karski 煤礦計畫，主張其權益遭徵收，最佳礦藏並轉由國家控制的競爭對手取得。公司同時依澳洲—波蘭雙邊投資協定與能源憲章條約（ECT）求償。\n仲裁庭於 2024 年 10 月一致裁決波蘭應賠償，利息按英鎊隔夜指數平均利率（SONIA）加 1% 逐年複利計算。",
+   "facts": [
+    "2024 年 10 月：仲裁庭作成雙邊投資協定判斷（約 2.52 億英鎊）及能源憲章條約判斷（約 1.83 億英鎊），一份判斷下的給付應扣抵另一份。",
+    "2026 年 1 月：新加坡國際商事法庭駁回波蘭撤銷能源憲章條約判斷的聲請，並命波蘭負擔費用約 160 萬澳元；波蘭上訴，新加坡上訴法院於 2026 年 9 月開庭。",
+    "2026 年 10 月：英國商事法院就波蘭對雙邊投資協定判斷的挑戰完成第一審開庭。",
+    "2026 年 12 月 9 日：據 Law360 報導，聲請人向華府聯邦法院聲請執行。"
+   ],
+   "issues": [
+    "仲裁地撤銷程序尚未終結時，美國法院是否應先行承認與執行（紐約公約第 6 條的停止裁量）。",
+    "波蘭得否以外國主權豁免或歐盟內部異議以外之事由抗辯。",
+    "兩份判斷相互扣抵時，執行金額如何計算。"
+   ],
+   "holding": "聲請人請求美國哥倫比亞特區聯邦地方法院執行對波蘭的仲裁判斷。Law360 公開摘要僅載明聲請人為一家澳洲礦產探勘公司最終持有的三家公司、判斷總額約 6.35 億美元，並未揭露案號與理由。另有報導以「3.68 億美元執行程序」描述同一爭議。",
+   "significance": "英國及新加坡法院預計於 2027 年第一季宣判，結果將直接影響美國程序是否停止，以及波蘭最終須給付的金額。",
+   "editorNote": "本網頁助理 註：本則依 Law360 公開摘要、Bytes Europe 轉載之 OffshoreAlert 報導及 Discovery Alert 2026 年 11 月報導撰寫，未取得聲請狀或判斷原文，案號待查。\n本網頁助理 註：Law360 摘要未點名公司，係與其他報導比對後認定為 GreenX。金額有 6.35 億與 3.68 億美元兩說；因兩份判斷應相互扣抵，6.35 億美元不等於波蘭實際應付總額。\n以下為本網頁助理補充，非來源內容：「爭點」所列問題係依此類執行案件之通常爭議整理，尚非當事人已提出之主張。",
+   "tags": [
+    "波蘭",
+    "美國",
+    "承認與執行",
+    "能源憲章條約",
+    "雙邊投資協定",
+    "徵收",
+    "礦業",
+    "新加坡",
+    "英國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Law360 報導（公開摘要）",
+     "url": "https://www.law360.com/articles/2565051/poland-faces-635m-of-awards-over-mine-expropriation",
+     "official": false
+    },
+    {
+     "label": "Bytes Europe 轉載 OffshoreAlert 報導",
+     "url": "https://www.byteseu.com/2577437/",
+     "official": false
+    },
+    {
+     "label": "Discovery Alert：判斷內容與撤銷程序進度",
+     "url": "https://discoveryalert.com/asx-stock-news/mining/grx-greenx-metals-poland-award-enforcement-november-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-09-arb-cjeu-dno-yemen-sanctions-award",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "dno-v-yemen",
+   "jurisdiction": "歐盟",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-09",
+   "eventDate": "2026-10-15",
+   "importance": 3,
+   "author": "",
+   "title": "歐盟法院：僅有理論上的風險，不足以用歐盟制裁阻止仲裁判斷執行；資金須有相當重大之風險實際落入受制裁者手中",
+   "shortTitle": "歐盟法院劃定以制裁阻擋判斷執行的門檻",
+   "point": "不得推定受制裁者控制國營公司，須有客觀證據顯示其實際能取得款項",
+   "titleOriginal": "DNO Yemen and Others v. Ministry of Oil and Minerals of Yemen and YOGC (Case C-842/24), Judgment of 15 October 2026 (CJEU, Fifth Chamber)",
+   "caseRef": "C-842/24",
+   "tldr": "葉門政府和國營石油公司贏了 ICC 仲裁，敗訴的石油公司說：付錢給葉門國營公司，錢可能流到受歐盟制裁的胡塞組織手中，所以判斷應撤銷。歐盟法院說，這種風險必須有客觀證據、而且夠重大；單純想像的風險不夠，也不能直接推定國營公司受胡塞控制。",
+   "memo": "歐盟法院第五庭於 2026 年 10 月 15 日就 DNO Yemen 等案（C-842/24）作成先決裁判，認為依第 1352/2014 號規則第 2 條第 2 項，對未列名公營事業給付仲裁判斷款項，僅於客觀證據顯示列名者實際取得該資金之風險達相當重大程度時，始構成間接提供資金；列名者僅主張控制該事業者，不得推定其確有控制。法院並認內國法院得調整但不得倒置舉證責任，主張違反者應先釋明有不可忽視之可能性，始得要求受款人提出反證。本案發回法國最高法院續行審理。",
+   "context": "葉門石油暨礦業部及國營的葉門石油天然氣公司（YOGC）與 DNO Yemen 等外國業者訂有產品分成協議。2015 年內戰爆發，業者撤出。葉門方面提起 ICC 仲裁，仲裁地巴黎，2019 年 7 月 15 日的判斷命業者賠償。\n業者依法國民事訴訟法第 1520 條第 5 款，以違反國際公共政策為由聲請撤銷，主張 YOGC 受胡塞組織控制，而其領導人為歐盟第 1352/2014 號規則的制裁對象。巴黎上訴法院 2021 年 10 月 5 日駁回。法國最高法院 2024 年 11 月 27 日停止程序，向歐盟法院提出三個先決問題。佐審官 Szpunar 於 2026 年 3 月 19 日提出意見，認「合理風險」即足。",
+   "facts": [
+    "2015 年內戰開始後，外國業者撤出葉門並將權益移轉予 YOGC。",
+    "2019 年 7 月 15 日 ICC 判斷命 DNO 等業者連帶賠償。",
+    "葉門方面在挪威取得執行許可，DNO 於 2023 年 12 月 4 日付款；YOGC 已將權利讓與石油部。",
+    "業者在法國的撤銷之訴於 2021 年遭駁回，上訴後由法國最高法院移送先決問題。"
+   ],
+   "issues": [
+    "歐盟第 1352/2014 號規則第 2 條第 2 項「直接或間接」提供資金之範圍，是否包括對未列名公營事業執行仲裁判斷。",
+    "受制裁者與合法政府競相主張控制時，得否推定受制裁者控制該事業。",
+    "證明資金流向風險之標準及舉證責任分配。"
+   ],
+   "holding": "歐盟法院認為，間接提供資金的概念可以包括執行仲裁判斷，但前提是列名者因此得以實際取得款項。\n其次，列名者在與合法政府競爭下「主張」控制公營事業，不足以推定其控制。內國法院可調整舉證責任，但不得倒置：主張違反制裁的一方須先釋明有不可忽視的可能性；所有初步證據都指向風險時，才可要求受款人提出排除風險的證據，且不得要求其證明消極事實。\n第三，風險須「相當重大」，純屬假設者不足。法院考量撤銷判斷將使葉門方面失去依法應得的款項，限制措施須合乎比例，判斷應以客觀證據為基礎，衡量列名者的能力與合法受款人採取的防範措施。\n是否符合標準，由法國法院認定。",
+   "significance": "Daily Jus 作者認為，判決形成兩層標準：「不可忽視」的可能性使舉證責任移動，「相當重大」的風險才足以撤銷判斷，下級法院操作不易。法院未處理制裁是否屬歐盟公共政策，該問題留待 Reibel（C-802/24）等繫屬案件。案件回到法國最高法院，據作者所述訂於 2026 年 12 月 15 日開庭。",
+   "editorNote": "本網頁助理 註：本則依 Daily Jus 2026 年 12 月 9 日評析及 FinancialCrime.lu 判決摘要撰寫；歐盟法院判決頁面本次無法開啟，尚未取得判決原文。作者為 Arthur Morieux（法國雷恩大學博士候選人）；「影響」段為其個人見解。\n本網頁助理 註：2026 年 12 月 15 日法國最高法院開庭情形，截至本次更新尚無報導可查。",
+   "tags": [
+    "歐盟法",
+    "制裁",
+    "葉門",
+    "ICC",
+    "撤銷仲裁判斷",
+    "公共政策",
+    "法國",
+    "產品分成協議",
+    "國營事業",
+    "舉證責任"
+   ],
+   "related": [
+    "2026-12-03-arb-kab-icc-art-37-3-sanctions-scrutiny"
+   ],
+   "sources": [
+    {
+     "label": "歐盟法院 C-842/24 案件頁（InfoCuria）",
+     "url": "https://infocuria.curia.europa.eu/tabs/affair?lang=en&publishedId=C-842%2F24",
+     "official": true
+    },
+    {
+     "label": "Daily Jus 評析",
+     "url": "https://dailyjus.com/world/2026/12/a-non-negligible-risk-is-not-enough-cjeu-sets-the-threshold-for-eu-sanctions-to-bar-award-enforcement",
+     "official": false
+    },
+    {
+     "label": "FinancialCrime.lu 判決摘要",
+     "url": "https://financialcrime.lu/judgments/2026/10/2026-10-15-Ruling-[CJEU]-Paying-a-Non-Listed-State-Entity-and-the-Yemen-Sanctions/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-12-arb-argentina-aerolineas-scotus-petition",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "aerolineas-v-argentina",
+   "jurisdiction": "美國",
+   "outlet": "View from the Wing",
+   "outletCode": "VFTW",
+   "date": "2026-12-12",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "阿根廷請求美國聯邦最高法院審查阿根廷航空徵收案約 3.91 億美元的 ICSID 判斷執行判決，主張聲請已逾三年時效",
+   "shortTitle": "阿根廷航空徵收案打到美國最高法院",
+   "point": "阿根廷主張 ICSID 判斷執行聲請應適用三年時效，對方晚了一年多",
+   "titleOriginal": "Argentine Republic – petition for a writ of certiorari, No. 26-733 (U.S.), from D.C. Cir. No. 25-7007",
+   "caseRef": "No. 26-733 (U.S.)；No. 25-7007 (D.C. Cir.)",
+   "tldr": "阿根廷 2008 年把阿根廷航空收歸國有，後來在 ICSID 敗訴要賠錢。判斷的受讓人到美國法院要求執行，獲判約 3.91 億美元。阿根廷現在請美國最高法院介入，理由是對方太晚聲請。",
+   "memo": "依 2026 年 12 月報導，阿根廷共和國向美國聯邦最高法院聲請調卷審查（No. 26-733），請求廢棄准予執行阿根廷航空（Aerolíneas Argentinas）徵收案 ICSID 仲裁判斷、金額約 3.91 億美元之判決。阿根廷主張該執行聲請應適用三年時效，而聲請人於判斷作成四年餘後之 2021 年 8 月始提出，已逾時效；哥倫比亞特區聯邦巡迴上訴法院三人合議庭先前不採該抗辯。聯邦最高法院尚未決定是否受理。",
+   "context": "阿根廷於 2008 年徵收西班牙投資人持有的阿根廷航空及 Austral。投資人依阿根廷—西班牙投資條約向 ICSID 求償，2017 年仲裁庭判賠 3.2076 億美元及利息、費用；阿根廷的撤銷聲請於 2019 年遭駁回。\n美國以 22 U.S.C. §1650a 執行 ICSID 判斷，該條使判斷的金錢義務與州法院終局判決有同等效力，但未明文規定聲請期限。",
+   "facts": [
+    "2017 年：ICSID 判斷命阿根廷賠償 3.2076 億美元及利息、費用。",
+    "2019 年：阿根廷聲請撤銷判斷失敗。",
+    "2021 年 8 月：取得判斷權利的投資人向華府聯邦法院聲請執行，其後獲判約 3.91 億美元。",
+    "2026 年 7 月：哥倫比亞特區聯邦巡迴上訴法院（No. 25-7007）作成意見。",
+    "2026 年 12 月：阿根廷向聯邦最高法院聲請調卷審查。"
+   ],
+   "issues": [
+    "依 22 U.S.C. §1650a 執行 ICSID 判斷，應適用何種時效期間。",
+    "撤銷程序期間的停止執行是否影響時效進行。",
+    "各巡迴上訴法院就 ICSID 判斷執行程序之見解是否分歧。"
+   ],
+   "holding": "阿根廷主張應適用三年時效，聲請人於判斷作成約四年一個月後才提出，已逾期；並主張哥倫比亞特區上訴法院見解與第二巡迴上訴法院一件涉委內瑞拉之案件（No. 15-707）分歧。\n上訴法院合議庭不採時效抗辯。報導提及判決可執行期間為十二年。",
+   "significance": "報導作者認為最高法院受理的機會不高，且兩個巡迴法院的見解並無真正衝突。若最高法院受理，將釐清所有 ICSID 判斷在美國聲請執行的期限，影響遠超過本案。",
+   "editorNote": "本網頁助理 註：本則依 View from the Wing（航空產業部落格）2026 年 12 月 12 日文章撰寫，另有 Law360 標題可佐證阿根廷已提出聲請及金額；尚未取得聲請狀與上訴法院判決原文。確切提出日期未見記載，故事件日期從缺。\n以下為本網頁助理補充，非來源內容：「若受理將影響所有 ICSID 判斷之聲請期限」為本網頁助理之推論。",
+   "tags": [
+    "ICSID",
+    "阿根廷",
+    "美國",
+    "西班牙",
+    "承認與執行",
+    "時效",
+    "徵收",
+    "第54條",
+    "雙邊投資協定"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "View from the Wing 文章",
+     "url": "https://viewfromthewing.com/argentinas-javier-milei-asks-u-s-supreme-court-to-toss-391-million-bill-for-seizing-the-airline-he-now-wants-to-privatize/",
+     "official": false
+    },
+    {
+     "label": "Law360 報導（僅標題可見）",
+     "url": "https://www.law360.com/securities/articles/2565359",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-04-arb-bupa-v-chile-700m",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "bupa-v-chile",
+   "jurisdiction": "",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "英國 Bupa 就智利民營健保措施在 ICSID 求償逾 7 億美元，智利將提出答辯，實體審理訂於 2028 年",
+   "shortTitle": "Bupa 向智利求償逾 7 億美元",
+   "point": "主張凍漲保費、最高法院退費判決與健保短法侵害其 Cruz Blanca 投資",
+   "titleOriginal": "Bupa Investments Overseas Limited v. Republic of Chile (ICSID Case No. ARB/25/50)",
+   "caseRef": "ICSID Case No. ARB/25/50",
+   "tldr": "英國保險集團 Bupa 旗下有智利民營健保公司 Cruz Blanca。Bupa 認為智利凍漲保費、法院命退費和後來的立法讓它蒙受重大損失，因此在 ICSID 求償超過 7 億美元。",
+   "memo": "依智利媒體 2026 年 12 月 4 日報導，英國 Bupa 集團之 Bupa Investments Overseas Limited 於其對智利共和國提起之 ICSID 仲裁（ARB/25/50）中求償逾 7 億美元。該案依 1996 年簽署之英國—智利投資協定提起，2025 年 11 月 21 日登記，爭執 2020 年至 2024 年間之保費凍漲、2023 年最高法院退費判決、健保短法及司法判決使保費調漲失效等措施。仲裁庭已於 2026 年 5 月組成，智利將於未來數月提出答辯，實體審理預定 2028 年於華盛頓舉行。",
+   "context": "Bupa 透過子公司持有智利民營健康保險機構（isapre）Cruz Blanca。智利近年對民營健保採取多項措施，業者稱財務受重創。\nBupa 依英國—智利雙邊投資協定，自 2022 年起與智利外交部進行協商，2025 年 11 月向 ICSID 提起仲裁，主張徵收及違反公平公正待遇。",
+   "facts": [
+    "爭執措施包括：疫情期間凍結基本保費、2023 年最高法院就風險係數表命業者退費、2024 年「健保短法」（Ley Corta de Isapres），以及法院使法定保障項目（GES）保費調漲失效。",
+    "案件於 2025 年 11 月 21 日登記，案號 ARB/25/50。",
+    "仲裁庭於 2026 年 5 月組成：主席 Eduardo Siqueiros（墨西哥），仲裁人 Sandra González（烏拉圭，申請人選任）及 Jorge Viñuales（阿根廷／瑞士，被申請國選任）。",
+    "申請人已提出訴狀，並稱內容保密；智利由外交部統籌，委任 Foley Hoag。"
+   ],
+   "issues": [
+    "最高法院判決與立法措施是否構成徵收或違反公平公正待遇（英國—智利雙邊投資協定）。",
+    "健康保險價格管制之公共利益與投資保障如何衡量。"
+   ],
+   "holding": "申請人求償逾 7 億美元，主張一連串監管、立法及司法措施損害其對 Cruz Blanca 的投資。智利外交部先前表示將為國家立場辯護。仲裁庭尚未就管轄權或實體作成決定。",
+   "significance": "智利下一步為提出答辯狀，實體審理訂於 2028 年。本案涉及以司法判決及健保改革為對象的投資求償，對其他國家的健保價格管制亦有參考價值。",
+   "editorNote": "本網頁助理 註：本則依 El Reporte Diario 2026 年 12 月 4 日報導及 La Tercera 2025 年 11 月 26 日報導撰寫，訴狀未公開。前者稱訴狀於「2025 年 10 月 13 日」提出，早於案件登記日及仲裁庭組成日，年份可能有誤，故不採為事件日期。\n以下為本網頁助理補充，非來源內容：「影響」段關於參考價值之說明為本網頁助理之觀察。",
+   "tags": [
+    "ICSID",
+    "智利",
+    "英國",
+    "雙邊投資協定",
+    "徵收",
+    "公平公正待遇",
+    "健康保險",
+    "司法措施"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "El Reporte Diario 報導（西文）",
+     "url": "https://reportediario.cl/2026/12/04/bupa-demanda-al-estado-en-el-ciadi-por-mas-de-us700-millones/",
+     "official": false
+    },
+    {
+     "label": "La Tercera 報導：案件登記（2025 年，西文）",
+     "url": "https://www.latercera.com/pulso/noticia/grupo-bupa-activa-arbitraje-contra-chile-en-el-ciadi-por-medidas-que-afectaron-a-isapre-cruz-blanca/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-09-arb-bamberger-v-turkiye-registered",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "bamberger-v-turkiye",
+   "jurisdiction": "",
+   "outlet": "ICSID",
+   "outletCode": "ICSID",
+   "date": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "importance": 1,
+   "author": "",
+   "title": "ICSID 登記 Franz Bamberger 等人訴土耳其案（ARB/26/45）",
+   "shortTitle": "個人投資人對土耳其提起 ICSID 仲裁",
+   "point": "據報申請人為奧地利籍人士，所涉投資與求償金額尚未公開",
+   "titleOriginal": "Franz Bamberger and others v. Republic of Türkiye (ICSID Case No. ARB/26/45)",
+   "caseRef": "ICSID Case No. ARB/26/45",
+   "tldr": "四名個人投資人在 ICSID 對土耳其提告，案件剛登記。爭議內容、依據的條約和金額都還沒公開。",
+   "memo": "ICSID 於 2026 年 12 月 9 日登載 Franz Bamberger 等人訴土耳其共和國案（ICSID Case No. ARB/26/45）。依 Investment Arbitration Reporter 案件頁，申請人為 Franz Bamberger、Candan Cansunar、Sinan Cansunar 及 Esra Deniz Temizkanoğlu；同媒體並稱申請人為奧地利籍個人。所依條約、所涉投資及求償金額均未公開，仲裁庭組成情形亦無公開資料。",
+   "context": "ICSID 近期案件清單將本案列於 2026 年 12 月 9 日。目前公開資料僅有當事人名稱與案號。",
+   "facts": [
+    "申請人共四名個人。",
+    "被申請國為土耳其共和國。",
+    "案件狀態為進行中。"
+   ],
+   "issues": [
+    "所依投資條約及管轄權基礎尚未公開。"
+   ],
+   "holding": "案件剛登記，尚無仲裁庭決定。",
+   "significance": "後續將組成仲裁庭；待所依條約與爭議標的公開後，再更新本案。",
+   "editorNote": "本網頁助理 註：本則依 ICSID 近期案件清單及 Investment Arbitration Reporter（付費）案件頁撰寫；「奧地利籍」僅見於該媒體 2026 年 12 月 10 日報導標題。",
+   "tags": [
+    "ICSID",
+    "土耳其",
+    "奧地利",
+    "新登記案件"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "ICSID 近期案件清單",
+     "url": "https://icsid.worldbank.org/cases/recent",
+     "official": true
+    },
+    {
+     "label": "IAReporter 案件頁",
+     "url": "https://www.iareporter.com/arbitration-cases/franz-bamberger-and-others-v-turkiye/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-11-arb-dj-antin-v-spain-us-execution",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "antin-v-spain",
+   "jurisdiction": "美國",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-11",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Salma Gharraf（巴黎第一大學碩士生）",
+   "title": "作者評析美國法院准許 Antin 投資人對西班牙續行執行 ICSID 判斷：歐盟執委會禁止付款的決定擋不住美國扣押",
+   "shortTitle": "歐盟禁止西班牙付款，美國法院仍准執行",
+   "point": "作者指出西班牙夾在歐盟禁止給付與美國准許扣押兩種義務之間",
+   "titleOriginal": "Conflicting Obligations, Competing Legal Orders: US Court Allows Investors to Pursue Enforcement of ICSID Award Against Spain",
+   "caseRef": "",
+   "tldr": "歐盟執委會認定西班牙付這筆仲裁賠償等於違法國家補助，禁止付款。但美國法院在 8 月仍允許投資人去查封西班牙在美國的資產。作者認為兩套法律秩序的衝突並沒有解決。",
+   "memo": "Salma Gharraf 於 Daily Jus 撰文指出，美國哥倫比亞特區聯邦地方法院於 2026 年 8 月 10 日駁回西班牙免供擔保停止執行之聲請，並准許 Antin 投資人依外國主權豁免法對西班牙資產進行扣押執行及於其他聯邦地區登記判決；法院認西班牙未證明提供擔保將招致歐盟處罰，且亦未重新請求執委會許可。作者認為，執委會第 2025/1235 號決定雖認給付該判斷構成違法國家補助，惟並未於 ICSID 體系內撤銷判斷，歐盟與美國法律秩序之衝突仍未解決。",
+   "context": "Antin 公司與 Energia Termosolar 投資西班牙兩座聚光太陽能電廠。西班牙自 2012 年起逐步取代再生能源補貼制度，投資人 2013 年 11 月依能源憲章條約第 26 條提起 ICSID 仲裁。2018 年 6 月 15 日判斷認定西班牙違約，撤銷聲請於 2021 年 7 月 30 日遭駁回。\n歐盟執委會於 2025 年 3 月 24 日以第 2025/1235 號決定，認定判斷及其給付構成歐盟運作條約第 107 條第 1 項之違法國家補助，禁止西班牙付款，並要求其阻止在歐盟內外的執行。\n美國法院於 2025 年 9 月 30 日確認判斷，西班牙已上訴。",
+   "facts": [
+    "2025 年 12 月，投資人聲請依外國主權豁免法進行扣押執行，並請求於其他聯邦地區登記判決。",
+    "投資人對清算所支付公司及紐約聯邦準備銀行發出傳票，以查明西班牙資產。",
+    "西班牙請求免供擔保停止執行，備位請求撤銷傳票。",
+    "2026 年 8 月 10 日，法院駁回停止聲請，並准許投資人的聲請。"
+   ],
+   "issues": [
+    "聯邦民事訴訟規則第 62 條第 b 項之停止執行，何時得免供擔保。",
+    "歐盟執委會國家補助決定對第三國法院執行 ICSID 判斷（ICSID 公約第 54 條）之效力。",
+    "外國主權豁免法下准許扣押執行之合理期間要件。"
+   ],
+   "holding": "・作者說明，法院認為免供擔保的停止僅限特殊情形，西班牙未能證明；其僅援引 2019 年的通知，未重新請求執委會許可。\n・正因西班牙表示無法自願付款，法院認投資人有理由優先取得對可扣押資產的順位。\n・撤銷傳票部分，法院認為應由紐約南區聯邦法院處理，故無管轄權。\n・作者認為，執委會決定未使判斷在 ICSID 體系內失效；美國裁定也未解決跨境衝突，西班牙同時面對歐盟要求阻止執行與第三國法院協助執行。",
+   "significance": "作者認為後續要看執委會如何回應、是否對西班牙採取歐盟法上的制裁，以及其他國家是否出現類似程序。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：作者為巴黎第一大學碩士生，文章原刊於 2026 年 11 月 25 日 Paris Baby Arbitration 通訊。本則依該文撰寫，未取得美國法院裁定原文，文中未載案號。",
+   "tags": [
+    "ICSID",
+    "西班牙",
+    "美國",
+    "承認與執行",
+    "能源憲章條約",
+    "歐盟法",
+    "國家補助",
+    "扣押",
+    "西班牙再生能源",
+    "FSIA"
+   ],
+   "related": [
+    "2026-11-11-arb-dc-cir-spain-six-ect-awards-appellee-brief"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/12/conflicting-obligations-competing-legal-orders-us-court-allows-investors-to-pursue-enforcement-of-icsid-award-against-spain",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-14-arb-kab-laos-baldwin-ninth-circuit-alter-ego",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-14",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Devyansh Atharv",
+   "title": "作者評析美國第九巡迴上訴法院寮國訴 Baldwin 案：可在執行判斷的同一程序中，追究未列名「另一自我」的責任",
+   "shortTitle": "執行判斷時能直接告幕後股東嗎？",
+   "point": "第九巡迴認為承認與執行是單一程序，另一自我主張應一併審理",
+   "titleOriginal": "One Award, a New Debtor? The US Ninth Circuit and the Boundaries of Convention Enforcement",
+   "caseRef": "No. 25-2562 (9th Cir.)",
+   "tldr": "寮國贏了三件新加坡仲裁卻收不到錢，於是在美國聲請執行時，把沒參加仲裁的幕後人士一起列為對象。美國第九巡迴上訴法院說可以在同一個案件裡審理。作者提醒：如果責任來自另一個獨立的法律基礎，就沒那麼容易。",
+   "memo": "Devyansh Atharv 於 Kluwer Arbitration Blog 撰文指出，美國第九巡迴上訴法院於 2026 年 9 月 17 日 Government of the Lao PDR v. Baldwin 案（No. 25-2562）認為，紐約公約下之承認與執行係單一程序，債權人主張未參與仲裁者為判斷債務人之另一自我時，應於同一訴訟審理，且該主張於管轄階段已足。作者主張應區分兩種情形：內國法規則僅在認定既有判斷債務之承擔者時，屬執行範圍；若創設獨立責任基礎，例如概括承受、保證或法定移轉，則執行法院須另行認定該基礎。",
+   "context": "三件以新加坡為仲裁地、涉及寮國博弈投資的仲裁，作成三份命 Sanum Investments 與 Lao Holdings 給付寮國政府的判斷。追償未果後，寮國向北馬里亞納群島聯邦地院聲請執行，並追加 John Baldwin、Shawn Scott 及 Bridge Capital LLC 為另一自我。三者均未參與仲裁，也未列名為債務人。",
+   "facts": [
+    "地院援引 1974 年 Orion Shipping 案，拒絕在確認程序中審理另一自我問題，要求另行起訴。",
+    "第九巡迴上訴法院於 2026 年 9 月 17 日廢棄該見解並發回。"
+   ],
+   "issues": [
+    "紐約公約第 3 條下，執行程序得否一併認定非列名者為另一自我。",
+    "聯邦仲裁法第 203 條之管轄權基礎。",
+    "認定既有債務承擔者與創設新責任之界線。"
+   ],
+   "holding": "・作者說明，第九巡迴延續第二巡迴 2017 年 CBF v. AMCI 案見解，並進一步要求在單一訴訟中處理。\n・比較法上，安大略上訴法院在 Sociedad v. Webuild 案停止執行程序，待義大利認定責任；第三巡迴則認地院應自行認定權利繼受地位；印度拉賈斯坦高等法院把執行限於判斷已認定的債務人，相關聲請繫屬於印度最高法院。\n・作者提出的判準：規則若只是指出誰是既有判斷債務的法律承擔者，屬於執行；若另行創設責任，執行法院就必須另為認定，難度較高。",
+   "significance": "作者認為 Baldwin 案擴大了單一訴訟模式，但當第三人與判斷的連結較薄弱時，能適用到什麼程度仍未定。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依該文撰寫，第九巡迴上訴法院判決原文本次無法開啟核對。",
+   "tags": [
+    "美國",
+    "承認與執行",
+    "紐約公約",
+    "另一自我",
+    "寮國",
+    "新加坡",
+    "權利繼受",
+    "非簽署人"
+   ],
+   "related": [
+    "2026-12-09-arb-kab-scms-webuild-ontario-stay"
+   ],
+   "sources": [
+    {
+     "label": "美國第九巡迴上訴法院判決（Justia 收錄）",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/25-2562/25-2562-2026-09-17.html",
+     "official": false
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/one-award-a-new-debtor-the-us-ninth-circuit-and-the-boundaries-of-convention-enforcement/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-09-arb-kab-scms-webuild-ontario-stay",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "scms-v-webuild",
+   "jurisdiction": "加拿大",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-09",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Emily Sherkey、Natasha Williams（Torys）",
+   "title": "律師評析加拿大安大略上訴法院 SCMS 訴 Webuild 案：對未列名的承受人執行判斷前，應先確定其責任",
+   "shortTitle": "先確定責任，才能對 Webuild 執行判斷",
+   "point": "安大略上訴法院認責任與執行可分，停止執行待義大利法院認定",
+   "titleOriginal": "Sociedad v. Webuild: No Enforcement Before Liability",
+   "caseRef": "2026 ONCA 28",
+   "tldr": "智利公司拿著對義大利 Astaldi 的仲裁判斷，到加拿大要求接手部分業務的 Webuild 付錢。加拿大法院說，Webuild 到底有沒有承擔這筆債，應先由義大利法院決定，所以暫停執行。",
+   "memo": "Torys 律師 Emily Sherkey 及 Natasha Williams 於 Kluwer Arbitration Blog 撰文指出，加拿大安大略上訴法院於 Sociedad Concesionaria Metropolitana de Salud v. Webuild S.p.A. 案（2026 ONCA 28）維持停止執行之裁定，認非判斷列名債務人之責任與判斷之執行可分，責任問題得適用不便利法庭原則，並以義大利為較適當法院。作者主張，對非當事人執行前須先確立其責任，相關承受及移轉文件應明確約定債務歸屬。",
+   "context": "SCMS 於 2019 年 1 月取得對 Astaldi 的判斷，金額約 1.882 億加元，源於智利醫院契約。Astaldi 自 2018 年 9 月起在義大利進行重整，Webuild 經部分分割取得其部分業務並承受相關債務。SCMS 於 2023 年在安大略聲請對 Webuild 執行。",
+   "facts": [
+    "第一審認為法院因 Webuild 在安大略有營業而有管轄權，但責任問題應由義大利認定，暫停執行。",
+    "安大略上訴法院維持；SCMS 未向加拿大最高法院聲請上訴許可。",
+    "美國康乃狄克聯邦地院以無對人管轄權且義大利為適當法院為由拒絕執行。",
+    "美國第三巡迴上訴法院則撤銷德拉瓦地院的駁回，發回認定權利繼受問題。"
+   ],
+   "issues": [
+    "責任與執行得否分離處理。",
+    "不便利法庭原則於外國仲裁判斷執行程序之適用。",
+    "Chevron v. Yaiguaje（2015 SCC 42）之區別。"
+   ],
+   "holding": "・作者說明，法院區別 Chevron 案：該案已有經裁判確定的義務，執行目的在促進債務實現；本案對 Webuild 並無已確定的義務。\n・法院也不採揭穿公司面紗類案例，因 Webuild 並非 Astaldi 的另一自我或母公司。\n・考量分割及破產問題適用義大利法、證人文件多為義大利文，以及魁北克、康乃狄克、德拉瓦平行程序的裁判歧異風險，義大利較為便利。\n・停止僅屬暫時，義大利結果可能使執行得以續行或失其必要。",
+   "significance": "作者提醒，對非仲裁當事人執行前，責任必須先確立；債務承受文件應寫清楚，以免在各國重複爭執。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依該文撰寫，未另行核對判決原文。判斷金額，本文所載為約 1.882 億加元，本站先前依美國程序報導記載為約 1.4 億美元，幣別不同。",
+   "tags": [
+    "加拿大",
+    "承認與執行",
+    "權利繼受",
+    "不便利法庭",
+    "停止訴訟",
+    "智利",
+    "義大利",
+    "營建爭議"
+   ],
+   "related": [
+    "2026-12-14-arb-kab-laos-baldwin-ninth-circuit-alter-ego",
+    "2026-11-02-arb-webuild-scotus-quasi-in-rem-petition"
+   ],
+   "sources": [
+    {
+     "label": "安大略上訴法院判決 2026 ONCA 28（CanLII 收錄）",
+     "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca28/2026onca28.html",
+     "official": false
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/sociedad-v-webuild-no-enforcement-before-liability/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-07-arb-kab-transnational-issue-estoppel-immunity",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "yukos-v-russia",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Maroš Hodor（Baker Botts）",
+   "title": "律師比較星、英兩國對俄羅斯執行案：仲裁地法院裁判要多「終局」，才能阻止國家再主張豁免？",
+   "shortTitle": "仲裁地裁判能封住國家豁免抗辯嗎？",
+   "point": "作者指出新加坡認荷蘭裁判已足，英國則嚴格檢視瑞士法既判力範圍",
+   "titleOriginal": "Transnational Issue Estoppel and Sovereign Immunity: How Final Must the Foreign Court's Decision Be?",
+   "caseRef": "[2026] SGCA(I) 5；[2026] EWHC 1918 (Comm)",
+   "tldr": "仲裁地法院已說過俄羅斯同意仲裁，別國法院還要重新審一次嗎？新加坡法院說不用，英國法院在另一案卻說要看外國裁判依當地法到底有多大拘束力。作者比較兩者的差別。",
+   "memo": "Baker Botts 律師 Maroš Hodor 於 Kluwer Arbitration Blog 撰文指出，新加坡上訴法院於 Veteran Petroleum 案（[2026] SGCA(I) 5）認跨國爭點禁反言得適用於國家豁免爭議，並承認荷蘭撤銷程序裁判之終局性；英國高等法院於 Yukos Capital 案（[2026] EWHC 1918 (Comm)）則以瑞士法上既判力僅及於主文為由，認瑞士聯邦最高法院裁判不生爭點禁反言。作者認為兩法院均依裁判作成地法判斷終局性，惟要求程度不同，執行法院不得未經檢視外國既判力規則即逕予採認。",
+   "context": "兩案均為依能源憲章條約作成、對俄羅斯不利的判斷。債權人主張，仲裁地法院既已認定俄羅斯有效同意仲裁，俄羅斯便不得在執行地再以欠缺仲裁協議為由主張國家豁免。\nVeteran Petroleum 案涉及 2014 年 7 月 18 日、仲裁地海牙的約 500 億美元判斷；Yukos Capital 案涉及 2021 年、仲裁地瑞士的判斷，瑞士聯邦最高法院於 2022 年 8 月 22 日拒絕撤銷。",
+   "facts": [
+    "荷蘭法院駁回俄羅斯對海牙判斷的管轄權異議。",
+    "新加坡上訴法院認國家豁免法及一般國際法均未排除對國家適用爭點禁反言。",
+    "英國高等法院就瑞士裁判否定訴因禁反言及爭點禁反言。"
+   ],
+   "issues": [
+    "國家豁免爭議是否適用跨國爭點禁反言。",
+    "外國裁判之終局性應依何國法、以何種程度判斷。",
+    "英國 1978 年國家豁免法第 1 條、第 9 條；新加坡 1979 年國家豁免法。"
+   ],
+   "holding": "・作者說明，新加坡上訴法院認荷蘭裁判已足夠終局，未再細究。\n・英國法院認兩程序請求的救濟不同，不成立訴因禁反言；且依瑞士法既判力只及於主文，也不成立爭點禁反言。縱使成立，也只及於實體上已判斷的事項，不及於不合法或未經辯論的主張。\n・英國法院並將本案與 2025 年 Hulley 案區別，後者的荷蘭裁判足生禁反言。\n・新加坡在 Deutsche Telekom 案曾認瑞士裁判的消極既判力已具足夠終局性，與英國對類似專家意見的嚴格解讀形成對比。",
+   "significance": "作者結論認為，選擇仲裁地與後續撤銷程序的結果，會因該國既判力規則不同而有不同的跨國效果，債權人應及早準備外國法證據。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依該文撰寫，未另行核對兩件判決原文。文中 Yukos Capital 案與 Yukos 前股東（Hulley 等）案為不同判斷，本則歸入後者之案件頁。\n以下為本網頁助理補充，非來源內容：「影響」段中「債權人應及早準備外國法證據」為本網頁助理之引申。",
+   "tags": [
+    "俄羅斯",
+    "國家豁免",
+    "爭點禁反言",
+    "新加坡",
+    "英國",
+    "能源憲章條約",
+    "承認與執行",
+    "Yukos",
+    "荷蘭",
+    "瑞士"
+   ],
+   "related": [
+    "2026-10-22-arb-ewca-yukos-russia-security-costs"
+   ],
+   "sources": [
+    {
+     "label": "新加坡上訴法院 Veteran Petroleum 判決",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGCAI_5",
+     "official": true
+    },
+    {
+     "label": "英國高等法院 Yukos Capital 判決（BAILII 收錄）",
+     "url": "https://www.bailii.org/ew/cases/EWHC/Comm/2026/1918.html",
+     "official": false
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/transnational-issue-estoppel-and-sovereign-immunity-how-final-must-the-foreign-courts-decision-be/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-08-arb-kab-ireland-arbitration-amendment-act",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "愛爾蘭",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Anna Offergeld、Jessica Harte",
+   "title": "作者評析愛爾蘭 2026 年仲裁法修正：投資仲裁判斷須經高等法院許可才能執行，為批准 CETA 鋪路",
+   "shortTitle": "愛爾蘭修仲裁法，為批准 CETA 鋪路",
+   "point": "牴觸憲政秩序或歐盟法自主性的判斷不得執行，尚待公告施行",
+   "titleOriginal": "The Arbitration Amendment Act 2026: Is Ireland a Step Closer to Embracing International Arbitration?",
+   "caseRef": "",
+   "tldr": "愛爾蘭最高法院 2022 年說，照原本方式批准歐盟與加拿大的貿易協定會違憲，因為國內法院幾乎只能照單全收投資仲裁判斷。愛爾蘭因此修法，讓法院可以先把關。",
+   "memo": "Anna Offergeld 及 Jessica Harte 於 Kluwer Arbitration Blog 撰文指出，愛爾蘭 2026 年仲裁（修正）法（2026 年第 13 號法律）於 2026 年 6 月 17 日經總統簽署，規定 CETA 及歐盟—智利先進架構協定下之投資判斷須經高等法院許可始得執行，牴觸憲政秩序或歐盟法自主性者不得執行，並限縮向最高法院之上訴。作者認為該法係回應最高法院 Costello v Ireland 案（[2022] IESC 44）之違憲疑慮，惟尚待公告施行，亦不等同批准 CETA，且已面臨違憲訴訟。",
+   "context": "愛爾蘭未簽訂含投資人與國家間爭端解決條款的雙邊投資協定，唯一涉及者為能源憲章條約。最高法院於 Costello 案以多數意見認為，政府批准 CETA 的方式違憲，因為依 2010 年仲裁法，法院無權以判斷牴觸愛爾蘭法基本原則為由拒絕執行，有損司法主權；並指出可在執行前增設審查權限來補救。",
+   "facts": [
+    "法案未經立法前審查程序即通過，2026 年 6 月 17 日簽署。",
+    "法律列明適用 CETA 與歐盟—智利先進架構協定，部長得增列其他條約。",
+    "一名新芬黨籍歐洲議會議員已提起違憲訴訟。",
+    "CETA 的投資法庭制度須待包括愛爾蘭在內的十個會員國批准才能生效。"
+   ],
+   "issues": [
+    "愛爾蘭憲法第 29.4 條、第 34.5.4 條與投資判斷執行。",
+    "歐盟法自主性（Achmea 案、歐盟法院第 1/17 號意見）。",
+    "2026 年仲裁（修正）法第 4 條之許可制度。"
+   ],
+   "holding": "・第 4 條：相關判斷須經高等法院許可，許可後始以高等法院判決執行。\n・牴觸憲政秩序或歐盟法自主性的判斷不得執行，呼應 Achmea 案及能源憲章條約歐盟內部協定。\n・就執行的上訴直接向最高法院提出，且限於例外情形及重大公益或司法利益。\n・第 25A 條第 5 項授權部長增列條約；部長曾提及智利、墨西哥、新加坡及越南。\n・作者強調，修法不等於批准 CETA，批准仍須依憲法第 29.4 條另行決定。",
+   "significance": "法律尚待外交貿易部長公告施行。作者認為後續要看違憲訴訟結果及是否啟動 CETA 批准程序。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依該文撰寫，文章未載明作者所屬機構；法律全文未另行核對。",
+   "tags": [
+    "愛爾蘭",
+    "CETA",
+    "仲裁法修正",
+    "ISDS改革",
+    "歐盟法",
+    "承認與執行",
+    "投資法庭制度"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "愛爾蘭 2026 年仲裁（修正）法全文（PDF）",
+     "url": "https://www.irishstatutebook.ie/eli/2026/act/13/enacted/en/pdf",
+     "official": true
+    },
+    {
+     "label": "愛爾蘭政府新聞稿",
+     "url": "https://www.gov.ie/en/department-of-foreign-affairs/press-releases/arbitration-amendment-bill-signed-into-law/",
+     "official": true
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/the-arbitration-amendment-act-2026-is-ireland-a-step-closer-to-embracing-international-arbitration/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-04-arb-kab-icc-ex-parte-preliminary-order",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "icc-rules-2026",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-04",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Gary B. Born（King & Spalding）、Grace Makungu",
+   "title": "Gary Born 等人主張：依 2026 年 ICC 規則聲請不通知對方的緊急初步命令，聲請人原則上應負完整坦白揭露義務",
+   "shortTitle": "ICC 單方緊急命令該有什麼保障？",
+   "point": "作者主張聲請人應主動揭露不利事實，因缺席的對方無從更正",
+   "titleOriginal": "Without Notice: What Safeguards Should Apply to Ex Parte Emergency Relief Under the 2026 ICC Arbitration Rules?",
+   "caseRef": "",
+   "tldr": "ICC 新規則允許緊急仲裁人在不通知對方的情況下先下命令，例如防止脫產。作者認為，聲請的一方應該主動把對自己不利的事實也說清楚。",
+   "memo": "Gary B. Born 及 Grace Makungu 於 Kluwer Arbitration Blog 撰文指出，2026 年 ICC 仲裁規則附錄四第 7 條首度容許緊急仲裁人於通知將使聲請目的落空時，不經通知他方即核發初步命令，並須於核發後立即予他方陳述機會。作者參照英國民事訴訟規則第 25 編之實務，主張聲請人於此類聲請原則上應負完整且坦白之揭露義務；惟鑑於附錄四第 5 條第 2 項賦予緊急仲裁人廣泛程序裁量，不宜全盤移植英國程序。",
+   "context": "ICC 自 2012 年設緊急仲裁人制度，至 2025 年底累計 287 件聲請，2025 年為 30 件。2021 年規則並無不通知他方的命令；2026 年規則新增初步命令，適用於事先通知可能導致脫產或證據滅失等情形。",
+   "facts": [
+    "附錄四第 7 條：當事人得請求初步命令，得不通知他方即作成決定，其後由秘書處轉送聲請。",
+    "核發後，緊急仲裁人須立即給予他方合理陳述機會，並得修改命令。",
+    "附錄四第 6 條第 8 項容許命提供擔保。"
+   ],
+   "issues": [
+    "不通知他方之初步命令應具備何種程序保障（附錄四第 5 條第 2 項、第 6 條第 8 項、第 7 條）。",
+    "英國單方聲請實務可否移植至國際仲裁。"
+   ],
+   "holding": "・作者整理英國實務的五項保障：不通知的正當理由、完整坦白揭露、損害賠償承諾、送達證據及事後開庭。\n・ICC 規則已有相當於事後開庭的機制（第 7 條第 4 項）；擔保規定則不完全等同損害賠償承諾。\n・完整坦白揭露義務最為關鍵，因缺席的一方無法更正聲請人的說法，故應推定適用。\n・其餘程序不必全盤移植，應由緊急仲裁人依公平與中立原則裁量。",
+   "significance": "作者認為，及早確立揭露義務，有助於單方緊急命令取得公信力。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n以下為本網頁助理補充，非來源內容：「影響」段之用語係依作者論旨整理，實務上緊急仲裁人是否採納此一義務仍待觀察。",
+   "tags": [
+    "ICC",
+    "2026年ICC仲裁規則",
+    "緊急仲裁人",
+    "暫時性措施",
+    "正當程序",
+    "初步命令"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "2026 年 ICC 仲裁規則",
+     "url": "https://iccwbo.org/dispute-resolution/dispute-resolution-services/arbitration/rules-procedure/2026-arbitration-rules/",
+     "official": true
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/without-notice-what-safeguards-should-apply-to-ex-parte-emergency-relief-under-the-2026-icc-arbitration-rules/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-03-arb-dj-icsid-rule-53-security-funding",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-03",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Mayank Makhija（印度最高法院律師）、Manthan Patel（印度國立法律大學那格浦爾校區）",
+   "title": "作者分析 ICSID 規則第 53 條：有第三方資助不當然要供擔保，關鍵在資助者是否負擔敗訴費用",
+   "shortTitle": "受資助的投資人該供費用擔保嗎？",
+   "point": "作者主張資助只是考量因素，重點在資助者對敗訴費用的責任",
+   "titleOriginal": "Who Pays If the Funded Claim Fails? Third-Party Funding and Security for Costs under ICSID Rule 53",
+   "caseRef": "",
+   "tldr": "投資人靠第三方出錢打官司，輸了誰來付國家的律師費？ICSID 2022 年新規則讓國家可以要求對方先提供擔保。作者認為，光是有人資助還不夠，要看資助者願不願意負擔敗訴費用。",
+   "memo": "Mayank Makhija 及 Manthan Patel 於 Daily Jus 撰文指出，ICSID 2022 年仲裁規則第 53 條將訴訟費用擔保設為獨立制度，聲請人毋庸再依暫時性措施標準證明例外情形、必要性及急迫性，NiQuan Energy 訴千里達及托巴哥案 2025 年 6 月 2 日第三號程序命令即採此見解。作者主張，第三方資助依第 53 條第 4 項僅為考量因素而非當然事由，其比重取決於資助者是否負擔不利費用裁決之證據，並應兼顧國家費用回收與避免扼殺有理由之求償。",
+   "context": "2022 年以前，ICSID 規則沒有費用擔保規定，仲裁庭以公約第 47 條及 2006 年規則第 39 條的暫時性措施處理，要求「例外情形」。文章引用 Burford Capital 2020 年統計，1984 年以來近 70 件聲請僅 4 件獲准。\n2022 年規則第 14 條要求揭露資助者身分，但資助條款通常不揭露。",
+   "facts": [
+    "RSM 訴聖露西亞、Herzig 訴土庫曼（命供 300 萬美元）、Kazmin 訴拉脫維亞（命供 300 萬歐元）為舊制下准許的案例。",
+    "Guaracachi 訴玻利維亞、Burimi 訴阿爾巴尼亞、EuroGas 訴斯洛伐克則遭駁回。",
+    "NiQuan 案認定第 53 條為獨立制度。"
+   ],
+   "issues": [
+    "ICSID 仲裁規則第 53 條第 3 項、第 4 項之考量因素。",
+    "第三方資助於費用擔保之份量。",
+    "資助協議內容應否揭露（第 14 條）。"
+   ],
+   "holding": "・第 53 條第 3 項要求審酌申請人給付不利費用裁決的能力與意願、命擔保對其求償的影響及當事人行為；第 4 項把第三方資助列為相關證據。\n・未依命令供擔保者，程序得停止，逾 90 日得終止。\n・作者認為，被申請國須證明申請人無力給付，且資助者並非當事人、仲裁庭無從對其命令。\n・申請人應說明財力及擔保對程序的影響；資助者則應把擔保風險納入定價。",
+   "significance": "作者認為問題已從「有無資助」轉為「資助協議如何分配敗訴費用」，證據與揭露將成攻防焦點。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：原文「結論」一節於擷取時僅有未完成之占位文字，本則結論依其「展望」一節整理。文中引用之各案未另行核對。",
+   "tags": [
+    "ICSID",
+    "訴訟費用擔保",
+    "第三方資助",
+    "仲裁費用",
+    "2022年ICSID仲裁規則"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "ICSID 費用擔保規則說明",
+     "url": "https://icsid.worldbank.org/procedures/arbitration/convention/security-for-costs/2022",
+     "official": true
+    },
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/legal-insights/2026/12/who-pays-if-the-funded-claim-fails-third-party-funding-and-security-for-costs-under-icsid-rule-53",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-12-arb-kab-nyaw-2026-damages-ai",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "isds-reform-wg3",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-12",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Dania Alqarawi（Chaffetz Lindsey）、Riva Gjecaj（Mascarenhas Law）",
+   "title": "紐約仲裁週紀要：與會者反對 UNCITRAL 為投資仲裁賠償設硬性上限，並討論 AI 在國際爭端中的界線",
+   "shortTitle": "紐約仲裁週：投資賠償不宜設硬性上限",
+   "point": "10 月草案仍保留限制 DCF 與賠償上限選項，3 月會議可能定案",
+   "titleOriginal": "New York Arbitration Week 2026 Recap: Allocating Risk and Investor-State Damages; Governing AI in International Disputes – Risks and Opportunities",
+   "caseRef": "",
+   "tldr": "聯合國正在討論要不要限制投資仲裁的賠償計算方式，例如只准在一定條件下用未來現金流估價。紐約仲裁週的與談人多半主張保留彈性，不要訂死。另一場則談 AI 可以幫什麼、不能代替什麼。",
+   "memo": "Dania Alqarawi 於 Kluwer Arbitration Blog 撰文指出，紐約仲裁週與談人普遍反對 UNCITRAL 第三工作組第 20 條草案對損害賠償設硬性限制；2026 年 10 月修正文本仍保留限制使用現金流量折現法及以通膨調整後投資額為賠償上限之括號選項，並增列因果關係及合理確定性要件。該議題未列入 2027 年 1 月會期，2027 年 3 月會期可能定案。Riva Gjecaj 另文紀錄人工智慧場次，強調判斷須反映仲裁人自身決定，使用規範宜於首次程序命令中訂明。",
+   "context": "UNCITRAL 第三工作組研議的損害賠償改革包括兩部分：供納入多邊文件議定書的條文草案（第 20 條草案），以及供仲裁庭參考的指引。2025 年 6 月版本已有括號選項；2026 年 1 月會期延後討論。\n紀要出自 2026 年 11 月第八屆紐約仲裁週的不同場次。",
+   "facts": [
+    "賠償場次與談人：Elliot Friedman（Freshfields）、Tom Sikora（ExxonMobil）、Sveta Ksenofontova（Secretariat），主持人 Christina Hioureas（Foley Hoag）。",
+    "人工智慧場次分別於 2026 年 11 月 16 日及 20 日舉行。"
+   ],
+   "issues": [
+    "投資仲裁應否限制現金流量折現法或設賠償上限（UNCITRAL 第三工作組第 20 條草案）。",
+    "國家風險應如何反映於折現率。",
+    "仲裁庭使用人工智慧與決定權不可委任原則。"
+   ],
+   "holding": "・Dania Alqarawi（12 月 12 日）：Sikora 認為現金流量折現法多半是最佳模型，上限會抑制投資，3 至 5 年的時效規定是較好的工具；Ksenofontova 主張不宜有強制規定；Friedman 反對推定，並認為早期投資也可能適用折現法。與談人並批評以單一折現率調整國家風險過於粗略。\n・Riva Gjecaj（12 月 11 日）：整理時序與評價證詞不同，AI 協助能否接受取決於任務性質；AI 產出的書狀可能增加閱讀負擔而引發正當程序疑慮；揭露、可上傳資料與查核責任宜寫入第一號程序命令。",
+   "significance": "條文草案預計 2027 年再提出，3 月會期可能是定案時點。對國家與投資人而言，賠償計算規則將直接影響求償金額。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則合併 Kluwer Arbitration Blog 紐約仲裁週 2026 年 12 月 11 日及 12 日兩篇紀要撰寫。人工智慧場次中關於庇護程序、致命性自主武器及各國 AI 治理之討論與仲裁無直接關係，未予摘要。\n以下為本網頁助理補充，非來源內容：「影響」段末句為本網頁助理之觀察。",
+   "tags": [
+    "UNCITRAL",
+    "第三工作組",
+    "ISDS改革",
+    "損害賠償",
+    "人工智慧",
+    "紐約仲裁週"
+   ],
+   "related": [
+    "2026-10-16-arb-uncitral-wg3-55th-session"
+   ],
+   "sources": [
+    {
+     "label": "紐約仲裁週紀要：投資賠償（Kluwer Arbitration Blog）",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/new-york-arbitration-week-2026-recap-allocating-risk-and-investor-state-damages/",
+     "official": false
+    },
+    {
+     "label": "紐約仲裁週紀要：AI 治理（Kluwer Arbitration Blog）",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/new-york-arbitration-week-2026-recap-governing-ai-in-international-disputes-risks-and-opportunities/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-10-arb-kab-ai-agents-arbitration-mandate",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Lexie Gao（Durham University、ArbTech）、Sophie Nappert（3 Verulam Buildings、ArbTech）",
+   "title": "作者主張：AI 代理人能代為締約，不代表有權同意仲裁，應建立可驗證的「爭議解決授權」",
+   "shortTitle": "AI 代理人能替你同意仲裁嗎？",
+   "point": "作者指出交易授權與仲裁授權應分別審查，並應事前保存交易紀錄",
+   "titleOriginal": "When AI Agents Do Business: Can Arbitration Become the Dispute Resolution Layer of the Agentic Economy?",
+   "caseRef": "",
+   "tldr": "未來可能是雙方的 AI 自己談好合約。作者提醒，AI 有權買東西，不表示有權替主人放棄打官司、改走仲裁；而且事後很難還原 AI 之間談了什麼，所以要事先留下紀錄。",
+   "memo": "Lexie Gao 及 Sophie Nappert 於 Kluwer Arbitration Blog 撰文指出，UNCITRAL 自動化契約模範法雖承認自動化系統締結契約之效力及行為歸屬，惟行為歸屬不足以證明代理系統有權同意仲裁；基於仲裁協議獨立性，商業契約有效時仲裁協議仍可能不具拘束力。作者主張建立可驗證之爭議解決授權，載明得否約定仲裁、可接受之機構、仲裁地與規則及須人工核准之情形，並於爭議發生前保存代理交易紀錄，因證據規則無從還原未經記錄之磋商。",
+   "context": "AI 代理人可在少量人為介入下磋商並締約。UNCITRAL 自動化契約模範法第 5 條規定，契約不因無自然人審閱而否定其效力；第 7 條處理自動化行為的歸屬。美國仲裁協會（AAA）於 2026 年 6 月推出供代理人查核條款、管轄與爭議途徑的協定。",
+   "facts": [
+    "文章討論 Quoine v B2C2、Reliance Infrastructure v Shanghai Electric（新加坡國際商事法庭，2024 年）及 MVV Environment v NTO Shipping（英國商事法院，2020 年）等案。",
+    "後兩案顯示，締約授權與仲裁授權應分別審查，且授權須由本人之行為證明。"
+   ],
+   "issues": [
+    "仲裁協議獨立性下，AI 代理人同意仲裁之權限。",
+    "IBA 證據規則第 3 條、第 9.6 條及 UNCITRAL 仲裁規則第 27 條能否處理未留存之代理互動紀錄。"
+   ],
+   "holding": "・管轄風險：相對人無法查證 AI 代理人是否獲授權約定仲裁、仲裁地或放棄訴訟。\n・對策為機器可讀、可驗證的授權紀錄，載明範圍、限制與人工核准門檻。\n・證據風險：文書提出與不利推論都無法重建從未記錄的互動。\n・應保存代理人的授權、身分與版本、重要要約與反要約、工具呼叫、人工核准、最終條款及雜湊值或時間戳記，但不必保存全部運算內容。",
+   "significance": "作者結論認為，仲裁若要成為代理經濟的爭議解決機制，必須同時準備好回答「代理人被授權做什麼」與「代理人實際做了什麼」。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "tags": [
+    "人工智慧",
+    "仲裁協議",
+    "UNCITRAL",
+    "獨立性原則",
+    "代理權限",
+    "證據調查",
+    "AAA"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "UNCITRAL 自動化契約模範法",
+     "url": "https://uncitral.un.org/en/mlac",
+     "official": true
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/when-ai-agents-do-business-can-arbitration-become-the-dispute-resolution-layer-of-the-agentic-economy/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-15-arb-kab-ai-soft-law-sunset",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Pilar Prados（Dacord）",
+   "title": "作者主張仲裁 AI 指引應採「雙速」設計：原則穩定不變，具體範例附日期並至少每年檢討",
+   "shortTitle": "仲裁 AI 指引該有保存期限嗎？",
+   "point": "作者建議範例設落日審查，逾期未檢討者僅餘參考價值",
+   "titleOriginal": "The Tempo Gap: Why AI Soft Law in International Arbitration Needs an Expiration Date",
+   "caseRef": "",
+   "tldr": "各仲裁機構都出了 AI 使用指引，但技術變得太快，範例很快就過時。作者建議把「原則」和「範例」分開，範例標上日期，定期更新。",
+   "memo": "Pilar Prados 於 Kluwer Arbitration Blog 撰文指出，SVAMC、SCC、CIArb、VIAC、AAA-ICDR、CIETAC 等機構之人工智慧指引，在「人工智慧得協助、決定權仍屬仲裁人」之原則上已趨一致，惟範例與揭露實務因技術演進迅速過時。作者主張採雙速軟法機制，將透明、可驗證、不可委任及保密等核心原則與附日期之例示分離，例示至少每年檢討，並於落日期限、重大技術或法律變動時強制審查；並建議國際律師協會設常設工作小組推動。",
+   "context": "國際律師協會（IBA）2027 年仲裁日將討論 AI 軟法應有多大份量。傳統軟法如 IBA 證據規則與利益衝突準則，更新速度慢但影響深遠。CIArb 2025 年 3 月發布的 AI 指引，六個月內即修訂。",
+   "facts": [
+    "多個仲裁機構已發布 AI 指引，原則趨同。",
+    "SVAMC 2024 年指引仍為第一版。"
+   ],
+   "issues": [
+    "AI 指引等軟法在仲裁程序中的份量。",
+    "仲裁人決定權不可委任原則於代理型 AI 之適用。"
+   ],
+   "holding": "・核心層為穩定原則；例示層為附日期的具體範例。\n・落日期限屆至時啟動強制審查，並非自動失效；未經檢討的範例只剩說服力。\n・以代理型 AI 審閱文件為例：透明度可採自主程度分級，可驗證性可要求記錄操作與模型版本，仲裁庭不得讓 AI 撰寫判斷理由。\n・指引應提醒文件中可能藏有操縱 AI 的隱藏指令，並要求系統標示而非執行。\n・指引應明示「未提及不等於允許」，並列出未決問題。",
+   "significance": "作者建議國際律師協會人工智慧研究所設常設工作小組，並以 2027 年維也納會議為測試機會。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "tags": [
+    "人工智慧",
+    "IBA",
+    "SVAMC",
+    "CIArb",
+    "軟法",
+    "仲裁人權限"
+   ],
+   "related": [
+    "2026-12-02-arb-dj-arbitrators-ai-award-at-risk"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/the-tempo-gap-why-ai-soft-law-in-international-arbitration-needs-an-expiration-date/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-07-arb-dj-saudi-giga-projects-construction",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "沙烏地阿拉伯",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Sarah Sedky（Khoshaim & Associates）",
+   "title": "律師預測沙烏地巨型工程計畫重新調整，將在 2027 年帶來一波營建仲裁",
+   "shortTitle": "沙烏地巨型工程將帶來仲裁潮？",
+   "point": "作者預測重排期程、變更與終止將成爭點，SCCA 去年新案增 52%",
+   "titleOriginal": "The Next Big Arbitration Wave? Saudi Giga-Projects and Construction Claims in 2027",
+   "caseRef": "",
+   "tldr": "沙烏地的大型開發計畫正在重新排程、檢討成本。作者認為，這會讓承包商與業主在延誤、變更和終止上產生更多爭議，建議雙方現在就把紀錄和仲裁條款做好。",
+   "memo": "Khoshaim & Associates 資深律師 Sarah Sedky 於 Daily Jus 撰文指出，沙烏地阿拉伯「2030 願景」巨型工程進入履約及重新調整階段，期程、工作範圍、趕工、停工與終止、履約保證及供應鏈等爭議將於 2027 年增加。作者並引沙烏地商務仲裁中心（SCCA）統計，2025 年新受理 182 件，成長 52%，爭議金額逾 10.7 億美元，營建及工程類占 47.3%。作者建議業主嚴守契約管理，承包商保全通知及延誤紀錄，並審慎擬定仲裁條款。",
+   "context": "沙烏地由公共投資基金推動多項巨型工程。近期報導顯示部分計畫重新分期與檢討成本。沙烏地民事交易法自 2023 年 12 月施行，就誠信、履行、損害賠償與終止設有成文規定。SCCA 2023 年仲裁規則設有緊急仲裁人、合併、追加當事人及簡易程序。",
+   "facts": [
+    "SCCA 2025 年新案 182 件，較前一年增加 52%，營建及工程占 47.3%。",
+    "2030 年利雅德世博及 2034 年世界盃帶來額外工程需求。"
+   ],
+   "issues": [
+    "計畫重新調整時，變更、停工與便利終止之風險由何方承擔。",
+    "沙烏地民事交易法於 FIDIC 類契約之適用。"
+   ],
+   "holding": "・作者列出六類可能爭議：期程、範圍、趕工、計畫調整、履約擔保及供應鏈。\n・民事交易法提供較清楚的法律語彙，但不會使標準契約條款自動適用。\n・業主應記錄指示與變更，謹慎請求保證金；承包商應把通知、進度表與延誤紀錄視為核心證據。\n・仲裁條款應明定仲裁地、機構、語言、仲裁人人數、緊急救濟及合併與追加。",
+   "significance": "作者認為爭議增加是市場成熟的表現，而非衰弱。參與中東工程的業者，可據此檢查契約通知與仲裁條款。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：SCCA 統計數字引自該文，未另行核對 SCCA 官方資料。\n以下為本網頁助理補充，非來源內容：「影響」段末句為本網頁助理之建議。",
+   "tags": [
+    "沙烏地阿拉伯",
+    "SCCA",
+    "營建爭議",
+    "FIDIC",
+    "案件統計"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/12/the-next-big-arbitration-wave-saudi-giga-projects-and-construction-claims-in-2027",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:12:35+08:00"
   }
  ],
  "agenda": [
@@ -11214,6 +12249,36 @@
    "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf",
    "relatedId": "2026-12-01-arb-kab-french-reform-decree-2026-741",
    "caseId": ""
+  },
+  {
+   "id": "2026-12-15-court-dno-yemen-cassation-hearing",
+   "date": "2026-12-15",
+   "court": "COURT",
+   "title": "DNO 訴葉門：法國最高法院於歐盟法院先決裁判後續行開庭",
+   "note": "巴黎；日期依 Daily Jus 評析，開庭時間未載明",
+   "url": "https://dailyjus.com/world/2026/12/a-non-negligible-risk-is-not-enough-cjeu-sets-the-threshold-for-eu-sanctions-to-bar-award-enforcement",
+   "relatedId": "2026-12-09-arb-cjeu-dno-yemen-sanctions-award",
+   "caseId": "dno-v-yemen"
+  },
+  {
+   "id": "tbd-court-greenx-poland-judgments",
+   "date": "",
+   "court": "COURT",
+   "title": "GreenX 訴波蘭：英國商事法院與新加坡上訴法院就撤銷程序宣判",
+   "note": "預計 2027 年第一季",
+   "url": "https://discoveryalert.com/asx-stock-news/mining/grx-greenx-metals-poland-award-enforcement-november-2026/",
+   "relatedId": "2026-12-09-arb-greenx-poland-ddc-enforcement",
+   "caseId": "greenx-v-poland"
+  },
+  {
+   "id": "tbd-award-bupa-chile-hearing",
+   "date": "",
+   "court": "AWARD",
+   "title": "Bupa 訴智利：ICSID 實體審理",
+   "note": "預定 2028 年，華盛頓；確切日期未公布",
+   "url": "https://reportediario.cl/2026/12/04/bupa-demanda-al-estado-en-el-ciadi-por-mas-de-us700-millones/",
+   "relatedId": "2026-12-04-arb-bupa-v-chile-700m",
+   "caseId": "bupa-v-chile"
   }
  ],
  "archives": [],
@@ -11336,7 +12401,7 @@
    "nameOriginal": "UNCITRAL Working Group III — Investor-State Dispute Settlement Reform",
    "caseRef": "",
    "summary": "聯合國國際貿易法委員會研議投資人與國家間爭端解決的改革，包括諮詢中心、常設機制、程序條款與賠償計算。",
-   "status": "第 55 屆會議已於 2026 年 10 月 16 日結束，會議報告尚未公布。"
+   "status": "第 55 屆會議已於 2026 年 10 月 16 日結束；第 56 屆會議訂於 2027 年 1 月 11 日舉行，損害賠償草案據報未列入該會期議程。"
   },
   {
    "id": "doups-v-mexico",
@@ -12033,6 +13098,90 @@
    "caseRef": "Swedish Supreme Court Case No. T 9380-24",
    "summary": "英國與喬治亞雙重國籍投資人依英喬投資協定最惠國待遇條款，援引喬治亞—比盧經濟聯盟協定之 SCC 仲裁對喬治亞求償，喬治亞在瑞典法院挑戰仲裁庭管轄權。",
    "status": "瑞典最高法院 2026 年 6 月 26 日廢棄 Svea 上訴法院撤銷管轄權判斷之判決，發回審查通知及六個月協商要件。"
+  },
+  {
+   "id": "savannah-v-chad",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "commercial",
+   "forum": "ICC 國際仲裁院",
+   "name": "Savannah 訴查德（石油資產國有化）",
+   "nameOriginal": "Savannah Energy subsidiaries (SCI, SMIL) v. Republic of Chad",
+   "caseRef": "",
+   "summary": "Savannah 向 ExxonMobil 收購查德多巴油田與輸油管權益後，資產遭查德國有化，雙方在 ICC 仲裁互為請求。",
+   "status": "2026 年 12 月公布判斷，公司稱相抵後淨得約 1.873 億美元，雙方是否聲請撤銷尚未公開。"
+  },
+  {
+   "id": "greenx-v-poland",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "英國商事法院、新加坡上訴法院、美國聯邦地方法院",
+   "name": "GreenX 訴波蘭（Jan Karski 煤礦）",
+   "nameOriginal": "GreenX Metals Ltd v. Republic of Poland",
+   "caseRef": "",
+   "summary": "澳洲礦業公司 GreenX 就 Jan Karski 煤礦計畫遭徵收，依澳洲—波蘭投資協定及能源憲章條約取得兩份判斷。",
+   "status": "據 2026 年 12 月 9 日報導已向美國華府聯邦法院聲請執行；英國與新加坡撤銷程序預計 2027 年第一季宣判。"
+  },
+  {
+   "id": "dno-v-yemen",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "歐盟法院、法國最高法院",
+   "name": "DNO 訴葉門（制裁與 ICC 判斷撤銷）",
+   "nameOriginal": "DNO Yemen and Others v. Ministry of Oil and Minerals of Yemen and YOGC",
+   "caseRef": "C-842/24",
+   "summary": "外國石油業者以葉門國營公司受胡塞組織影響為由，主張 ICC 判斷違反歐盟制裁及國際公共政策而聲請撤銷。",
+   "status": "歐盟法院 2026 年 10 月 15 日作成先決裁判，法國最高法院據報訂於 12 月 15 日開庭續審。"
+  },
+  {
+   "id": "aerolineas-v-argentina",
+   "type": "案件",
+   "court": "COURT",
+   "field": "investment",
+   "forum": "美國聯邦最高法院",
+   "name": "阿根廷航空徵收案（ICSID 判斷之美國執行）",
+   "nameOriginal": "Enforcement of the Aerolíneas Argentinas ICSID award against the Argentine Republic",
+   "caseRef": "No. 26-733 (U.S.)；No. 25-7007 (D.C. Cir.)",
+   "summary": "阿根廷 2008 年徵收西班牙投資人持有之阿根廷航空，2017 年 ICSID 判斷命其賠償，受讓人在美國聲請執行。",
+   "status": "阿根廷於 2026 年 12 月向美國聯邦最高法院聲請調卷審查約 3.91 億美元之執行判決，尚待決定是否受理。"
+  },
+  {
+   "id": "bupa-v-chile",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Bupa 訴智利（民營健保措施）",
+   "nameOriginal": "Bupa Investments Overseas Limited v. Republic of Chile",
+   "caseRef": "ICSID Case No. ARB/25/50",
+   "summary": "Bupa 主張智利凍漲保費、司法退費判決及健保立法損害其對 Cruz Blanca 之投資。",
+   "status": "申請人已提出訴狀求償逾 7 億美元，待智利答辯，實體審理預定 2028 年舉行。"
+  },
+  {
+   "id": "bamberger-v-turkiye",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Bamberger 等訴土耳其",
+   "nameOriginal": "Franz Bamberger and others v. Republic of Türkiye",
+   "caseRef": "ICSID Case No. ARB/26/45",
+   "summary": "四名個人投資人對土耳其提起 ICSID 仲裁，所涉投資尚未公開。",
+   "status": "ICSID 於 2026 年 12 月 9 日登記，仲裁庭組成情形未公開。"
+  },
+  {
+   "id": "antin-v-spain",
+   "type": "案件",
+   "court": "COURT",
+   "field": "investment",
+   "forum": "美國哥倫比亞特區聯邦地方法院",
+   "name": "Antin 訴西班牙（仲裁判斷執行）",
+   "nameOriginal": "Antin Infrastructure Services Luxembourg S.à r.l. and Energia Termosolar B.V. v. Kingdom of Spain",
+   "caseRef": "",
+   "summary": "Antin 投資人就西班牙再生能源補貼改革取得 2018 年 ICSID 判斷，於美國執行；歐盟執委會認定給付構成違法國家補助。",
+   "status": "美國聯邦地院 2026 年 8 月 10 日駁回免供擔保停止聲請並准許扣押執行；西班牙就確認判決之上訴進行中。"
   }
  ]
 }
