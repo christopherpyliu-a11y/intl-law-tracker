@@ -1,13 +1,341 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T07:08:03+08:00",
-  "lastRunLocal": "2026-12-15 07:08",
+  "lastRun": "2026-12-15T23:17:07+08:00",
+  "lastRunLocal": "2026-12-15 23:17",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：中國 3（事件 1、評論 1、倡議 1）"
+  "lastRunNote": "新增 5 則：中國 2（研究報告 1、評論 1）、越南 1（政府措施 1）、尼加拉瓜 1（倡議 1）、坦尚尼亞／肯亞 1（司法案件 1）"
  },
  "items": [
+  {
+   "id": "2026-12-15-tnr-mwaipaya-amin-contempt-dismissed",
+   "court": "OTHER",
+   "kind": "司法案件",
+   "caseId": "mwaipaya-kenya-abduction",
+   "jurisdiction": "肯亞",
+   "outlet": "Uzalendo News；The Standard；The Star",
+   "outletCode": "",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "肯亞高等法院駁回對刑事調查局局長 Amin 的藐視法庭聲請；Amin 到庭否認警方擄走坦尚尼亞運動者 Mwaipaya",
+   "shortTitle": "肯亞調查局長免究藐視 否認警方擄人",
+   "point": "法院認其缺席非故意；Amin 稱查無警員涉案，能否對其交互詰問之爭議訂 12 月 23 日裁定",
+   "titleOriginal": "Court Excuses DCI Boss Mohamed Amin Over Absence in Twaha Mwaipaya Disappearance Case, Dismisses Contempt Application; DCI boss Amin denies police abducted missing Tanzanian activist Twaha",
+   "caseRef": "",
+   "tldr": "肯亞刑事調查局局長 Amin 12 月 15 日終於到庭。法官接受他 12 月 1 日是因為去香港開國際刑警大會才缺席，不追究藐視法庭。Amin 作證說，目前查不到警察涉入坦尚尼亞反對派運動者 Mwaipaya 的失蹤。Mwaipaya 至今仍下落不明，案件繼續審理。",
+   "memo": "依肯亞 Uzalendo News、The Standard 及 The Star 2026 年 12 月 15 日報導，肯亞高等法院法官 Alexander Muteti 於同日就坦尚尼亞運動者 Twaha Mwaipaya 人身保護令案，認定刑事調查局局長 Mohamed Amin 於 12 月 1 日因出席香港國際刑警組織大會而未到庭並非故意，駁回藐視法庭之聲請。Amin 到庭陳稱，迄今調查未發現警員涉案，Mwaipaya 未遭任何警局拘禁，亦無將其移送坦尚尼亞之紀錄。聲請人律師 Martha Karua 主張 Amin 不得援用憲法第 50 條第 2 項被告之保障；依 The Star 報導，法院訂於 12 月 23 日裁定。",
+   "context": "Twaha Mwaipaya 為坦尚尼亞反對黨 Chadema 前青年幹部，據報導 2026 年 10 月 25 日在肯亞 Kamulu 一帶搭車時遭不明武裝人士帶走，同行者逃脫並向 Ruai 警局報案。人權團體 Vocal Africa 隨後聲請人身保護令，要求國家交出其人。\n法院 11 月 23 日傳喚 Amin 於 12 月 1 日到庭；Amin 未到，法院拒發逮捕令，改命其 12 月 15 日說明何以不應以藐視法庭論處並作證。",
+   "facts": [
+    "依 Uzalendo News 報導，法官認定 Amin 於 11 月 27 日至 12 月 4 日赴香港出席國際刑警組織大會，缺席並非故意，所述理由可信，駁回藐視法庭之聲請；但批評 12 月 1 日代表國家的律師團隊未向法院說明此行程。",
+    "法官命 Amin 向法院報告調查進度，並提醒不應忽略人身保護令本案。",
+    "依 The Standard 報導，Amin 稱調查迄今未發現警員與失蹤有關，Mwaipaya 未遭任何警局拘禁，警方自始未曾拘捕他，故無移送坦尚尼亞的紀錄。",
+    "Amin 稱本案已立調查卷（2026 年第 28 號），仍在追查線索；Karua 質疑監視器影像等線索是否已查盡，並提出肯亞國家人權委員會記錄的 83 件案例。",
+    "依 The Star 報導，Karua 主張 Amin 是以國家義務承擔者身分到庭而非刑事被告；Amin 的律師 Paul Nyamodi 則稱廣泛交互詰問恐使相對人變成對己不利的證人。法官亦質疑當事人可否對法院傳喚的證人交互詰問。",
+    "The Star 報導稱法院訂於 12 月 23 日裁定。"
+   ],
+   "issues": [
+    "人身保護令程序中，受法院傳喚的執法首長是否享有肯亞憲法第 50 條第 2 項刑事被告的保障，可否對其交互詰問？",
+    "國家否認拘禁時，法院可要求何種程度的調查說明，始足以履行對強迫失蹤的調查義務？"
+   ],
+   "holding": "・藐視法庭之聲請駁回，Amin 12 月 1 日缺席獲法院諒解。\n・Amin 否認警方涉案或曾拘禁、移送 Mwaipaya。\n・雙方就能否對 Amin 交互詰問有爭執，法院訂 12 月 23 日裁定。\n・人身保護令本案續行，Mwaipaya 仍下落不明。",
+   "significance": "程序重心由局長是否藐視法庭，轉回國家能否交代 Mwaipaya 的下落。12 月 23 日的裁定將影響聲請人能否深入質問調查作為，也可能成為東非跨境擄人案中追問執法首長責任的參考。",
+   "editorNote": "本網頁助理 註：駁回藐視聲請依 Uzalendo News（另有 Dawan Africa 同旨報導），證詞依 The Standard，交互詰問爭議及下次裁定日期依 The Star；未取得法院裁定原文。The Star 未逐字載明 12 月 23 日裁定的標的，本則依其上下文理解為交互詰問爭議。",
+   "tags": [
+    "跨國鎮壓",
+    "坦尚尼亞",
+    "肯亞",
+    "Chadema",
+    "強迫失蹤",
+    "擄人",
+    "人身保護令",
+    "藐視法庭",
+    "東非"
+   ],
+   "related": [
+    "2026-12-01-tnr-mwaipaya-amin-show-cause"
+   ],
+   "sources": [
+    {
+     "label": "Uzalendo News 報導",
+     "url": "https://uzalendonews.co.ke/court-excuses-dci-boss-mohamed-amin-over-absence-in-twaha-mwaipaya-disappearance-case-dismisses-contempt-application",
+     "official": false
+    },
+    {
+     "label": "The Standard 報導（Amin 證詞）",
+     "url": "https://www.standardmedia.co.ke/crime-and-justice/article/2001564318/dci-boss-amin-denies-police-abducted-missing-tanzanian-activist-twaha",
+     "official": false
+    },
+    {
+     "label": "The Star 報導（交互詰問爭議）",
+     "url": "https://www.the-star.co.ke/news/2026-12-15-karua-challenges-accused-person-protections-for-dci-boss-in-mwaipaya-case",
+     "official": false
+    },
+    {
+     "label": "Dawan Africa 報導",
+     "url": "https://www.dawan.africa/news/court-clears-dci-boss-mohamed-amin-of-contempt-over-missing-activist-case",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:17:07+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-hrw-costa-rica-nicaraguans-unprotected",
+   "court": "NI",
+   "kind": "倡議",
+   "caseId": "nicaragua-tnr-costa-rica",
+   "jurisdiction": "哥斯大黎加",
+   "outlet": "人權觀察",
+   "outletCode": "HRW",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "人權觀察：哥斯大黎加未充分保護尼加拉瓜流亡者，2021 年以來至少 6 起武裝攻擊均無人因指使而遭起訴",
+   "shortTitle": "人權觀察促哥國保護尼加拉瓜流亡者",
+   "point": "2021 年以來至少 6 起武裝攻擊；Samcam 案幕後主使偵查 10 月因證據不足中止",
+   "titleOriginal": "Costa Rica: Nicaraguans Left Unprotected",
+   "caseRef": "",
+   "tldr": "人權觀察 11 月到哥斯大黎加訪查後說，逃到當地的尼加拉瓜異議人士屢遭槍擊、跟監，有人因此再度逃往西班牙等國。開槍的人有些被抓、被判刑，但沒有人因為下令攻擊而被起訴。該組織要求哥國追查幕後主使，並建立不必「人間蒸發」也能受保護的機制。",
+   "memo": "依人權觀察 2026 年 12 月 15 日新聞稿，該組織於同年 11 月 22 日至 27 日赴聖荷西訪查，認哥斯大黎加對流亡該國之尼加拉瓜政府批評者保護不足。媒體及人權團體記錄 2021 年以來至少 6 起武裝攻擊；退役少校 Roberto Samcam 於 2025 年 6 月 19 日遭槍殺案已起訴 5 人，惟檢方於 2026 年 10 月 5 日以證據不足為由中止對指使者之偵查。該組織促請檢察署追查指使者並併同檢視各案以辨識模式，並促政府依風險程度建立保護機制。新聞稿未載哥國或尼加拉瓜政府之回應。",
+   "context": "依聯合國難民署資料，2018 年以來逾 30 萬名尼加拉瓜人在哥斯大黎加尋求庇護。Samcam 曾公開指控尼國軍方參與 2018 年鎮壓，2023 年 2 月與另外 93 人同遭尼國褫奪國籍。\n聯合國尼加拉瓜人權專家小組先前記錄，尼國以跨國監控與情報網絡監視、恐嚇及攻擊海外批評者。美洲人權委員會 2026 年 9 月對在哥國的 10 名尼加拉瓜記者與運動者核予預防措施。\n哥國檢察署 11 月首度承認尼加拉瓜流亡者遭受跨國鎮壓（見本站相關則）。",
+   "facts": [
+    "人權觀察訪談尼加拉瓜記者、人權捍衛者與攻擊被害人，並會見哥國外交部副部長、檢察總長及監察使等人。",
+    "流亡人權團體 Colectivo Nicaragua Nunca Más 記錄逾 200 件跨國鎮壓案例，多為騷擾。",
+    "部分受預防措施保障者稱，司法調查局（OIJ）今年 4 月告知有一份列出 15 名尼加拉瓜人的暗殺目標名單。",
+    "Samcam 案：檢方已起訴 5 人，尚未審理；2026 年 4 月另就哥國情報安全局是否漏未轉達威脅警訊立案偵查。檢察總長 Díaz 2025 年 9 月曾稱「政治犯罪」為主要偵查方向之一，另一方向指向疑來自尼國軍方的命令。",
+    "2018 年抗議領袖 João Maldonado 於 2021 年及 2024 年兩度遭槍擊，其伴侶 Nadia Robleto 因第二次攻擊無法行走；法院 2026 年 11 月 17 日判處槍手 30 年徒刑，無人因指使而遭起訴。",
+    "農民領袖 Reinaldo Picado 2026 年三個月內兩度遭槍擊，9 月一次身中三槍後生還。",
+    "現行保護主要依靠檢察署證人保護計畫，視風險可能須遷居並與親友斷絕聯繫；部分流亡者已再逃往西班牙等國。",
+    "另據 Despacho 505 12 月 13 日報導，哥國國會近日舉辦跨國鎮壓論壇，民族解放黨與廣泛陣線各有一名議員承諾推動行動或修法，尚無具體法案。"
+   ],
+   "issues": [
+    "地主國依美洲人權委員會預防措施及人權法上的盡職調查義務，應追查至何種程度的指使者責任？",
+    "以遷居、斷聯為條件的證人保護制度，能否兼顧流亡記者與人權捍衛者持續工作的權利？"
+   ],
+   "holding": "・攻擊反覆發生，已使流亡社群恐懼，部分人再度出逃。\n・已有直接行為人遭起訴或判刑，但無人因下令攻擊而遭起訴。\n・建議檢察署追查所有指使線索，並將跨國鎮壓案件合併檢視以找出模式。\n・建議政府設立依風險分級、無須遷居或斷聯的記者與人權捍衛者保護機制。\n・建議尊重司法、檢察署與監察使公署的獨立性。",
+   "significance": "報告把焦點由「是否存在跨國鎮壓」推進到「地主國是否盡力追查指使者」。後續可觀察 Samcam 案審理、幕後偵查是否重啟，以及哥國是否設立專門保護機制。",
+   "editorNote": "本網頁助理 註：人權觀察稱檢方 10 月 5 日「中止」指使者偵查；先前報導則載檢察署稱卷宗並未結案，兩者說法並存。「15 人名單」為受訪者轉述，未經官方公開證實。",
+   "tags": [
+    "跨國鎮壓",
+    "尼加拉瓜",
+    "哥斯大黎加",
+    "流亡者",
+    "美洲人權委員會",
+    "預防措施",
+    "暗殺",
+    "Samcam"
+   ],
+   "related": [
+    "2026-11-26-tnr-costa-rica-prosecutor-nicaragua-tnr"
+   ],
+   "sources": [
+    {
+     "label": "人權觀察聲明",
+     "url": "https://www.hrw.org/news/2026/12/15/costa-rica-nicaraguans-left-unprotected",
+     "official": false
+    },
+    {
+     "label": "Infobae 報導",
+     "url": "https://www.infobae.com/costa-rica/2026/12/15/huir-dos-veces-exiliados-nicaraguenses-en-costa-rica-viven-con-miedo-ante-ola-de-ataques-armados/",
+     "official": false
+    },
+    {
+     "label": "Despacho 505 報導（國會論壇）",
+     "url": "https://despacho505.com/nacionales/72428-diputados-costa-rica-prometen-frenar-espionaje-ortega-nicaraguenses-exiliados/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:17:07+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-vietnam-rejects-tran-hiep-abduction",
+   "court": "VN",
+   "kind": "政府措施",
+   "caseId": "viet-tan-cambodia-abduction",
+   "jurisdiction": "柬埔寨、澳洲",
+   "outlet": "澳洲廣播公司（ABC）",
+   "outletCode": "ABC",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "越南駐日內瓦代表團「斷然否認」擄走澳洲籍越新黨成員 Tran Hiep；其妻斥為謊言，律師擬對越南公安部長提起自訴",
+   "shortTitle": "越南否認擄 Tran Hiep 律師擬提自訴",
+   "point": "越方稱 9 月 21 日已向澳洲核實身分，澳洲官員則稱 9 月 28 日才獲證實遭捕",
+   "titleOriginal": "Vietnam 'categorically rejects' allegations it abducted Australian pro-democracy campaigner Hiep Tran",
+   "caseRef": "",
+   "tldr": "越南正式否認在柬埔寨擄走澳洲籍民運人士 Tran Hiep，堅稱他和兩名同伴是非法入境越南時被抓。他的太太說這「全是謊言」。律師表示，澳洲聯邦警察不願調查，因此考慮在澳洲自行對越南公安部長提起刑事追訴，但這需要澳洲檢察總長同意。",
+   "memo": "依澳洲廣播公司 2026 年 12 月 15 日報導，越南駐日內瓦聯合國代表團否認「擄人」及「強迫失蹤」之指控，稱澳洲籍越新黨成員 Tran Hiep 與兩名同伴係非法入境越南後遭查獲，並已坦承黨員身分及持有偽造文件。Tran Hiep 之妻 Chloe Dang 斥該說法不實；律師 Alison Battisson 稱有目擊者見其於柬埔寨 Preah Sdach 遭強押上車，並表示因澳洲聯邦警察無意調查，擬對越南公安部長提起自訴，惟須經澳洲檢察總長同意，如遭拒絕將另行訴訟。該報導稱無法獨立查證目擊者說法。",
+   "context": "Tran Hiep 與挪威籍 Nguyen Duc Thuan、越南籍 Thai Cong Truong Son 於 2026 年 9 月 18 日在柬埔寨失聯，越南其後承認羈押三人於胡志明市，並以恐怖主義等罪名追訴。越南將越新黨列為恐怖組織。\n11 名聯合國人權專家 11 月 26 日公開要求越南說明逮捕依據、柬埔寨調查強迫失蹤（見本站相關則）。澳洲總理艾班尼斯 11 月於東協峰會向越南總理提出此案。",
+   "facts": [
+    "越南駐日內瓦代表團稱「堅決、斷然」否認擄人與強迫失蹤指控，稱三人是在非法入境後被發現並逮捕。",
+    "律師 Battisson 稱目擊者看見 Tran Hiep 在柬埔寨 Preah Sdach 遭強押上車，地點距邊界逾 20 公里；ABC 未能查證。",
+    "時序爭議：越方稱 9 月 21 日已向澳洲核實其身分，並於 9 月 28 日公布逮捕；澳洲外交貿易部官員 Michelle Chan 先前則稱澳方至 9 月 28 日才確認其遭捕。外交貿易部未回應 ABC 詢問。",
+    "澳洲參議院預算審查會 10 月下旬獲告已進行逾 50 次交涉；外長黃英賢稱政府嚴肅看待指控，並以其福祉為重。",
+    "聯合國特別報告員 Ben Saul 稱，越南若未作出令人滿意的回應，澳洲應考慮暫停部分技術合作。"
+   ],
+   "issues": [
+    "在他國境內擄人後帶回追訴，是否構成對領域國主權的侵害及強迫失蹤，並影響審判的正當性？",
+    "在澳洲對外國現任部長提起刑事自訴，將面臨檢察總長同意權與外國官員豁免等門檻。",
+    "越南是否依《維也納領事關係公約》及時通知澳洲？"
+   ],
+   "holding": "・越南：否認擄人與強迫失蹤，稱依法查獲非法入境者。\n・家屬：斥越南說法「全是謊言」。\n・律師：擬對越南公安部長提起自訴，須經檢察總長同意；若遭拒將再提訴訟。\n・聯合國專家 Ben Saul：建議澳洲必要時暫停部分對越技術合作。",
+   "significance": "越南首度循聯合國管道就擄人指控提出較完整說法，並與澳洲官員所述的通知時間不一致。若律師正式聲請自訴，將檢驗澳洲法制能否追究境外跨國鎮壓行為；後續可觀察檢察總長與聯邦警察的態度。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：「爭點」中有關外國官員豁免、領事通知及審判正當性的部分，以及「越南首度循聯合國管道提出較完整說法」的評價，為本網頁助理依既有收錄資料所作整理。",
+   "tags": [
+    "跨國鎮壓",
+    "越南",
+    "柬埔寨",
+    "澳洲",
+    "越新黨",
+    "擄人",
+    "強迫失蹤",
+    "自訴",
+    "聯合國專家"
+   ],
+   "related": [
+    "2026-11-26-tnr-un-experts-viet-tan-transboundary-abduction",
+    "2026-11-26-tnr-tran-hiep-wife-europe-appeal"
+   ],
+   "sources": [
+    {
+     "label": "澳洲廣播公司（ABC）報導",
+     "url": "https://www.abc.net.au/news/2026-12-15/vietnam-rejects-allegations-it-abducted-hiep-tran/107499390",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:17:07+08:00"
+  },
+  {
+   "id": "2026-12-14-tnr-cecc-china-monitor-9-taiwan",
+   "court": "CN",
+   "kind": "研究報告",
+   "caseId": "taiwan-tnr-response",
+   "jurisdiction": "台灣、美國",
+   "outlet": "美國國會及行政當局中國委員會（CECC）",
+   "outletCode": "CECC",
+   "date": "2026-12-14",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "美國 CECC《中國監測》第 9 期：中國對台跨國鎮壓超越選舉週期、波及在美個人，列舉黃逸豪與張婉瑩案",
+   "shortTitle": "美 CECC 示警中國對台跨國鎮壓",
+   "point": "稱威脅「超越選舉週期與台灣邊界」，並舉黃逸豪遭撞及賴總統親屬在美遭監視兩案",
+   "titleOriginal": "China Monitor #9 — Transnational Repression: PRC \"Long Arm\" Tactics Ahead of Taiwan's Elections",
+   "caseRef": "China Monitor #9",
+   "tldr": "美國國會與行政部門共組的中國委員會在最新一期刊物中說，中國對台灣的跨國鎮壓不只發生在選舉期間，也不只發生在台灣，連在美國的人都受影響。它舉的例子是相聲演員黃逸豪被撞，以及有人被控在美國監視賴總統的家人。",
+   "memo": "美國國會及行政當局中國委員會（CECC）於 2026 年 12 月 14 日發布《中國監測》第 9 期，以專節檢視中國於台灣 11 月 28 日地方選舉前之「長臂」手段，援引台灣國家安全局資料，稱 2026 年前 9 月來自中國之爭議或不實訊息增加約 48%，並舉相聲演員黃逸豪遭撞案（檢方起訴 5 人）及張婉瑩涉未登記為外國代理人而在美監視台灣高層官員親屬案為例，認該威脅超越選舉週期及台灣邊界。該期就此未提出正式政策建議。",
+   "context": "CECC 是美國國會依 2000 年立法設立的獨立委員會，成員來自國會與行政部門，現任主席為參議員 Dan Sullivan，共同主席為眾議員 Christopher H. Smith。\n黃逸豪遭撞案由新北地檢署 2026 年 10 月起訴 5 人；張婉瑩（Wanying Zhang）10 月在美被捕，已答辯無罪。兩案均見本站案件頁。",
+   "facts": [
+    "刊物稱選前中方手法包括非法資金、招待旅遊、捐贈競選物資、假民調與加強網路攻擊。",
+    "刊物引述台灣檢方指控：一名在中國的人士付錢給 5 人傷害黃逸豪，作案前曾在其機車裝設 GPS 追蹤器，9 月間由兩名被告駕車衝撞；檢方稱疑為中共指使的「跨境鎮壓」。",
+    "刊物載美國 10 月逮捕張婉瑩，指其未登記即擔任中國代理人，在美監視台灣高層官員親屬；台灣總統府證實對象為賴清德總統親屬，稱是典型的跨國鎮壓案例。",
+    "刊物指台灣官員認為現行法律不足以因應國家指使的跨國鎮壓，正研議辨識境外策劃者、保護被害人及瓦解在地網絡的工具，並提及中國今年通過的《民族團結進步促進法》。",
+    "中央社等報導未載中國政府對該刊物的回應。"
+   ],
+   "issues": [
+    "跨國鎮壓與選舉干預手法重疊時，應以反滲透、選罷或外國代理人法制中的何者規範？",
+    "美國的未登記外國代理人罪能否充分涵蓋對第三國官員親屬的監視行為？"
+   ],
+   "holding": "・中國對台壓迫在選前升高，手法涵蓋不實訊息、非法資金、監視與暴力。\n・黃逸豪案顯示暴力威嚇已及於台灣境內的批評者。\n・張婉瑩案顯示監視已延伸至在美國的台灣官員親屬。\n・威脅並不隨選舉結束，也不限於台灣境內。",
+   "significance": "美國國會機構把台灣境內與美國境內的案件放在同一跨國鎮壓架構下檢視，可能成為後續國會立法或聽證的參考，也為台灣修正《反滲透法》提供國際論據。",
+   "editorNote": "本網頁助理 註：黃逸豪案與張婉瑩案均尚未判決，刊物所述犯罪情節為檢方指控。刊物僅稱監視對象為「台灣高層官員」親屬；「賴總統之子賴廷與」係中央社等媒體所載。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "美國",
+    "CECC",
+    "黃逸豪",
+    "監視",
+    "未登記外國代理人",
+    "反滲透法",
+    "民族團結進步促進法"
+   ],
+   "related": [
+    "2026-10-21-tnr-taiwan-huang-yi-hao-indictment",
+    "2026-10-23-tnr-wanying-zhang-not-guilty-plea"
+   ],
+   "sources": [
+    {
+     "label": "CECC《中國監測》第 9 期原文",
+     "url": "https://www.cecc.gov/publications/china-monitor/china-monitor-9",
+     "official": true
+    },
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/aipl/202612150023.aspx",
+     "official": false
+    },
+    {
+     "label": "Taipei Times 報導",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869515",
+     "official": false
+    },
+    {
+     "label": "Taiwan News 報導",
+     "url": "https://www.taiwannews.com.tw/news/6488828",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:17:07+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-kwiatkowski-taiwan-diaspora-protection",
+   "court": "CN",
+   "kind": "評論",
+   "caseId": "taiwan-tnr-response",
+   "jurisdiction": "台灣、美國",
+   "outlet": "Taipei Times",
+   "outletCode": "TT",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Stanislaw Kwiatkowski（英國薩塞克斯大學人權博士、YouTube 頻道「Hardcore News」主持人）",
+   "title": "評論：中共鎖定海外台灣人社群，台灣應把保護僑民納入國家安全戰略",
+   "shortTitle": "評論：台灣應建立僑民保護機制",
+   "point": "指恐懼被監視本身即達鎮壓效果；僑委會正研擬分區安全指引與海外韌性計畫",
+   "titleOriginal": "CCP targets Taiwanese diaspora",
+   "caseRef": "",
+   "tldr": "作者認為，跨國鎮壓不一定要動手打人，只要讓海外台灣人覺得自己被盯上、不敢參加活動，就已經達到效果。他主張台灣要給僑民實際可用的保護，並和民主國家合作，因為台灣無法在國外執法。",
+   "memo": "Stanislaw Kwiatkowski 於 2026 年 12 月 15 日在《Taipei Times》撰文主張，跨國鎮壓之效果不以實體暴力為必要，使海外社群自覺受監視與恐嚇即足生寒蟬效應；中國《民族團結進步促進法》第 63 條對境外個人及組織主張管轄，更增僑民疑慮。文中引述僑務委員會代理委員長說明，政府已設跨部會平台，以預防、保護及反制為原則，並研擬分區指引及海外版全社會防衛韌性計畫。作者認台灣無從於境外執法，保護成效繫於地主國合作，應將僑民保護納入國安戰略與對外關係。",
+   "context": "《民族團結進步促進法》2026 年 7 月 1 日施行，第 63 條就境外組織與個人破壞民族團結、製造民族分裂等行為設有追究責任之規定。台灣政府同時推動修正《反滲透法》，擬增訂跨國鎮壓罪（見本站案件頁）。",
+   "facts": [
+    "作者提及，今年在聖地牙哥舉行的台美人會議期間，飯店無線網路清單出現以簡體中文「中國共產黨」為名的網路；設置者不明，無人受傷。",
+    "作者訪問僑委會代理委員長 Lee Yen-hui，其稱有海外台灣人詢問參加社團活動是否會使自己成為目標。",
+    "跨部會平台成員包括僑委會、外交部、陸委會、內政部及國安會；被害人可向僑委會或駐外館處通報，另有急難救助團體與全天候專線。",
+    "僑委會已辦理兵棋推演，並規劃建立各地緊急應變網絡。"
+   ],
+   "issues": [
+    "台灣在無外交關係的地主國，如何透過執法合作保護僑民？",
+    "如何提供安全指引而不加深寒蟬效應？"
+   ],
+   "holding": "・跨國鎮壓透過「可能被監視」的感受即可運作。\n・台灣應提供海外社群可實際使用的保護機制。\n・僑民保護應納入國家安全戰略，並成為與民主夥伴外交合作的一環。",
+   "significance": "多數討論集中於台灣境內案件與修法，本文補充政府對海外僑民保護的現行安排，可作為觀察僑委會後續指引的背景。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。\n本網頁助理 註：飯店無線網路一事為作者所述，無證據顯示與中國政府有關；來源僅載僑委會代理委員長之英文姓名，故保留原文。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "美國",
+    "僑民保護",
+    "僑委會",
+    "民族團結進步促進法",
+    "監視"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Taipei Times 評論原文",
+     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/15/2003869471",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:17:07+08:00"
+  },
   {
    "id": "2026-12-12-tnr-ethnic-unity-law-diaspora-coalition",
    "court": "CN",
@@ -573,7 +901,8 @@
     "東非"
    ],
    "related": [
-    "2026-11-23-tnr-mwaipaya-dci-amin-summoned"
+    "2026-11-23-tnr-mwaipaya-dci-amin-summoned",
+    "2026-12-15-tnr-mwaipaya-amin-contempt-dismissed"
    ],
    "sources": [
     {
@@ -891,7 +1220,8 @@
     "反恐法"
    ],
    "related": [
-    "2026-11-26-tnr-tran-hiep-wife-europe-appeal"
+    "2026-11-26-tnr-tran-hiep-wife-europe-appeal",
+    "2026-12-15-tnr-vietnam-rejects-tran-hiep-abduction"
    ],
    "sources": [
     {
@@ -7220,7 +7550,8 @@
     "家屬施壓"
    ],
    "related": [
-    "2026-10-05-tnr-us-wanying-zhang-arrest"
+    "2026-10-05-tnr-us-wanying-zhang-arrest",
+    "2026-12-14-tnr-cecc-china-monitor-9-taiwan"
    ],
    "sources": [
     {
@@ -7894,7 +8225,8 @@
     "2026-10-16-tnr-taiwan-cib-warning",
     "2026-10-22-tnr-taiwan-ey-candidate-protection",
     "2026-10-28-tnr-tao-denies-huang-yi-hao",
-    "2026-11-13-tnr-ap-taiwan-attacks-feature"
+    "2026-11-13-tnr-ap-taiwan-attacks-feature",
+    "2026-12-14-tnr-cecc-china-monitor-9-taiwan"
    ],
    "sources": [
     {
@@ -9544,7 +9876,8 @@
    "related": [
     "2026-11-22-tnr-hrw-australia-vietnam-dialogue",
     "2026-11-17-tnr-fh-joint-appeal-albanese-tran-hiep",
-    "2026-11-26-tnr-un-experts-viet-tan-transboundary-abduction"
+    "2026-11-26-tnr-un-experts-viet-tan-transboundary-abduction",
+    "2026-12-15-tnr-vietnam-rejects-tran-hiep-abduction"
    ],
    "sources": [
     {
@@ -9727,7 +10060,9 @@
     "暗殺",
     "Samcam"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-tnr-hrw-costa-rica-nicaraguans-unprotected"
+   ],
    "sources": [
     {
      "label": "Infobae 報導原文",
@@ -11875,6 +12210,16 @@
    "url": "https://www.cna.com.tw/news/aipl/202612040092.aspx",
    "relatedId": "2026-12-04-tnr-taiwan-pi-industry-regulation",
    "caseId": "taiwan-tnr-response"
+  },
+  {
+   "id": "2026-12-23-other-mwaipaya-ruling",
+   "date": "2026-12-23",
+   "court": "OTHER",
+   "title": "肯亞高等法院就 Mwaipaya 案裁定（可否對刑事調查局局長 Amin 交互詰問之爭議）",
+   "note": "依 The Star 報導，時間未載；日期可能變動",
+   "url": "https://www.the-star.co.ke/news/2026-12-15-karua-challenges-accused-person-protections-for-dci-boss-in-mwaipaya-case",
+   "relatedId": "2026-12-15-tnr-mwaipaya-amin-contempt-dismissed",
+   "caseId": "mwaipaya-kenya-abduction"
   }
  ],
  "archives": [],
@@ -11910,7 +12255,7 @@
    "nameOriginal": "Viet Tan members taken from Cambodia (Nguyen Duc Thuan, Tran Hiep, Thai Cong Truong Son)",
    "caseRef": "",
    "summary": "三名越新黨成員（含挪威籍、澳洲籍各一）2026 年 9 月在柬埔寨失聯後遭越南羈押，越南稱其非法入境並控以恐怖主義與偽造文書。",
-   "status": "三人以恐怖主義等罪名遭起訴，關押於胡志明市 B34 看守所，尚無審判日期；11 名聯合國人權專家 11 月 26 日要求越南說明逮捕依據、柬埔寨調查強迫失蹤；越南稱依法逮捕、駁斥擄人指控。"
+   "status": "三人以恐怖主義等罪名遭起訴，關押於胡志明市 B34 看守所，尚無審判日期；11 名聯合國人權專家 11 月 26 日要求說明後，越南駐日內瓦代表團否認擄人與強迫失蹤；Tran Hiep 律師 12 月中旬稱擬在澳洲對越南公安部長提起自訴。"
   },
   {
    "id": "khieo-lapchanh-disappearance",
@@ -11987,7 +12332,7 @@
    "nameOriginal": "Abduction of Twaha Mwaipaya in Kenya",
    "caseRef": "",
    "summary": "坦尚尼亞反對黨 Chadema 前青年幹部 Mwaipaya 於 2026 年 10 月 25 日在肯亞 Machakos 郡遭不明人士擄走，人權團體擔憂屬跨國鎮壓。",
-   "status": "刑事調查局局長 Amin 未依令於 2026 年 12 月 1 日到庭，法院拒發逮捕令，改命其 12 月 15 日親自到庭說明何以不應以藐視法庭論處並作證；Mwaipaya 仍下落不明。"
+   "status": "高等法院 2026 年 12 月 15 日駁回對刑事調查局局長 Amin 的藐視法庭聲請；Amin 到庭否認警方涉案，法院訂 12 月 23 日裁定，人身保護令本案續行，Mwaipaya 仍下落不明。"
   },
   {
    "id": "bai-zhaodong-thailand-extradition",
@@ -12130,7 +12475,7 @@
    "nameOriginal": "Nicaragua's transnational repression of exiles in Costa Rica",
    "caseRef": "",
    "summary": "尼加拉瓜流亡者在哥斯大黎加遭跟監、威脅乃至殺害的指控，以及哥國與美洲人權委員會的回應。",
-   "status": "哥國檢察署 2026 年 11 月 16 日首度承認跨國鎮壓並協調保護約 10 名受預防措施保障者；Samcam 遭殺害案預計 2027 年審理。"
+   "status": "哥國檢察署 2026 年 11 月 16 日首度承認跨國鎮壓並協調保護約 10 名受預防措施保障者；依人權觀察 12 月 15 日所述，Samcam 遭殺害案已起訴 5 人、預計 2027 年審理，對指使者之偵查則於 10 月 5 日因證據不足中止。"
   },
   {
    "id": "london-embassy-stun-batons",
