@@ -1,12 +1,142 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T23:04:18+08:00",
-  "lastRunLocal": "2026-12-15 23:04",
+  "lastRun": "2026-12-16T07:00:39+08:00",
+  "lastRunLocal": "2026-12-16 07:00",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 9 則：ICC 3、ECtHR 2、柬泰海域調解 1、EJIL 評論 1、Opinio Juris 評論 2（部分法院官網無法讀取，以新聞補查）"
+  "lastRunNote": "新增 2 則：ICC 1、ICJ 1（補登 11 月 16 日命令）；部分法院官網無法讀取，以新聞及搜尋補查"
  },
  "items": [
+  {
+   "id": "2026-12-14-icc-saif-gaddafi-terminated",
+   "court": "ICC",
+   "kind": "裁定",
+   "caseId": "",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "title": "國際刑事法院第一預審分庭確認賽義夫・格達費已死亡，撤回 2011 年逮捕令並終止訴訟程序",
+   "shortTitle": "格達費之子已死亡，ICC 終止訴訟程序",
+   "point": "法院不得對已死亡者行使管轄權，2011 年逮捕令撤回，相關合作請求一併失效",
+   "titleOriginal": "The Prosecutor v. Saif Al-Islam Gaddafi – Decision terminating the proceedings against Saif Al-Islam Gaddafi",
+   "caseRef": "ICC-01/11-01/11",
+   "tldr": "利比亞前領導人格達費之子賽義夫被國際刑事法院通緝超過 15 年，始終沒有到案。他在 2026 年 2 月傳出遭槍殺，法院取得利比亞官方的死亡證明文件後，正式撤回逮捕令並結案，因為刑事程序不能對已死亡的人進行。",
+   "memo": "國際刑事法院第一預審分庭於 2026 年 12 月 14 日就檢察官訴賽義夫・格達費案（利比亞情勢）作成裁定，准許檢察官之聲請，撤回 2011 年 6 月 27 日核發之逮捕令，並終止訴訟程序。分庭依利比亞當局及檢察官提出之官方文件與證據認定犯罪嫌疑人業已死亡；法院依《羅馬規約》第 25 條第 1 項僅對自然人有管轄權，不得對已死亡者行使，與本案有關而尚未執行之合作請求亦失其效力。",
+   "context": "利比亞並非《羅馬規約》締約國，國際刑事法院對利比亞情勢的管轄源自聯合國安全理事會 2011 年的移交。法院於 2011 年 6 月 27 日對賽義夫・格達費核發逮捕令，指控他在 2011 年鎮壓抗議期間涉犯兩項危害人類罪，但他從未被移交海牙。\n據報導，的黎波里一所法院於 2015 年判處他與另外八名格達費政權官員死刑，他於 2017 年依特赦法獲釋；2021 年 8 月，利比亞軍事檢察機關另就其涉嫌與瓦格納集團往來核發逮捕令。\n同一分庭不久前才以嫌疑人死亡為由，終止 Mudacumura 案的程序（見本站 11 月 12 日該則）。",
+   "facts": [
+    "法院於 2011 年 6 月 27 日核發逮捕令，罪名為危害人類罪中的謀殺與迫害，行為地在利比亞、時間為 2011 年。",
+    "2026 年 2 月，媒體報導賽義夫・格達費在利比亞津坦（Zintan）住處遭蒙面槍手射殺。",
+    "法院書記處其後請利比亞檢察總長辦公室提供證據，以證實或排除死亡報導。",
+    "代理檢察官 Niang 於 2026 年 11 月向安理會表示，已收到利比亞檢察總長辦公室提供的死亡證明。",
+    "檢察官聲請撤回逮捕令並終止程序，第一預審分庭於 12 月 14 日准許。"
+   ],
+   "issues": [
+    "犯罪嫌疑人死亡後，法院得否繼續行使管轄權（《羅馬規約》第 25 條第 1 項「自然人」）",
+    "規約未明文規定死亡為程序終止事由時，得否以解釋得出終止程序的結論",
+    "何種證據足以認定嫌疑人死亡",
+    "程序終止對逮捕令及未執行合作請求的效力"
+   ],
+   "holding": "・分庭審酌利比亞當局與檢察官提出的資料，包括證明嫌疑人死亡的官方文件與證據，認定其已死亡。\n・分庭認為法院的管轄權不能對已死亡者行使。據 JURIST 整理，規約並未明文規定死亡使程序終止，此一結論來自法院對第 25 條第 1 項的解釋及 Mudacumura 案的先例：刑事程序的目的在判斷個人刑事責任。\n・結論：准許檢察官聲請，撤回逮捕令，終止對其之訴訟程序；與本案有關而尚未執行的合作請求不再有效。",
+   "significance": "本案在嫌疑人從未到案的情況下結束，法院不會就其被控罪行作出有罪或無罪的判斷。終止的效力只及於賽義夫・格達費本人，利比亞情勢的其他案件（例如恩吉姆案）不受影響。",
+   "editorNote": "本網頁助理 註：未能讀取國際刑事法院網站上的新聞稿與裁定原文，本則依 Mirage News 轉載的法院新聞稿、JURIST 及 Demócrata 報導撰寫；分庭法官姓名未能查得。裁定的公開遮蔽版編號據新聞稿連結為 ICC-01/11-01/11-719-Red。死亡日期的細節僅見於個別次要報導，故僅記為 2026 年 2 月。「其他案件不受影響」及「不會作出有罪或無罪判斷」為本網頁助理依終止程序的性質所作說明，非來源內容。",
+   "tags": [
+    "國際刑事法院",
+    "利比亞",
+    "逮捕令",
+    "危害人類罪",
+    "安理會",
+    "程序終止",
+    "預審分庭",
+    "第25條"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院裁定頁面（ICC-01/11-01/11-719-Red）",
+     "url": "https://www.icc-cpi.int/court-record/icc-01/11-01/11-719-red",
+     "official": true
+    },
+    {
+     "label": "國際刑事法院新聞稿",
+     "url": "https://www.icc-cpi.int/news/icc-terminates-proceedings-against-saif-al-islam-gaddafi-following-confirmation-his-passing",
+     "official": true
+    },
+    {
+     "label": "Mirage News 轉載法院新聞稿",
+     "url": "https://www.miragenews.com/icc-ends-proceedings-against-saif-al-islam-1794090/",
+     "official": false
+    },
+    {
+     "label": "JURIST 報導",
+     "url": "https://www.jurist.org/news/2026/12/icc-announces-termination-of-proceedings-against-saif-al-gaddafi-following-confirmation-of-his-death/",
+     "official": false
+    },
+    {
+     "label": "Demócrata 報導",
+     "url": "https://www.democrata.es/en/international/the-tpi-ends-the-proceedings-against-saif-al-islam-gadafi-by-confirming-his-death/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:00:39+08:00",
+   "related": [
+    "2026-11-12-icc-mudacumura-terminated"
+   ]
+  },
+  {
+   "id": "2026-11-16-icj-iranian-assets-time-limits",
+   "court": "ICJ",
+   "kind": "裁定",
+   "caseId": "certain-iranian-assets",
+   "date": "2026-11-16",
+   "eventDate": "2026-11-16",
+   "importance": 1,
+   "title": "國際法院院長延長伊朗訴美國「若干伊朗資產案」賠償階段的書狀期限，伊朗訴狀改為 2027 年 1 月 25 日前提出",
+   "shortTitle": "伊朗資產案：賠償階段書狀期限延長",
+   "point": "伊朗訴狀延至 2027 年 1 月 25 日，美國辯訴狀延至 2027 年 12 月 28 日",
+   "titleOriginal": "Certain Iranian Assets (Islamic Republic of Iran v. United States of America) – Order of 16 November 2026 (Compensation)",
+   "caseRef": "General List No. 164",
+   "tldr": "伊朗告美國的「若干伊朗資產案」已在 2023 年作成實體判決，現在處理賠償金額。國際法院院長把雙方提出書狀的期限往後延，伊朗要在 2027 年 1 月 25 日前、美國要在同年 12 月 28 日前提出。",
+   "memo": "國際法院院長於 2026 年 11 月 16 日就若干伊朗資產案（伊朗伊斯蘭共和國訴美利堅合眾國）賠償階段作成命令，將伊朗提出訴狀之期限延長至 2027 年 1 月 25 日，美國提出辯訴狀之期限延長至 2027 年 12 月 28 日。原期限係由法院 2026 年 2 月 25 日之命令所定。書狀程序完成前，賠償問題尚無從進入言詞辯論。",
+   "context": "伊朗於 2016 年 6 月 14 日起訴，主張美國違反兩國 1955 年《友好、經濟關係及領事權利條約》。法院於 2019 年 2 月 13 日就先決性抗辯作成判決，認定對部分請求有管轄權且本案可受理，並於 2023 年 3 月 30 日作成實體判決。\n案件其後進入賠償階段，2026 年 2 月 25 日的命令訂定雙方書狀期限。",
+   "facts": [
+    "2016 年 6 月 14 日伊朗提出起訴書。",
+    "2019 年 2 月 13 日法院就先決性抗辯作成判決。",
+    "2023 年 3 月 30 日法院作成實體判決。",
+    "2026 年 2 月 25 日法院就賠償階段訂定訴狀與辯訴狀期限。",
+    "2026 年 11 月 16 日院長命令延長兩項期限。"
+   ],
+   "issues": [
+    "賠償階段訴狀與辯訴狀期限的延長"
+   ],
+   "holding": "・伊朗訴狀（Memorial）的期限延長至 2027 年 1 月 25 日。\n・美國辯訴狀（Counter-Memorial）的期限延長至 2027 年 12 月 28 日。\n・命令僅處理程序期限，不涉及賠償金額。",
+   "significance": "依新期限，賠償階段的書狀程序至少持續至 2027 年底。",
+   "editorNote": "本網頁助理 註：本則為補登，先前各次更新未收錄。命令全文無法讀取，內容依國際法院網站首頁消息及案件頁面撰寫；延長理由及原訂期限未能查得，亦未見法院就此命令發布新聞稿，故來源發布日期以命令日期代之。「書狀程序完成前尚無從進入言詞辯論」及「至少持續至 2027 年底」為本網頁助理依期限所作推論。\n以下為本網頁助理補充，非來源內容：2023 年實體判決認定美國違反友好條約的多項規定，並認定就伊朗中央銀行（Bank Markazi）相關請求無管轄權；賠償金額先由當事國協商，未達成協議時由法院決定。",
+   "tags": [
+    "國際法院",
+    "伊朗",
+    "美國",
+    "賠償",
+    "友好條約",
+    "程序期限"
+   ],
+   "sources": [
+    {
+     "label": "國際法院命令全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/164/164-20261116-ord-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "國際法院案件頁面",
+     "url": "https://www.icj-cij.org/case/164",
+     "official": true
+    },
+    {
+     "label": "國際法院首頁最新消息",
+     "url": "https://www.icj-cij.org/home",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-16T07:00:39+08:00"
+  },
   {
    "id": "2026-10-22-icc-colombia-self-referral",
    "court": "ICC",
@@ -7335,7 +7465,10 @@
      "official": false
     }
    ],
-   "addedAt": "2026-11-13T23:44:05+08:00"
+   "addedAt": "2026-11-13T23:44:05+08:00",
+   "related": [
+    "2026-12-14-icc-saif-gaddafi-terminated"
+   ]
   },
   {
    "id": "2026-11-12-oj-pop-culture-one-piece-ohara-heritage",
@@ -14400,6 +14533,26 @@
    "url": "https://pca-cpa.org/en/cases/380/",
    "relatedId": "2026-12-14-other-cambodia-thailand-site-visit",
    "caseId": "cambodia-thailand-conciliation"
+  },
+  {
+   "id": "2027-01-25-icj-iranian-assets-memorial",
+   "date": "2027-01-25",
+   "court": "ICJ",
+   "title": "伊朗訴美國（若干伊朗資產案）：伊朗賠償階段訴狀期限",
+   "note": "依 2026 年 11 月 16 日院長命令延長",
+   "url": "https://www.icj-cij.org/case/164",
+   "relatedId": "2026-11-16-icj-iranian-assets-time-limits",
+   "caseId": "certain-iranian-assets"
+  },
+  {
+   "id": "2027-12-28-icj-iranian-assets-counter-memorial",
+   "date": "2027-12-28",
+   "court": "ICJ",
+   "title": "伊朗訴美國（若干伊朗資產案）：美國賠償階段辯訴狀期限",
+   "note": "依 2026 年 11 月 16 日院長命令延長",
+   "url": "https://www.icj-cij.org/case/164",
+   "relatedId": "2026-11-16-icj-iranian-assets-time-limits",
+   "caseId": "certain-iranian-assets"
   }
  ],
  "archives": [],
@@ -14678,6 +14831,17 @@
    "caseRef": "ICC-01/11",
    "summary": "利比亞籍的恩吉姆被控自 2015 年起於的黎波里 Mitiga 監獄犯下戰爭罪及危害人類罪；義大利 2025 年 1 月逮捕後旋即釋放，遭法院認定違反合作義務。",
    "status": "第一預審分庭 2026 年 11 月 2 日駁回管轄權異議，可受理性待辯方與利比亞於 2027 年 1 月 29 日前補件後決定。"
+  },
+  {
+   "id": "certain-iranian-assets",
+   "type": "案件",
+   "court": "ICJ",
+   "forum": "國際法院",
+   "name": "伊朗訴美國（若干伊朗資產案）",
+   "nameOriginal": "Certain Iranian Assets (Islamic Republic of Iran v. United States of America)",
+   "caseRef": "General List No. 164",
+   "summary": "伊朗主張美國對伊朗國家及國營企業資產所採措施違反 1955 年兩國友好條約。法院 2023 年 3 月 30 日作成實體判決後，案件進入賠償階段。",
+   "status": "賠償階段書狀程序進行中；伊朗訴狀期限延至 2027 年 1 月 25 日，美國辯訴狀期限延至 2027 年 12 月 28 日。"
   }
  ]
 }
