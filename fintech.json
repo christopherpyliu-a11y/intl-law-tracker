@@ -1,13 +1,650 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T07:28:27+08:00",
-  "lastRunLocal": "2026-12-15 07:28",
+  "lastRun": "2026-12-15T23:32:51+08:00",
+  "lastRunLocal": "2026-12-15 23:32",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：美國 1（政策動態 1）"
+  "lastRunNote": "新增 9 則：美國 2（司法案件 1、政策動態 1）、歐盟 4（立法動態 2、監理指引 1、政策動態 1）、英國 3（法規發布 1、立法動態 1、草案諮詢 1）"
  },
  "items": [
+  {
+   "id": "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
+   "court": "BOE",
+   "kind": "法規發布",
+   "caseId": "uk-cryptoasset-regime",
+   "jurisdiction": "英國",
+   "outlet": "英格蘭銀行（Bank of England）",
+   "outletCode": "BOE",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 3,
+   "author": "",
+   "title": "英格蘭銀行發布英鎊系統性穩定幣最終政策聲明及《實務守則》定稿，維持每檔 400 億英鎊暫時發行上限",
+   "shortTitle": "英格蘭銀行定案系統性穩定幣規則",
+   "point": "每檔暫設 400 億英鎊發行上限，準備資產至少 30% 存央行，24 小時內贖回",
+   "titleOriginal": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+   "caseRef": "",
+   "tldr": "英國央行把「大到可能影響金融體系」的英鎊穩定幣規則定下來了：發行人要把至少三成準備金無息存在央行，其餘可買短期英國公債；每檔穩定幣暫時最多發行 400 億英鎊；持有人申請贖回要在 24 小時內處理。不過守則要等政府先完成信託相關立法，才會正式訂定。",
+   "memo": "英格蘭銀行於 2026 年 12 月 15 日發布英鎊計價系統性穩定幣最終政策聲明及《實務守則》定稿文本，適用於經英國財政部依《2009 年銀行法》第五部分認可為系統性之發行人。準備資產至少 30% 應存放於英格蘭銀行（不計息），其餘至多 70% 得為合格短期英國政府債務證券；單一穩定幣產品暫設 400 億英鎊發行上限；贖回請求應於 24 小時內處理；發行人不得就持有穩定幣支付利息或收益。守則須俟政府立法授予該行法定信託相關權限後始正式訂定，與 FCA 之最終聯合監理安排預定 2027 年發布。",
+   "context": "《2023 年金融服務及市場法》將英格蘭銀行依《2009 年銀行法》第五部分之權限擴及數位結算資產；財政部得於諮詢主管機關後，認可具系統重要性之支付系統及服務提供者。系統性穩定幣由英格蘭銀行負責審慎監理、FCA 負責行為監理；非系統性穩定幣則依 FCA 規則（PS26/10）管理。\n英格蘭銀行於 2026 年 6 月發布政策聲明與守則草案，將央行存款比例由原提案之 40% 降為 30%，並以發行上限取代個人及企業持有限額；6 月 30 日另與 FCA 就聯合監理方式徵詢意見。本次維持 6 月架構，僅作針對性修正。",
+   "facts": [
+    "政策聲明及守則定稿文本於 2026 年 12 月 15 日發布；守則尚未正式訂定，須待政府就法定信託權限立法。",
+    "準備資產：合格短期英國政府債務證券至多 70%，英格蘭銀行存款至少 30%，存款不計息；依 The Block 報導，公債剩餘期限以六個月以內為限。",
+    "依 The Block 及 CryptoUK 說明，發行之初即屬系統性者，得先持有至多 95% 政府債務，隨規模擴大降至 70%。",
+    "每檔產品暫設 400 億英鎊發行上限；依 The Block 報導，數位證券沙盒內之使用亦計入。",
+    "較 6 月草案之修正包括：附買回交易對手納入合格集中結算機構、刪除贖回「先進先出」要求，以及放寬資本定義以納入符合條件之保留盈餘。"
+   ],
+   "issues": [
+    "暫時發行上限之調整或解除，應以何種銀行資金及放款證據為準？",
+    "守則仰賴尚未完成之法定信託立法，對擬發行者之籌備時程有何影響？",
+    "英格蘭銀行與 FCA 雙重監理下，重疊要求如何適用？"
+   ],
+   "holding": "・準備資產：至少 30% 為英格蘭銀行無息存款，至多 70% 為合格短期英國政府債務證券。\n・發行上限：每檔產品 400 億英鎊，屬暫時性防護措施；不另設個人或企業持有限額。\n・贖回：收到完整贖回請求後 24 小時內處理。\n・利息：禁止就持有或保留穩定幣支付利息或收益；與支付使用相符之活動型獎勵不在此限。\n・財務資源：每檔產品須設財務風險準備及清理準備，並以法定信託保障。\n・境外發行人：英鎊計價者須在英國設立子公司；非英鎊計價之系統性穩定幣，母國制度成效相當者得採尊重母國監理。\n・區塊鏈：對公開無許可制帳本維持開放，惟須符合當責、交割終局性及營運韌性之期待。",
+   "significance": "英國系統性穩定幣之準備資產、贖回及發行上限規範至此大致確定。後續應留意財政部之法定信託立法、2027 年之聯合監理最終文件與央行流動性機制細節，以及 2028 年之分散式帳本聯合政策工作。",
+   "editorNote": "本網頁助理 註：本網頁助理讀取政策聲明首尾各節，中段內容僅取得摘要；95% 過渡比例、六個月期限及修正項目另以 The Block、CryptoUK 說明核對，守則 PDF 未開啟。政策聲明未載明守則生效日。",
+   "tags": [
+    "穩定幣",
+    "系統性穩定幣",
+    "準備資產",
+    "發行上限",
+    "英格蘭銀行",
+    "FCA",
+    "英國財政部",
+    "英國"
+   ],
+   "related": [
+    "2026-12-10-fin-uk-stablecoins-excluded-from-emr",
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap",
+    "2026-12-14-fin-uk-treasury-committee-stablecoin-inquiry"
+   ],
+   "sources": [
+    {
+     "label": "英格蘭銀行政策聲明全文",
+     "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+     "official": true
+    },
+    {
+     "label": "英格蘭銀行實務守則（PDF）",
+     "url": "https://www.bankofengland.co.uk/-/media/boe/files/paper/2026/boe-systemic-stablecoin-issuer-code-of-practice.pdf",
+     "official": true
+    },
+    {
+     "label": "CryptoUK 分析（與 6 月草案之差異）",
+     "url": "https://cryptouk.io/resources/bank-of-england-publishes-final-systemic-stablecoin-policy-what-changed-since-june/",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-ep-plenary-adopts-psd3-psr",
+   "court": "EU",
+   "kind": "立法動態",
+   "caseId": "eu-psd3-psr",
+   "jurisdiction": "歐盟",
+   "outlet": "The Paypers",
+   "outletCode": "PAY",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 3,
+   "author": "",
+   "title": "歐洲議會全會通過《支付服務規則》（PSR）及《第三號支付服務指令》（PSD3），強化詐騙賠償責任與費用透明",
+   "shortTitle": "歐洲議會全會通過 PSD3 與 PSR",
+   "point": "12 月 15 日表決通過，公報刊登後 20 日生效，會員國有 21 個月轉換期",
+   "titleOriginal": "EU Parliament approves PSR and PSD3 fraud rules",
+   "caseRef": "A10-0322/2026（PSR）；A10-0323/2026（PSD3）",
+   "tldr": "歐洲議會已通過歐盟新的支付規則。以後銀行等支付業者如果沒做好防詐，就要賠客戶損失；遇到假冒銀行的詐騙，客戶報警並通知業者後可以拿回全額。平台接獲通知卻不下架詐騙內容，也可能要負責。新規則要等刊登公報後再過約 21 個月才會陸續適用。",
+   "memo": "歐洲議會全會於 2026 年 12 月 15 日通過《支付服務規則》（PSR）及《第三號支付服務指令》（PSD3）。依報導，支付服務提供者未建置適當防詐機制者，應就客戶損失負責；詐騙者冒用支付服務提供者名義時，客戶報警並通知業者者，應獲全額退款；線上平台經通知而未移除詐騙內容者，對已賠付客戶之支付服務提供者負責；各項費用應於付款前揭露。兩法案於歐盟公報刊登後第 20 日生效，會員國就 PSD3 多數規定有 21 個月轉換期間。",
+   "context": "執委會於 2023 年 6 月 28 日提出兩案，以取代 PSD2 及《電子貨幣指令》；2025 年 11 月 26 日達成暫定協議。理事會於 2026 年 10 月底以第一讀立場通過，歐洲議會經濟及貨幣事務委員會（ECON）其後建議全會直接核准理事會立場。\n依 The Paypers 12 月 4 日報導，議會核准理事會立場後，法案即告通過，僅待公報刊登。",
+   "facts": [
+    "依 The Paypers、安納杜魯通訊社等報導，全會於 2026 年 12 月 15 日表決通過。",
+    "PSR 報告人為 René Repasi（S&D，德國），PSD3 報告人為 Morten Løkkegaard（Renew，丹麥）。",
+    "由詐騙者發動或變更之交易，視為未經授權，由支付服務提供者負擔全額。",
+    "商店得於無消費情況下提供 100 至 150 歐元之現金提領。",
+    "行動裝置製造商及電子服務提供者應以公平、合理、無歧視條件，允許應用程式儲存及傳輸支付所需資料。"
+   ],
+   "issues": [
+    "「適當之防詐機制」應如何認定，其舉證責任如何分配？",
+    "線上平台對支付服務提供者之責任，與《數位服務法》責任免除規定如何銜接？"
+   ],
+   "holding": "・防詐責任：未建置適當防詐機制之支付服務提供者，就客戶損失負責，並須提供強式客戶驗證、支出限額及封鎖措施。\n・冒名詐騙：客戶報警並通知業者者，應全額退款。\n・平台責任：經通知未移除詐騙內容之平台，對已賠付客戶之業者負責。\n・費用透明：換匯費用、ATM 固定費用等應於付款前揭露。\n・開放銀行：降低服務障礙；依報導並設置授權管理儀表板。\n・適用時程：依 The Paypers 12 月 4 日報導，PSR 於生效後 21 個月適用，收款人名稱核對及相關責任條款為 27 個月。",
+   "significance": "歐盟支付服務改革之議會程序告一段落。依 The Paypers 估計，若 2027 年第一季刊登公報，主要規定將於 2028 年 11 月至 2029 年 1 月間適用。後續應留意公報刊登日、EBA 技術標準及各會員國之 PSD3 轉換立法。",
+   "editorNote": "本網頁助理 註：未能取得歐洲議會新聞稿及表決票數；所引報導未明載表決程序，二讀程序依 ECON 建議及先前報導說明。文號為 ECON 二讀建議之文號。",
+   "tags": [
+    "PSD3",
+    "PSR",
+    "支付服務",
+    "開放銀行",
+    "詐騙防制",
+    "歐洲議會",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-03-fin-econ-psd3-psr-second-reading",
+    "2026-11-04-fin-council-adopts-psd3-psr-first-reading"
+   ],
+   "sources": [
+    {
+     "label": "歐洲議會 PSR 二讀建議全文（A10-0322/2026）",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf",
+     "official": true
+    },
+    {
+     "label": "The Paypers 報導（全會通過）",
+     "url": "https://thepaypers.com/regulations/news/european-parliament-approves-psr-and-psd3-payment-services-rules",
+     "official": false
+    },
+    {
+     "label": "EU Perspectives 分析",
+     "url": "https://euperspectives.eu/2026/12/when-scammers-strike-who-pays-eu-tightens-rules-for-banks-and-big-tech/",
+     "official": false
+    },
+    {
+     "label": "安納杜魯通訊社報導（Anews）",
+     "url": "https://www.anews.com.tr/european-union/2026/12/15/european-parliament-approves-new-eu-payment-rules-against-fraud",
+     "official": false
+    },
+    {
+     "label": "Sofia Globe 報導",
+     "url": "https://sofiaglobe.com/2026/12/15/european-parliament-approves-new-eu-payment-rules-for-better-protection-against-fraud-hidden-fees/",
+     "official": false
+    },
+    {
+     "label": "Renew Europe 黨團聲明",
+     "url": "https://www.reneweuropegroup.eu/news/2026-12-15/liberal-win-easier-payments-less-fraud",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
+   "court": "CFTC",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國；美國俄亥俄州；美國紐約州",
+   "outlet": "DeFi Rate",
+   "outletCode": "DFR",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-14",
+   "importance": 3,
+   "author": "",
+   "title": "美國 24 州跨黨派聯盟於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷預測市場公共利益認定最終規則",
+   "shortTitle": "24 州起訴 CFTC 撤銷預測市場規則",
+   "point": "12 月 14 日提告，主張逾越法定權限、違反行政程序法且委員會未達法定人數",
+   "titleOriginal": "24 States Sue CFTC Over Event Contract Rule",
+   "caseRef": "State of Ohio et al. v. CFTC，No. 2:26-cv-01847（S.D. Ohio，案號依報導）",
+   "tldr": "美國 24 個州聯手告聯邦期貨監理機關 CFTC，要法院擋下 12 月初通過的預測市場新規則。各州認為，運動賽事合約就是賭博，應該由州來管；而且 CFTC 通過規則時只有主席一個委員，人數不夠，程序也有問題。",
+   "memo": "由俄亥俄州及紐約州等主導之 24 州跨黨派聯盟，於 2026 年 12 月 14 日向俄亥俄南區聯邦地方法院起訴美國商品期貨交易委員會（CFTC）及主席 Michael Selig，請求宣告該會「預測市場；公共利益認定」最終規則（2026 年 12 月 9 日刊登聯邦公報，2027 年 2 月 8 日生效）違法、撤銷該規則並停止其生效。依報導，原告主張《商品交易法》未授權 CFTC 規範運動博弈、該規則恣意武斷而違反《行政程序法》，且提案及通過時僅主席一人在任，未達法定人數。",
+   "context": "CFTC 於 12 月 4 日通過該規則，建立事件合約公共利益之個案審查架構。各州先前已透過執法、訴訟及意見書反對 CFTC 主張專屬管轄；聯邦上訴法院就運動事件合約是否排除州法見解分歧。\n同日，麻薩諸塞州最高法院維持禁止 Kalshi 在該州提供運動事件合約之初步禁制令。參議院已於 12 月 7 日確認兩名 CFTC 新委員，惟規則通過時尚未在任。",
+   "facts": [
+    "起訴日為 2026 年 12 月 14 日；被告為 CFTC 及主席 Selig。",
+    "依 DeFi Rate，原告為阿拉巴馬、亞利桑那、康乃狄克、夏威夷、愛達荷、堪薩斯、肯塔基、緬因、密西根、明尼蘇達、密蘇里、內布拉斯加、新墨西哥、紐約、俄亥俄、奧克拉荷馬、奧勒岡、賓夕法尼亞、羅德島、南達科他、田納西、佛蒙特、西維吉尼亞及威斯康辛州。",
+    "依 Dimers 報導，原告之檢察總長共和黨、民主黨各 12 名。",
+    "路透報導稱，CFTC 未立即回應置評請求。"
+   ],
+   "issues": [
+    "運動事件合約是否屬《商品交易法》之「交換契約」，CFTC 有無權限規範？",
+    "委員會僅主席一人在任時，是否具備訂定最終規則之法定人數？",
+    "該規則對州博弈法是否及於何範圍發生優先適用效果？"
+   ],
+   "holding": "・權限：各州主張《商品交易法》規範衍生性商品而非賭博，國會無意藉 Dodd-Frank 法開放運動事件合約。\n・恣意武斷：CFTC 未考量對各州、居民及業者之影響，亦未說明立場轉變之理由。\n・法定人數：法律規定委員會由五名委員組成，各州主張至少須三名在任委員始達法定人數。\n・請求：宣告規則違法、撤銷規則、於訴訟期間延後生效，並確認其不排除州運動博弈法。\n・以上均為原告主張，法院尚未裁判。",
+   "significance": "本案直接爭執 CFTC 新規則之效力，法院是否於 2027 年 2 月 8 日前停止其生效，將影響業者得否援引該規則對抗州執法。應留意停止生效之聲請與裁定、CFTC 答辯，以及最高法院對紐澤西州案調卷聲請之處理。",
+   "editorNote": "本網頁助理 註：未能開啟起訴狀及檢察總長新聞稿，案號僅見於 Stock Analysis 報導，原告名單依 DeFi Rate 及 LongIsland.com 轉載之紐約州新聞稿；連結取自報導。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "CFTC",
+    "聯邦優先",
+    "行政程序法",
+    "法定人數",
+    "博弈",
+    "紐約州",
+    "俄亥俄州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-09-fin-cftc-prediction-rule-federal-register",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
+   ],
+   "sources": [
+    {
+     "label": "俄亥俄州檢察總長新聞稿",
+     "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Coalition-of-States-Sue-CFTC-Over-Sports",
+     "official": true
+    },
+    {
+     "label": "紐約州檢察總長新聞稿",
+     "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-trump-administration-uphold-states-gambling-laws",
+     "official": true
+    },
+    {
+     "label": "DeFi Rate 分析",
+     "url": "https://defirate.com/news/states-sue-cftc-rule-sports",
+     "official": false
+    },
+    {
+     "label": "路透社報導（WABX 轉載）",
+     "url": "https://wabx.net/2026/12/14/us-states-sue-to-block-new-federal-rule-governing-prediction-markets/",
+     "official": false
+    },
+    {
+     "label": "Stock Analysis 報導",
+     "url": "https://stockanalysis.com/news/states-sue-cftc-prediction-market-rule/",
+     "official": false
+    },
+    {
+     "label": "LongIsland.com 轉載紐約州新聞稿",
+     "url": "https://www.longisland.com/news/12-14-26/attorney-general-james-sues-trump-administration-to-uphold-states-gambling-laws.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-esma-unauthorised-casp-consumer-warning",
+   "court": "ESMA",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "outlet": "歐洲證券及市場管理局（ESMA）",
+   "outletCode": "ESMA",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 1,
+   "author": "",
+   "title": "ESMA 發布聲明，警示消費者使用未經 MiCA 許可之加密資產服務提供者之風險，並促查核業者許可狀態",
+   "shortTitle": "ESMA 促查核加密業者 MiCA 許可",
+   "point": "未獲許可業者倒閉或凍結提領時保障有限，應以法律實體名稱比對 ESMA 名冊",
+   "titleOriginal": "ESMA calls on investors to check the status of their crypto providers",
+   "caseRef": "ESMA74-1505669079-10896",
+   "tldr": "歐盟證券監理機關提醒民眾：先查清楚你用的加密貨幣平台有沒有歐盟執照。查的時候要看實際提供服務的公司名稱，不能只看品牌。如果平台沒有執照，出事時你可能得不到保障，應盡快考慮移轉資產，但也要小心趁機行騙的人。",
+   "memo": "歐洲證券及市場管理局（ESMA）於 2026 年 12 月 15 日發布消費者警示聲明（ESMA74-1505669079-10896），促請使用者查核其加密資產服務提供者是否依《加密資產市場規則》（MiCA）取得許可，並應以實際提供服務之法律實體名稱比對 ESMA 名冊。聲明指出，未經許可之業者如倒閉、凍結提領或不當處理資產，消費者保障可能有限；使用者應衡量可行選項及期限採取行動，並於移轉資產或關閉帳戶時提防詐騙。",
+   "context": "依 Cointelegraph 報導，自 2026 年 7 月 1 日起，加密資產服務提供者須取得 MiCA 許可始得服務歐盟客戶。ESMA 先前公布暫行名冊，並規劃於 2027 年中左右推出可搜尋之新版平台。",
+   "facts": [
+    "聲明及新聞稿於 2026 年 12 月 15 日發布。",
+    "ESMA 建議查核確切法律實體、於業者未獲許可時採取行動，並提防詐騙。",
+    "依 Cointelegraph 報導，同一品牌下之不同公司可能具有不同許可狀態；可行選項包括移轉至持照業者或自託管錢包、或結清部位。",
+    "ESMA 提醒，即使使用持照業者，加密資產仍具風險。"
+   ],
+   "issues": [
+    "第三國業者主動招攬歐盟客戶，與「反向招攬」例外之界線如何認定？",
+    "過渡期結束後，未獲許可業者之客戶資產如何有序移轉？"
+   ],
+   "holding": "・查核：以確切法律實體名稱查詢 ESMA 之 MiCA 名冊。\n・行動：業者未獲許可者，應儘速衡量選項及期限，但不宜倉促決定。\n・防詐：移轉資產或關閉帳戶時提高警覺。\n・依 Cointelegraph 報導，未獲許可業者直接聯繫歐盟消費者，可能涉及規避 MiCA 或詐欺。",
+   "significance": "聲明對象為消費者，未增設業者義務，但顯示過渡期後之監理重點已移向未獲許可業者。應留意各會員國主管機關之執法，以及新版名冊上線時程。",
+   "editorNote": "本網頁助理 註：已讀取 ESMA 新聞稿，聲明 PDF 未能開啟，部分內容依 Cointelegraph 報導。",
+   "tags": [
+    "加密資產",
+    "MiCA",
+    "ESMA",
+    "加密資產服務提供者",
+    "消費者保護",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-27-fin-esma-mica-register-overhaul"
+   ],
+   "sources": [
+    {
+     "label": "ESMA 新聞稿",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+     "official": true
+    },
+    {
+     "label": "ESMA 聲明全文（PDF）",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf",
+     "official": true
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-11-fin-uk-dss-amendment-regulations-2026",
+   "court": "HMT",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "Global Regulation Tomorrow（Norton Rose Fulbright）",
+   "outletCode": "RT",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-09",
+   "importance": 2,
+   "author": "",
+   "title": "英國制定《數位證券沙盒（修正）規則》，沙盒期限延長三年至 2032 年 1 月 8 日，並調整公債等法令以利 DIGIT 發行",
+   "shortTitle": "英國數位證券沙盒延長至 2032 年",
+   "point": "SI 2026/1302 於 12 月 31 日生效，並為數位公債 DIGIT 排除舊公債法令障礙",
+   "titleOriginal": "The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026",
+   "caseRef": "SI 2026/1302",
+   "tldr": "英國讓業者用區塊鏈試辦證券發行和交割的「數位證券沙盒」，原本到 2029 年初結束，現在延長三年到 2032 年初。同時修改一批舊法令，讓政府明年第一季要發行的首檔數位公債能順利上路。",
+   "memo": "英國財政部於 2026 年 12 月 9 日制定《2023 年金融服務及市場法（數位證券沙盒）（修正）規則》（SI 2026/1302），12 月 10 日提交國會，定於 2026 年 12 月 31 日生效。該規則將數位證券沙盒規則之失效日由 2029 年 1 月 8 日延至 2032 年 1 月 8 日，釐清既有法令對以分散式帳本技術發行及交割證券之適用，並修正適用於沙盒之相關法令清單，包括《1870 年國債法》、《2004 年政府公債規則》、《1999 年交割終局性規則》及《1986 年破產法》等。",
+   "context": "數位證券沙盒依《2023 年金融服務及市場法（數位證券沙盒）規則》（SI 2023/1398）設立，由英格蘭銀行與 FCA 共同營運。FCA 與英格蘭銀行 12 月 7 日之代幣化路線圖以 2028 年年中建立常設制度為目標；英國首檔數位公債 DIGIT 預定 2027 年第一季於沙盒內發行。",
+   "facts": [
+    "規則於 2026 年 12 月 9 日制定、12 月 10 日提交國會、12 月 31 日生效。",
+    "第 4 條將沙盒終止年度由 2029 年改為 2032 年；依條文附註，規則失效日為 2032 年 1 月 8 日。",
+    "第 9 條於附表增訂第 7 至 19 部分，就多項法令於沙盒內之適用予以修正。",
+    "依 Global Regulation Tomorrow 說明，「經認可集中證券存管機構」之規定擴及數位證券存管機構（DSD）。"
+   ],
+   "issues": [
+    "沙盒延長與 2028 年常設制度如何銜接，既有參與者如何過渡？",
+    "分散式帳本上之公債登記與移轉，於破產及交割終局性上是否獲得同等保障？"
+   ],
+   "holding": "・期限：沙盒延長三年，至 2032 年 1 月 8 日。\n・適用原則：依 Global Regulation Tomorrow 說明，除明確有修正必要外，參與者仍受既有規定拘束。\n・公債：就《1870 年國債法》及 1957 年股息相關規則等舊法令作排除或調整，以利 DIGIT 發行。\n・交割與破產：修正交割終局性、無實體證券及破產相關法令於沙盒內之適用。\n・調查權：調整《2000 年金融服務及市場法》第 168 條於沙盒參與者之適用。",
+   "significance": "延長期限降低沙盒於常設制度上路前屆期之風險，並為 2027 年第一季 DIGIT 發行排除法律障礙。應留意 DIGIT 發行與常設制度之諮詢。",
+   "editorNote": "本網頁助理 註：已讀取規則條文頁面；解釋備忘錄 PDF 未開啟，立法目的依 Global Regulation Tomorrow 之說明。",
+   "tags": [
+    "代幣化",
+    "代幣化證券",
+    "數位證券沙盒",
+    "DIGIT",
+    "英國財政部",
+    "英格蘭銀行",
+    "FCA",
+    "英國"
+   ],
+   "related": [
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap",
+    "2026-10-06-fin-uk-digit-lead-managers"
+   ],
+   "sources": [
+    {
+     "label": "英國法規全文（SI 2026/1302）",
+     "url": "https://www.legislation.gov.uk/uksi/2026/1302/made",
+     "official": true
+    },
+    {
+     "label": "解釋備忘錄頁面",
+     "url": "https://www.legislation.gov.uk/uksi/2026/1302/memorandum/contents",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 分析",
+     "url": "https://www.regulationtomorrow.com/2026/12/the-financial-services-and-markets-act-2023-digital-securities-sandbox-amendment-regulations-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-uk-treasury-committee-stablecoin-inquiry",
+   "court": "OTHER",
+   "kind": "草案諮詢",
+   "caseId": "uk-cryptoasset-regime",
+   "jurisdiction": "英國",
+   "outlet": "英國下議院財政委員會",
+   "outletCode": "TSC",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "author": "",
+   "title": "英國下議院財政委員會啟動「穩定幣、Britcoin 與代幣化」調查，徵集書面意見至 2027 年 1 月 25 日",
+   "shortTitle": "英下議院委員會調查穩定幣與數位英鎊",
+   "point": "13 項問題涵蓋穩定幣、數位英鎊與代幣化，書面意見至 2027 年 1 月 25 日",
+   "titleOriginal": "Stablecoins, tokenisation and the 'digital pound': New inquiry on digital assets in financial services launches",
+   "caseRef": "",
+   "tldr": "英國國會的財政委員會要檢視政府和監理機關處理穩定幣、數位英鎊和資產代幣化的做法，看看好處和風險是什麼。任何人都可以在明年 1 月 25 日前提交書面意見。",
+   "memo": "英國下議院財政委員會於 2026 年 12 月 14 日宣布啟動「穩定幣、Britcoin 與代幣化」調查，檢視穩定幣、代幣化及央行數位貨幣（數位英鎊）之監理，以及英國政府與監理機關現行提案之潛在效益與風險。調查事項共 13 項，包括穩定幣之使用與公共利益、英鎊穩定幣於國際支付之角色、發行數位英鎊之理由、代幣化對英國市場競爭力及營運韌性之影響。書面意見截止時間為 2027 年 1 月 25 日 22 時（英國時間）。",
+   "context": "英國加密資產監理新制預定 2027 年 10 月 25 日全面施行；英格蘭銀行於 12 月 15 日發布系統性穩定幣最終政策，並與 FCA 於 12 月 7 日公布代幣化路線圖。",
+   "facts": [
+    "委員會於 2026 年 12 月 14 日宣布啟動調查。",
+    "書面意見截止時間為 2027 年 1 月 25 日（星期一）22 時。",
+    "主席 Meg Hillier 表示，財政部、英格蘭銀行及 FCA 須牢牢掌握數位資產使用之擴張，委員會以開放態度進行調查。"
+   ],
+   "issues": [
+    "穩定幣是否具有明確公共利益，創新與消費者保護如何平衡？",
+    "穩定幣與代幣化發展下，發行數位英鎊是否仍有必要？",
+    "政府及監理機關是否充分掌握代幣化對金融韌性之風險？"
+   ],
+   "holding": "・調查範圍：穩定幣、數位英鎊及代幣化之監理與現行政策提案。\n・徵詢重點：使用情形與公共利益、國際支付、數位英鎊之必要性、代幣化之效益與競爭力、金融基礎設施韌性。\n・程序：徵集書面意見，後續聽證及報告時程尚未公布。",
+   "significance": "委員會報告對政府不具拘束力，但可能影響財政部之穩定幣信託立法與數位英鎊決策。應留意聽證安排及委員會報告。",
+   "editorNote": "本網頁助理 註：OneSafe 部落格稱投稿系統所示截止時間為當日 17 時，與國會網頁之 22 時不同，宜提前提交。本則機關為英國下議院財政委員會，非英國財政部。",
+   "tags": [
+    "穩定幣",
+    "數位英鎊",
+    "CBDC",
+    "代幣化",
+    "下議院財政委員會",
+    "英國"
+   ],
+   "related": [
+    "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap"
+   ],
+   "sources": [
+    {
+     "label": "英國國會財政委員會公告原文",
+     "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 摘要",
+     "url": "https://www.regulationtomorrow.com/2026/12/treasury-committee-inquiry-stablecoins-britcoin-and-tokenisation/",
+     "official": false
+    },
+    {
+     "label": "CryptoUK 說明",
+     "url": "https://cryptouk.io/resources/treasury-committee-launches-new-inquiry-into-stablecoins-tokenisation-and-the-digital-pound/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-eu-22nd-sanctions-political-agreement",
+   "court": "EU",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "歐盟；吉爾吉斯",
+   "outlet": "Agence Europe",
+   "outletCode": "AE",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "author": "",
+   "title": "歐盟外長就第 22 輪對俄制裁達成政治協議，依報導將禁止與吉爾吉斯加密平台交易，正式通過及公報刊登預計 12 月 17 日",
+   "shortTitle": "歐盟擬全面禁止吉爾吉斯加密平台交易",
+   "point": "12 月 14 日達成政治協議，預計 12 月 17 日刊登公報，經濟制裁展期改為三年",
+   "titleOriginal": "European Foreign Ministers approve 22nd sanctions package",
+   "caseRef": "",
+   "tldr": "歐盟各國外長同意新一輪對俄制裁。依報導，其中一項是禁止歐盟人士和吉爾吉斯境內任何加密貨幣平台交易，理由是防止俄羅斯藉此繞過制裁。目前只是政治上同意，正式文本預計這週刊登公報後才有法律效力。",
+   "memo": "依 Agence Europe 及路透社報導，歐盟外交部長於 2026 年 12 月 14 日就第 22 輪對俄羅斯制裁方案達成政治協議，內容包括禁止與設於吉爾吉斯之加密資產平台交易、將嚴重妨礙制裁執行之加密資產業者、支付服務提供者及中介機構納入規範，並授權執委會公布與受制裁者有關之加密錢包地址清單；約 60 家俄羅斯銀行及金融機構另列入交易禁令，經濟制裁展期由六個月改為三年。該方案尚待正式通過，依報導預計 2026 年 12 月 17 日刊登歐盟公報。",
+   "context": "歐盟第 21 輪對俄制裁（2026 年 7 月 23 日通過）建立對第三國加密資產服務之禁令工具。執委會於 11 月 23 日宣布第 22 輪方案；12 月 8 日報導稱草案點名 KuCoin 等業者，本次所據報導未提及 KuCoin 是否列入最終名單。\n依 OneSafe 整理，該工具為第 833/2014 號理事會規則第 5bc 條，禁止與附件 LVII 所列第三國之加密資產服務提供者或平台交易，吉爾吉斯將為首個列入之國家。",
+   "facts": [
+    "外交部長於 2026 年 12 月 14 日給予政治上之核准；依 Agence Europe 引述歐盟消息人士，公報刊登預計為 12 月 17 日。",
+    "依路透社報導，禁止與吉爾吉斯境內任何加密平台交易。",
+    "依路透社報導，執委會將得公布與受制裁個人或實體有關之加密錢包地址清單。",
+    "依報導，約 60 家俄羅斯銀行及金融機構列入交易禁令；經濟制裁展期改為三年（36 個月）。"
+   ],
+   "issues": [
+    "以國家為單位禁止加密平台交易，是否符合比例原則？",
+    "歐盟加密資產服務提供者應如何辨識交易對手平台之設立地與間接交易？",
+    "公布錢包地址清單之法律效果及救濟途徑為何？"
+   ],
+   "holding": "・國別禁令：依報導，禁止與設於吉爾吉斯之加密平台交易。\n・業者：得對嚴重妨礙制裁執行之加密業者、支付業者及其支付生態系支援者採取措施。\n・錢包地址：授權執委會公布相關地址清單。\n・期間：經濟制裁展期由六個月改為三年。\n・以上為政治協議階段之媒體報導，正式文本尚未公布。",
+   "significance": "若照案通過，歐盟加密資產業者之制裁篩檢將由個別實體擴及特定國家之全部平台。應留意公報文本、緩衝期、附件名單及 KuCoin 是否列入。",
+   "editorNote": "本則制裁內容依媒體報導整理，方案尚未正式通過。本網頁助理 註：部分媒體標題稱方案已「通過」，惟 Agence Europe 及路透社均稱仍待正式程序；第 5bc 條及附件 LVII 之說明僅見於 OneSafe，未能以公報文本核對；官方連結為第 21 輪新聞稿，供背景參考。",
+   "tags": [
+    "加密資產",
+    "制裁",
+    "對俄制裁",
+    "洗錢防制",
+    "吉爾吉斯",
+    "歐盟理事會",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-08-fin-eu-22nd-sanctions-kucoin"
+   ],
+   "sources": [
+    {
+     "label": "Agence Europe 報導",
+     "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package",
+     "official": false
+    },
+    {
+     "label": "路透社報導（MarineLink 轉載）",
+     "url": "https://www.marinelink.com/news/eu-agrees-nd-package-russian-sanctions-545050",
+     "official": false
+    },
+    {
+     "label": "OneSafe 分析（吉爾吉斯平台禁令）",
+     "url": "https://www.onesafe.io/blog/eu-kyrgyzstan-crypto-platform-ban-22nd-package-companies-check",
+     "official": false
+    },
+    {
+     "label": "歐盟理事會新聞稿（第 21 輪，背景）",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/07/23/21st-package-of-sanctions-eu-hits-russian-energy-financial-services-and-crypto-hard/",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-bdf-euroclear-pythagore-tokenised-neu-cp",
+   "court": "ECB",
+   "kind": "政策動態",
+   "caseId": "eurosystem-digital-euro-tokenisation",
+   "jurisdiction": "法國；歐盟",
+   "outlet": "FX News Group",
+   "outletCode": "FXNG",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "法國央行與 Euroclear 啟用代幣化短期票券（NEU CP）基礎設施，首度以歐元體系 Pontes 同步辦理央行貨幣交割",
+   "shortTitle": "法國央行啟用代幣化短期票券平台",
+   "point": "Pythagore 為 Pontes 代幣化功能首例，8 家發行人本週起發行，以央行貨幣交割",
+   "titleOriginal": "Banque de France, Euroclear bring tokenised commercial paper into live market use",
+   "caseRef": "",
+   "tldr": "法國央行和證券結算機構 Euroclear 讓公司短期票券可以用區塊鏈代幣形式發行，買賣時直接用央行的錢一手交錢、一手交券。這是歐元區央行新結算系統 Pontes 代幣化功能的第一個實際應用，首批 8 家機構預計本週開始發行。",
+   "memo": "法國中央銀行（Banque de France）與 Euroclear 於 2026 年 12 月 15 日宣布啟用代幣化可轉讓歐洲商業本票（NEU CP）之營運基礎設施（Pythagore 計畫），首批代幣化發行預定於當週展開。交易透過歐元體系之 Pontes 系統以中央銀行貨幣同步辦理券款對付，為 Pontes 代幣化功能之首個應用案例。首波發行人計 8 家，包括 Crédit Agricole S.A.、Bpifrance 及 Caisse des Dépôts et Consignations；參與者範圍將逐步擴大。NEU CP 市場流通餘額約 3,000 億歐元。",
+   "context": "Pythagore 計畫於 2025 年 10 月公布。Pontes 為歐元體系連結分散式帳本平台與央行貨幣交割之方案，依 FinanceX 報導於 2026 年 9 月 21 日上線，完整功能預計 2028 年前完成。歐洲央行另於 11 月核准 DLT 試行機制平台資產為合格擔保品。",
+   "facts": [
+    "法國央行與 Euroclear 於 2026 年 12 月 15 日宣布啟用；首批發行預定當週進行。",
+    "首波 8 家發行人為 Crédit Agricole S.A.、BRED Banque Populaire、Bpifrance、Caisse des Dépôts et Consignations、Crédit Mutuel Arkéa、SFIL、Crédit Agricole CIB 及 LMA SA。",
+    "NEU CP 市場由法國央行監督，流通餘額約 3,000 億歐元。"
+   ],
+   "issues": [
+    "代幣化票券與傳統形式票券之法律性質及持有人權利是否一致？",
+    "代幣化票券能否作為歐元體系信用操作之擔保品？"
+   ],
+   "holding": "・發行：於 Euroclear 之分散式帳本基礎設施發行代幣化 NEU CP。\n・交割：經 Pontes 以央行貨幣同步券款對付。\n・參與者：首波 8 家發行人，另有投資人及保管機構參與，後續逐步擴大。\n・定位：使代幣化發行成為既有 NEU CP 市場之一部分，而非另立市場。",
+   "significance": "此案為歐元體系代幣化策略由測試進入正式市場之實例，並以央行貨幣而非穩定幣或存款代幣作為交割資產。應留意首批發行之金額與日期，以及市場全面移轉之時程（依 Cointelegraph 報導以 2028 年為目標）。",
+   "editorNote": "本網頁助理 註：未能取得法國央行或 Euroclear 新聞稿，內容依 FX News Group 及 FinanceX 報導；所引報導未說明適用之法律依據（如 DLT 試行機制），首批發行日期與金額亦未載明。監理機關欄以歐洲央行代表歐元體系。",
+   "tags": [
+    "代幣化",
+    "代幣化證券",
+    "CBDC",
+    "Pontes",
+    "央行貨幣交割",
+    "法國央行",
+    "歐洲央行",
+    "法國",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-23-fin-ecb-dlt-pilot-regime-collateral",
+    "2026-10-21-fin-ecb-cipollone-pontes-appia"
+   ],
+   "sources": [
+    {
+     "label": "法國央行 Pythagore 計畫頁面",
+     "url": "https://www.banque-france.fr/en/pythagore-project-neu-cp-neu-mtn-market-modernization",
+     "official": true
+    },
+    {
+     "label": "歐洲央行 Pontes 頁面",
+     "url": "https://www.ecb.europa.eu/paym/target/pontes/html/index.en.html",
+     "official": true
+    },
+    {
+     "label": "FX News Group 報導",
+     "url": "https://fxnewsgroup.com/forex-news/institutional/banque-de-france-euroclear-bring-tokenised-commercial-paper-into-live-market-use/",
+     "official": false
+    },
+    {
+     "label": "FinanceX 分析",
+     "url": "https://www.financexmagazine.com/post/tokenised-commercial-paper-goes-live-in-europe-s-largest-debt-market",
+     "official": false
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-csbs-mtra-object-cftc-ctx-cam",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "TokenPost",
+   "outletCode": "TP",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-14",
+   "importance": 1,
+   "author": "",
+   "title": "美國州銀行監理官協會與匯款監理官協會聯名反對 CFTC 零售加密交易預先通知，要求撤回",
+   "shortTitle": "州監理機關促 CFTC 撤回加密草案",
+   "point": "CSBS 與 MTRA 於 12 月 14 日意見期末日提出，稱現貨市場架構僅國會得定",
+   "titleOriginal": "State Regulators Challenge CFTC’s Crypto Oversight Notice",
+   "caseRef": "91 FR 64811（CFTC 預先通知）",
+   "tldr": "美國各州的銀行和匯款監理機關聯名反對 CFTC 想擴大管理散戶加密貨幣交易的計畫。他們說，CFTC 管的是期貨等衍生性商品，要不要建立全國性的現貨市場制度，應該由國會決定。",
+   "memo": "依 TokenPost 2026 年 12 月 15 日報導，美國州銀行監理官協會（CSBS）與匯款監理官協會（MTRA）於 12 月 14 日，即 CFTC 就 Regulation CTX／CAM 預先通知徵詢意見之末日，聯名提出反對意見並要求撤回。兩協會主張，CFTC 對《商品交易法》第 2(c)(2)(D) 條之解釋，將使交易所僅因提供保證金或融資，即可將現金支付之現貨交易一併納入聯邦監理；CFTC 無權建立完整之現貨市場架構，是否設置全國性制度僅得由國會決定。",
+   "context": "CFTC 於 2026 年 10 月 5 日發布 Regulation CTX／CAM 預先通知，就零售加密資產交易之「實際交付」認定等事項徵詢意見，期限至 12 月 14 日。國會之 CLARITY Act 未能於本屆完成立法。",
+   "facts": [
+    "聯名意見於 2026 年 12 月 14 日提出，為意見徵詢末日。",
+    "預先通知徵詢之問題包括：代幣記入交易所內部帳戶是否構成「實際交付」。",
+    "兩協會認為該解釋亦可能及於汽油、貴金屬等其他零售商品市場。"
+   ],
+   "issues": [
+    "CFTC 得否以行政規則將含融資之零售加密交易平台納入聯邦監理？",
+    "州匯款業許可制度與 CFTC 監理如何劃分？"
+   ],
+   "holding": "・CFTC 就商品衍生性商品具專屬管轄，就現貨市場僅有特定不當行為之權限。\n・以提供保證金或融資為連結，將一般現貨交易納入聯邦監理，逾越授權。\n・是否建立全國性現貨商品市場架構，應由國會決定。\n・請求 CFTC 撤回該預先通知。",
+   "significance": "州監理機關對 CFTC 擴張零售加密交易監理之權限提出質疑。應留意 CFTC 是否於 2027 年提出正式規則草案。",
+   "editorNote": "本網頁助理 註：未能取得聯名意見原文，內容僅依 TokenPost 報導。\n以下為本網頁助理補充，非來源內容：CFTC 若提出正式草案，可能出現與預測市場類似之聯邦與州權限爭議。",
+   "tags": [
+    "加密資產",
+    "市場結構",
+    "CFTC",
+    "CSBS",
+    "州監理",
+    "實際交付",
+    "美國"
+   ],
+   "related": [
+    "2026-10-05-fin-cftc-anprm-ctx-cam"
+   ],
+   "sources": [
+    {
+     "label": "聯邦公報：Regulation CTX／CAM 預先通知原文",
+     "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20888/regulation-crypto-asset-transactions-and-regulation-crypto-asset-markets",
+     "official": true
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/75389",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:32:51+08:00"
+  },
   {
    "id": "2026-12-10-fin-washington-oah-coinbase-staking-not-security",
    "court": "US",
@@ -326,7 +963,9 @@
     "ESMA",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-fin-esma-unauthorised-casp-consumer-warning"
+   ],
    "sources": [
     {
      "label": "ESMA MiCA 專頁（臨時名冊）",
@@ -1121,7 +1760,8 @@
     "2026-10-09-fin-council-misp-esma-supervision",
     "2026-10-06-fin-uk-digit-lead-managers",
     "2026-10-09-fin-esma-ccp-tokenised-collateral-cfe",
-    "2026-11-20-fin-ecb-lagarde-tokenisation-common-rules"
+    "2026-11-20-fin-ecb-lagarde-tokenisation-common-rules",
+    "2026-12-15-fin-bdf-euroclear-pythagore-tokenised-neu-cp"
    ],
    "sources": [
     {
@@ -2013,7 +2653,8 @@
    ],
    "related": [
     "2026-10-21-fin-ecb-cipollone-pontes-appia",
-    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap"
+    "2026-12-07-fin-uk-fca-boe-tokenisation-roadmap",
+    "2026-12-11-fin-uk-dss-amendment-regulations-2026"
    ],
    "sources": [
     {
@@ -2075,7 +2716,8 @@
    "related": [
     "2026-10-01-fin-sec-crypto-custody-proposal",
     "2026-10-05-fin-wilmerhale-sec-innovation-exemption",
-    "2026-10-30-fin-cftc-selig-binance-hack-registration"
+    "2026-10-30-fin-cftc-selig-binance-hack-registration",
+    "2026-12-14-fin-csbs-mtra-object-cftc-ctx-cam"
    ],
    "sources": [
     {
@@ -6336,7 +6978,8 @@
    "related": [
     "2026-10-23-fin-council-psd3-first-reading-position",
     "2026-11-04-fin-commission-wp2027-withdraw-fida",
-    "2026-12-03-fin-econ-psd3-psr-second-reading"
+    "2026-12-03-fin-econ-psd3-psr-second-reading",
+    "2026-12-15-fin-ep-plenary-adopts-psd3-psr"
    ],
    "sources": [
     {
@@ -11757,7 +12400,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-11-24-fin-ecb-tokenisation-reference-model"
+    "2026-11-24-fin-ecb-tokenisation-reference-model",
+    "2026-12-15-fin-bdf-euroclear-pythagore-tokenised-neu-cp"
    ],
    "sources": [
     {
@@ -16072,7 +16716,8 @@
     "2026-12-04-fin-utah-court-denies-cftc-tro",
     "2026-12-04-fin-spain-dgoj-kalshi-fine-ban",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
-    "2026-12-09-fin-cftc-prediction-rule-federal-register"
+    "2026-12-09-fin-cftc-prediction-rule-federal-register",
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
    ],
    "sources": [
     {
@@ -16383,7 +17028,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-11-04-fin-council-adopts-psd3-psr-first-reading"
+    "2026-11-04-fin-council-adopts-psd3-psr-first-reading",
+    "2026-12-15-fin-ep-plenary-adopts-psd3-psr"
    ],
    "sources": [
     {
@@ -17104,7 +17750,10 @@
    "related": [
     "2026-10-06-fin-uk-digit-lead-managers",
     "2026-10-29-fin-boe-ccp-tokenised-collateral-cp",
-    "2026-12-08-fin-boe-cleartoken-ccp-authorisation"
+    "2026-12-08-fin-boe-cleartoken-ccp-authorisation",
+    "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
+    "2026-12-11-fin-uk-dss-amendment-regulations-2026",
+    "2026-12-14-fin-uk-treasury-committee-stablecoin-inquiry"
    ],
    "sources": [
     {
@@ -17315,7 +17964,9 @@
     "歐盟",
     "奧地利"
    ],
-   "related": [],
+   "related": [
+    "2026-12-14-fin-eu-22nd-sanctions-political-agreement"
+   ],
    "sources": [
     {
      "label": "奧地利 FMA 公告（禁止 KuCoin EU Exchange GmbH 營業）",
@@ -17728,7 +18379,8 @@
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-08-fin-polymarket-us-sues-utah-first-amendment",
-    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
    ],
    "sources": [
     {
@@ -17977,7 +18629,8 @@
     "英國"
    ],
    "related": [
-    "2026-11-20-fin-uk-crypto-misc-amendments-made"
+    "2026-11-20-fin-uk-crypto-misc-amendments-made",
+    "2026-12-15-fin-boe-systemic-stablecoin-final-policy"
    ],
    "sources": [
     {
@@ -19253,7 +19906,8 @@
    ],
    "related": [
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
-    "2026-12-09-fin-cftc-prediction-rule-federal-register"
+    "2026-12-09-fin-cftc-prediction-rule-federal-register",
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
    ],
    "sources": [
     {
@@ -20266,7 +20920,7 @@
    "date": "2027-02-08",
    "court": "CFTC",
    "title": "CFTC 事件合約公共利益認定最終規則生效",
-   "note": "規則 12 月 9 日刊登聯邦公報（91 FR 80646）",
+   "note": "規則 12 月 9 日刊登聯邦公報（91 FR 80646）；24 州已起訴請求停止生效，日期可能變動",
    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
    "relatedId": "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
    "caseId": "us-prediction-markets-preemption"
@@ -20275,10 +20929,10 @@
    "id": "2026-12-14-eu-psd3-psr-plenary",
    "date": "2026-12-15",
    "court": "EU",
-   "title": "歐洲議會全會就 PSD3 與 PSR 二讀表決",
-   "note": "史特拉斯堡 12 月 14–17 日會期；依 OneSafe 引述歐洲議會議程排定 12 月 15 日，另有報導稱 12 月 14 日，以議會公告為準；修正或否決動議期限為 12 月 8 日 13 時",
+   "title": "歐洲議會全會通過 PSD3 與 PSR",
+   "note": "12 月 15 日於史特拉斯堡表決通過；待刊登歐盟公報",
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0322_EN.pdf",
-   "relatedId": "2026-12-03-fin-econ-psd3-psr-second-reading",
+   "relatedId": "2026-12-15-fin-ep-plenary-adopts-psd3-psr",
    "caseId": "eu-psd3-psr"
   },
   {
@@ -20410,6 +21064,46 @@
    "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
    "relatedId": "",
    "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "2026-12-17-eu-22nd-sanctions-publication",
+   "date": "2026-12-17",
+   "court": "EU",
+   "title": "歐盟第 22 輪對俄制裁（含加密資產措施）預計正式通過並刊登公報",
+   "note": "依 Agence Europe 引述歐盟消息人士；日期可能變動",
+   "url": "",
+   "relatedId": "2026-12-14-fin-eu-22nd-sanctions-political-agreement",
+   "caseId": ""
+  },
+  {
+   "id": "2026-12-31-hmt-dss-amendment-effective",
+   "date": "2026-12-31",
+   "court": "HMT",
+   "title": "英國《數位證券沙盒（修正）規則》（SI 2026/1302）生效",
+   "note": "沙盒期限延至 2032 年 1 月 8 日",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1302/made",
+   "relatedId": "2026-12-11-fin-uk-dss-amendment-regulations-2026",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-25-other-uk-treasury-committee-evidence",
+   "date": "2027-01-25",
+   "court": "OTHER",
+   "title": "英國下議院財政委員會穩定幣、數位英鎊與代幣化調查書面意見截止",
+   "note": "英國時間 22 時；另有資料稱投稿系統為 17 時，宜提前提交",
+   "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+   "relatedId": "2026-12-14-fin-uk-treasury-committee-stablecoin-inquiry",
+   "caseId": "uk-cryptoasset-regime"
+  },
+  {
+   "id": "tbd-boe-fca-joint-systemic-stablecoin-approach",
+   "date": "",
+   "court": "BOE",
+   "title": "英格蘭銀行與 FCA 發布系統性穩定幣聯合監理最終文件",
+   "note": "預定 2027 年，日期未定",
+   "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+   "relatedId": "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
+   "caseId": "uk-cryptoasset-regime"
   }
  ],
  "cases": [
@@ -20433,7 +21127,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -20477,7 +21171,7 @@
    "nameOriginal": "Third Payment Services Directive and Payment Services Regulation",
    "caseRef": "",
    "summary": "以 PSD3 與直接適用的 PSR 取代 PSD2 並整併電子貨幣指令，規範支付機構執照、開放銀行與詐欺防制。",
-   "status": "理事會已於第一讀會通過 PSD3 與 PSR；歐洲議會 ECON 於 12 月 3 日公布二讀建議，建議核准理事會立場，依報導全會暫定 12 月 14 日表決，通過即完成立法。"
+   "status": "理事會於 2026 年 10 月底以第一讀立場通過 PSD3 與 PSR，歐洲議會全會 12 月 15 日表決通過；待刊登歐盟公報，刊登後 20 日生效，PSD3 轉換期間 21 個月，PSR 主要規定依報導於生效後 21 個月適用。"
   },
   {
    "id": "eurosystem-digital-euro-tokenisation",
@@ -20488,7 +21182,7 @@
    "nameOriginal": "Digital euro; Pontes and Appia",
    "caseRef": "",
    "summary": "歐元體系推動數位歐元立法與試點，並以 Pontes、Appia 建構代幣化交易的央行貨幣結算基礎設施。",
-   "status": "歐盟理事會與歐洲議會 12 月 10 日就單一貨幣法案包（數位歐元及現金法償）達成政治協議，文本待雙方正式通過；依路透社報導，Cipollone 12 月 11 日稱法律約 4 至 6 個月後生效，2027 年 9 月試行、2029 年全面推出；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施）。"
+   "status": "歐盟理事會與歐洲議會 12 月 10 日就單一貨幣法案包（數位歐元及現金法償）達成政治協議，文本待雙方正式通過；依路透社報導，Cipollone 12 月 11 日稱法律約 4 至 6 個月後生效，2027 年 9 月試行、2029 年全面推出；歐洲央行 11 月 23 日核准 DLT 試行機制平台資產為合格擔保品（2027 年 6 月實施）；法國央行與 Euroclear 12 月 15 日啟用代幣化 NEU CP 基礎設施，為 Pontes 代幣化功能首例。"
   },
   {
    "id": "uk-cryptoasset-regime",
@@ -20499,7 +21193,7 @@
    "nameOriginal": "UK cryptoasset regulatory regime",
    "caseRef": "",
    "summary": "依《2000 年金融服務與市場法（加密資產）規則 2026》，新的加密資產活動自 2027 年 10 月 25 日起納入監理，FCA 陸續發布政策聲明與指引。",
-   "status": "申請期間 2026 年 9 月 30 日至 2027 年 2 月 28 日；加密資產規則雜項修正（SI 2026/1219）11 月 18 日制定，多數條文 11 月 20 日生效，穩定幣不適用電子貨幣規則之規定 12 月 10 日施行；CP26/36 與 GC26/7 意見徵詢已於 11 月 18 日截止，金融犯罪指南修正（CP26/38）至 12 月 24 日；HMRC 確認合格穩定幣自 2027 年 4 月起免徵資本利得稅（待財政法案通過）；新制 2027 年 10 月 25 日全面施行。 依《金融時報》11 月 26 日報導，FCA 擬要求 DeFi 平台取得授權並禁止受監理交易所為散戶於 DeFi 執行交易，GC26/7 最終指引預計 2027 年 1 月發布。"
+   "status": "申請期間 2026 年 9 月 30 日至 2027 年 2 月 28 日；加密資產規則雜項修正（SI 2026/1219）11 月 18 日制定，多數條文 11 月 20 日生效，穩定幣不適用電子貨幣規則之規定 12 月 10 日施行；CP26/36 與 GC26/7 意見徵詢已於 11 月 18 日截止，金融犯罪指南修正（CP26/38）至 12 月 24 日；HMRC 確認合格穩定幣自 2027 年 4 月起免徵資本利得稅（待財政法案通過）；新制 2027 年 10 月 25 日全面施行。 依《金融時報》11 月 26 日報導，FCA 擬要求 DeFi 平台取得授權並禁止受監理交易所為散戶於 DeFi 執行交易，GC26/7 最終指引預計 2027 年 1 月發布。 英格蘭銀行 12 月 15 日發布系統性穩定幣最終政策及實務守則定稿（每檔暫設 400 億英鎊發行上限），守則待法定信託立法後正式訂定；下議院財政委員會 12 月 14 日啟動穩定幣與數位英鎊調查，書面意見至 2027 年 1 月 25 日。"
   },
   {
    "id": "hk-stablecoin-tokenisation",
@@ -20554,7 +21248,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。"
   },
   {
    "id": "kr-tokenised-securities",
