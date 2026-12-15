@@ -282,7 +282,9 @@
    "eventDate": "",
    "author": "",
    "caseRef": "",
-   "related": [],
+   "related": [
+    "2026-10-29-arb-ukraine-mod-body-armour-enforcement"
+   ],
    "editorNote": "本網頁助理 註：本則依 Euromaidan Press 及 h.ua 報導撰寫，未取得判斷原文；判斷與付款日期未見明載。佛羅里達案依 Law360 可見摘要及 Wisevoter 報導，金額不同，看來並非同一案件。IAReporter 首頁標題另稱，烏克蘭國防部在美國聲請執行對一家軍服供應商的判斷，因僅見標題，未予摘要。",
    "importance": 1,
    "id": "2026-12-12-arb-ukraine-mod-supplier-pays-award",
@@ -5710,7 +5712,8 @@
     "國家契約"
    ],
    "related": [
-    "2026-10-21-arb-dj-defence-disputes"
+    "2026-10-21-arb-dj-defence-disputes",
+    "2026-12-12-arb-ukraine-mod-supplier-pays-award"
    ],
    "sources": [
     {
