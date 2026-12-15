@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T23:17:07+08:00",
-  "lastRunLocal": "2026-12-15 23:17",
+  "lastRun": "2026-12-16T07:16:48+08:00",
+  "lastRunLocal": "2026-12-16 07:16",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：中國 2（研究報告 1、評論 1）、越南 1（政府措施 1）、尼加拉瓜 1（倡議 1）、坦尚尼亞／肯亞 1（司法案件 1）"
+  "lastRunNote": "新增 7 則：中國 2（司法案件 1、政府措施 1）、白俄羅斯 1（國際組織 1）、俄羅斯／拉脫維亞 1（政府措施 1）、泰國／緬甸 1（事件 1）、巴林／黎巴嫩 1（事件 1）、綜合 1（研究報告 1）"
  },
  "items": [
   {
@@ -463,7 +463,9 @@
     "庇護",
     "反恐法"
    ],
-   "related": [],
+   "related": [
+    "2026-12-11-tnr-suraj-giri-thailand-detention"
+   ],
    "sources": [
     {
      "label": "緬甸新聞聯播網（BNI）報導",
@@ -596,7 +598,8 @@
    "related": [
     "2026-12-04-tnr-osce-belarus-joint-statement",
     "2026-11-26-tnr-tsikhanouskaya-muiznieks-meeting",
-    "2026-12-14-tnr-belarus-vadanosava-in-absentia"
+    "2026-12-14-tnr-belarus-vadanosava-in-absentia",
+    "2026-12-15-tnr-un-experts-belarus-ehu-students"
    ],
    "sources": [
     {
@@ -6481,7 +6484,8 @@
    ],
    "related": [
     "2026-10-21-tnr-taiwan-huang-yi-hao-indictment",
-    "2026-10-29-tnr-us-state-dept-china-tnr"
+    "2026-10-29-tnr-us-state-dept-china-tnr",
+    "2026-12-07-tnr-huang-yi-hao-first-hearing"
    ],
    "sources": [
     {
@@ -8226,7 +8230,8 @@
     "2026-10-22-tnr-taiwan-ey-candidate-protection",
     "2026-10-28-tnr-tao-denies-huang-yi-hao",
     "2026-11-13-tnr-ap-taiwan-attacks-feature",
-    "2026-12-14-tnr-cecc-china-monitor-9-taiwan"
+    "2026-12-14-tnr-cecc-china-monitor-9-taiwan",
+    "2026-12-07-tnr-huang-yi-hao-first-hearing"
    ],
    "sources": [
     {
@@ -11062,7 +11067,8 @@
    "related": [
     "2026-12-06-tnr-taiwan-forum-transnational-persecution-crime",
     "2026-10-30-tnr-taiwan-jrf-tnr-press-conference",
-    "2026-12-08-tnr-mac-chiu-anti-infiltration-penalties"
+    "2026-12-08-tnr-mac-chiu-anti-infiltration-penalties",
+    "2026-12-07-tnr-mac-response-plan-hotline"
    ],
    "sources": [
     {
@@ -12068,6 +12074,444 @@
     }
    ],
    "addedAt": "2026-12-15T07:08:03+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-bahrain-salman-lebanon-extradition",
+   "court": "OTHER",
+   "kind": "事件",
+   "caseId": "salman-lebanon-bahrain-extradition",
+   "jurisdiction": "黎巴嫩",
+   "outlet": "法新社（經 Naharnet、Arab News 刊載）；The New Arab",
+   "outletCode": "AFP",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-12",
+   "importance": 2,
+   "author": "",
+   "title": "黎巴嫩依國際刑警紅色通緝在貝魯特機場逮捕巴林異議人士 Jaafar Ahmed Salman，巴林要求移交；人權團體警告恐遭酷刑",
+   "shortTitle": "黎巴嫩逮捕巴林異議者 巴林求引渡",
+   "point": "2013 年遭缺席判處終身監禁、2015 年被褫奪國籍；人權團體籲黎國讓他返回伊拉克",
+   "titleOriginal": "Bahrain seeks extradition of dissident arrested in Lebanon",
+   "caseRef": "",
+   "tldr": "曾參與 2011 年巴林民主抗爭的 Jaafar Ahmed Salman，12 月 12 日在貝魯特機場準備搭機去伊拉克時被捕。巴林說他是恐怖主義罪犯，要求黎巴嫩把人交出來。人權團體則說，他若被送回巴林，恐怕會遭到酷刑，應該讓他回伊拉克。",
+   "memo": "依法新社及 The New Arab 2026 年 12 月 15 日報導，巴林異議人士 Jaafar Ahmed Salman（現具伊拉克國籍）於同年 12 月 12 日在貝魯特機場遭黎巴嫩當局依國際刑警組織紅色通緝逮捕。巴林內政部稱其於 2013 年因製造及持有爆裂物、成立恐怖組織等五案遭缺席判處終身監禁，並已洽黎國當局請求移交。巴林人權與民主研究所等團體主張原審判違反正當程序且涉及酷刑指控，其遭移交後有受酷刑之實際風險，請求黎國停止引渡並准其返回伊拉克，另促請聯合國酷刑及反恐專家介入。",
+   "context": "Salman 現年約 44 歲，據報導曾參與組織 2011 年巴林民主抗爭。依巴林人權與民主研究所（BIRD）所述，他是 2015 年 1 月遭王室命令褫奪國籍的 72 人之一，其後取得伊拉克國籍。\nThe New Arab 並提及，黎巴嫩 2024 年曾將詩人 Abdulrahman al-Qaradawi 移交阿拉伯聯合大公國。",
+   "facts": [
+    "黎巴嫩安全部門消息人士向法新社表示，一名遭巴林通緝的伊拉克籍人士週六（12 月 12 日）在貝魯特機場離境前，依國際刑警組織紅色通緝被捕。",
+    "依 Middle East Eye，人權團體稱他當時已通過移民查驗，正要搭機前往伊拉克納傑夫。",
+    "巴林內政部 12 月 14 日晚間聲明稱，已聯繫黎國主管機關以確保移交，並指其有「恐怖主義性質的境外聯繫」。",
+    "BIRD 致函黎巴嫩總理 Nawaf Salam，稱 Salman 面臨遭酷刑的實際風險，原審判有違反正當程序及酷刑指控。人權觀察黎巴嫩研究員 Ramzi Kaiss 亦在社群平台示警。",
+    "依 The New Arab，黎巴嫩外長 Youssef Raggi 12 月 14 日承認曾與巴林外長通話，但未提及 Salman。",
+    "巴林否認關押政治犯。",
+    "依 The National，一名伊拉克官員稱他持偽造的伊拉克護照入境黎巴嫩；該報並引述黎國媒體，稱其與伊拉克「人民動員」武裝有關聯。"
+   ],
+   "issues": [
+    "黎巴嫩如移交有酷刑風險之人，是否違反《禁止酷刑公約》第 3 條的不遣返原則？",
+    "以缺席判決為基礎的紅色通緝，如具政治性質，是否牴觸《國際刑警組織憲章》第 3 條？",
+    "當事人遭褫奪原國籍並取得他國國籍後，伊拉克可否行使領事保護並接回其國民？"
+   ],
+   "holding": "・巴林：指其為恐怖主義罪犯，請求黎巴嫩移交。\n・人權團體：稱有酷刑風險，要求停止引渡、准其返回伊拉克，並請聯合國專家介入。\n・黎巴嫩：各報導均未見就移交與否的直接公開表態。",
+   "significance": "本案集合褫奪國籍、缺席判決、紅色通緝與第三國逮捕等手段。後續可觀察黎巴嫩司法機關如何處理移交請求、伊拉克是否出面，以及國際刑警組織是否檢視該通緝。",
+   "editorNote": "本網頁助理 註：各報導對當事人的描述不一，法新社與 The New Arab 稱其為異議人士，The National 則稱「逃犯」，並對 2015 年遭褫奪國籍者是否為同一人持保留態度；偽造護照及武裝組織關聯僅見於 The National，未見其他來源證實。以下為本網頁助理補充，非來源內容：「爭點」所引條約及憲章條文為本網頁助理整理。",
+   "tags": [
+    "跨國鎮壓",
+    "巴林",
+    "黎巴嫩",
+    "伊拉克",
+    "異議人士",
+    "紅色通緝",
+    "引渡",
+    "缺席審判",
+    "褫奪國籍",
+    "不遣返原則",
+    "國際刑警組織"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "法新社報導（Naharnet 刊載）",
+     "url": "https://www.naharnet.com/stories/en/324438-bahrain-seeks-extradition-of-dissident-arrested-in-lebanon",
+     "official": false
+    },
+    {
+     "label": "法新社報導（Arab News 刊載）",
+     "url": "https://www.arabnews.com/middle-east/bahrain-seeks-extradition-of-dissident-arrested-in-lebanon-3016526",
+     "official": false
+    },
+    {
+     "label": "The New Arab 報導",
+     "url": "https://www.newarab.com/news/lebanon-urged-not-deport-detained-activist-bahrain",
+     "official": false
+    },
+    {
+     "label": "Middle East Eye 報導",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-must-halt-extradition-bahraini-activist-risk-torture-human",
+     "official": false
+    },
+    {
+     "label": "The National 報導",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/14/lebanon-arrests-fugitive-wanted-by-bahrain-in-terror-case/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-un-experts-belarus-ehu-students",
+   "court": "BY",
+   "kind": "國際組織",
+   "caseId": "belarus-ehu-students",
+   "jurisdiction": "立陶宛",
+   "outlet": "聯合國人權事務高級專員辦事處（OHCHR）",
+   "outletCode": "UN",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "聯合國專家促白俄羅斯停止對立陶宛「歐洲人文大學」學生及其家屬的跨國鎮壓",
+   "shortTitle": "聯合國專家促白俄停止迫害流亡大學學生",
+   "point": "截至 9 月 29 日至少 193 人受迫害；該校 4 月遭白俄最高法院列為「極端主義組織」",
+   "titleOriginal": "Belarus must end transnational repression of students at European Humanities University, say UN experts",
+   "caseRef": "",
+   "tldr": "歐洲人文大學是設在立陶宛維爾紐斯的大學，有許多白俄羅斯學生。白俄當局把它列為「極端主義組織」後，搜索學生家、盤問學生，還要家長叫孩子退學。聯合國專家認為這是跨國鎮壓，要求白俄停止並檢討這項認定。",
+   "memo": "依聯合國人權專家 2026 年 12 月 15 日發布之新聞稿（The National Tribune 轉載），白俄羅斯最高法院於同年 4 月 14 日將設於立陶宛維爾紐斯之歐洲人文大學認定為「極端主義組織」並禁止其活動，5 月復就涉嫌資助極端主義活動立案，溯及 2016 年以來之付款。專家指出，截至 9 月 29 日至少 193 人受迫害，其中 175 人在白俄境內，並有搜索住所、施壓家長令子女退學等情。專家認「極端主義」概念於具拘束力之國際法上並無依據，要求白俄停止報復、重新審查該認定，並撤銷僅以和平學術活動或一般家庭資助為據之刑事程序。",
+   "context": "歐洲人文大學（European Humanities University，EHU）設於立陶宛維爾紐斯。白俄羅斯當局對流亡者常用「極端主義」認定、缺席審判與向家屬施壓等手段；聯合國專家 12 月 8 日才就白俄對流亡人權捍衛者的跨國鎮壓發表聲明（見本站相關則）。",
+   "facts": [
+    "2026 年 4 月 14 日，白俄羅斯最高法院將該校列為「極端主義組織」，禁止其活動與標誌。",
+    "5 月，偵查機關就涉嫌資助極端主義活動立案，範圍回溯至 2016 年的付款。",
+    "截至 9 月 29 日，至少 193 人遭受迫害，其中 175 人在白俄境內。",
+    "安全人員搜索學生住家，尋找註冊紀錄、文憑及學費收據，並警告家屬協助繳費可能遭追訴。",
+    "一名學生遭盤問在立陶宛的生活並被檢視私人訊息；另一名學生被要求合作，其在白俄的親屬亦遭脅迫向其施壓。",
+    "部分學生已退學或轉學；有人無法安全返鄉，也有人無法返回立陶宛。"
+   ],
+   "issues": [
+    "以「極端主義」認定追訴在他國合法就學及家屬繳付學費的行為，是否符合罪刑明確性與法律安定性？",
+    "相關措施是否侵害受教權、跨境尋求及接受資訊的自由、隱私與家庭生活，以及返回本國的權利？"
+   ],
+   "holding": "・專家認定：對學生及家屬的恫嚇構成跨國鎮壓，「極端主義」概念於具拘束力的國際法上無依據。\n・要求白俄：停止報復、重新審查認定、撤銷相關刑事程序、調查並提供救濟，並確保學生安全出入境。\n・專家已向白俄羅斯政府表達關切；新聞稿轉載內容未載其回應。",
+   "significance": "聯合國專家將針對境外大學整體學生社群的施壓，明確定性為跨國鎮壓，涉及學術自由與家屬施壓兩個面向。後續可觀察白俄是否以資助極端主義罪名起訴學生或家長，以及立陶宛的居留與保護措施。",
+   "editorNote": "本網頁助理 註：本則依 The National Tribune 轉載之新聞稿全文撰寫，未能直接開啟聯合國人權事務高級專員辦事處網站上的原稿；轉載內容未列出各專家姓名。",
+   "tags": [
+    "跨國鎮壓",
+    "白俄羅斯",
+    "立陶宛",
+    "聯合國專家",
+    "聯合國特別程序",
+    "學術自由",
+    "極端主義",
+    "家屬施壓",
+    "學生"
+   ],
+   "related": [
+    "2026-12-08-tnr-un-experts-belarus-exiles"
+   ],
+   "sources": [
+    {
+     "label": "聯合國專家新聞稿原文（The National Tribune 轉載）",
+     "url": "https://www.nationaltribune.com.au/belarus-must-end-transnational-repression-of-students-at-european-humanities-university-say-un-experts",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-latvia-revokes-russian-journalist-permits",
+   "court": "RU",
+   "kind": "政府措施",
+   "caseId": "latvia-russian-journalist-permits",
+   "jurisdiction": "拉脫維亞",
+   "outlet": "Meduza",
+   "outletCode": "MDZ",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "Meduza：拉脫維亞 2026 年已撤銷至少 6 名俄羅斯流亡媒體工作者的居留許可，部分人被要求立即離境",
+   "shortTitle": "拉脫維亞撤銷俄流亡記者居留許可",
+   "point": "至少 6 人及 1 名兒童受影響，許可多原效期至 2028 年；無國界記者要求撤回無具體證據的決定",
+   "titleOriginal": "Russian journalists fled to Latvia to escape persecution. Now some are being told to 'leave immediately' as authorities revoke their residence permits.",
+   "caseRef": "",
+   "tldr": "不少俄羅斯獨立記者為了躲避迫害逃到拉脫維亞。但今年以來，拉脫維亞撤銷了至少 6 人的居留許可，有人收到通知要「立即離境」。當局沒有向記者說明具體理由。一名攝影師準備提告，預計 2027 年初首次開庭。",
+   "memo": "依 Meduza 2026 年 12 月 15 日報導，拉脫維亞自 2026 年初以來，已撤銷至少 6 人及 1 名兒童以流亡媒體工作者身分取得之「國家利益」居留許可，其中多數原效期至 2028 年；一名化名 Anna 之攝影師於 11 月 3 日函文中遭命立即離境，擬提起訴訟，首次庭期預計於 2027 年初。報導稱內政部援引國家安全局 2025 年報告，惟該報告未提及流亡媒體。無國界記者組織促請總理撤銷無具體證據支持之處分。拉脫維亞外交部及內政部均未回應該媒體詢問。",
+   "context": "拉脫維亞外交部 2022 年為流亡媒體工作者設立緊急方案，先發給一年人道簽證，再核發暫時居留許可。依 Media Hub Riga 提供的資料，境內約有 285 名俄羅斯流亡媒體工作者及約 170 名家屬，其中 209 人持「國家利益」居留許可。\n許多俄羅斯流亡記者已在俄國遭缺席判刑或列為「外國代理人」，一旦失去居留身分，可能面臨返國受追訴的風險。",
+   "facts": [
+    "當局 2026 年初非正式暫停該方案，不再對媒體工作者核發新的人道簽證與許可；秋季新規定將「國家利益」許可的效期由五年縮為三年。",
+    "化名 Anna 的攝影師收到 11 月 3 日的信函，稱其居留許可已撤銷、應立即離開拉脫維亞。",
+    "《新報歐洲版》的 Maxim Leonov 經五個月審查後，遭無理由撤銷許可；先獲通知可多留 45 天，其後又收到立即離境的通知。",
+    "Media Hub Riga 的 Sabīne Sīle 估計約 60 名俄羅斯自由撰稿人屬「風險群體」，並稱看不出這類工作如何威脅國家安全。",
+    "總理 Andris Kulbergs 表示，對俄羅斯獨立新聞工作應「極為謹慎並再三查核」。",
+    "無國界記者東歐事務負責人 Jeanne Cavelier 稱，這些記者是拉脫維亞對抗假訊息的盟友，並非國安威脅。",
+    "曾遭俄羅斯缺席判刑四年的記者 Ilya Azar 擔心自己的許可也會被撤銷。"
+   ],
+   "issues": [
+    "以國家安全為由撤銷居留許可而不附理由，是否符合正當程序與有效救濟的要求？",
+    "命遭母國追訴的記者離境，應如何評估其被送回俄羅斯的風險及不遣返原則？"
+   ],
+   "holding": "・拉脫維亞：撤銷至少 6 人及 1 名兒童的許可，並停發新許可；外交部與內政部未回應 Meduza。\n・當事人：一名攝影師擬提起訴訟，首次庭期預計 2027 年初。\n・無國界記者：要求總理撤銷無具體證據支持的處分。",
+   "significance": "流亡媒體能否持續運作，取決於收容國的居留保障。若拉脫維亞持續收緊，《新報歐洲版》等媒體可能遷離；後續可觀察行政法院如何審查國安理由。",
+   "editorNote": "本網頁助理 註：本則涉及收容國拉脫維亞對俄羅斯流亡者的措施，並非俄羅斯政府的直接行動；因攸關跨國鎮壓受害群體的保護，歸於「俄羅斯」。Meduza 編輯部自 2014 年起設於拉脫維亞，與本議題有利害關係，該報導已自行揭露。「一旦失去居留身分可能面臨返國受追訴的風險」為本網頁助理補充，非來源內容。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "拉脫維亞",
+    "流亡記者",
+    "居留身分",
+    "不遣返原則",
+    "Meduza",
+    "國家安全"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Meduza 報導原文",
+     "url": "https://meduza.io/en/feature/2026/12/15/russian-journalists-fled-to-latvia-to-escape-persecution-now-some-are-being-told-to-leave-immediately-as-authorities-revoke-their-residence-permits",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-11-tnr-suraj-giri-thailand-detention",
+   "court": "TH",
+   "kind": "事件",
+   "caseId": "suraj-giri-thailand-detention",
+   "jurisdiction": "泰國",
+   "outlet": "緬甸民主之聲（DVB）",
+   "outletCode": "DVB",
+   "date": "2026-12-11",
+   "eventDate": "2026-11-13",
+   "importance": 1,
+   "author": "",
+   "title": "緬甸移工領袖 Suraj Giri 在泰國遭羈押近一個月，協助辯護的匿名人士指泰方配合緬甸軍政府進行跨國鎮壓",
+   "shortTitle": "緬甸移工領袖在泰遭押 被指跨國鎮壓",
+   "point": "被控以不實文件取得泰國出生證明，兩度聲請交保遭駁；指控僅來自匿名消息人士",
+   "titleOriginal": "Thailand accused of 'transnational repression' over detention of Myanmar migrant leader",
+   "caseRef": "",
+   "tldr": "Suraj Giri 長年替在泰國的緬甸移工發聲，並抗議緬甸軍政府在泰國設立的身分證明中心。抗議後不久，泰國法院就以偽造出生證明為由對他發出逮捕令，他投案後一直被關。一名協助他的匿名人士說，這是泰國配合緬甸軍政府的跨國鎮壓；報導沒有泰國政府的回應。",
+   "memo": "依緬甸民主之聲 2026 年 12 月 11 日報導，緬甸移工團體 Bright Future 負責人 Suraj Giri（泰名 Veera Saengthong）於同年 11 月 13 日向泰國警方投案後，羈押於北碧府迄報導時已 28 日。北碧府法院係於 11 月 9 日以其涉嫌持不實文件取得泰國戶籍登記為由核發逮捕令，並已駁回兩次交保聲請。一名協助辯護之匿名人士指稱泰國政府與緬甸軍政府合作針對其人，屬跨國鎮壓，且有遭遣送緬甸之虞。該報導未載泰國政府回應。",
+   "context": "Suraj Giri 主張關閉緬甸軍政府在泰國經營的五處身分證明（CI）中心，認為該制度收費高昂、蒐集敏感個資，並有助軍政府追查可徵兵人員。2026 年 11 月 1 日他在曼谷聯合國總部外抗議時遭人毆打，泰國國家人權委員會 11 月 3 日受理其申訴。",
+   "facts": [
+    "11 月 6 日，地方戶政機關撤銷其泰國出生登記，稱其以不實證據取得。",
+    "11 月 9 日，北碧府法院核發逮捕令；依 Khaosod English，該罪最重本刑逾三年有期徒刑，追訴時效 10 年。",
+    "11 月 13 日投案；兩次交保聲請均遭駁回，第二次提出 10 萬泰銖擔保。",
+    "Bright Future 向聯合國難民署、國際勞工組織及國際移民組織求助，僅難民署回覆，稱無權介入本案。",
+    "匿名人士稱，人權觀察等組織對介入有所猶豫，因泰方將本案定位為一般刑事案件。"
+   ],
+   "issues": [
+    "以戶籍不實罪名追訴批評鄰國政權的運動者，如何區辨一般刑事執法與跨國鎮壓？",
+    "如有罪或喪失居留身分，將其遣送緬甸是否違反不遣返原則？"
+   ],
+   "holding": "・泰國當局：依戶政撤銷與不實證據罪名追訴，法院兩度駁回交保。\n・匿名協助者：指泰國與緬甸軍政府合作，構成跨國鎮壓，並警告有遣送風險。\n・報導未載泰國或緬甸當局對此指控的回應。",
+   "significance": "本案與若開聯盟領導人 Kyaw Han 遭泰國拘留案同期發生，顯示緬甸反軍政府人士在泰國的處境仍不穩定。後續可觀察是否起訴、交保，及服刑或結案後有無遣送程序。",
+   "editorNote": "本網頁助理 註：「跨國鎮壓」之指控僅出自單一匿名人士，未見獨立證據證實泰緬合作；當事人姓名在 Khaosod English 拼作 Weera Saengthong。本則「日期」為報導日期，「裁判／事件日期」為投案日。",
+   "tags": [
+    "跨國鎮壓",
+    "泰國",
+    "緬甸",
+    "緬甸軍政府",
+    "移工",
+    "羈押",
+    "不遣返原則",
+    "人權捍衛者"
+   ],
+   "related": [
+    "2026-12-07-tnr-thailand-kyaw-han-no-deportation"
+   ],
+   "sources": [
+    {
+     "label": "緬甸民主之聲（DVB）報導原文",
+     "url": "https://english.dvb.no/thailand-accused-of-transnational-repression-over-detention-of-myanmar-migrant-leader/",
+     "official": false
+    },
+    {
+     "label": "DVB 報導（第二次交保遭駁）",
+     "url": "https://english.dvb.no/thai-court-rejects-second-bail-bid-for-detained-myanmar-migrant-leader/",
+     "official": false
+    },
+    {
+     "label": "DVB 報導（投案）",
+     "url": "https://english.dvb.no/myanmar-migrant-leader-surrenders-to-thai-police-after-arrest-warrant-issued/",
+     "official": false
+    },
+    {
+     "label": "Khaosod English 報導（逮捕令）",
+     "url": "https://www.khaosodenglish.com/news/2026/11/09/thai-court-orders-arrest-of-myanmar-migrant-workers-rights-advocate/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-10-tnr-fh-ai-spyware-policy-brief",
+   "court": "MULTI",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "自由之家",
+   "outletCode": "FH",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Jennifer Brody（自由之家科技與民主政策倡議副主任）",
+   "title": "自由之家政策簡報：AI 使威權政府更易以間諜軟體監控人權捍衛者，促民主國家強化管制與救濟",
+   "shortTitle": "自由之家示警 AI 強化間諜軟體監控",
+   "point": "54 個跨國鎮壓加害國中至少 19 國使用商用間諜軟體；蘋果近期向 99 國用戶發出威脅通知",
+   "titleOriginal": "AI is helping autocrats spy on human rights defenders. This is how to protect them.",
+   "caseRef": "",
+   "tldr": "自由之家指出，AI 會讓間諜軟體更容易找到漏洞、鎖定目標，也更難被發現。從事跨國鎮壓的國家裡，至少有 19 國使用商業間諜軟體。報告建議民主國家管好採購和出口，制裁濫用者，並讓受害人有求償管道。",
+   "memo": "自由之家於 2026 年 12 月 10 日發布政策簡報，指其認定從事跨國鎮壓之 54 國政府中，至少 19 國使用商用間諜軟體；蘋果公司近期並向 99 國用戶發出可能遭鎖定之威脅通知，對象包括記者。該簡報認為人工智慧將加速漏洞發掘與目標定位、便利分析遭入侵裝置之訊息，並使間諜軟體更難偵測。作者建議民主國家採行負責任之採購、落實出口管制之最終用途監督、運用實體清單、金融制裁及簽證限制究責，並依《聯合國工商企業與人權指導原則》提供救濟。",
+   "context": "商用間諜軟體是數位跨國鎮壓的常見工具，可遠端入侵流亡者與記者的手機。簡報提及 14 個民主國家（含美國）支持「Pall Mall Process」的產業指引，但認為其標準未達國際人權法要求。",
+   "facts": [
+    "至少 19 個跨國鎮壓加害國使用商用間諜軟體（自由之家共認定 54 國）。",
+    "蘋果近期向 99 國用戶發出威脅通知，包括記者及紀錄片工作者。",
+    "受鎖定者亦包括德國國會議員，以及先前的美國外交官與民選官員。",
+    "簡報列出 AI 加劇監控的五種方式：更快找出零時差漏洞、更快定位目標、入侵存有敏感資料的 AI 代理程式、摘要遭入侵裝置內的訊息，以及使間諜軟體更難偵測。"
+   ],
+   "issues": [
+    "現行出口管制能否有效監督監控技術的最終用途？",
+    "間諜軟體受害人如何跨境對業者與採購國政府求償？"
+   ],
+   "holding": "・主要發現：AI 降低監控成本並提高隱匿性，擴大數位跨國鎮壓風險。\n・採購：政府應採負責任的採購標準。\n・出口：落實最終用途監督。\n・究責：運用實體清單、金融制裁與簽證限制。\n・救濟：依《聯合國工商企業與人權指導原則》提供受害人救濟。",
+   "significance": "簡報提供加害國使用商用間諜軟體的數量概況，可作為討論監控技術採購與出口管制的參考。後續可觀察 Pall Mall Process 是否強化人權標準。",
+   "editorNote": "",
+   "tags": [
+    "跨國鎮壓",
+    "自由之家",
+    "間諜軟體",
+    "數位跨國鎮壓",
+    "數位監控",
+    "生成式AI",
+    "人權捍衛者",
+    "記者",
+    "制裁"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "自由之家政策簡報原文",
+     "url": "https://freedomhouse.org/article/ai-helping-autocrats-spy-human-rights-defenders-how-protect-them",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-07-tnr-huang-yi-hao-first-hearing",
+   "court": "CN",
+   "kind": "司法案件",
+   "caseId": "huang-yi-hao-attacks",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-07",
+   "importance": 2,
+   "author": "",
+   "title": "黃逸豪遭撞案新北地院首度開庭，主嫌鄭博軒等人否認重傷犯意；黃逸豪稱不和解",
+   "shortTitle": "黃逸豪案首開庭 主嫌否認重傷犯意",
+   "point": "鄭博軒僅認普通傷害與個資罪；檢方指中國籍人士「K」出資 45 萬元要使其住院",
+   "titleOriginal": "中共人士涉以假車禍傷害黃逸豪 主嫌稱未交代斷手腳、否認重傷犯意",
+   "caseRef": "",
+   "tldr": "脫口秀演員黃逸豪被假車禍撞傷的案子，12 月 7 日在新北地方法院第一次開庭。被告承認部分罪名，但都說沒有要把人弄成重傷。檢方認為背後出錢的是一名中國籍人士「K」。黃逸豪說不會和解，交給法院判斷。",
+   "memo": "依中央社 2026 年 12 月 7 日報導，臺灣新北地方法院於同日就黃逸豪遭蓄意撞傷案行準備程序，5 名被告均到庭。檢方起訴意旨略以，綽號「K」之中國籍人士不滿黃逸豪批評中共，出資新臺幣 45 萬元，由鄭博軒、游幃捷策劃假車禍，黃家慶駕車衝撞，涉犯重傷害未遂及違反《個人資料保護法》等罪。鄭博軒、游幃捷坦承普通傷害及違反個資法，否認重傷犯意；黃家慶稱未獲致人重傷之指示，范姓被告否認重傷害未遂，廖姓被告否認犯罪。另依鏡週刊報導，黃逸豪表示不和解。",
+   "context": "黃逸豪曾在表演中嘲諷習近平，2026 年 5 月演出場地遭潑灑穢物，9 月本人遭撞傷。新北地檢署 10 月 21 日起訴 5 人，認定屬跨境鎮壓；國台辦 10 月 28 日否認涉入（見本站相關則）。",
+   "facts": [
+    "檢方指「K」出資新臺幣 45 萬元，要使黃逸豪受傷住院、無法演出。",
+    "鄭博軒坦承普通傷害及違反個資法，稱「K」未要求打斷手腳，只要製造假車禍交差；並否認裝設 GPS，不承認妨害秘密。",
+    "鄭博軒稱付給游幃捷 10 萬元購車，「K」因未收到包紮或救護車畫面而拒付尾款。",
+    "游幃捷坦承普通傷害及違反個資法，否認重傷犯意，稱只與鄭博軒聯繫。",
+    "黃家慶稱未獲致人重傷的指示，並稱曾轉向、先撞到機車；黃逸豪認為此說「有些牽強」。",
+    "廖姓被告稱只受僱拍攝，不知被害人身分與撞人計畫；范姓被告否認重傷害未遂。",
+    "依鏡週刊，黃逸豪庭後在臉書表示主嫌的臉很眼熟，並稱不和解。"
+   ],
+   "issues": [
+    "被告對駕車衝撞可能致重傷有無（間接）故意，將決定成立重傷害未遂或普通傷害。",
+    "現行法欠缺跨境鎮壓專罪，境外指使者「K」的角色如何在量刑與究責中評價？"
+   ],
+   "holding": "・鄭博軒、游幃捷：認普通傷害及違反個資法，否認重傷犯意。\n・黃家慶：稱未獲致人重傷的指示。\n・范姓被告：否認重傷害未遂；廖姓被告：否認犯罪。\n・黃逸豪：不和解，交由法院依證據判斷。\n・報導未載下次庭期。",
+   "significance": "重傷故意是本案主要爭點，直接影響刑度。法院如何認定境外人士出資指使的事實，也將影響《反滲透法》增訂跨國鎮壓罪的立法討論。",
+   "editorNote": "本網頁助理 註：本則為補收 12 月 7 日的發展。以下為本網頁助理補充，非來源內容：「爭點」及「重要性」中有關間接故意、量刑評價與立法影響的部分為本網頁助理分析。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "黃逸豪",
+    "脫口秀",
+    "言論自由",
+    "重傷未遂",
+    "個人資料保護法",
+    "在地協力者"
+   ],
+   "related": [
+    "2026-10-21-tnr-taiwan-huang-yi-hao-indictment",
+    "2026-10-28-tnr-tao-denies-huang-yi-hao"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/asoc/202612070106.aspx",
+     "official": false
+    },
+    {
+     "label": "鏡週刊報導",
+     "url": "https://www.mirrormedia.mg/story/20261207edi038",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-07-tnr-mac-response-plan-hotline",
+   "court": "CN",
+   "kind": "政府措施",
+   "caseId": "taiwan-tnr-response",
+   "jurisdiction": "台灣",
+   "outlet": "聯合報（經濟日報網站刊載）",
+   "outletCode": "UDN",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-07",
+   "importance": 1,
+   "author": "",
+   "title": "陸委會完成「跨境鎮壓因應方案」，邱垂正稱含 10 項保護措施並將公布諮詢專線",
+   "shortTitle": "陸委會完成跨境鎮壓因應方案",
+   "point": "含 10 項保護措施，諮詢專線將「在適當時機」公布；具體內容尚未對外列出",
+   "titleOriginal": "陸委會跨境鎮壓因應方案已完成 邱垂正：將公布諮詢專線",
+   "caseRef": "",
+   "tldr": "陸委會主委邱垂正說，因應中國跨境鎮壓的方案已經訂好，有 10 項保護措施，之後還會公布一支諮詢電話。起因是有立委反映，在台港人被監控或威脅時，除了報警沒有其他求助管道。方案的細節和專線何時開通，目前都還沒公布。",
+   "memo": "依聯合報 2026 年 12 月 7 日報導，大陸委員會主任委員邱垂正於同日立法院內政委員會審查預算時表示，該會已完成「跨境鎮壓因應方案」，內含 10 項保護措施，並將於適當時機公布國人諮詢專線。此係回應立法委員黃捷所提，在台港人遭監控或脅迫時缺乏直接向該會求助之管道。邱垂正並稱將與相關被害人保持聯繫，另向立法委員說明方案內容。報導未載各項措施之具體內容及專線啟用日期。",
+   "context": "2026 年下半年，台灣接連偵辦黃逸豪、八炯與閩南狼、矢板明夫等涉跨境鎮壓案件。政府同時研議修正《反滲透法》增訂跨國鎮壓罪，以及納管徵信業。",
+   "facts": [
+    "邱垂正表示方案已制定完成，含 10 項保護措施。",
+    "他與業務同仁會留下直接聯絡電話，與相關被害人保持聯繫。",
+    "一般國人的諮詢專線將在適當時機公布。",
+    "民進黨立委黃捷表示接獲在台港人陳情，盼設置專線，而非只能報警。"
+   ],
+   "issues": [
+    "保護措施的法律依據、適用對象（含在台港人與外籍人士）及跨機關分工為何？",
+    "諮詢專線與警方、國安機關的通報如何銜接？"
+   ],
+   "holding": "・陸委會：方案完成，含 10 項保護措施；將向立委說明，並擇期公布專線。\n・立委黃捷：要求為遭監控、脅迫者設立直接求助管道。",
+   "significance": "台灣的因應由偵辦與修法，延伸至被害人保護。後續可觀察專線何時啟用、10 項措施是否公開，以及是否納入在台港人等群體。",
+   "editorNote": "本網頁助理 註：本則為補收 12 月 7 日的發展，報導未列出 10 項措施內容。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "陸委會",
+    "香港",
+    "通報專線",
+    "人身安全"
+   ],
+   "related": [
+    "2026-12-07-tnr-mac-rejects-ccp-agent-registry"
+   ],
+   "sources": [
+    {
+     "label": "聯合報報導（經濟日報網站）",
+     "url": "https://money.udn.com/money/story/7307/9925165",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:16:48+08:00"
   }
  ],
  "agenda": [
@@ -12228,12 +12672,12 @@
    "id": "huang-yi-hao-attacks",
    "type": "案件",
    "court": "CN",
-   "forum": "新北地檢署、台北地檢署",
+   "forum": "新北地院、新北地檢署、台北地檢署",
    "name": "黃逸豪遭攻擊案",
    "nameOriginal": "Attacks on comedian Huang Yi-hao",
    "caseRef": "",
    "summary": "曾在表演中嘲諷習近平的脫口秀演員黃逸豪，2026 年 5 月演出場地遭潑灑穢物、9 月本人遭蓄意撞傷，檢方認定係受中國人士指使。",
-   "status": "新北地檢署 10 月 21 日就撞人案起訴 5 人並全數羈押；台北地檢署 9 月 29 日已就潑漆案起訴 2 人；中國國台辦 10 月 28 日否認涉入。"
+   "status": "新北地院 2026 年 12 月 7 日就撞人案首度行準備程序，主嫌鄭博軒等人承認部分罪名但否認重傷犯意，黃逸豪表示不和解；潑漆案另由台北地檢署於 9 月 29 日起訴 2 人；中國國台辦否認涉入。"
   },
   {
    "id": "taiwan-tnr-response",
@@ -12244,7 +12688,7 @@
    "nameOriginal": "Taiwan's response to China-linked transnational repression",
    "caseRef": "",
    "summary": "台灣政府對受中國指使的跟監、恐嚇與暴力事件的偵辦、警示與修法動向。",
-   "status": "《反滲透法》修正草案（增訂跨國鎮壓罪）已送行政院審查、委員版已付委；民團 12 月 2 日籲儘速送院，檢察官林達 12 月 6 日主張增訂獨立跨國迫害罪並明定域外管轄；經濟部長稱年底前提出徵信業管理修法草案。政院原則認同外國代理人登記制，陸委會主委邱垂正 12 月 6 日稱不能使中共代理人合法化，12 月 8 日再稱登記制時機尚不成熟，並主張提高《反滲透法》對雇用在地協力者跨境攻擊之刑責。"
+   "status": "《反滲透法》修正草案（增訂跨國鎮壓罪）已送行政院審查、委員版已付委；民團 12 月 2 日籲儘速送院，檢察官林達 12 月 6 日主張增訂獨立跨國迫害罪並明定域外管轄；經濟部長稱年底前提出徵信業管理修法草案。政院原則認同外國代理人登記制，陸委會主委邱垂正 12 月 6 日稱不能使中共代理人合法化，12 月 8 日再稱登記制時機尚不成熟，並主張提高《反滲透法》對雇用在地協力者跨境攻擊之刑責。陸委會 12 月 7 日稱已完成含 10 項保護措施的「跨境鎮壓因應方案」，將擇期公布諮詢專線。"
   },
   {
    "id": "viet-tan-cambodia-abduction",
@@ -12509,6 +12953,50 @@
    "caseRef": "",
    "summary": "澳洲聯邦警察指控雪梨會計師 Shen Yixin 受中國國家安全部指使，蒐集在澳香港民主派人士、宗教領袖及官員資料，並僱用私家偵探調查一名港人運動者。",
    "status": "2026 年 12 月 8 日被捕並依外國干預及支援外國情報機關罪起訴，遭拒絕交保；12 月 9 日提訊後延期至 2027 年 2 月，檢方擬聲請禁止公開令。"
+  },
+  {
+   "id": "salman-lebanon-bahrain-extradition",
+   "type": "案件",
+   "court": "OTHER",
+   "forum": "黎巴嫩司法機關",
+   "name": "巴林異議者 Salman 黎巴嫩引渡案",
+   "nameOriginal": "Jaafar Ahmed Salman (Bahrain/Lebanon)",
+   "caseRef": "",
+   "summary": "曾參與 2011 年巴林民主抗爭、遭缺席判處終身監禁並被褫奪國籍的 Jaafar Ahmed Salman，2026 年 12 月 12 日在貝魯特機場依紅色通緝被捕，巴林請求移交。",
+   "status": "在黎巴嫩遭拘押中；巴林內政部 12 月 14 日請求移交，人權團體要求停止引渡並准其返回伊拉克，黎國尚未公開決定。"
+  },
+  {
+   "id": "belarus-ehu-students",
+   "type": "議題",
+   "court": "BY",
+   "forum": "",
+   "name": "白俄羅斯迫害歐洲人文大學學生",
+   "nameOriginal": "Belarus: European Humanities University",
+   "caseRef": "",
+   "summary": "白俄羅斯最高法院 2026 年 4 月將設於立陶宛的歐洲人文大學列為「極端主義組織」，其後對學生及家屬搜索、盤問並立案偵查。",
+   "status": "聯合國專家 2026 年 12 月 15 日要求停止報復並重新審查該認定；資助極端主義活動之刑事案件仍在偵查。"
+  },
+  {
+   "id": "latvia-russian-journalist-permits",
+   "type": "議題",
+   "court": "RU",
+   "forum": "拉脫維亞內政部",
+   "name": "拉脫維亞撤銷俄流亡記者居留許可",
+   "nameOriginal": "Latvia: residence permits of exiled Russian journalists",
+   "caseRef": "",
+   "summary": "拉脫維亞 2026 年起暫停核發並撤銷部分俄羅斯流亡媒體工作者的「國家利益」居留許可。",
+   "status": "依 Meduza 12 月 15 日報導，至少 6 人及 1 名兒童的許可遭撤銷；一名攝影師擬提起訴訟，首次庭期預計 2027 年初。"
+  },
+  {
+   "id": "suraj-giri-thailand-detention",
+   "type": "案件",
+   "court": "TH",
+   "forum": "北碧府法院",
+   "name": "緬甸移工領袖 Suraj Giri 泰國羈押案",
+   "nameOriginal": "Suraj Giri (Veera Saengthong)",
+   "caseRef": "",
+   "summary": "反對緬甸軍政府身分證明中心的移工領袖 Suraj Giri，因涉嫌以不實文件取得泰國戶籍登記，2026 年 11 月 13 日投案後遭羈押。",
+   "status": "兩次交保聲請均遭駁回，依緬甸民主之聲 12 月 11 日報導仍在押；支持者憂其遭遣送緬甸。"
   }
  ]
 }
