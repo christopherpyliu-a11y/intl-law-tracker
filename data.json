@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T06:57:34+08:00",
-  "lastRunLocal": "2026-12-15 06:57",
+  "lastRun": "2026-12-15T23:04:18+08:00",
+  "lastRunLocal": "2026-12-15 23:04",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：ICJ 1（多數法院官網與兩部落格本次無法直接讀取，以新聞及網站搜尋補查）"
+  "lastRunNote": "新增 9 則：ICC 3、ECtHR 2、柬泰海域調解 1、EJIL 評論 1、Opinio Juris 評論 2（部分法院官網無法讀取，以新聞補查）"
  },
  "items": [
   {
@@ -151,7 +151,10 @@
      "official": false
     }
    ],
-   "addedAt": "2026-10-23T23:22:15+08:00"
+   "addedAt": "2026-10-23T23:22:15+08:00",
+   "related": [
+    "2026-12-14-other-cambodia-thailand-site-visit"
+   ]
   },
   {
    "id": "2026-10-21-oj-ex-injuria-dualism",
@@ -3679,7 +3682,8 @@
    "addedAt": "2026-10-22T23:03:57+08:00",
    "related": [
     "2026-10-19-other-sakharov-icc-finalist",
-    "2026-10-23-other-kallas-visits-icc"
+    "2026-10-23-other-kallas-visits-icc",
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
    ]
   },
   {
@@ -5560,7 +5564,8 @@
     "2026-10-23-icc-duterte-rule68-requests",
     "2026-10-27-icc-duterte-defence-rule68-2b",
     "2026-11-02-icc-duterte-fifth-status-conference",
-    "2026-11-05-icc-duterte-rule68-tenth-application"
+    "2026-11-05-icc-duterte-rule68-tenth-application",
+    "2026-12-15-icc-duterte-p0019-p0025-admitted"
    ]
   },
   {
@@ -5913,7 +5918,8 @@
    "related": [
     "2026-11-03-icc-duterte-rule68-3-new-requests",
     "2026-11-05-icc-duterte-expert-reports-rule68-3",
-    "2026-11-06-icc-duterte-p0002-preserved-testimony"
+    "2026-11-06-icc-duterte-p0002-preserved-testimony",
+    "2026-12-15-icc-duterte-p0019-p0025-admitted"
    ]
   },
   {
@@ -8521,7 +8527,9 @@
     "2026-12-10-oj-gambia-myanmar-symposium-part3",
     "2026-12-12-oj-gambia-myanmar-symposium-part4",
     "2026-12-12-other-myanmar-icj-steering-committee",
-    "2026-12-14-icj-nicaragua-germany-myanmar-departure"
+    "2026-12-14-icj-nicaragua-germany-myanmar-departure",
+    "2026-12-15-ejil-gambia-myanmar-nvc-restitution",
+    "2026-12-12-oj-gambia-myanmar-fact-finding"
    ]
   },
   {
@@ -11340,7 +11348,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-02-ejil-gambia-myanmar-reparation-observations",
-    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
+    "2026-12-15-ejil-gambia-myanmar-nvc-restitution"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11873,7 +11882,8 @@
    "related": [
     "2026-12-04-icc-asp25-general-debate-sanctions",
     "2026-11-27-oj-asp25-guide",
-    "2026-12-10-other-pillay-nobel-icc-sanctions"
+    "2026-12-10-other-pillay-nobel-icc-sanctions",
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -11994,7 +12004,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-04-oj-gambia-myanmar-citizenship",
-    "2026-12-02-ejil-gambia-myanmar-reparation-observations"
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+    "2026-12-15-ejil-gambia-myanmar-nvc-restitution"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -12816,7 +12827,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-08-ejil-gambia-myanmar-genocide-or-war",
-    "2026-12-07-ejil-gambia-myanmar-selectively-criminal"
+    "2026-12-07-ejil-gambia-myanmar-selectively-criminal",
+    "2026-12-12-oj-gambia-myanmar-fact-finding"
    ],
    "addedAt": "2026-12-11T07:01:46+08:00"
   },
@@ -13124,7 +13136,8 @@
     "2026-12-10-oj-gambia-myanmar-symposium-part3",
     "2026-12-10-oj-gambia-myanmar-symposium-part2",
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
-    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-12-oj-gambia-myanmar-fact-finding"
    ]
   },
   {
@@ -13258,7 +13271,8 @@
    ],
    "addedAt": "2026-12-14T06:57:18+08:00",
    "related": [
-    "2026-12-10-icc-duterte-go-recess"
+    "2026-12-10-icc-duterte-go-recess",
+    "2026-12-15-icc-duterte-late-evidence-rejected"
    ]
   },
   {
@@ -13447,6 +13461,589 @@
     "2026-12-09-ejil-gambia-myanmar-third-state-prevention"
    ],
    "addedAt": "2026-12-15T06:57:34+08:00"
+  },
+  {
+   "id": "2026-12-15-icc-duterte-late-evidence-rejected",
+   "court": "ICC",
+   "kind": "裁定",
+   "caseId": "icc-duterte",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "title": "國際刑事法院審判分庭駁回檢方在期限後追加 10 項證據的聲請，杜特蒂案證據清單不予擴充",
+   "shortTitle": "杜特蒂案：檢方逾期追加證據遭駁回",
+   "point": "分庭認檢方至遲 6 月底已知將取得資料，應在 8 月 31 日期限前聲請展期",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Trial Chamber III decision on the Prosecution's request to add 10 items to its List of Evidence",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "檢方想在期限過後，把 8 張照片、1 段影片和 1 張現場草圖加進杜特蒂案的證據清單，法官不同意。理由不是這些資料沒有價值，而是檢方早在 6 月就知道會拿到，卻沒有在 8 月底的期限之前先請求延長。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 12 月 14 日就檢察官訴杜特蒂案作成裁定，駁回檢方於同年 11 月 24 日所提、將 10 項證據增列於證據清單之聲請。分庭認為，檢方至遲於 2026 年 6 月底即已知悉將取得該等資料，本應於 8 月 31 日期限屆滿前聲請展期，而非於逾期後始行請求，爰不准於期限後增列。審判訂於 2027 年 1 月 12 日續行。",
+   "context": "前菲律賓總統杜特蒂因「掃毒戰爭」及其任達沃市長期間的殺害行為，被訴三項危害人類罪，審判於 2026 年 11 月 30 日開始，12 月 10 日起年終休庭。\n審判分庭先前訂 8 月 31 日為檢方提出證據清單的期限。檢方在開審前不到一週的 11 月 24 日聲請追加 10 項資料，辯方於 12 月初具狀反對（見本站 12 月 11 日該則）。本裁定即是對該聲請的處理。",
+   "facts": [
+    "檢方於 2026 年 11 月 24 日聲請增列 10 項證據；據報導包括 8 張照片、1 段錄影及 1 張地點經遮蔽的草圖，涉及起訴範圍內的 11 起事件。",
+    "檢方主張該等資料可佐證三名證人的證詞，並稱因證人安全與保護措施而無法及早提出。",
+    "被害人共同法律代理人不反對；辯方反對，認為檢方的理由不足。",
+    "第三審判分庭於 12 月 14 日駁回聲請，報導於 12 月 15 日刊出。"
+   ],
+   "issues": [
+    "檢方未於期限前聲請展期時，得否於期限後增列證據清單項目",
+    "證人保護考量是否足以說明逾期",
+    "逾期證據對被告程序權利的影響"
+   ],
+   "holding": "・分庭表示，期限經過後不准再將資料增列於證據清單。\n・分庭認為檢方至遲在 2026 年 6 月底就知道將取得這批資料，應當在期限前請求延長，而不是事後補救。\n・另有報導指出，分庭說明必須衡量對辯方程序權利的不當損害，不會把逾期增列當成理所當然。\n・裁定僅處理證據程序，不涉及被告有罪與否。",
+   "significance": "檢方在 1 月 12 日續審後，須以既有證據清單舉證，不能以這 10 項資料佐證相關證人。裁定也顯示分庭對審理時程採取嚴格控管。",
+   "editorNote": "本網頁助理 註：本則依 GMA News、Canadian Inquirer 及 ASTIG 報導撰寫，未能取得裁定原文及文件編號。10 項證據的組成與「11 起事件」僅見於 Canadian Inquirer，GMA 僅稱涉及數起事件。「不當損害」一段係 ASTIG 轉引菲律賓電臺 DZRH 的報導。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "證據",
+    "審判程序"
+   ],
+   "sources": [
+    {
+     "label": "GMA News 報導（裁定內容）",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012710/icc-rejects-prosecution-s-plea-to-add-evidence-in-rodrigo-duterte-trial/story/",
+     "official": false
+    },
+    {
+     "label": "Canadian Inquirer 報導（證據組成）",
+     "url": "https://canadianinquirer.net/2026/12/15/icc-rejects-prosecutions-bid-to-add-10-evidence-items-in-duterte-case/",
+     "official": false
+    },
+    {
+     "label": "ASTIG 報導",
+     "url": "https://astig.ph/icc-rejects-prosecution-10-evidence-items-duterte-trial-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-12-11-icc-duterte-defence-opposes-late-evidence",
+    "2026-12-15-icc-duterte-p0019-p0025-admitted"
+   ]
+  },
+  {
+   "id": "2026-12-15-icc-duterte-p0019-p0025-admitted",
+   "court": "ICC",
+   "kind": "裁定",
+   "caseId": "icc-duterte",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-14",
+   "importance": 1,
+   "title": "國際刑事法院審判分庭初步准許採用兩名證人的先前錄製證詞，內容涉及達沃死亡小隊與兩起指標命案",
+   "shortTitle": "杜特蒂案：准用兩名證人先前證詞",
+   "point": "P-0019 的 12 項附件有 11 項遭剔除；兩人仍須到庭並同意",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Trial Chamber III decision on the introduction of prior recorded testimony of P-0019 and P-0025 (Rule 68(3))",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "法官同意檢方使用兩名匿名證人以前錄下的證詞，一人談達沃死亡小隊，一人談「清除」毒品嫌犯的政策，包括高中生 Kian delos Santos 遭殺害一案。但證人還是要親自出庭、接受詢問，證詞才算數。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 12 月 14 日就檢察官訴杜特蒂案作成裁定（公開編修版於翌日公布），依程序及證據規則第 68 條第 3 項，准許檢方提出證人 P-0019 及 P-0025 之先前錄製證詞。分庭認其內容與被告權利並無牴觸或不當損害，惟以證人到庭並表示同意為條件；P-0019 之 12 項附隨資料中，11 項因證人未為有意義之使用或說明而遭剔除。兩名證人預計於 2027 年 1 月 12 日至 2 月 19 日之證據調查期間到庭。",
+   "context": "規則第 68 條第 3 項允許審判分庭在證人到庭、不反對，且兩造及法官有機會詢問的情況下，採用其先前錄製的證詞，以縮短直接詰問時間。\n檢方在 10 月底至 11 月初陸續提出多件此類聲請，P-0019 屬第八件，P-0025 屬第十件（見本站 11 月相關各則）。",
+   "facts": [
+    "P-0019 的證詞涉及達沃死亡小隊殺害行為的背景，以及杜特蒂任市長期間的角色。",
+    "P-0025 的證詞涉及所謂「清除」政策；報導將其連結至起訴事件第 14 起（2017 年 7 月 30 日 Reynaldo Parojinog Sr. 遭殺害）、第 30 起（2017 年 8 月 16 日 Kian delos Santos 遭殺害）、第 46 起及第 55 起。",
+    "辯方對採用與否不表示立場。",
+    "第三審判分庭由 Joanna Korner（審判長）、Keebong Paek 及 Nicolas Guillou 三位法官組成。"
+   ],
+   "issues": [
+    "先前錄製證詞是否符合規則第 68 條第 3 項的要件",
+    "採用證詞是否損及或牴觸被告權利",
+    "證人未加說明的附隨資料得否一併採用"
+   ],
+   "holding": "・分庭准許採用兩名證人的先前證詞，認為不牴觸也不損害被告權利。\n・P-0019 的 12 項附隨資料剔除 11 項，理由是證人在證詞中沒有實質使用或解釋；P-0025 部分，檢方請求的 5 項資料獲准。\n・分庭強調此為初步決定，仍以證人實際到庭並同意為前提。",
+   "significance": "法院於 12 月 18 日起冬季休庭，1 月 12 日續審，兩名證人預計在 2 月 19 日前的第一段證據調查期間出庭，屆時辯方仍可詰問。",
+   "editorNote": "本網頁助理 註：本則依 GMA News 及 ASTIG 報導撰寫，未能取得裁定原文。檢方第十件聲請另包括證人 P-1382，上開報導未提及其結果。以下為本網頁助理補充，非來源內容：「背景」中關於規則第 68 條第 3 項要件的說明係一般性補充。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "先前錄製證詞",
+    "規則第68條",
+    "達沃死亡小隊"
+   ],
+   "sources": [
+    {
+     "label": "GMA News 報導（裁定內容）",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012753/witnesses-on-dds-kian-and-parojinog-killings-allowed-into-rodrigo-duterte-s-icc-case/story/",
+     "official": false
+    },
+    {
+     "label": "ASTIG 報導",
+     "url": "https://astig.ph/icc-admits-prior-testimony-two-witnesses-duterte-drug-war-trial-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-11-05-icc-duterte-rule68-tenth-application",
+    "2026-11-03-icc-duterte-rule68-3-new-requests",
+    "2026-12-15-icc-duterte-late-evidence-rejected"
+   ]
+  },
+  {
+   "id": "2026-12-15-icc-sakharov-ceremony-blocking-statute",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "title": "國際刑事法院領取沙卡洛夫獎，第一副院長當場要求歐盟立即啟動阻斷法規並提供歐元區央行帳戶",
+   "shortTitle": "ICC 領沙卡洛夫獎，籲歐盟啟動阻斷法規",
+   "point": "副院長 Aitala 稱九成金融交易在歐盟境內，央行帳戶與阻斷法規刻不容緩",
+   "titleOriginal": "Award of the 2026 Sakharov Prize to the International Criminal Court and its officials; statement by First Vice-President Rosario Salvatore Aitala",
+   "caseRef": "",
+   "tldr": "歐洲議會 12 月 15 日把沙卡洛夫人權獎頒給國際刑事法院。法院代表領獎時沒有只說感謝，而是直接要求歐盟出手：啟動阻斷法規、禁止歐洲銀行配合美國制裁，並讓法院在歐元區央行開戶，否則法院可能連薪水和證人保護都難以維持。",
+   "memo": "歐洲議會於 2026 年 12 月 15 日在史特拉斯堡將 2026 年沙卡洛夫獎頒予國際刑事法院及其官員。該院第一副院長 Rosario Salvatore Aitala 於同日記者會呼籲歐盟執行委員會啟動阻斷法規，指示歐盟企業及銀行不得遵行美國之域外制裁，並為法院設立由歐元區中央銀行支持之帳戶，稱此二措施刻不容緩。歐盟迄今尚未採取具體保護措施；美方就必要交易核發之過渡期許可將於 2027 年 4 月 7 日屆滿。",
+   "context": "美國自 2025 年起陸續制裁國際刑事法院法官及檢察官，2026 年 10 月 9 日將制裁擴及法院整體，並以過渡期許可允許必要交易至 2027 年 4 月 7 日。\n歐洲議會於 10 月 22 日宣布法院及其官員為 2026 年沙卡洛夫獎得主，11 月全會又決議要求歐盟保護國際司法體系。歐盟阻斷法規（Blocking Statute）可禁止歐盟業者遵行列入附件的外國域外制裁，但須經執委會啟動程序將該制裁納入。",
+   "facts": [
+    "頒獎典禮於 12 月 15 日中午在史特拉斯堡全會議場舉行；典禮前由歐洲議會副議長 Sophie Wilmès 與 Aitala 法官召開記者會。",
+    "Aitala 表示法院約九成的金融交易發生在歐盟境內。",
+    "書記官長 Osvaldo Zavala Giler 指出，銀行、保險及其他服務業者因「過度遵循」美國措施而不願與法院往來，產生寒蟬效應。",
+    "受影響事項包括人員薪資、調查、證人保護、資訊科技及羈押設施。",
+    "據 Eunews 評論，75 名歐洲議會議員於 12 月 14 日致函歐洲理事會主席 António Costa，要求將此議題列入 12 月 16 日領袖會議議程。"
+   ],
+   "issues": [
+    "歐盟應否將美國對國際刑事法院的制裁納入阻斷法規",
+    "歐盟業者遵行第三國域外制裁的合法性",
+    "締約國及歐盟維持法院運作能力的義務與手段"
+   ],
+   "holding": "・Aitala 要求歐盟成員國、執委會與理事會採取具體措施，並點名兩項「急迫且不可避免」的措施：啟動阻斷法規，以及由歐元區央行支持的帳戶。\n・他另主張應以規範性指示要求歐盟企業，尤其銀行，不得遵行域外制裁。\n・Wilmès 表示歐洲議會已要求執委會啟動阻斷法規。\n・歐盟方面稱準備採取任何必要措施，但至報導時尚未實施；高級代表 Kallas 一個月前曾稱阻斷法規是最後手段。",
+   "significance": "過渡期許可將於 2027 年 4 月 7 日屆滿，歐盟是否在此之前啟動阻斷法規、提供替代支付管道，將直接影響法院的運作。短期可觀察 12 月 16 日歐洲領袖會議是否處理此議題。",
+   "editorNote": "本網頁助理 註：本則主要依歐洲議會新聞稿、法新社（Arab News、Aaj 轉載）、The Maltese Herald 及 TheNigeriaLawyer 報導撰寫，議員致函一節僅見於 Eunews 的評論專欄。Aitala 的職稱依歐洲議會新聞稿作「第一副院長」。以下為本網頁助理補充，非來源內容：「背景」中對阻斷法規運作方式的說明。",
+   "tags": [
+    "國際刑事法院",
+    "美國制裁",
+    "制裁",
+    "美國",
+    "歐盟",
+    "阻斷法規",
+    "沙卡洛夫獎"
+   ],
+   "sources": [
+    {
+     "label": "歐洲議會新聞稿（頒獎典禮與記者會）",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389",
+     "official": false
+    },
+    {
+     "label": "法新社報導（Arab News）",
+     "url": "https://www.arabnews.com/world/icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions-3016540",
+     "official": false
+    },
+    {
+     "label": "法新社報導（Aaj English）",
+     "url": "https://english.aaj.tv/news/330485010/icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions",
+     "official": false
+    },
+    {
+     "label": "The Maltese Herald 報導",
+     "url": "https://themalteseherald.com/2026/12/15/icc-vice-president-calls-on-the-setting-up-for-banking-and-payment-solutions-for-sanctioned-icc-judges",
+     "official": false
+    },
+    {
+     "label": "TheNigeriaLawyer 報導",
+     "url": "https://thenigerialawyer.com/the-time-to-act-is-now-icc-urges-eu-to-activate-legal-safeguards-protect-courts-operations-against-us-sanctions/",
+     "official": false
+    },
+    {
+     "label": "Eunews 評論",
+     "url": "https://www.eunews.it/en/2026/12/15/the-sakharov-prize-goes-to-the-international-criminal-court-but-risks-becoming-an-empty-symbol-without-action/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-10-22-other-sakharov-icc-awarded",
+    "2026-12-07-icc-asp25-concludes-contact-group"
+   ]
+  },
+  {
+   "id": "2026-12-15-ecthr-denmark-somali-entry-ban",
+   "court": "ECtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "title": "歐洲人權法院判決丹麥驅逐在當地出生長大的索馬利亞籍男子並禁止入境六年，侵害其私人生活權",
+   "shortTitle": "丹麥驅逐本地出生男子遭判違約",
+   "point": "禁止入境雖限六年，但 2025 年修正的簽證規定未能確保實際得以返回",
+   "titleOriginal": "歐洲人權法院 2026 年 12 月 15 日對丹麥判決（案件名稱待查）",
+   "caseRef": "",
+   "tldr": "一名在丹麥出生長大的索馬利亞籍男子，因犯罪被判刑後遭驅逐，六年內不得入境。歐洲人權法院認為丹麥違反公約。丹麥先前敗訴後修改了簽證規定，但法院懷疑新規定是否真的讓這些人期滿後回得來。",
+   "memo": "歐洲人權法院於 2026 年 12 月 15 日判決丹麥違反歐洲人權公約第 8 條。申訴人為於丹麥出生、成長之索馬利亞籍男子，經丹麥法院判處有期徒刑一年九個月，並予驅逐出境及禁止入境六年。法院認丹麥於前案敗訴後所為之 2025 年簽證規定修正，是否實際改善返回丹麥之可能，尚有疑問。丹麥政府得請求將案件移送大法庭。",
+   "context": "歐洲人權公約第 8 條保障私人及家庭生活。國家驅逐長期居留、尤其是在當地出生長大的外國人時，須權衡犯罪嚴重性、與當地及國籍國的聯繫、禁止入境期間等因素。\n丹麥先前因一名伊拉克籍人士的案件遭判違約，原因在於名義上有期限的入境禁止，實際上因簽證規定而難以返回；丹麥因而於 2025 年修正簽證規定。",
+   "facts": [
+    "申訴人為索馬利亞籍，在丹麥出生長大，案發後由律師 Eddie Khawaja 代理向史特拉斯堡提出申訴。",
+    "他被判處有期徒刑一年九個月。依丹麥法，刑期逾一年六個月者通常應永久禁止入境，東部高等法院考量其在丹麥出生成長，將期間限為六年。",
+    "丹麥最高法院其後維持驅逐。",
+    "丹麥移民局表示，迄今無人援用 2025 年修正後的簽證規定。"
+   ],
+   "issues": [
+    "驅逐出境並附六年入境禁止，是否為公約第 8 條第 2 項下必要且合比例的干預",
+    "形式上有期限的入境禁止，若實際上無法返回，應如何評價其比例性"
+   ],
+   "holding": "・法院認定丹麥違反公約第 8 條（私人生活）。\n・法院質疑 2025 年簽證規定修正是否真正提高當事人在禁止期滿後返回的可能。\n・報導未載明表決情形與賠償金額。",
+   "significance": "依報導，丹麥可能必須重新審查該驅逐決定，但政府可先請求移送大法庭。本判決也意味著丹麥為因應前案所做的修法，未必足以履行判決。",
+   "editorNote": "本網頁助理 註：本則依 The Copenhagen Post（引述 Ritzau 通訊社）及丹麥媒體報導之彙整撰寫，未能取得判決原文，案件名稱、申請案號、表決及賠償金額均待查。兩則報導就丹麥最高法院裁判的時間記載不一（2025 年 3 月與 2024 年 3 月），本則不採特定日期。以下為本網頁助理補充，非來源內容：「背景」中關於第 8 條權衡因素的說明。",
+   "tags": [
+    "第8條",
+    "驅逐出境",
+    "入境禁止",
+    "私人生活",
+    "比例原則",
+    "丹麥",
+    "索馬利亞",
+    "歐洲人權法院"
+   ],
+   "sources": [
+    {
+     "label": "The Copenhagen Post 報導",
+     "url": "https://cphpost.dk/2026-12-15/news/round-up/denmark-violated-the-rights-of-an-international-by-deporting-him-european-court-rules/",
+     "official": false
+    },
+    {
+     "label": "丹麥媒體報導彙整（丹麥文）",
+     "url": "https://dk.headtopics.com/news/menneskerettighedsdomstolen-d-mmer-danmark-i-visesag-om-90760505",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00"
+  },
+  {
+   "id": "2026-12-15-ecthr-gogashvili-georgia",
+   "court": "ECtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 1,
+   "title": "歐洲人權法院一致判決喬治亞逮捕前國安局副局長時過度使用武力、調查不力並違法拘禁十二小時",
+   "shortTitle": "喬治亞逮捕前國安高官遭判違約",
+   "point": "違反第 3 條實體與程序面及第 5 條第 1 項，應付 2 萬 5 千歐元",
+   "titleOriginal": "Gogashvili v. Georgia",
+   "caseRef": "",
+   "tldr": "喬治亞前國家安全局第一副局長 2022 年深夜在家中被捕。歐洲人權法院認為警方動手過重、事後調查拖延，而且搜索住處的十二小時裡他其實已被拘禁，卻沒有合法紀錄。喬治亞須賠償 1 萬 5 千歐元並支付 1 萬歐元費用。",
+   "memo": "歐洲人權法院於 2026 年 12 月 15 日就 Gogashvili 訴喬治亞案一致判決喬治亞違反歐洲人權公約第 3 條（實體面及程序面）及第 5 條第 1 項。理由為逮捕時使用武力及其後調查欠缺實效，且搜索住所期間約十二小時之拘禁於法無據。法院命喬治亞給付非財產上損害一萬五千歐元及費用一萬歐元，應於判決確定後三個月內支付。",
+   "context": "申訴人 Soso（Ioseb）Gogashvili 於 2015 年 8 月至 2018 年 8 月任喬治亞國家安全局第一副局長，2022 年 7 月被捕，同年 11 月 2 日向歐洲人權法院提出申訴。\n他於 2023 年 4 月 4 日經第比利斯市法院就五項罪名判處五年有期徒刑；該有罪判決不在本案審查範圍。",
+   "facts": [
+    "2022 年 7 月 16 日凌晨一時許，約 40 名武裝人員（含 7 名蒙面特種部隊）進入其住所。",
+    "搜索自凌晨 1 時 30 分起持續約十二小時，官方紀錄的逮捕時間卻為下午 1 時 30 分。",
+    "7 月 17 日就其遭不當對待展開調查，但 7 名特種部隊人員直到 2024 年 1 月才接受詢問。",
+    "2022 年 10 月至 2024 年 1 月間，以及 2024 年 1 月至判決時，均無其他調查作為。"
+   ],
+   "issues": [
+    "逮捕時使用武力是否構成公約第 3 條禁止的不當對待",
+    "國家是否盡第 3 條程序面的有效調查義務",
+    "搜索期間未經登記的拘禁是否符合第 5 條第 1 項"
+   ],
+   "holding": "・法院一致認定違反第 3 條實體面（逮捕時的武力）與程序面（調查欠缺實效）。\n・法院認定違反第 5 條第 1 項：住所搜索的十二小時期間，申訴人遭違法拘禁。\n・賠償非財產上損害 15,000 歐元、費用 10,000 歐元；申訴人原請求非財產上損害 41,000 歐元及費用 80,692.90 拉里。",
+   "significance": "判決說明，把人留置在搜索現場而未登記逮捕，仍屬公約第 5 條意義下的剝奪自由。款項應於判決確定後三個月內支付。",
+   "editorNote": "本網頁助理 註：本則依 Georgia Today 報導撰寫，Civil.ge 報導僅見標題，未能取得判決原文與申請案號。案名係依一般命名方式列載，待與判決核對。報導未說明本判決有無專屬新聞稿。",
+   "tags": [
+    "第3條",
+    "第5條",
+    "人身自由",
+    "有效調查",
+    "喬治亞",
+    "歐洲人權法院"
+   ],
+   "sources": [
+    {
+     "label": "Georgia Today 報導",
+     "url": "https://georgiatoday.ge/echr-finds-violations-in-soso-gogashvilis-arrest-case-orders-georgia-to-pay-e25000/",
+     "official": false
+    },
+    {
+     "label": "Civil Georgia 報導",
+     "url": "https://civil.ge/archives/764206",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00"
+  },
+  {
+   "id": "2026-12-14-other-cambodia-thailand-site-visit",
+   "court": "OTHER",
+   "kind": "程序進展",
+   "caseId": "cambodia-thailand-conciliation",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-11",
+   "importance": 2,
+   "title": "柬埔寨與泰國海域劃界強制調解：調解委員會完成兩國島嶼及海上地物的實地訪查",
+   "shortTitle": "柬泰海域調解委員會完成實地訪查",
+   "point": "12 月 7 日至 11 日訪查兩國，第四次會議預計 2027 年初舉行",
+   "titleOriginal": "PCA Case No. 2026-35: Conciliation between the Kingdom of Cambodia and the Kingdom of Thailand",
+   "caseRef": "PCA Case No. 2026-35",
+   "tldr": "柬埔寨與泰國在泰國灣的海域劃界爭端，正由依《聯合國海洋法公約》成立的調解委員會處理。委員會 12 月 7 日至 11 日親自到兩國看過島嶼和海上地物，接下來預計明年初再開會。委員會的建議沒有拘束力，但會是談判的基礎。",
+   "memo": "常設仲裁法院於 2026 年 12 月 14 日公布，依聯合國海洋法公約第 298 條及附件五組成之柬埔寨與泰國調解委員會，已於同年 12 月 7 日至 11 日完成對兩國之實地訪查。該訪查係依 11 月 24 日至 27 日吉隆坡第三次會議所達成之程序協議辦理；雙方於該次會議並同意設立劃界聯合技術工作小組，及就後續劃界協商之基本參數形成共識。下一次會議預計於 2027 年初舉行。",
+   "context": "兩國在泰國灣的重疊主張海域約 2.6 萬平方公里。泰國於 2026 年 5 月終止 2001 年的諒解備忘錄後，柬埔寨於 6 月啟動公約附件五的強制調解。委員會由五人組成，主席為 Katrina Cooper。\n委員會先後於新加坡、海牙開會（見本站 10 月 19 日該則），11 月 24 日至 27 日在吉隆坡舉行第三次會議。",
+   "facts": [
+    "第三次會議達成三項程序協議：設立由兩國專家及委員組成的聯合技術工作小組；授權委員會訪查泰國灣島嶼及海上地物；就未來劃界協商的基本參數形成共識（內容未公開）。",
+    "常設仲裁法院於 12 月 5 日宣布訪查日期，行程保密。",
+    "據柬埔寨外交部說明，柬埔寨段訪查於 12 月 7 日至 9 日進行，主席 Cooper 稱已充分達成目的。",
+    "常設仲裁法院於 12 月 14 日公布兩國訪查均已完成。"
+   ],
+   "issues": [
+    "泰國灣大陸礁層與專屬經濟海域的劃界（公約第 74 條、第 83 條）",
+    "島嶼及海上地物在劃界上的效力（公約第 121 條）",
+    "附件五調解委員會的職權與報告效力"
+   ],
+   "holding": "程序現況：委員會已完成兩國實地訪查，聯合技術工作小組將處理劃界議題。據報導，第四次會議預計於 2027 年 1 月至 2 月間舉行。",
+   "significance": "調解進入實質階段。委員會的報告對兩國不具拘束力，但公約要求雙方依報告協商，訪查所得將影響委員會對島嶼效力的看法。",
+   "editorNote": "本網頁助理 註：本則依常設仲裁法院網頁公告撰寫，新聞稿 PDF 未能開啟；第三次會議內容依 US-ASEAN Business Council 整理，柬埔寨段行程依 Cambodia Expats Online 轉述柬埔寨外交部說法，泰國段細節未見公布。以下為本網頁助理補充，非來源內容：「爭點」所列第 74、83、121 條及「意義」中對島嶼效力的推論；來源未公布委員會審查的具體法律問題。事件日期以訪查結束日 12 月 11 日計。",
+   "tags": [
+    "海洋法",
+    "UNCLOS",
+    "強制調解",
+    "第298條",
+    "海域劃界",
+    "常設仲裁法院",
+    "柬埔寨",
+    "泰國"
+   ],
+   "sources": [
+    {
+     "label": "常設仲裁法院新聞稿（12 月 14 日，完成實地訪查）",
+     "url": "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-8/",
+     "official": true
+    },
+    {
+     "label": "US-ASEAN Business Council 整理（第三次會議）",
+     "url": "https://www.usasean.org/article/cambodia-thailand-conclude-third-round-un-conciliation-talks-3-major-procedural-agreements",
+     "official": false
+    },
+    {
+     "label": "Cambodia Expats Online 報導（柬埔寨段訪查）",
+     "url": "https://cambodiaexpatsonline.com/newsworthy/unclos-commission-site-visits-cambodia-thailand-december-cambodia-news-2026-t63507.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-10-19-other-cambodia-thailand-cbm"
+   ]
+  },
+  {
+   "id": "2026-12-15-ejil-gambia-myanmar-nvc-restitution",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Kazi Ayman Awsaf（孟加拉 East West University 法律系教學助理、BCOLP Bangladesh 研究員）",
+   "title": "作者主張：國際法院雖未命緬甸給予羅興亞人國籍，但其回復原狀措施已排除以「國民驗證卡」作為返鄉條件",
+   "shortTitle": "緬甸案：返鄉不得以驗證卡為條件",
+   "point": "作者主張自願返鄉與禁止歧視兩項措施併讀，緬甸不能要求先領外國人證件",
+   "titleOriginal": "No Citizenship Order, but No NVC Either: Reading the Restitution Measures in Gambia v. Myanmar",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院沒有命令緬甸把國籍還給所有羅興亞人。作者認為這不代表緬甸可以要求難民先領「國民驗證卡」（等於承認自己不是國民）才准回家，因為法院同時要求返鄉必須自願、且不得受歧視。緬甸也不能拿自己設下的條件當理由，說返鄉不可能、改用賠錢了事。",
+   "memo": "Kazi Ayman Awsaf 於 EJIL:Talk! 撰文主張，國際法院於甘比亞訴緬甸案雖拒絕以全面賦予國籍作為不再發生之保證，惟其回復原狀措施要求返鄉須安全、自願且有尊嚴，並須保護返鄉者於取得國籍及遷徙自由上免受歧視，與法院就身分識別制度具歧視性之認定併讀，即排除以國民驗證卡作為遣返條件。緬甸因自身制度所生之障礙，依國家責任條款第 32 條及第 35 條，不構成回復原狀之實質不能，不得據以改採金錢賠償。",
+   "context": "國際法院於 2026 年 11 月 19 日判決緬甸違反《種族滅絕公約》，命其採取回復原狀措施並於兩年內提出報告。\n國民驗證卡（National Verification Card, NVC）是緬甸發給羅興亞人的證件，載明持有人並非國民，卻是遷徙、就業與就學所需，羅興亞人普遍視為對其身分的否定。",
+   "facts": [
+    "孟加拉外交國務部長於 2026 年 11 月 20 日表示，難民可望於 12 至 18 個月內安全返鄉。",
+    "2017 年兩國雙邊安排及 2023 年緬甸的說明手冊，均以領取驗證卡作為遣返或申請國籍的前提。",
+    "孟加拉於 2025 年 4 月稱有 18 萬名難民符合返回資格。",
+    "法院認定緬甸的身分識別制度在設計與執行上均具歧視性（判決第 400 段）。"
+   ],
+   "issues": [
+    "拒絕全面國籍命令後，回復原狀措施對國籍及身分證件有何拘束",
+    "「自願」返鄉的法律內涵",
+    "被告國自設的行政或法律障礙是否構成國家責任條款第 35 條的實質不能"
+   ],
+   "holding": "・法院拒絕以完整平等的國籍作為不再發生的保證（第 598、603 段），但回復原狀措施第 5 項要求保護返鄉者免受歧視與迫害，第 616 段說明其範圍包括取得國籍及遷徙自由；主文第 9 項以 10 票對 5 票通過，使措施具拘束力。\n・法院在甘比亞請求的「安全、有尊嚴」之外，自行加入「自願」一詞（第 611、615 段）。作者認為自願須為自由且知情的選擇，為避免被安置於營區而接受驗證卡，不符合此要件。\n・緬甸不能以違反第 5 項措施的方式來履行第 1 項返鄉措施。\n・只有回復原狀實質不能時才以賠償代之（第 621、625 段）；依國家責任條款第 35 條第 a 款評釋，政治或行政障礙不屬之，第 32 條亦禁止援引國內法。\n・作者承認若開邦大部分由若開軍控制，部分村落可能暫時無法返回，但是否須持外國人證件是緬甸法律問題，與領土控制無關。\n・對「回復原狀就是回到 2017 年 8 月前的無國籍狀態」的反駁：法院已認定過去數次遣返是把人送回以種族為由否定國籍的制度，恢復該制度與判決意旨不合。",
+   "significance": "孟加拉並非當事國，不受判決拘束（法院規約第 59 條），但作者建議其以取消驗證卡條件作為協助遣返的前提；甘比亞則應在緬甸提出報告時，嚴格檢視任何「實質不能」的主張。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：判決段號、表決票數及各項遣返事實均依作者所述，本網頁助理未逐一核對判決原文。",
+   "tags": [
+    "種族滅絕公約",
+    "回復原狀",
+    "國籍",
+    "無國籍",
+    "賠償",
+    "判決履行",
+    "國家責任",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "孟加拉",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/no-citizenship-order-but-no-nvc-either-reading-the-restitution-measures-in-gambia-v-myanmar/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-04-oj-gambia-myanmar-citizenship",
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
+   ]
+  },
+  {
+   "id": "2026-12-12-oj-gambia-myanmar-fact-finding",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-12",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Michael A Becker（都柏林三一學院國際人權法助理教授）",
+   "title": "作者指出：國際法院在緬甸案倚重聯合國事實調查報告，卻未動用自身調查權，使判決的證據基礎易受質疑",
+   "shortTitle": "緬甸案：法院錯失查證事實調查報告機會",
+   "point": "作者主張強行規範案件中法院應更主動，例如傳喚調查團說明方法與佐證",
+   "titleOriginal": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Third-Party Fact-Finding Reports in The Gambia v Myanmar – A Missed Opportunity?",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院判緬甸種族滅絕，很大程度靠聯合國調查團的報告。作者認為法院的事實認定並沒有錯，但法院本來可以請調查人員出庭、檢視底層證據，卻沒有這麼做，讓反對的法官有了批評的空間。",
+   "memo": "Michael A Becker 於 Opinio Juris 撰文指出，國際法院於甘比亞訴緬甸案大量採用聯合國緬甸事實調查團及獨立調查機制之報告，並據以推論種族滅絕意圖，與其既往採證標準大致一致；惟法院未行使規約第 48 條至第 50 條及法院規則第 62 條所賦予之調查權限，亦未邀請調查機制負責人到庭，致不同意見法官得質疑底層證據不可得、佐證薄弱。作者主張於涉及強行規範之案件，原告已提出可信之表面證據時，法院應負更積極之查證責任。",
+   "context": "甘比亞並非直接受害國，而是為執行《種族滅絕公約》的集體義務起訴，主要依據 2018 年、2019 年聯合國緬甸獨立國際事實調查團（FFM）報告，以及緬甸獨立調查機制（IIMM）的專題報告。\n與前南斯拉夫相關案件不同，本案沒有國際刑事法庭的既有認定可供參考，因此這些報告格外重要。本文屬 Opinio Juris 判決專題之一（見本站 12 月 12 日該則）。",
+   "facts": [
+    "法院認為事實調查團報告原則上是可靠的事實資料來源，但因其採「合理理由」標準，低於法院所要求的「充分確信」標準，須審慎使用（第 80、109 段）。",
+    "法院認調查機制具有相當的證明力（第 119 段），非政府組織報告則份量較低（第 124 段）。",
+    "聯合國法律事務廳表示調查機制負責人 Nicholas Koumjian 不得代表一造作證，法院亦拒絕依規則第 62 條第 2 項邀請其到庭（第 52、54 段）。",
+    "甘比亞傳喚的四名事實證人，法院認為可信（第 35 段）。"
+   ],
+   "issues": [
+    "第三方事實調查報告在國際法院的證據價值",
+    "調查報告的證明標準與法院「充分確信」標準的落差",
+    "法院依規約第 48 至 50 條及規則第 62 條主動調查證據的權限與責任",
+    "強行規範案件的舉證責任分配"
+   ],
+   "holding": "・法院依這些報告認定仇恨言論、2017 年清剿行動、至少一萬人死亡、性暴力及攻擊兒童與逃難者，並據以得出意圖是唯一合理推論（第 467 段）。\n・不同意見法官的五項共同批評：底層資料無法取得、佐證薄弱、規模與系統性的結論論證不足、法院假定調查者一致遵守其方法、未區分不同來源。\n・作者認為對證明標準的批評有所誇大；一造拒絕配合時，法院較寬鬆地進行事實推論亦屬合理。\n・但作者認為法院除提出少數問題外未動用調查權，是錯失機會；僅 Kress 專案法官主張運用規約第 49 條及規則第 62 條。\n・作者建議的替代作法：檢視調查方法與底層證據、傳喚調查者說明佐證與推論過程、詢問其不採的證詞，並在四名與數百名證人之間尋找折衷。",
+   "significance": "作者認為已認定的事實並無疑問，但採證方式使判決易受批評。未來的事實調查機制可能須重新思考訪談、佐證與證明標準，國際法院日後的案件也會面對相同問題。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本站 12 月 12 日專題合併則曾將本文列為來源但當時無法讀取，本則補作摘要。判決及各法官意見的段號均依作者所述，未逐一核對。同日另有 Debbie Stothard 一篇，頁面僅為影片，未予摘要。",
+   "tags": [
+    "種族滅絕公約",
+    "證據",
+    "證明標準",
+    "事實調查團",
+    "唯一合理推論",
+    "特定意圖",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-third-party-fact-finding-reports-in-the-gambia-v-myanmar-a-missed-opportunity/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Stothard，影片，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-the-judgement-how-member-states-must-hold-myanmar-to-account/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-12-12-oj-gambia-myanmar-symposium-part4",
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-09-ejil-gambia-myanmar-only-reasonable-inference"
+   ]
+  },
+  {
+   "id": "2026-12-15-oj-propaganda-for-war",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Tsvetelina van Benthem（雷丁大學、牛津大學）；Wendy Betts（The Reckoning Project）；Rastislav Šutek（Platform for Peace and Humanity）",
+   "title": "Opinio Juris 戰爭宣傳專題：作者主張禁止戰爭宣傳的義務在開戰後仍然適用，並討論以普遍管轄追訴宣傳者",
+   "shortTitle": "戰爭宣傳的禁止在開戰後仍適用",
+   "point": "作者主張侵略可持續進行，為占領辯護的宣傳仍屬公政公約第 20 條所禁",
+   "titleOriginal": "Symposium on Propaganda for War (posts of 14–15 December 2026)",
+   "caseRef": "",
+   "tldr": "國際人權公約要求各國禁止「戰爭宣傳」，但有人認為這只管開戰前的煽動。作者用條約解釋規則與侵略的定義反駁：侵略會持續，替侵略和占領辯護的宣傳也一樣被禁止。另一篇則談斯洛伐克能否對俄羅斯宣傳者行使普遍管轄。",
+   "memo": "Tsvetelina van Benthem 與 Wendy Betts 於 Opinio Juris 撰文主張，公民與政治權利國際公約第 20 條第 1 項禁止戰爭宣傳之義務，依維也納條約法公約第 31 條解釋，並參酌聯合國憲章武力使用規則及聯合國大會第 3314 號決議之侵略定義，於國家間違法使用武力開始後仍繼續適用，且可能屬對締約國全體之義務。同專題 Rastislav Šutek 以斯洛伐克刑法第 417 條及相關憲法訴願為例，討論就戰爭宣傳行使普遍管轄之可能；該國憲法法院預計於 2027 年作成裁判。",
+   "context": "公民與政治權利國際公約第 20 條第 1 項規定，任何鼓吹戰爭的宣傳應以法律禁止。人權事務委員會第 11 號一般性意見將「戰爭」理解為違反聯合國憲章的侵略或破壞和平行為。\n2022 年時任言論自由特別報告員 Irene Khan 認為該規定僅限於煽動戰爭，不及於戰爭期間的宣傳（A/77/288 第 39 段）。俄羅斯侵略烏克蘭使此爭議浮上檯面，Opinio Juris 因此自 12 月 14 日起推出專題，預計刊登八篇。",
+   "facts": [
+    "2024 年 11 月 14 日，有人向斯洛伐克警方告發俄羅斯一名知名媒體人的戰爭宣傳；警方於 2025 年 5 月駁回，檢察機關至 2026 年 2 月均予維持。",
+    "駁回理由之一是該罪不能在戰爭期間成立。",
+    "2026 年 5 月，以一名居住於捷克的烏克蘭倖存者名義提出憲法訴願。",
+    "愛沙尼亞、摩爾多瓦、保加利亞及斯洛伐克的刑法均設有禁止戰爭宣傳的規定。"
+   ],
+   "issues": [
+    "公政公約第 20 條第 1 項的禁止義務是否止於戰爭爆發",
+    "侵略行為的持續性與占領（聯大第 3314 號決議）對條約解釋的影響",
+    "維也納條約法公約第 31 條第 3 項第 c 款下，憲章武力使用規則的作用",
+    "對戰爭宣傳行使普遍管轄的國內法基礎"
+   ],
+   "holding": "・van Benthem 與 Betts（12 月 15 日）：狹義見解所依據的文獻並未進行正式的條約解釋；依通常文義、聯大第 110(II) 號決議、公約前言及歐盟普通法院 RT France 案（T-125/22），第 20 條第 1 項涵蓋支持進行中戰爭的持續宣傳。違法使用武力可形成持續的侵略，入侵所生的占領亦屬侵略，為其辯護或使其鞏固的宣傳即為禁止對象。\n・Šutek（12 月 15 日）：侵略罪限於領導階層，高階官員又享有人的豁免，媒體與宗教人士等宣傳者反可成為普遍管轄的對象；斯洛伐克刑法第 5a 條允許對與該國無關聯的外國人行使管轄，他稱為「絕對」模式。\n・Betts 與 van Benthem 導論（12 月 14 日）：第 20 條第 1 項是人權條約中發展最少的規定之一，專題意在釐清其內容、與國際人道法的互動及國家與個人責任。",
+   "significance": "若採廣義見解，各締約國在戰爭持續期間仍須立法禁止並可能互相追究責任。斯洛伐克憲法法院若作成實體裁判，將是少數直接闡釋戰爭宣傳禁止規定的司法先例。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則合併專題導論、van Benthem 與 Betts〈Temporal Scope〉及 Šutek〈Universal Jurisdiction〉撰寫，以其中涉及條約解釋、侵略與管轄權的部分為主。同專題 Pomerantsev、Joris（12 月 14 日）與 Aswad（12 月 15 日）三篇以新聞敘事或言論自由為主，本網頁助理已讀但未摘要，僅列為來源。Šutek 所屬機構是否為該案訴願的支持者，頁面未完整說明，讀者宜留意其立場。",
+   "tags": [
+    "戰爭宣傳",
+    "侵略",
+    "武力使用",
+    "條約解釋",
+    "維也納條約法公約",
+    "普遍管轄",
+    "公民與政治權利國際公約",
+    "對世義務",
+    "烏克蘭",
+    "俄羅斯",
+    "斯洛伐克"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文（van Benthem 與 Betts，時間範圍，12 月 15 日）",
+     "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-the-temporal-scope-of-the-prohibition-of-propaganda-for-war/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Šutek，普遍管轄，12 月 15 日）",
+     "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-propaganda-for-war-and-universal-jurisdiction/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（專題導論，12 月 14 日）",
+     "url": "https://opiniojuris.org/2026/12/14/introduction-to-the-symposium-on-propaganda-for-war/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Pomerantsev，12 月 14 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/14/symposium-on-propaganda-for-war-the-many-faces-of-propaganda-for-war/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Joris，12 月 14 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/14/symposium-on-propaganda-for-war-war-propaganda-and-freedom-of-expression-at-the-intersection-of-international-humanitarian-law-and-international-human-rights-law/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（Aswad，12 月 15 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-reflections-on-war-propaganda-and-free-expression-standards/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-15T23:04:18+08:00"
   }
  ],
  "agenda": [
@@ -13553,16 +14150,6 @@
    "note": "附新聞稿案件：Berlusconi v. Italy（第 6、7、13 條，Mediaset 逃稅定罪）、Poghosyan v. Armenia、Puşcaşu and Others v. Romania、Casali v. San Marino、B.K. v. Switzerland。",
    "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-8665279-12356522&filename=Forthcoming+judgments+and+decisions+20-22.10.2026.pdf",
    "relatedId": ""
-  },
-  {
-   "id": "tbd-other-sakharov-ceremony",
-   "date": "",
-   "court": "OTHER",
-   "title": "沙卡洛夫獎頒獎典禮（得主：國際刑事法院及其官員）",
-   "note": "歐洲議會 12 月史特拉斯堡全會期間舉行，確切日期未公布",
-   "url": "https://the-president.europarl.europa.eu/home/ep-newsroom/pagecontent/actualites/the-2026-sakharov-prize-has-been-awarded-to-the-intlcrimcourt-and-its-officials.html",
-   "relatedId": "2026-10-22-other-sakharov-icc-awarded",
-   "caseId": "us-sanctions-icc"
   },
   {
    "id": "2026-11-02-icc-duterte-status-conference",
@@ -13753,6 +14340,66 @@
    "url": "https://www.infobae.com/nicaragua/2026/12/10/la-corte-interamericana-ordena-a-nicaragua-liberar-de-inmediato-a-22-personas-detenidas-bajo-medidas-provisionales/",
    "relatedId": "2026-12-10-iacthr-nicaragua-release-22",
    "caseId": ""
+  },
+  {
+   "id": "2026-12-15-other-sakharov-ceremony",
+   "date": "2026-12-15",
+   "court": "OTHER",
+   "title": "沙卡洛夫獎頒獎典禮（得主：國際刑事法院及其官員）",
+   "note": "當地時間 12:00，史特拉斯堡歐洲議會全會議場",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389",
+   "relatedId": "2026-12-15-icc-sakharov-ceremony-blocking-statute",
+   "caseId": "us-sanctions-icc"
+  },
+  {
+   "id": "2026-12-16-ecthr-macagnino-cavallotti-gc",
+   "date": "2026-12-16",
+   "court": "ECtHR",
+   "title": "Macagnino 與 Marzo 訴義大利、Cavallotti 等訴義大利：大法庭言詞辯論",
+   "note": "當地時間 9:15，史特拉斯堡；日期以法院公告為準",
+   "url": "https://www.echr.coe.int/calendar-of-hearings",
+   "relatedId": "",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-13-ecthr-knopp-hungary-gc",
+   "date": "2027-01-13",
+   "court": "ECtHR",
+   "title": "Knopp 訴匈牙利：大法庭言詞辯論",
+   "note": "當地時間 9:15，史特拉斯堡；申請案號 22931/18；日期以法院公告為準",
+   "url": "https://www.echr.coe.int/calendar-of-hearings",
+   "relatedId": "",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-20-ecthr-z-finland-gc",
+   "date": "2027-01-20",
+   "court": "ECtHR",
+   "title": "Z 等人訴芬蘭：大法庭言詞辯論",
+   "note": "當地時間 9:15，史特拉斯堡；申請案號 42758/23；日期以法院公告為準",
+   "url": "https://www.echr.coe.int/calendar-of-hearings",
+   "relatedId": "",
+   "caseId": ""
+  },
+  {
+   "id": "2027-02-17-ecthr-miladze-georgia-gc",
+   "date": "2027-02-17",
+   "court": "ECtHR",
+   "title": "Miladze 訴喬治亞：大法庭言詞辯論",
+   "note": "當地時間 9:15，史特拉斯堡；申請案號 41585/23；日期以法院公告為準",
+   "url": "https://www.echr.coe.int/calendar-of-hearings",
+   "relatedId": "",
+   "caseId": ""
+  },
+  {
+   "id": "tbd-other-cambodia-thailand-fourth-meeting",
+   "date": "",
+   "court": "OTHER",
+   "title": "柬泰海域強制調解：第四次會議",
+   "note": "預計 2027 年 1 月至 2 月間，確切日期未公布",
+   "url": "https://pca-cpa.org/en/cases/380/",
+   "relatedId": "2026-12-14-other-cambodia-thailand-site-visit",
+   "caseId": "cambodia-thailand-conciliation"
   }
  ],
  "archives": [],
@@ -13843,7 +14490,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "檢方第一批五名證人（瑞薩、奧爾斯頓、Iglesias、Lerma、Go）已作證完畢，審判於 2026 年 12 月 10 日年終休庭，2027 年 1 月 12 日續行。"
+   "status": "檢方第一批五名證人已作證完畢；審判分庭於 2026 年 12 月 14 日駁回檢方逾期追加 10 項證據，並初步准用兩名證人先前證詞，審判將於 2027 年 1 月 12 日續行。"
   },
   {
    "id": "icc-afghanistan",
@@ -13865,7 +14512,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "締約國大會 12 月 7 日設立至多 11 國的聯絡小組尋求與美方對話；諾貝爾和平獎得主皮萊 12 月 10 日受獎時公開譴責制裁；制裁將於 2027 年 4 月 7 日全面生效。"
+   "status": "國際刑事法院於 2026 年 12 月 15 日領取沙卡洛夫獎時要求歐盟立即啟動阻斷法規，歐盟尚未採取具體措施；締約國大會已設聯絡小組尋求與美方對話，制裁將於 2027 年 4 月 7 日全面生效。"
   },
   {
    "id": "icc-governance",
@@ -13953,7 +14600,7 @@
    "nameOriginal": "Conciliation between the Kingdom of Cambodia and the Kingdom of Thailand",
    "caseRef": "PCA Case No. 2026-35",
    "summary": "柬埔寨依《聯合國海洋法公約》第 298 條及附件五，就泰國灣約 2.6 萬平方公里重疊主張海域的劃界爭端，對泰國提起強制調解。",
-   "status": "調解委員會於 2026 年 10 月 14 日至 18 日在海牙舉行第二次會議，雙方確定一套建立互信措施，並將設技術工作小組討論劃界。"
+   "status": "調解委員會已於 2026 年 11 月舉行第三次會議，並於 12 月 7 日至 11 日完成兩國實地訪查，下次會議預計於 2027 年初舉行。"
   },
   {
    "id": "icc-dela-rosa",
