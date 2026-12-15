@@ -1,13 +1,590 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T23:12:35+08:00",
-  "lastRunLocal": "2026-12-15 23:12",
+  "lastRun": "2026-12-16T07:03:16+08:00",
+  "lastRunLocal": "2026-12-16 07:03",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 17 則：商務仲裁 8（仲裁判斷 1、法院裁判 1、評論 6）、投資仲裁 9（案件動態 4、評論 5）；補收 12 月 3 日以後動態，部分來源網站無法開啟",
+  "lastRunNote": "新增 9 則：商務仲裁 5（立法 1、案件動態 1、評論 3）、投資仲裁 4（仲裁判斷 2、機構 1、案件動態 1）；部分來源網站無法開啟",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
+  {
+   "caseId": "sinolam-v-panama",
+   "jurisdiction": "",
+   "eventDate": "",
+   "author": "",
+   "caseRef": "ICSID Case No. ARB/26/12",
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 Sinolam 新聞稿、巴拿馬媒體 La Verdad 及案件資料庫 arbitration.org 撰寫。新聞稿附有 ICSID 決定全文連結，但本次未能開啟，尚未取得決定原文；仲裁庭理由均為申請人一方之轉述。決定日期未見記載，故裁判日期從缺。各來源未見巴拿馬政府的回應。",
+   "importance": 2,
+   "id": "2026-12-15-arb-sinolam-v-panama-extradition-suspended",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-15",
+   "title": "Sinolam 訴巴拿馬：投資人稱 ICSID 仲裁庭命巴拿馬在仲裁終結前暫停將其董事長引渡至中國大陸",
+   "shortTitle": "ICSID 命巴拿馬暫停引渡 Sinolam 董事長",
+   "point": "公司稱仲裁庭認為，引渡董事長將損害公司在仲裁中陳述主張的能力",
+   "titleOriginal": "Sinolam International Pte. Ltd. v. Republic of Panama (ICSID Case No. ARB/26/12), decision on provisional measures announced 15 December 2026",
+   "tldr": "新加坡公司 Sinolam 因巴拿馬取消發電廠與天然氣接收站的許可而提起仲裁。仲裁期間，公司董事長在巴拿馬遭拘禁，中國大陸要求引渡。公司 12 月 15 日宣布，仲裁庭已命巴拿馬在仲裁結束前暫停引渡。",
+   "memo": "依 Sinolam International Pte. Ltd. 2026 年 12 月 15 日新聞稿，ICSID 仲裁庭於該公司訴巴拿馬案（ICSID Case No. ARB/26/12）命巴拿馬於仲裁程序終結前，暫停將該公司董事長 Kenneth Liang Zhang 引渡至中國大陸。該公司稱，仲裁庭認為其董事長於仲裁中居關鍵地位，引渡將損害公司陳述主張之能力，並影響程序之完整性。本案係依新加坡與巴拿馬自由貿易協定提起，爭執巴拿馬取消科隆 441 百萬瓦燃氣發電廠及液化天然氣接收站許可之措施。",
+   "context": "Sinolam 計畫在巴拿馬科隆興建 441 百萬瓦的燃氣發電廠與液化天然氣（LNG）接收站，其後許可遭取消。公司依新加坡與巴拿馬自由貿易協定，於 2026 年 3 月向 ICSID 提起仲裁，適用 2022 年 ICSID 仲裁規則。\n依案件資料庫 arbitration.org，仲裁庭於 2026 年 6 月 8 日組成，首席仲裁人為 Joe Tirado，另兩位仲裁人為 Antolín Fernández Antuña 與 Lluís Paradell Trius。\n中國大陸以涉及金融犯罪為由請求引渡該董事長。公司稱此事由中國企業 Landbridge 集團推動；雙方另就科隆貨櫃港在美國德拉瓦州及巴貝多涉訟。",
+   "facts": [
+    "申請人於 2026 年 7 月 22 日聲請暫時措施，仲裁庭於 9 月 22 日至 23 日以視訊開庭。",
+    "中美洲媒體 11 月 5 日報導，該董事長當時已遭拘禁將近四個月。",
+    "公司於 12 月 15 日宣布仲裁庭命巴拿馬暫停引渡，直至仲裁終結。",
+    "公司並稱，巴拿馬檢察機關曾調查相同事實，未認定有犯罪。"
+   ],
+   "issues": [
+    "仲裁庭得否以暫時措施，命地主國暫停對投資人負責人的引渡程序。",
+    "引渡是否損害當事人陳述主張的機會及仲裁程序的完整性。"
+   ],
+   "holding": "依公司新聞稿，仲裁庭的結論如下：\n・命巴拿馬暫停引渡，期間至本件仲裁終結為止。\n・注意到巴拿馬檢察機關曾調查相關事實，未認定有犯罪。\n・董事長對公司進行仲裁至為關鍵，引渡將損害公司陳述主張的能力，並損及程序完整性。\n公開報導未說明決定日期、是否一致決、所附條件，以及是否有請求遭駁回。",
+   "significance": "本決定處理投資仲裁與地主國刑事司法互助之間的界線。公司律師表示，將繼續爭執該董事長的拘禁，顯示暫停引渡不等於釋放。依案件資料庫所載時程，如未聲請分階段審理，實體審理排定於 2028 年 5 月 8 日至 12 日。後續可觀察巴拿馬是否遵行。",
+   "tags": [
+    "ICSID",
+    "巴拿馬",
+    "新加坡",
+    "中國大陸",
+    "暫時措施",
+    "引渡",
+    "自由貿易協定",
+    "能源",
+    "程序完整性"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 決定全文（PDF，本站未能開啟核對）",
+     "url": "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C13313/DS22184_En.pdf",
+     "official": true
+    },
+    {
+     "label": "Sinolam 新聞稿（Mining Stock Education 轉載）",
+     "url": "https://www.miningstockeducation.com/2026/12/international-tribunal-orders-panama-to-put-extradition-on-hold-in-sinolam-arbitration/",
+     "official": false
+    },
+    {
+     "label": "La Verdad Panamá 報導（西班牙文）",
+     "url": "https://www.laverdadpa.com/ciadi-ordena-a-panama-suspender-extradicion-de-kenneth-liang-zhang/",
+     "official": false
+    },
+    {
+     "label": "arbitration.org 案件資料（仲裁庭與程序時程）",
+     "url": "https://arbitration.org/node/13888",
+     "official": false
+    },
+    {
+     "label": "Revista E&N 報導（案件背景，西班牙文）",
+     "url": "https://www.revistaeyn.com/empresasymanagement/inversionista-singapurense-con-proyectos-en-panama-enfrenta-extradicion-a-china-GB32556044",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "",
+   "eventDate": "",
+   "author": "",
+   "caseRef": "PCA Case No. 2018-51",
+   "related": [
+    "2026-10-28-arb-korea-accepts-elliott-remittal-award"
+   ],
+   "editorNote": "本網頁助理 註：本則依南韓法務部消息之媒體報導撰寫，尚未取得決定原文。決定作成日未見記載；南韓收受決定的日期，Financial News 等報導為 12 月 13 日下午，Korea JoongAng Daily 則稱為星期六（即 12 月 12 日），故裁判日期從缺。\n以下為本網頁助理補充，非來源內容：「重要性」欄關於書狀應明確請求利息起算日與複利之提醒，為本網頁助理之實務觀察。",
+   "importance": 1,
+   "id": "2026-12-14-arb-elliott-v-korea-correction-decision",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "outlet": "韓國法務部（依新聞報導）",
+   "outletCode": "KMOJ",
+   "date": "2026-12-14",
+   "title": "Elliott 訴南韓：仲裁庭更正發回後判斷，南韓須多付約 58 億韓元法律費用利息，複利請求則遭駁回",
+   "shortTitle": "Elliott 案更正，南韓多付 58 億韓元利息",
+   "point": "法律費用利息改自 2023 年 7 月 20 日起算；對判斷前利息再計息的請求遭駁回",
+   "titleOriginal": "Elliott Associates, L.P. v. Republic of Korea (PCA Case No. 2018-51), decision on interpretation and correction of the award on remission (December 2026)",
+   "tldr": "南韓 10 月接受敗訴結果後，Elliott 又請仲裁庭更正利息的算法。仲裁庭只同意一部分：法律費用的利息要提早起算，南韓因此多付約 58 億韓元；「利息再生利息」的請求則被駁回。",
+   "memo": "依南韓法務部 2026 年 12 月 14 日發布之消息，仲裁庭就 Elliott Associates 訴南韓案（PCA Case No. 2018-51）發回後判斷之解釋及更正聲請，一部准許、一部駁回。仲裁庭將法律費用利息之起算日定為原判斷作成後 30 日，即 2023 年 7 月 20 日，南韓應付利息因而增加約 58 億韓元；至於就損害賠償本金之判斷前利息再加計判斷後利息之請求，則予駁回。",
+   "context": "Elliott 主張南韓政府不當介入 2015 年三星物產合併案的表決，於 2018 年依韓美自由貿易協定提起仲裁。仲裁庭於 2023 年 6 月 20 日判南韓敗訴。英國法院其後撤銷部分判斷並發回，同一仲裁庭於 2026 年 9 月 30 日再次判命南韓賠償本金約 4,849 萬美元及利息。南韓政府於 10 月 28 日宣布不再挑戰。",
+   "facts": [
+    "Elliott 於 2026 年 10 月 30 日聲請解釋及更正，提出兩項請求。",
+    "第一項請求就損害賠償本金的判斷前利息，再加計判斷後利息。",
+    "第二項請求將法律費用利息的起算日，提前至原判斷作成日 2023 年 6 月 20 日。",
+    "南韓主張兩項請求均非解釋或更正的對象，應予駁回。"
+   ],
+   "issues": [
+    "利息計算方式是否屬於得聲請解釋或更正的事項。",
+    "法律費用利息應自何時起算。"
+   ],
+   "holding": "・第一項請求駁回。\n・第二項請求一部准許，起算日定為原判斷後 30 日，即 2023 年 7 月 20 日。\n・雙方法律費用本金相抵後，南韓應付利息增加約 58 億韓元。\n・南韓法務部稱，如第一項請求獲准，自發回後判斷作成日起，每月將再增加約 2 億韓元利息。",
+   "significance": "本件更正影響金額，不影響南韓的賠償責任。南韓法務部表示將詳細檢視決定內容。對實務的提醒是：費用利息的起算日與複利方式，宜在最後書狀中明確請求，並請仲裁庭逐項載明。",
+   "tags": [
+    "PCA",
+    "南韓",
+    "美國",
+    "自由貿易協定",
+    "三星",
+    "更正仲裁判斷",
+    "利息",
+    "仲裁費用",
+    "發回仲裁庭"
+   ],
+   "sources": [
+    {
+     "label": "Lawissue 刊載之南韓法務部通知（韓文）",
+     "url": "https://www.lawissue.co.kr/view.php?ud=2026121411390284939a8c8bf58f_12",
+     "official": false
+    },
+    {
+     "label": "Financial News 報導（韓文）",
+     "url": "https://www.fnnews.com/news/202612141206150543",
+     "official": false
+    },
+    {
+     "label": "Korea JoongAng Daily 報導",
+     "url": "https://www.koreajoongangdaily.com/business/korea-faces-extra-58-billion-won-in-interest-payments-to-elliott-over-samsung-merger-dispute/13021844",
+     "official": false
+    },
+    {
+     "label": "首爾經濟（Seoul Economic Daily）報導",
+     "url": "https://en.sedaily.com/society/2026/12/14/korea-faces-58-billion-won-more-in-interest-in-elliott-isds",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "",
+   "eventDate": "2026-12-09",
+   "author": "",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本網頁助理 註：通過日期、架構及後續時程依 ICC 與 UNIDROIT 公告。「主要內容」依 UNIDROIT 理事會文件 C.D. (109) 4 所載草案撰寫，其中穩定條款與爭端解決部分僅依該文件之摘要整理，未逐條核對附件全文；最終文字可能不同，應以正式版為準。",
+   "importance": 3,
+   "id": "2026-12-14-arb-unidroit-icc-investment-contract-principles",
+   "court": "INST",
+   "field": "investment",
+   "kind": "機構動態",
+   "outlet": "ICC 國際商會",
+   "outletCode": "ICC",
+   "date": "2026-12-14",
+   "title": "UNIDROIT 與 ICC 通過《國際投資契約原則與示範條款》，就國家與投資人間契約提供保護、永續與爭端解決範本",
+   "shortTitle": "UNIDROIT 與 ICC 通過投資契約原則",
+   "point": "共八章，英文正式版預計 2027 年初公布；草案納入反請求與放棄條約仲裁的約定",
+   "titleOriginal": "UNIDROIT-ICC Principles and Model Clauses for International Investment Contracts (adopted 9 December 2026)",
+   "tldr": "國家和外國投資人簽的大型投資契約，過去沒有通用範本。UNIDROIT 與國際商會（ICC）花三年擬出一套原則和示範條款，12 月 9 日正式通過。它沒有強制力，雙方可以在談約時選用。",
+   "memo": "國際統一私法協會（UNIDROIT）理事會與國際商會（ICC）執行委員會於 2026 年 12 月 9 日通過《UNIDROIT-ICC 國際投資契約原則與示範條款》。該文件以 UNIDROIT 國際商事契約原則為基礎，分為八章，包含原則、評註及示範條款，並增訂投資保護與永續發展相關規範，旨在於契約層次平衡國家與投資人之利益。英文正式版預定於 2027 年初公布。",
+   "context": "國際投資契約指國家一方與外國投資人簽訂的契約，例如特許、能源或基礎建設契約。此類契約常約定仲裁，並與投資條約的保護並存。\n本計畫由 UNIDROIT 與 ICC 世界商業法研究所合作。工作小組由 Maria Chiara Malaguti 與 Eduardo Silva Romero 共同主持，歷時三年，並有 35 國指派的專家組成諮詢委員會。公開諮詢期間為 2026 年 6 月 24 日至 9 月 15 日，工作小組於 10 月舉行最後一次會議。",
+   "facts": [
+    "兩機構均於 2026 年 12 月 9 日通過，並於 12 月 14 日對外公布。",
+    "文件包括導言、說明用途的前言及八章；各章有原則與評註，必要時附示範條款。",
+    "UNIDROIT 國際商事契約原則以引用方式納入，並視需要調整。",
+    "正式英文版尚待最後編輯，其他語文版本將於日後公布。"
+   ],
+   "issues": [
+    "如何在契約層次平衡投資保護與國家的規制權限。",
+    "契約請求與條約仲裁並行時，如何避免平行程序。",
+    "永續與反貪腐義務如何成為契約義務。"
+   ],
+   "holding": "依提交理事會的 2026 年 11 月草案文件，主要內容如下：\n・投資保護：包括國家的協力義務、維護安全、徵收條件及資金自由移轉。這些屬獨立的契約義務，並非條約義務；工作小組決定不複製公平公正待遇標準。\n・永續與廉潔：包括永續盡職調查、影響評估、持續監測及反貪腐。\n・穩定條款：以例外視之，容許經濟均衡條款及有限度的財稅穩定，不採概括凍結法律的條款。\n・爭端解決（第 8 章）：包括準據法、協商、調解與爭端委員會、仲裁或法院、放棄條約仲裁以避免平行程序，以及反請求。評註並提醒，放棄條約仲裁的約定未必在所有情形均有效，且可能須取得股東同意。",
+   "significance": "文件本身不具拘束力，須由當事人納入契約才生效力。對仲裁實務而言，它可能成為擬定投資契約仲裁條款的參考，也可能在契約型投資仲裁中被引用。正式英文版公布後，宜再核對條號與用語。",
+   "tags": [
+    "UNIDROIT",
+    "ICC",
+    "國家契約",
+    "投資契約",
+    "示範條款",
+    "穩定條款",
+    "反請求",
+    "平行程序",
+    "永續發展"
+   ],
+   "sources": [
+    {
+     "label": "ICC 新聞稿",
+     "url": "https://iccwbo.org/news-publications/news/principles-and-model-clauses-for-international-investment-contracts-adopted/",
+     "official": true
+    },
+    {
+     "label": "UNIDROIT 新聞稿",
+     "url": "https://www.unidroit.org/unidroit-and-icc-adopt-principles-and-model-clauses-for-international-investment-contracts/",
+     "official": true
+    },
+    {
+     "label": "UNIDROIT 理事會文件 C.D. (109) 4：草案（PDF）",
+     "url": "https://www.unidroit.org/wp-content/uploads/2026/11/C.D.-109-4-Draft-UNIDROIT-ICC-Principles-and-Model-Clauses-for-International-Investment-Contracts.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "法國",
+   "eventDate": "",
+   "author": "Dahm Lee、Haya Abdelmeguid、Lokmen Kassim（Sciences Po）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，統計與各項進度均為與會者陳述，未另行查核。",
+   "importance": 1,
+   "id": "2026-12-14-arb-dj-icc-france-uncitral-60",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-14",
+   "title": "ICC 法國仲裁年會紀要：UNCITRAL 六十年，電子貿易文件、電子仲裁判斷與投資爭端改革並進",
+   "shortTitle": "UNCITRAL 六十年，仲裁跟得上貿易嗎？",
+   "point": "作者指出與會者談及電子仲裁判斷、ISDS 雙層常設機制，及 ICC 緊急仲裁案件激增",
+   "titleOriginal": "Notes from ICC France's 5th Annual Arbitration Conference: UNCITRAL at 60",
+   "tldr": "這是 11 月巴黎一場研討會的整理。與會者談到貿易文件電子化、電子仲裁判斷的新規範，以及投資仲裁改革。會中也透露，ICC 新規則上路後頭四個月，緊急仲裁人聲請件數就接近去年全年。",
+   "memo": "Dahm Lee 等三人於 Daily Jus 撰文，整理 ICC 法國委員會 2026 年 11 月 17 日於巴黎舉行之第五屆仲裁年會。文中指出，UNCITRAL 已於 2026 年 7 月提出電子仲裁判斷相關文件，包括紐約公約解釋建議及示範法修正；投資爭端改革方面，常設第一審法庭與上訴法庭之規約正分別研擬。與會者並指出，2026 年 ICC 仲裁規則施行後四個月內，緊急仲裁人聲請件數約與 2025 年全年相當。",
+   "context": "聯合國國際貿易法委員會（UNCITRAL）依聯合國大會第 2205 (XXI) 號決議設立，2026 年滿六十年。年會於 2026 年 11 月 17 日在巴黎舉行，與談人包括 UNCITRAL 秘書長 Anna Joubin-Bret、ICC 仲裁院院長 Claudia Salomon，以及法國外交部、ICC、銀行與營建業代表。",
+   "facts": [
+    "《可轉讓貨物單證公約》（阿克拉公約）於 2026 年 10 月 26 日開放簽署，獲 26 個簽署。",
+    "國際投資爭端解決諮詢中心規約已於 2026 年 7 月定稿，將提交聯合國大會。",
+    "2026 年 ICC 仲裁規則自 6 月 1 日施行。"
+   ],
+   "issues": [
+    "電子仲裁判斷在紐約公約下的形式與執行。",
+    "ISDS 應採常設機制，或僅作程序改良。",
+    "AI 工具在仲裁決定中的界線。"
+   ],
+   "holding": "・第一場討論數位貿易：以「控制」取代紙本占有，使電子單證可以流通；銀行關注資安、制裁查核，以及能否對抗破產管理人。\n・第二場討論仲裁如何因應變局：UNCITRAL 電子判斷文件採選擇加入方式；程序補充規定涵蓋反請求、第三方資助與損害賠償。法國支持常設機制，其他意見偏好針對性的程序修正。\n・企業代表重視費用與可預測性，通常傾向和解。\n・AI 方面，與會者認為工具應輔助決定者而非取代，並關注透明、可解釋、偏誤與人為控制。\n・ICC 新規則的高度簡易程序，要求自首次案件管理會議起三個月內作成判斷。",
+   "significance": "作者的整理顯示，UNCITRAL 的工作正從示範法擴及電子化工具與機構改革。電子仲裁判斷文件能否發揮效用，仍視各國是否採納。",
+   "tags": [
+    "UNCITRAL",
+    "ICC",
+    "電子仲裁判斷",
+    "紐約公約",
+    "ISDS改革",
+    "緊急仲裁人",
+    "數位貿易",
+    "人工智慧",
+    "法國"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/legal-tech/2026/12/notes-from-icc-frances-5th-annual-arbitration-conference-uncitral-at-60",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "烏克蘭",
+   "eventDate": "",
+   "author": "",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 Euromaidan Press 及 h.ua 報導撰寫，未取得判斷原文；判斷與付款日期未見明載。佛羅里達案依 Law360 可見摘要及 Wisevoter 報導，金額不同，看來並非同一案件。IAReporter 首頁標題另稱，烏克蘭國防部在美國聲請執行對一家軍服供應商的判斷，因僅見標題，未予摘要。",
+   "importance": 1,
+   "id": "2026-12-12-arb-ukraine-mod-supplier-pays-award",
+   "court": "NEWS",
+   "field": "commercial",
+   "kind": "案件動態",
+   "outlet": "烏克蘭國防部（依新聞報導）",
+   "outletCode": "UAMOD",
+   "date": "2026-12-12",
+   "title": "烏克蘭國防部：外國防護裝備供應商於執行程序中自動履行仲裁判斷，返還約 1.694 億荷林夫納",
+   "shortTitle": "外國軍品商依判斷返還烏克蘭 370 萬美元",
+   "point": "供應商挑戰判斷，於烏克蘭兩審均敗訴；在其本國面臨執行後全額付款",
+   "titleOriginal": "Ministry of Defence of Ukraine v. [unnamed foreign supplier] (international commercial arbitration), voluntary payment announced 12 December 2026",
+   "tldr": "烏克蘭在戰爭初期預付款購買軍人防護裝備，收到的貨品質不合格。國防部在仲裁中勝訴，對方到法院挑戰也沒成功。烏克蘭到對方國家聲請執行後，對方把錢連同利息全數付清。",
+   "memo": "依烏克蘭國防部 2026 年 12 月 12 日聲明之報導，一家未具名之外國供應商已全額履行國際商事仲裁判斷，給付約 1.694 億荷林夫納（約 370 萬美元）。爭議源於俄羅斯全面入侵初期簽訂之預付款防護裝備採購契約，國防部以品質不符拒收；判斷命供應商返還預付款，並給付違約金、年息 3% 之利息及仲裁費用。供應商於烏克蘭法院挑戰該判斷，經兩審維持；國防部於供應商本國聲請承認及執行後，供應商自動付款。",
+   "context": "2022 年俄羅斯全面入侵後，烏克蘭國防部以預付款方式緊急採購軍用物資，其後與多家外國供應商發生品質與交付爭議，並循仲裁追償。本件供應商名稱因仲裁保密規則未公開，報導亦未載明仲裁機構。",
+   "facts": [
+    "雙方於入侵初期簽訂個人防護裝備契約，國防部已預付款項。",
+    "國防部以品質問題拒絕受領貨物。",
+    "供應商向烏克蘭法院挑戰判斷，兩審法院均維持。",
+    "國防部在供應商本國啟動承認與執行程序，供應商隨後連同利息全額付款。"
+   ],
+   "issues": [
+    "預付款採購契約因品質不符而生的返還與違約金責任。",
+    "仲裁判斷在供應商本國的承認與執行。"
+   ],
+   "holding": "依報導，判斷命供應商返還預付款，給付契約違約金、算至清償日的年息 3% 利息，以及仲裁費用。烏克蘭兩審法院均維持判斷。執行程序啟動後，供應商自動履行。",
+   "significance": "本案顯示，在債務人本國啟動執行程序，有時足以促成自動履行。烏克蘭國防部另於 2026 年 10 月向美國佛羅里達南區聯邦地方法院聲請，執行對當地防彈裝備商 JMS Capital Alliance 約 700 萬美元的判斷。",
+   "tags": [
+    "烏克蘭",
+    "國防採購",
+    "自動履行",
+    "承認與執行",
+    "撤銷仲裁判斷",
+    "國家契約",
+    "利息"
+   ],
+   "sources": [
+    {
+     "label": "Euromaidan Press 報導",
+     "url": "https://euromaidanpress.com/2026/12/13/foreign-firm-that-sold-substandard-troop-gear-to-ukraine-in-2022-returns-about-3-7-million-after-losing-arbitration-to-its-defense-ministry/",
+     "official": false
+    },
+    {
+     "label": "h.ua 報導",
+     "url": "https://en.h.ua/index.php/2026/12/12/ukraine-recovers-uaht-169-4-million-arbitration-award",
+     "official": false
+    },
+    {
+     "label": "Law360 報導（佛羅里達執行案，訂閱）",
+     "url": "https://www.law360.com/articles/2538613/fla-body-armor-dealer-on-the-hook-for-7m-ukraine-says",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導（佛羅里達執行案）",
+     "url": "https://wisevoter.com/world/2026/10/16/ukraine-seeks-enforce-arbitration-award",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "多哥",
+   "eventDate": "2026-12-10",
+   "author": "",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 Togo First 及 24heureinfo 報導撰寫，未取得法案原文，無法確認是否附帶保留。\n以下為本網頁助理補充，非來源內容：依紐約公約第 9 條及第 12 條，加入書應交存聯合國秘書長，公約於交存後第 90 日對該國生效。多哥為非洲商法協調組織（OHADA）成員，現已適用其統一仲裁法。",
+   "importance": 2,
+   "id": "2026-12-11-arb-togo-new-york-convention-bill",
+   "court": "LAW",
+   "field": "commercial",
+   "kind": "立法動態",
+   "outlet": "Togo First",
+   "outletCode": "TF",
+   "date": "2026-12-11",
+   "title": "多哥國民議會通過加入《紐約公約》法案，待參議院審議及完成國際程序",
+   "shortTitle": "多哥國民議會同意加入紐約公約",
+   "point": "12 月 10 日一讀通過，尚待參議院審議；完成加入手續前公約未生效",
+   "titleOriginal": "Togo: National Assembly adopts bill authorising accession to the 1958 New York Convention (first reading, 10 December 2026)",
+   "tldr": "西非國家多哥準備加入《紐約公約》。加入後，外國仲裁判斷在多哥、多哥企業的判斷在國外，都比較容易執行。目前只過了國民議會這一關，還要參議院審議。",
+   "memo": "多哥國民議會於 2026 年 12 月 10 日一讀通過法案，授權該國加入 1958 年《承認及執行外國仲裁判斷公約》（紐約公約）。法案尚待參議院審議，並須完成國際加入程序後，公約始對多哥生效。政府說明之目的包括提升法律安定性、便利判斷之跨境承認與執行，及增進投資人信心。報導未提及多哥是否將提出互惠或商事保留。",
+   "context": "紐約公約要求締約國承認外國仲裁判斷，並僅得於有限事由下拒絕執行。依報導，公約目前有 172 個締約國。",
+   "facts": [
+    "法案於 2026 年 12 月 10 日一讀通過；當地媒體 24heureinfo 稱出席議員一致同意。",
+    "司法部長 Pacôme Yawovi Adjourouvi 出席會議。",
+    "多哥仲裁機構 CATO 於 2024 年 10 月推出遠距開庭平台。"
+   ],
+   "issues": [
+    "紐約公約第 1 條第 3 項的互惠與商事保留是否提出。",
+    "外國仲裁判斷在多哥的承認與執行。"
+   ],
+   "holding": "法案授權多哥加入紐約公約。政府提出的理由，包括保障多哥企業及外國夥伴的法律安定、便利多哥企業在國外執行判斷、提升投資人信心，以及與國際標準接軌。",
+   "significance": "參議院審議後，多哥仍須向聯合國秘書長交存加入書。在此之前，當事人不宜假設外國判斷可依紐約公約在多哥執行。",
+   "tags": [
+    "多哥",
+    "紐約公約",
+    "承認與執行",
+    "立法",
+    "非洲",
+    "OHADA"
+   ],
+   "sources": [
+    {
+     "label": "Togo First 報導（英文）",
+     "url": "https://www.togofirst.com/en/economic-governance/1112-20933-lawmakers-advance-bill-to-join-new-york-arbitration-convention",
+     "official": false
+    },
+    {
+     "label": "Togo First 報導（法文）",
+     "url": "https://www.togofirst.com/fr/gouvernance-economique/1112-20929-arbitrage-commercial-l-adhesion-du-togo-a-la-convention-de-new-york-approuvee-par-l-assemblee-nationale",
+     "official": false
+    },
+    {
+     "label": "24heureinfo 報導（法文）",
+     "url": "https://24heureinfo.com/politique/togo-assemblee-nationale-adhesion-convention-new-york-arbitrage/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "巴西",
+   "eventDate": "",
+   "author": "Diego Alexandre-García Fernández（ICC International Centre for ADR）、Filipe Serrano Gama（ICC 國際仲裁院）",
+   "caseRef": "",
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，原文未援引具體裁判。\n以下為本網頁助理補充，非來源內容：「重要性」欄關於多契約專案宜及早評估合併之建議，為本網頁助理之推論。",
+   "importance": 1,
+   "id": "2026-12-10-arb-dj-brazilian-forum-res-judicata-experts",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-10",
+   "title": "ICC 巴西仲裁論壇紀要：既判力應否有國際自主標準，專家證據如何兼顧大陸法傳統與國際實務",
+   "shortTitle": "同一爭議可以再仲裁一次嗎？",
+   "point": "作者指出多契約爭議使「三同一」標準難以適用，有論者主張建立國際自主標準",
+   "titleOriginal": "When Finality Meets Proof: Reflections from the 9th Brazilian Arbitration Forum at ICC",
+   "tldr": "輸了一場仲裁，換個契約或換個說法再告一次，行不行？這篇研討會紀要整理了各國的不同規則，也談到專家證人該由當事人找，還是由仲裁庭指定。",
+   "memo": "Diego Alexandre-García Fernández 與 Filipe Serrano Gama 於 Daily Jus 撰文，整理 2026 年 9 月 ICC 第九屆巴西仲裁論壇之討論。關於既判力，文中指出當事人、聲明及原因事實三者同一之標準於多契約爭議有其侷限，且準據法有第二仲裁地法、第一仲裁地法、實體準據法及混合說等見解，另有主張建立自主之國際標準者。關於專家證據，文中比較仲裁庭選任與當事人選任專家之利弊，並介紹共同專家報告及專家會談等作法。",
+   "context": "論壇於 2026 年 9 月 9 日至 10 日在巴黎舉行。依文中引用的 2025 年 ICC 統計，巴西籍當事人在 ICC 仲裁中居第二多，巴西為第六大仲裁地。",
+   "facts": [
+    "第一場討論既判力與訴訟（仲裁）繫屬。",
+    "第二場討論葡語國家的專家證據，以 ICC 巴西委員會專家證據工作小組報告為起點。"
+   ],
+   "issues": [
+    "仲裁判斷既判力的要件與準據法。",
+    "平行仲裁程序應否停止。",
+    "專家由仲裁庭或當事人選任，及其對費用與中立性的影響。"
+   ],
+   "holding": "・既判力：大陸法系多採「三同一」標準；普通法系則有請求禁反言、爭點禁反言，以及禁止就本可於前案提出的主張再行爭執的規則。結論可能因適用何種法律而異，並受仲裁地或執行地公共秩序限制。\n・平行程序：仲裁庭可考量兩案重疊程度、進度、遲延等因素，以案件管理方式處理。\n・專家證據：當事人宜及早委任專家並訂明工作範圍；共同報告與專家會談有助縮小爭點，專家亦應回應對方的假設。\n・程序中途更換專家模式應審慎；證據仍不足時，依舉證責任決定。",
+   "significance": "多契約專案的當事人，宜在第一次仲裁時即評估合併請求或合併程序，避免日後遭既判力抗辯。ICC 世界商業法研究所即將出版以既判力為題的專輯，可供後續參考。",
+   "tags": [
+    "ICC",
+    "巴西",
+    "既判力",
+    "平行程序",
+    "爭點禁反言",
+    "專家證據",
+    "多契約仲裁"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/news/2026/12/when-finality-meets-proof-reflections-from-the-9th-brazilian-arbitration-forum-at-icc",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "英國",
+   "eventDate": "",
+   "author": "Craig Tevendale、Elizabeth Kantor、Alessandra Yolland（HSF Kramer）",
+   "caseRef": "[2026] EWCA Civ 1486",
+   "related": [
+    "2026-12-01-arb-ewca-ms-v1-v-sy-s67-tort-claims"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依該評析撰寫，尚未取得判決原文。判決經過另見本站 2026 年 12 月 1 日條目；該條目當時未能說明的仲裁規則、第一審經過及不同意見，可由本則補充。",
+   "importance": 1,
+   "id": "2026-12-09-arb-hsf-ms-v1-assignee-conditional-benefit",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "HSF Kramer 仲裁評析",
+   "outletCode": "HSF",
+   "date": "2026-12-09",
+   "title": "評英國上訴法院 MS 'V1' 案：受讓人享受契約利益，不當然須就所有相關爭議仲裁，關鍵在「緊密且直接之關聯」",
+   "shortTitle": "受讓契約權利，就要接受仲裁嗎？",
+   "point": "作者指出須視利益與仲裁負擔有無緊密直接關聯；Lewison 法官持不同意見",
+   "titleOriginal": "Taking the benefit, accepting the burden? English Court of Appeal revisits when assignees must arbitrate",
+   "tldr": "船東受讓了造船廠的保固權利，保固條款寫明爭議要在倫敦仲裁。但船東後來告的是另一種請求，依據是中國大陸的法律，不是保固。英國上訴法院多數意見認為，這種請求不必仲裁。評析建議，想讓受讓人受仲裁拘束，最好直接取得他的明示同意。",
+   "memo": "Craig Tevendale 等三人於 HSF Kramer 仲裁評析撰文，討論英格蘭及威爾斯上訴法院 MS 'V1' GmbH & Co KG and another v SY Co Ltd 案（[2026] EWCA Civ 1486）。文中指出，多數意見維持「附條件利益」原則，惟限縮其範圍：受讓人是否受仲裁條款拘束，應視其所享有或主張之權利與仲裁負擔間有無緊密且直接之關聯；船東依中國大陸法提出之獨立請求源於船舶所有權，而非受讓之保固權利，故仲裁庭無管轄權。Lewison 法官則持不同意見。作者建議，當事人如欲受讓人受仲裁條款拘束，應取得其明示同意。",
+   "context": "船東購買兩艘新船，並受讓造船契約第 9 條的交船後保固權利。該條訂有責任排除事由，並約定本條爭議依倫敦海事仲裁人協會（LMAA）規則在倫敦仲裁。\n2019 年船上據稱發現石綿。船東於 2020 年 9 月依中國大陸法向南京海事法院起訴，法院以應在倫敦仲裁為由駁回，上訴亦遭駁回。仲裁庭於 2024 年 6 月 11 日作成部分終局判斷，認定自己有管轄權。船東依 1996 年英國仲裁法第 67 條挑戰，第一審敗訴後上訴。",
+   "facts": [
+    "船東受讓的是保固權利，並非承擔整個契約。",
+    "船東曾提出保固請求，部分已和解或修復。",
+    "仲裁程序於 2020 年 10 月啟動；船東於 2023 年 8 月主張不受仲裁條款拘束，船廠則堅持仲裁。"
+   ],
+   "issues": [
+    "受讓人享受契約利益後，是否須就獨立的法定請求受仲裁條款拘束。",
+    "仲裁庭有無權限判斷第 9 條的排除規定是否及於侵權請求（1996 年英國仲裁法第 67 條）。"
+   ],
+   "holding": "作者整理多數意見（Butcher 法官主筆）如下：\n・受領契約利益，本身不當然表示接受契約的爭端解決方式；須視特定爭議與所享有或主張的權利有無緊密且直接的關聯。\n・本案請求源於船舶所有權，而非造船契約或受讓的第 9 條權利。同在一份契約或同一條文，尚不足夠。\n・請求的性質依提出時判斷，不因船廠援引排除條款作為抗辯而改變。\n・仲裁條款文字寬廣到足以涵蓋某請求，不代表第三人即受其拘束。\n・負擔究竟自何時發生，多數意見未作定論；主筆法官的初步看法是，在程序開始前即可能發生。\n不同意見（Lewison 法官）：船東既主張第 9 條的利益，即受該條仲裁條款拘束；保固規定是否排除其他請求，本身就是該條的爭議。",
+   "significance": "作者認為，本判決保留附條件利益原則，但限縮其對受讓人的效果。跨境結果並出現落差：中國大陸法院要求到倫敦仲裁，英國法院卻認定仲裁庭無管轄權。依該文，船東正考慮在中國大陸再行救濟。實務上，交易時應釐清移轉了哪些權利與爭端條款，並取得受讓人的明示同意。",
+   "tags": [
+    "英國",
+    "英國仲裁法第67條",
+    "管轄權",
+    "權利繼受",
+    "造船",
+    "海事仲裁",
+    "LMAA",
+    "中國大陸",
+    "附條件利益"
+   ],
+   "sources": [
+    {
+     "label": "英格蘭及威爾斯上訴法院判決（BAILII）",
+     "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2026/1486.html",
+     "official": true
+    },
+    {
+     "label": "HSF Kramer 評析",
+     "url": "https://www.hsfkramer.com/notes/arbitration/2026-12/taking-the-benefit-accepting-the-burden-english-court-of-appeal-revisits-when-assignees-must-arbitrate",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
+  {
+   "caseId": "pilgrims-pride-v-mexico",
+   "jurisdiction": "",
+   "eventDate": "2026-11-20",
+   "author": "",
+   "caseRef": "ICSID Case No. ARB/26/43",
+   "related": [
+    "2026-11-27-arb-legacy-vulcan-v-mexico-annulment-second-claim"
+   ],
+   "editorNote": "本網頁助理 註：本則依 El CEO、Diario de Tabasco 報導及 ICSID 近期案件清單撰寫，未見仲裁聲請書。「稅務爭議」僅見於 IAReporter 報導標題，未能閱讀內文。本案於 11 月登記，前次更新未收錄，本次補收。",
+   "importance": 1,
+   "id": "2026-11-25-arb-pilgrims-pride-v-mexico-registered",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-11-25",
+   "title": "美國禽肉業者 Pilgrim's Pride 依美墨加協定對墨西哥提起 ICSID 仲裁，案件已登記",
+   "shortTitle": "美國雞肉大廠依 USMCA 告墨西哥",
+   "point": "案件於 11 月 20 日登記；求償金額與具體措施尚未公開",
+   "titleOriginal": "Pilgrim's Pride Corporation v. United Mexican States (ICSID Case No. ARB/26/43)",
+   "tldr": "在墨西哥賣雞肉多年的美國公司 Pilgrim's Pride，依美墨加協定把墨西哥政府告上國際仲裁。案件已經立案，但公司求償多少、不滿哪些措施，都還沒有公開。",
+   "memo": "美國禽肉業者 Pilgrim's Pride Corporation 依美墨加協定（USMCA）對墨西哥提起投資仲裁，ICSID 於 2026 年 11 月 20 日登記（ICSID Case No. ARB/26/43）。依墨西哥媒體報導，爭議涉及該公司在墨西哥之禽肉加工廠；系爭措施、所援引之協定條文及求償金額均未公開。申請人由 White & Case 代理，墨西哥由經濟部國際貿易法律顧問總局代表。",
+   "context": "Pilgrim's Pride 自 1988 年進入墨西哥，媒體稱其約占當地雞肉市場四分之一。美墨加協定第 14 章規定投資保護，並設有美國與墨西哥間的投資爭端仲裁機制。",
+   "facts": [
+    "ICSID 於 2026 年 11 月 20 日登記本案。",
+    "報導稱爭議涉及禽肉加工廠。",
+    "IAReporter 的報導標題指出，本案與稅務爭議有關。"
+   ],
+   "issues": [
+    "申請人援引美墨加協定投資章節的何項保護，尚未公開。"
+   ],
+   "holding": "本案剛登記，尚無裁決。",
+   "significance": "下一步為組成仲裁庭。本案是近期美國投資人對墨西哥提起的投資仲裁之一，同月登記的還有 Vulcan 集團的第二件仲裁。",
+   "tags": [
+    "ICSID",
+    "墨西哥",
+    "美國",
+    "USMCA",
+    "食品業",
+    "稅務"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 近期案件清單",
+     "url": "https://icsid.worldbank.org/cases/recent",
+     "official": true
+    },
+    {
+     "label": "El CEO 報導（西班牙文）",
+     "url": "https://elceo.com/negocios/pilgrims-pride-solicita-arbitraje-contra-mexico-t-mec/",
+     "official": false
+    },
+    {
+     "label": "Diario de Tabasco 報導（西班牙文）",
+     "url": "https://www.diariodetabasco.mx/negocios/2026/11/25/pilgrims-pride-inicia-arbitraje-contra-mexico-bajo-el-t-mec-por-plantas-procesadoras-de-aves/",
+     "official": false
+    },
+    {
+     "label": "IAReporter 案件頁（訂閱）",
+     "url": "https://www.iareporter.com/arbitration-cases/pilgrims-pride-corporation-v-mexico/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:03:16+08:00"
+  },
   {
    "id": "2026-11-18-arb-dubai-cassation-1262-2026-civil-liability-after-annulment",
    "court": "COURT",
@@ -4731,7 +5308,9 @@
     "三星",
     "損害賠償"
    ],
-   "related": [],
+   "related": [
+    "2026-12-14-arb-elliott-v-korea-correction-decision"
+   ],
    "sources": [
     {
      "label": "PCA 案件頁面",
@@ -10395,7 +10974,9 @@
     "環境",
     "重複求償"
    ],
-   "related": [],
+   "related": [
+    "2026-11-25-arb-pilgrims-pride-v-mexico-registered"
+   ],
    "sources": [
     {
      "label": "Legacy Vulcan 訴墨西哥案仲裁判斷遮蔽版（italaw，PDF）",
@@ -11051,7 +11632,9 @@
    "importance": 2,
    "author": "",
    "caseRef": "[2026] EWCA Civ 1486",
-   "related": [],
+   "related": [
+    "2026-12-09-arb-hsf-ms-v1-assignee-conditional-benefit"
+   ],
    "editorNote": "本網頁助理 註：本則依 Watson Farley & Williams 2026 年 12 月 1 日之判決摘要撰寫，國家檔案館判決頁面本次無法讀取，尚未取得判決原文；仲裁條款內容、仲裁機構、第一審判決及不同意見之內容待查證。",
    "addedAt": "2026-12-03T23:05:45+08:00",
    "id": "2026-12-01-arb-ewca-ms-v1-v-sy-s67-tort-claims",
@@ -12279,6 +12862,26 @@
    "url": "https://reportediario.cl/2026/12/04/bupa-demanda-al-estado-en-el-ciadi-por-mas-de-us700-millones/",
    "relatedId": "2026-12-04-arb-bupa-v-chile-700m",
    "caseId": "bupa-v-chile"
+  },
+  {
+   "id": "2028-05-08-award-sinolam-panama-hearing",
+   "date": "2028-05-08",
+   "court": "AWARD",
+   "title": "Sinolam 訴巴拿馬：ICSID 實體審理（5 月 8 日至 12 日）",
+   "note": "以未分階段審理為前提；依 arbitration.org 所載時程",
+   "url": "https://arbitration.org/node/13888",
+   "relatedId": "2026-12-15-arb-sinolam-v-panama-extradition-suspended",
+   "caseId": "sinolam-v-panama"
+  },
+  {
+   "id": "tbd-inst-unidroit-icc-iic-english-text",
+   "date": "",
+   "court": "INST",
+   "title": "《UNIDROIT-ICC 國際投資契約原則與示範條款》英文正式版公布",
+   "note": "預計 2027 年初，於兩機構網站公布",
+   "url": "https://www.unidroit.org/unidroit-and-icc-adopt-principles-and-model-clauses-for-international-investment-contracts/",
+   "relatedId": "2026-12-14-arb-unidroit-icc-investment-contract-principles",
+   "caseId": ""
   }
  ],
  "archives": [],
@@ -13182,6 +13785,30 @@
    "caseRef": "",
    "summary": "Antin 投資人就西班牙再生能源補貼改革取得 2018 年 ICSID 判斷，於美國執行；歐盟執委會認定給付構成違法國家補助。",
    "status": "美國聯邦地院 2026 年 8 月 10 日駁回免供擔保停止聲請並准許扣押執行；西班牙就確認判決之上訴進行中。"
+  },
+  {
+   "id": "sinolam-v-panama",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Sinolam 訴巴拿馬（科隆燃氣電廠案）",
+   "nameOriginal": "Sinolam International Pte. Ltd. v. Republic of Panama",
+   "caseRef": "ICSID Case No. ARB/26/12",
+   "summary": "新加坡公司 Sinolam 依新加坡與巴拿馬自由貿易協定，就科隆燃氣發電廠及液化天然氣接收站許可遭取消求償。",
+   "status": "申請人於 2026 年 12 月 15 日宣布，仲裁庭命巴拿馬在仲裁終結前暫停引渡其董事長；實體審理暫定 2028 年 5 月。"
+  },
+  {
+   "id": "pilgrims-pride-v-mexico",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Pilgrim's Pride 訴墨西哥（禽肉加工廠案）",
+   "nameOriginal": "Pilgrim's Pride Corporation v. United Mexican States",
+   "caseRef": "ICSID Case No. ARB/26/43",
+   "summary": "美國禽肉業者依美墨加協定，就其在墨西哥禽肉加工廠相關爭議提起仲裁，系爭措施尚未公開。",
+   "status": "ICSID 於 2026 年 11 月 20 日登記，尚待組成仲裁庭。"
   }
  ]
 }
