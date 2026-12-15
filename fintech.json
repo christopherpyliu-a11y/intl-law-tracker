@@ -1,13 +1,169 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-15T23:32:51+08:00",
-  "lastRunLocal": "2026-12-15 23:32",
+  "lastRun": "2026-12-16T07:31:50+08:00",
+  "lastRunLocal": "2026-12-16 07:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 9 則：美國 2（司法案件 1、政策動態 1）、歐盟 4（立法動態 2、監理指引 1、政策動態 1）、英國 3（法規發布 1、立法動態 1、草案諮詢 1）"
+  "lastRunNote": "新增 2 則：美國 2（監理指引 1、政策動態 1）"
  },
  "items": [
+  {
+   "id": "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
+   "court": "SEC",
+   "kind": "監理指引",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "美國證券交易委員會（SEC）",
+   "outletCode": "SEC",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 投資管理部就 WisdomTree 代幣化 ETF 發不行動函，代幣化股份與傳統股份得視為同一類別之兩種登錄形式",
+   "shortTitle": "SEC 對代幣化 ETF 發不行動函",
+   "point": "WisdomTree 代幣化與傳統股份視為同一類別，並得於創新豁免場所交易",
+   "titleOriginal": "WisdomTree Digital Management, Inc. – Tokenized Exchange-Traded Funds",
+   "caseRef": "投資管理部不行動函（2026 年 12 月 15 日）；相關豁免令 Release No. 34-106402",
+   "tldr": "資產管理公司 WisdomTree 想推出一檔股份可以「上鏈」的 ETF：投資人能持有一般形式或區塊鏈代幣形式的股份，權利完全相同，也能互換。SEC 投資管理部回函表示，只要照申請函所說的方式運作，不會建議對它執法。這是職員層級的立場，不是 SEC 的正式規則。",
+   "memo": "美國證券交易委員會（SEC）投資管理部首席法律顧問辦公室於 2026 年 12 月 15 日，就 WisdomTree Digital Management, Inc. 代表 WisdomTree 500 Digital ETF 提出之請求發布不行動函，表示於申請函所載事實及陳述範圍內，不建議就下列事項採取執法行動：自營商依《投資公司法》Rule 6c-11(b)(1) 至 (4) 買賣代幣化股份，包括於依 2026 年 9 月 17 日創新豁免令（Release No. 34-106402）營運之代幣化證券交易場所交易；將代幣化股份與經 DTCC 持有之股份視為單一類別之兩種登錄形式（第 18(f)(1) 條及第 18(i) 條）；以及關係券商於次級市場交易代幣化股份（第 17(d) 條及 Rule 17d-1）。該函僅為職員之執法立場，不具法律效力。",
+   "context": "Rule 6c-11 是美國 ETF 的基本規範，讓符合條件的 ETF 不必逐案申請豁免，並就股份可贖回性、依市價交易及關係人交易等事項提供豁免。代幣化股份若不在全國性證券交易所掛牌，或在新型鏈上場所交易，能否適用該規則即有疑義。\nSEC 於 2026 年 9 月 17 日以創新豁免令，附條件允許代幣化證券交易場所（TSV）交易代幣化股票。SEC 職員另於 2026 年 1 月 28 日發布代幣化證券聲明，本次申請函亦引用該聲明。",
+   "facts": [
+    "回函及申請函日期均為 2026 年 12 月 15 日；回函由投資管理部首席法律顧問辦公室 Christopher D. Carlson 簽署。",
+    "基金僅發行單一法定類別股份；代幣化股份與 DTCC 股份之經濟、表決及其他權利相同。",
+    "代幣化股份以智慧合約記錄於受支援之公開、無許可制區塊鏈，但僅得移轉至經許可之錢包；錢包須先完成客戶身分、制裁及洗錢防制審查。",
+    "依申請函，預期由紐約梅隆銀行（BNY）擔任基金股務代理，WisdomTree Transfers, Inc. 處理代幣化股份。",
+    "關係券商 WisdomTree Securities, Inc. 以本人地位採詢價模式交易，並以智慧合約近乎即時交割；DTCC 股份則為 T+1。",
+    "申購與贖回僅以創設單位、按次一計算之淨資產價值辦理，兩種形式均為 T+1。"
+   ],
+   "issues": [
+    "未於全國性證券交易所掛牌之代幣化股份，其套利機制能否使價格持續貼近淨資產價值？",
+    "同一類別股份以兩種登錄形式並存時，如何確保一對一核對並避免重複存在？",
+    "職員不行動立場能否適用於事實不同之其他代幣化基金？"
+   ],
+   "holding": "・Rule 6c-11(b)(1) 至 (4)：自營商買賣或買回代幣化股份，包括於依創新豁免營運之交易場所交易，以及代幣化股份未於全國性證券交易所掛牌者，不建議執法。\n・第 18(f)(1) 條及第 18(i) 條：代幣化股份與 DTCC 股份得視為單一類別之兩種登錄形式；申請人聲明兩者就股利、贖回款、清算款及對基金資產之請求均無優先順位。\n・第 17(d) 條及 Rule 17d-1：關係券商得於次級市場交易代幣化股份；申請人聲明該交易與基金在經濟上分離，基金及投資顧問不與其協調或合作。\n・適用延伸：亦及於依多類別 ETF 豁免以股份類別形式成立之 ETF，但不因此得發行兩個於交易所交易之股份類別。\n・效力限制：僅為職員立場，以申請函所載事實為基礎，事實或情況不同者結論可能不同；未經 SEC 核准，亦不具法律效力。",
+   "significance": "本函說明既有 ETF 規則如何適用於公開區塊鏈上之基金股份，並將創新豁免之交易場所納入 ETF 次級市場。後續應留意該基金是否及何時推出、其他發行人是否跟進，以及 SEC 研議中之代幣化證券規則是否將此一立場法制化。",
+   "editorNote": "本網頁助理 註：本網頁助理讀取 SEC 回函，申請函則僅讀取前段原文，後段未逐字核對；股務代理及交易安排係申請函所述之預期安排，並非 SEC 認定。",
+   "tags": [
+    "代幣化",
+    "代幣化基金",
+    "ETF",
+    "代幣化證券",
+    "創新豁免",
+    "不行動函",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
+    "2026-11-23-fin-okxice-tsv-launches",
+    "2026-12-09-fin-sec-selway-trading-markets-agenda"
+   ],
+   "sources": [
+    {
+     "label": "SEC 投資管理部不行動函全文",
+     "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+     "official": true
+    },
+    {
+     "label": "WisdomTree 申請函（PDF）",
+     "url": "https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf",
+     "official": true
+    },
+    {
+     "label": "The Crypto Basic 報導",
+     "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:31:50+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-senate-banking-regulators-genius-wlf",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "參議院銀行委員會監理機關聽證：Gould 不認為 USD1 脫鉤足以撤銷 World Liberty 信託執照核准，Hagerty 承諾修正 GENIUS Act",
+   "shortTitle": "參院聽證聚焦 WLF 執照與穩定幣修法",
+   "point": "Gould 稱 USD1 準備充足、不因脫鉤撤銷核准；Hagerty 允推技術性修正",
+   "titleOriginal": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+   "caseRef": "OCC NR 2026-116",
+   "tldr": "美國參議員 12 月 15 日質問銀行監理官員：川普家族相關的 World Liberty Financial，其穩定幣 USD1 曾短暫跌到約 0.94 美元，是不是該收回它的銀行執照初步核准？OCC 局長說他不這麼認為，並稱準備金一直足夠。另外，穩定幣法的主要提案人說會推動技術性修法，但還沒有說要改什麼、何時提案。",
+   "memo": "美國參議院銀行委員會於 2026 年 12 月 15 日舉行聯邦銀行監理機關監督聽證。依 The Block 等報導，民主黨參議員 Alsobrooks 詢問 USD1 脫鉤是否構成得撤銷 World Liberty Financial 國家信託銀行附條件初步核准之事由，通貨監理局（OCC）局長 Gould 答稱其不認為如此，並表示 USD1 之準備始終足供一比一贖回，且其發行人為受 OCC 監理之機構，並非該執照之申請人。另依報導，聯邦存款保險公司（FDIC）主席 Hill 之書面證詞請求國會檢視 GENIUS Act 第 11(g) 條關於無存款保險國家銀行發行人清理之規定，該法提案人 Hagerty 參議員表示將持續推動無黨派之技術性修正，惟未說明內容及提案時程。",
+   "context": "OCC 於 2026 年 8 月附條件初步核准 World Liberty Financial 之國家信託銀行執照。USD1 於 11 月下旬一度脫鉤後，Gould 12 月 1 日於眾議院聽證表示將檢視其白牌發行安排，四名眾議院民主黨議員並於 12 月 4 日去函要求暫緩或否准最終核准。\nGENIUS Act 於 2027 年 1 月 18 日生效。FDIC 主席 Hill 已於 12 月 1 日眾議院聽證提出第 11(g) 條疑義，主張存款保險基金不應負擔無存保發行人之清理成本。",
+   "facts": [
+    "出席者包括 OCC 局長 Jonathan Gould、FDIC 主席 Travis Hill 及聯準會監理副主席 Michelle Bowman。",
+    "依報導引述 CoinGecko 資料，USD1 於 2026 年 11 月 28 日跌至約 0.939 美元，一小時內回升至 0.99 美元以上。",
+    "依報導，Gould 將 USD1 比擬為白牌產品，稱 OCC 於脫鉤後曾對發行機構進行檢查。",
+    "依 The Block 引述《華爾街日報》，阿布達比的 Sheikh Tahnoon 及共同投資人持有為申請執照而設立之控股公司 49% 股權。",
+    "依 The Block，預定下月接任委員會主席之 Warren 參議員質疑 Zachary Witkoff 之銀行經驗，並提出洗錢防制疑慮。",
+    "Gould 書面證詞稱 OCC 最終規則為支付穩定幣提供首個清楚可行之架構，另請國會明確 OCC 得於聯邦地區法院提起民事罰鍰訴訟，並通過 FIRM Act。"
+   ],
+   "issues": [
+    "附條件初步核准後，申請人關聯穩定幣之價格波動是否屬得撤銷核准之情事變更？",
+    "GENIUS Act 第 11(g) 條是否使 FDIC 負責清理無存款保險之國家銀行發行人，費用由何人負擔？"
+   ],
+   "holding": "・執照：Gould 對 USD1 脫鉤是否足以撤銷 World Liberty 之附條件核准，答稱其不認為如此。\n・準備資產：Gould 稱 USD1 之準備始終足供一比一贖回，發行人為受 OCC 監理之機構，並非執照申請人。\n・清理制度：Hill 書面證詞指法律就無存保發行人之清理與資金來源留下許多未解問題，請國會考慮技術性修正。\n・修法：Hagerty 表示將持續推動無黨派之技術性修正，未說明內容與時程。\n・量子風險：就後量子加密議題，Hill 認為轉換速度須大幅加快。",
+   "significance": "OCC 現階段未因 USD1 脫鉤改變對 World Liberty 之附條件核准，但民主黨預定下月接掌委員會，監督力道可能升高。後續應留意最終核准決定、Hagerty 之修正法案文本，以及 FDIC 是否於修法前自行訂定清理程序。",
+   "editorNote": "本網頁助理 註：聽證答詢內容依 The Block 及轉載報導，未能核對聽證逐字紀錄；OCC 新聞稿與 Gould 書面證詞均未提及 USD1 或信託執照。Hill 證詞內容係依報導轉述。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "信託執照",
+    "USD1",
+    "World Liberty Financial",
+    "OCC",
+    "FDIC",
+    "國會",
+    "美國"
+   ],
+   "related": [
+    "2026-12-01-fin-house-fsc-prudential-regulators-genius",
+    "2026-12-02-fin-occ-gould-usd1-issuer-review",
+    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter",
+    "2026-12-14-fin-occ-opens-genius-applications"
+   ],
+   "sources": [
+    {
+     "label": "Gould 參議院書面證詞全文（PDF）",
+     "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/9e8c4f55-36d4-4f48-9a08-bd9cef04c533/Gould-Testimony-12-15-26_4b3ad2cc-3aa9-4825-bd81-a9228433cf69.pdf",
+     "official": true
+    },
+    {
+     "label": "OCC 新聞稿（NR 2026-116）",
+     "url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-116.html",
+     "official": true
+    },
+    {
+     "label": "The Block 報導（World Liberty 執照答詢）",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+     "official": false
+    },
+    {
+     "label": "Cryptonews 轉載報導（Hagerty 修法）",
+     "url": "https://cryptonews.net/news/legal/33905734/",
+     "official": false
+    },
+    {
+     "label": "Cryptonews 轉載報導（USD1 準備答詢）",
+     "url": "https://cryptonews.net/news/legal/33905137/",
+     "official": false
+    },
+    {
+     "label": "CryptoBriefing 報導（FDIC 清理條文修正）",
+     "url": "https://cryptobriefing.com/fdic-hill-hagerty-genius-act-stablecoin-wind-down/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T07:31:50+08:00"
+  },
   {
    "id": "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
    "court": "BOE",
@@ -12757,7 +12913,8 @@
     "2026-10-26-fin-okxice-issuer-objections",
     "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml",
     "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
-    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking"
+    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
+    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action"
    ],
    "sources": [
     {
@@ -15260,7 +15417,8 @@
     "2026-11-30-fin-nydfs-fed-genius-state-return",
     "2026-12-02-fin-occ-gould-usd1-issuer-review",
     "2026-12-02-fin-fed-genius-proposal-comments-close",
-    "2026-12-10-fin-fdic-genius-act-final-rule"
+    "2026-12-10-fin-fdic-genius-act-final-rule",
+    "2026-12-15-fin-senate-banking-regulators-genius-wlf"
    ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 2,
@@ -15920,7 +16078,8 @@
    ],
    "related": [
     "2026-12-01-fin-house-fsc-prudential-regulators-genius",
-    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter"
+    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter",
+    "2026-12-15-fin-senate-banking-regulators-genius-wlf"
    ],
    "sources": [
     {
@@ -16527,7 +16686,8 @@
    ],
    "related": [
     "2026-11-23-fin-okxice-tsv-launches",
-    "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions"
+    "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
+    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action"
    ],
    "sources": [
     {
@@ -16789,7 +16949,8 @@
    ],
    "related": [
     "2026-12-02-fin-occ-gould-usd1-issuer-review",
-    "2026-12-05-fin-occ-payward-trust-bank-conditional"
+    "2026-12-05-fin-occ-payward-trust-bank-conditional",
+    "2026-12-15-fin-senate-banking-regulators-genius-wlf"
    ],
    "sources": [
     {
@@ -20043,7 +20204,8 @@
    ],
    "related": [
     "2026-12-08-fin-sec-broker-dealer-crypto-proposal",
-    "2026-12-08-fin-sec-abero-onchain-lending-remarks"
+    "2026-12-08-fin-sec-abero-onchain-lending-remarks",
+    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action"
    ],
    "sources": [
     {
@@ -20107,7 +20269,8 @@
    ],
    "related": [
     "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
-    "2026-12-11-fin-fdic-genius-final-rule-federal-register"
+    "2026-12-11-fin-fdic-genius-final-rule-federal-register",
+    "2026-12-15-fin-senate-banking-regulators-genius-wlf"
    ],
    "sources": [
     {
@@ -21062,7 +21225,7 @@
    "title": "參議院銀行委員會聯邦銀行監理機關監督聽證",
    "note": "依 CoinDesk 報導，美東時間 10 時（台北 12 月 15 日 23 時）；議程可能涉及 GENIUS Act 施行",
    "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-   "relatedId": "",
+   "relatedId": "2026-12-15-fin-senate-banking-regulators-genius-wlf",
    "caseId": "genius-act-implementation"
   },
   {
@@ -21116,7 +21279,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；OCC 自 12 月 14 日起受理發行人許可申請及既有發行人豁免請求；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定；2027 年 9 月 30 日首次收取穩定幣評費。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；OCC 自 12 月 14 日起受理發行人許可申請及既有發行人豁免請求；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定；2027 年 9 月 30 日首次收取穩定幣評費；依報導，Hagerty 參議員 12 月 15 日於參院聽證承諾推動技術性修正，內容與時程未定。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -21127,7 +21290,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。"
   },
   {
    "id": "icba-v-occ-trust-charters",
