@@ -1,13 +1,338 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-16T07:31:50+08:00",
-  "lastRunLocal": "2026-12-16 07:31",
+  "lastRun": "2026-12-16T23:30:59+08:00",
+  "lastRunLocal": "2026-12-16 23:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 2（監理指引 1、政策動態 1）"
+  "lastRunNote": "新增 5 則：美國 3（司法案件 2、政策動態 1）、歐盟 1（研究報告 1）、香港 1（政策動態 1）；部分官方網站本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-15-fin-amla-crypto-thematic-risk-report",
+   "court": "EU",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "outlet": "歐盟洗錢防制局（AMLA）",
+   "outletCode": "AMLA",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "歐盟洗錢防制局發布加密資產業主題式風險報告，指詐欺為最普遍威脅，會員國監理實務落差仍大",
+   "shortTitle": "歐盟 AMLA 發布加密業洗錢風險報告",
+   "point": "詐欺為最普遍威脅，各國監理落差大；提出五大重點並點名穩定幣與 DeFi",
+   "titleOriginal": "AMLA's 2026 Thematic Risk Report: ML/TF threats and vulnerabilities in the EU crypto-asset sector",
+   "caseRef": "",
+   "tldr": "歐盟新設的洗錢防制局盤點加密產業的洗錢風險，結論是：業者拿到執照只是起點，接下來要看內部控管是不是真的有效。報告說詐欺是最常見的問題，而各國監理做法差很多，跨國架構又讓情報支離破碎。報告本身是分析，不是新的法規。",
+   "memo": "歐盟洗錢防制局（AMLA）於 2026 年 12 月 15 日發布 2026 年主題式風險報告，評估歐盟加密資產業之洗錢及資恐風險。報告以對 37 個監理機關及 23 個金融情報中心之問卷為主要基礎，指出 MiCA 過渡期間於 2026 年 7 月 1 日屆滿後，監理重心應轉為檢視獲許可之加密資產服務提供者（CASP）是否具備有效之治理、作業能力及防制洗錢控制；詐欺為最普遍之威脅，各會員國監理實務差異顯著。報告並提出五項重點，包括以風險為本之監理、跨境活動透明度、區塊鏈分析能力、金融情報品質，以及對 DeFi、穩定幣與監理範圍外活動之前瞻監測。",
+   "context": "AMLA 依《歐盟洗錢防制局規則》（Regulation (EU) 2024/1620）設立，與《反洗錢規則》（AMLR，Regulation (EU) 2024/1624）及第六號反洗錢指令同屬歐盟 2024 年洗錢防制套案。\nMiCA（Regulation (EU) 2023/1114）給予既有業者之過渡期間於 2026 年 7 月 1 日結束，業者須取得 CASP 許可始得在歐盟提供服務。AMLA 已於 2026 年 6 月就過渡期結束之洗錢風險發布提示說明。",
+   "facts": [
+    "報告於 2026 年 12 月 15 日公布；問卷於 2026 年 1 月至 3 月進行，涵蓋 2024 年至 2025 年及 2026 年初，共 37 個監理機關及 23 個金融情報中心回覆。",
+    "截至 2026 年 7 月 1 日，27 個歐盟及歐洲經濟區國家共有 296 家獲許可 CASP；截至 12 月 3 日增至 415 家。",
+    "德國（60 家）、法國（31 家）、荷蘭（28 家）、馬爾他（22 家）及賽普勒斯（21 家）合計約占 55%。",
+    "截至 2026 年 7 月 1 日有 23 家電子貨幣代幣發行人，尚無獲許可之資產參考代幣發行人。",
+    "報告稱鏈上非法曝險大致平穩，惟 2026 年年中急遽上升。",
+    "依 RegReportingDesk 分析，穩定幣平均占已辨識非法曝險之 76%；EuReCA 資料庫所載 18 家加密業者中，17 家有客戶審查缺失。"
+   ],
+   "issues": [
+    "各會員國對同一部 MiCA 下之業者採取不同強度之防制洗錢監理，是否形成監理套利？",
+    "跨境架構、嵌套關係及第三國集團往來，應由何國監理機關掌握與負責？",
+    "DeFi 及未受許可穩定幣等監理範圍外之活動，應如何納入監測？"
+   ],
+   "holding": "・威脅：詐欺為最普遍之威脅，部分原因在於複雜手法難以偵測；不法分子並利用跨境架構、零碎情報、各國能力落差及技術依賴。\n・弱點：部分加密業者內部控制不足，加重洗錢及資恐曝險；金融情報中心難以將加密申報轉為可用情資。\n・重點一：落實以風險為本之監理，檢驗治理、客戶審查、交易監控及可疑交易申報之實效。\n・重點二：提升對跨境活動、第三國關係、嵌套安排及作業依賴之掌握。\n・重點三：強化區塊鏈分析能力，以及監理機關、金融情報中心與執法機關之合作。\n・重點四：提升加密相關金融情報品質，並對自動化流程保留人為監督。\n・重點五：前瞻監測 DeFi、穩定幣及監理範圍外之活動。",
+   "significance": "報告顯示歐盟監理重心由「有無許可」轉向「控制是否有效」，獲許可業者宜預期治理、跨境架構與申報品質之查核趨嚴。依 RegReportingDesk 分析，AMLR 於 2027 年 7 月 10 日適用後，業者辦理全機構風險評估時須考量 AMLA 之出版品。AMLA 另訂於 2027 年 1 月 13 日舉辦區塊鏈分析線上研討會，1 月 6 日截止報名。",
+   "editorNote": "本網頁助理 註：本網頁助理讀取 AMLA 官方頁面及報告執行摘要與前段原文，後續章節未逐字核對。穩定幣占比、EuReCA 數據及 AMLR 適用效果係引自 RegReportingDesk 之分析，未與報告原文核對。",
+   "tags": [
+    "洗錢防制",
+    "加密資產",
+    "穩定幣",
+    "DeFi",
+    "MiCA",
+    "AMLR",
+    "AMLA",
+    "歐盟"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "AMLA 官方頁面：加密資產業洗錢及資恐風險報告",
+     "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
+     "official": true
+    },
+    {
+     "label": "AMLA 主題式風險報告全文（PDF）",
+     "url": "https://www.amla.europa.eu/document/download/00d9be1c-3d28-4781-addc-9cb3cb8587c3_en?filename=AMLA%27s%202026%20Thematic%20Risk%20Report%20MLTF%20threats%20and%20vulnerabilities%20in%20the%20EU%20crypto-asset%20sector.pdf",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 分析",
+     "url": "https://www.regulationtomorrow.com/2026/12/amla-thematic-risk-report-ml-tf-threats-and-vulnerabilities-in-the-eu-crypto-asset-sector/",
+     "official": false
+    },
+    {
+     "label": "RegReportingDesk 分析",
+     "url": "https://regreportingdesk.com/amla-crypto-risk-report-casp-ml-tf-risk-assessment/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:30:59+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-hkex-hkma-ehkd-after-hours-margin",
+   "court": "HKMA",
+   "kind": "政策動態",
+   "caseId": "hk-stablecoin-tokenisation",
+   "jurisdiction": "香港",
+   "outlet": "Ledger Insights",
+   "outletCode": "LI",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "香港交易所與金管局推出批發層面數碼港元（e-HKD）支付方案，供期貨結算參與者於收市後交易時段繳付按金",
+   "shortTitle": "香港以數碼港元支付收市後衍生品按金",
+   "point": "結算參與者可於凌晨 1 時 30 分前繳付，經中銀香港、滙豐、渣打三家銀行辦理",
+   "titleOriginal": "HKEX goes live with wholesale CBDC for after hours derivatives margin",
+   "caseRef": "",
+   "tldr": "以前香港的期貨結算商若想在夜間時段多做交易，錢得在下午 3 點前先準備好。現在可以透過銀行，用央行發行的「批發型數碼港元」在晚間補繳按金，最晚到凌晨 1 點半。這種數碼港元只在機構間使用，一般民眾用不到，隔天也會換回一般港元。",
+   "memo": "依 Ledger Insights 及 Cointelegraph 2026 年 12 月 15 日報導，香港交易所與香港金融管理局於同日宣布推出批發層面數碼港元（e-HKD）支付方案，期貨結算所之合資格結算參與者得於收市後交易時段以 e-HKD 預繳按金，時限至凌晨 1 時 30 分；先前相關資金須於下午 3 時前到位。結算參與者不直接持有 e-HKD，而係指示中國銀行（香港）、滙豐或渣打等結算銀行代為持有並撥付予結算所；餘額於次一營業日轉回一般港元。香港交易所並規劃於 2027 年 3 月將收市後交易時段延長 75 分鐘至凌晨 4 時 15 分，尚待監管機構核准。",
+   "context": "金管局近年將 e-HKD 之發展重心置於批發用途，並以 Ensemble 項目推動代幣化存款與央行貨幣結算，2026 年 11 月亦推出 CMU 數碼資產平台。\n衍生品收市後交易時段通常已逾銀行付款系統之主要作業時間，結算所須事先收足按金，結算參與者之資金調度因此受限。",
+   "facts": [
+    "依報導，方案於 2026 年 12 月 15 日宣布推出。",
+    "適用對象為香港交易所旗下期貨結算所之合資格結算參與者。",
+    "繳付時限由下午 3 時放寬至凌晨 1 時 30 分。",
+    "三家結算銀行為中國銀行（香港）、滙豐及渣打；推出前已與相同銀行進行試行，依 Cointelegraph 報導包括真實價值交易。",
+    "依 Ledger Insights，e-HKD 餘額不計息，並於次一營業日轉回一般港元。"
+   ],
+   "issues": [
+    "以央行數位貨幣繳付按金，其結算最終性與法律性質應如何認定？",
+    "結算參與者僅透過結算銀行取得 e-HKD，銀行違約或作業中斷之風險如何分配？"
+   ],
+   "holding": "・用途：供結算參與者於收市後交易時段預繳按金，以支應以資本為基礎之持倉限額管理。\n・運作：結算參與者指示結算銀行持有 e-HKD 並撥付予結算所，自身不持有。\n・時限：可繳付至凌晨 1 時 30 分。\n・轉換：餘額於次一營業日轉回一般港元，期間不計息。\n・官方說法：依報導，金管局副總裁李達志表示方案為更能因應未來之金融生態奠定基礎；香港交易所營運總監表示可提升參與者管理交易與風險之彈性。",
+   "significance": "此為批發型央行數位貨幣在香港金融市場基礎設施之實際應用，有別於僅止於測試之項目。後續應留意 2027 年 3 月延長交易時段之核准、適用範圍是否擴及其他結算所或資產，以及與 Ensemble 代幣化存款之銜接。",
+   "editorNote": "本網頁助理 註：金管局新聞稿連結係由 Cointelegraph 報導取得，本次無法開啟核對，內容依兩則媒體報導整理；Ledger Insights 部分內容須付費，僅讀取公開段落。",
+   "tags": [
+    "CBDC",
+    "批發型 CBDC",
+    "數碼港元",
+    "衍生性商品",
+    "央行貨幣結算",
+    "香港金管局",
+    "香港"
+   ],
+   "related": [
+    "2026-11-02-fin-hkma-ensembletx-24-7-stablecoins",
+    "2026-11-25-fin-hkma-cmu-digital-asset-platform"
+   ],
+   "sources": [
+    {
+     "label": "香港金管局新聞稿（2026 年 12 月 15 日）",
+     "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261215-5/",
+     "official": true
+    },
+    {
+     "label": "Ledger Insights 報導",
+     "url": "https://www.ledgerinsights.com/hkex-goes-live-with-wholesale-cbdc-for-after-hours-derivatives-margin/",
+     "official": false
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:30:59+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-finra-nantx-onchain-nms-ats",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "Business Wire（Nant Global Finance 新聞稿）",
+   "outletCode": "BW",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "NantX 宣布獲 FINRA 核准營運以區塊鏈交割之上市股票另類交易系統，尚待 Form ATS-N 生效始得上線",
+   "shortTitle": "FINRA 核准 NantX 鏈上交割股票平台",
+   "point": "公司稱屬首例，須待向 SEC 申報之 Form ATS-N 生效，預計 2027 年第一季營運",
+   "titleOriginal": "Nant Global Finance Announces NantX, the First-Ever NMS ATS for Exchange-Listed Digital Asset Securities",
+   "caseRef": "",
+   "tldr": "美國券商 NantX 表示，自律機構 FINRA 已同意它經營一個用區塊鏈即時交割的股票交易平台，交易的是真正的上市公司股票，不是模擬價格的代幣。不過還有一關：要等向 SEC 提交的文件生效，才能開始營業，公司預計是 2027 年第一季。",
+   "memo": "依 Nant Global Finance 2026 年 12 月 15 日新聞稿，其旗下經 SEC 註冊之券商 NantX Global Capital, LLC 已獲美國金融業監管局（FINRA）核准，得就全國市場系統（NMS）證券於區塊鏈上營運另類交易系統（ATS）。該公司稱平台係於 Regulation NMS 架構內設計，交易標的為與傳統股份具相同 CUSIP 之實際股份，採預先注資及美元即時交割，並得透過直接登記系統（DRS）於傳統與數位形式間轉換。平台之上線以向 SEC 申報之 Form ATS-N 生效為條件，預計於 2027 年第一季開始營運；放空功能另待監理核准。",
+   "context": "美國券商經營另類交易系統須遵守 Regulation ATS；交易全國市場系統股票者，並應向 SEC 申報 Form ATS-N，於生效後始得營運。\nSEC 於 2026 年 9 月以創新豁免令附條件開放代幣化證券交易場所，OKXICE 依報導為首個依該豁免上線之平台；依新聞稿所述，NantX 則係循既有 ATS 途徑。",
+   "facts": [
+    "依新聞稿，NantX Global Capital, LLC 前身為 Arkonis Capital，為 SEC 註冊券商及 FINRA、SIPC 會員。",
+    "新聞稿未載明 FINRA 核准日期。",
+    "公司預計 2027 年第一季開始營運，並已開始受理發行公司申請。",
+    "依新聞稿，過戶代理機構 BlockAgent 及 Equity Stock Transfer 透過 DTCC 之直接登記系統辦理形式轉換。",
+    "放空須強制預先借券，且該功能尚待監理核准。"
+   ],
+   "issues": [
+    "鏈上即時交割與現行 T+1 市場並存時，最佳執行與流動性分割應如何處理？",
+    "循 Regulation ATS 與循創新豁免營運之代幣化股票場所，所受規範與投資人保護有何差異？"
+   ],
+   "holding": "・核准範圍：FINRA 核准其經營交易 NMS 證券之區塊鏈另類交易系統申請。\n・未完成條件：Form ATS-N 須生效始得上線。\n・交割：預先注資，以美元即時交割。\n・標的：實際股份而非衍生性或合成代幣，與傳統股份使用相同 CUSIP。\n・轉換：經 DRS 存入或提出，於傳統與數位形式間轉換。",
+   "significance": "若 Form ATS-N 生效，現行 Regulation ATS 及 Regulation NMS 架構即有可能直接容納鏈上股票交易，無須仰賴創新豁免。應留意 SEC 對 Form ATS-N 之處理、放空機制之核准，以及 SEC 研議中之代幣化證券規則。",
+   "editorNote": "本網頁助理 註：本則主要依公司新聞稿，「首例」為公司自稱；未取得 FINRA 或 SEC 之官方文件，FINRA 核准日期不明，故未填事件日期。",
+   "tags": [
+    "代幣化",
+    "代幣化股票",
+    "代幣化證券",
+    "Regulation ATS",
+    "FINRA",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-23-fin-okxice-tsv-launches",
+    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking"
+   ],
+   "sources": [
+    {
+     "label": "Nant Global Finance 新聞稿（Business Wire）",
+     "url": "https://www.businesswire.com/news/home/20261215640214/en/Nant-Global-Finance-Announces-NantX-the-First-Ever-NMS-ATS-for-Exchange-Listed-Digital-Asset-Securities",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/75197",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:30:59+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國內華達州",
+   "outlet": "DeFi Rate",
+   "outletCode": "DR",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "author": "",
+   "title": "第九巡迴上訴法院駁回 Kalshi 暫緩執行 Assad 案判決之聲請，內華達州得對運動事件合約採取執法行動",
+   "shortTitle": "第九巡迴拒絕暫緩 Kalshi 內華達案判決",
+   "point": "12 月 14 日裁定，州得於 Kalshi 向最高法院聲請調卷期間展開執法",
+   "titleOriginal": "Ninth Circuit Denies Kalshi's Request to Stay Assad Decision",
+   "caseRef": "",
+   "tldr": "Kalshi 在內華達州的官司輸了，想請法院先別讓判決生效，等它向最高法院上訴再說。第九巡迴上訴法院不同意，所以內華達州現在就可以開罰或採取其他行動。Kalshi 剩下的路主要是請最高法院受理。",
+   "memo": "依 DeFi Rate 及 ByteWire 報導，美國聯邦第九巡迴上訴法院於 2026 年 12 月 14 日駁回 Kalshi 於 KalshiEX v. Assad 案所提、於聲請最高法院調卷期間暫緩核發判決命令（mandate）之聲請。該院合議庭先前於 2026 年 8 月 28 日作成不利 Kalshi 之判決，並於 11 月 4 日駁回其重新審理聲請。Kalshi 主張暫緩不致對內華達州造成重大損害，因其已遵守州法院禁止於該州提供運動事件合約之命令。依報導，本裁定使內華達州官員得處以罰鍰或採取其他執法行動；Kalshi 仍得向聯邦最高法院聲請核發調卷令。",
+   "context": "第九巡迴合議庭 8 月 28 日判決維持解除對內華達州之初步禁制令，認運動事件合約實質上屬運動博弈，州得適用博弈法；第四、第六巡迴亦採不利 Kalshi 之見解，第三巡迴則支持業者，形成巡迴法院分歧。\n紐澤西州案之調卷聲請（No. 26-299）已繫屬最高法院，Kalshi 於 12 月 7 日主張最高法院此時介入為時過早。",
+   "facts": [
+    "依報導，裁定於 2026 年 12 月 14 日（星期一）作成。",
+    "依 ByteWire 報導，Kalshi 於 11 月 9 日提出暫緩聲請。",
+    "依 DeFi Rate，內華達州博弈管制局曾於 8 月主張 Kalshi 未遵守規定，先前並曾建議每日 12 萬美元罰款。",
+    "依 ByteWire 報導，裁定可能有助亞利桑那州推進對 Kalshi 之刑事追訴；該州檢察總長於 3 月提出 20 項罪名起訴，5 月遭聯邦法官以聯邦優先適用為由阻止。"
+   ],
+   "issues": [
+    "各巡迴法院對商品交易法是否優先於州博弈法見解分歧，最高法院是否受理？",
+    "CFTC 2027 年 2 月 8 日生效之事件合約規則，能否改變第九巡迴之判斷？"
+   ],
+   "holding": "・聲請：Kalshi 請求於向最高法院聲請調卷期間暫緩判決命令，以保全最後救濟途徑。\n・Kalshi 理由：其已遵守州法院命令，暫緩不致實質損害內華達州。\n・結果：第九巡迴駁回聲請。\n・效果：依報導，內華達州得採取罰鍰或其他執法行動，是否構成藐視法庭則由法院決定。",
+   "significance": "業者於第九巡迴轄區內持續提供運動事件合約之法律風險升高，爭議重心移往最高法院。應留意 Kalshi 是否於期限內聲請調卷或向最高法院聲請暫緩，以及亞利桑那、加州等轄區內各州之後續執法。",
+   "editorNote": "本網頁助理 註：未取得裁定原文，內容依媒體報導。調卷聲請期限兩則報導不一：ByteWire 稱為 2027 年 2 月 2 日，與自 11 月 4 日駁回重審起算 90 日相符；DeFi Rate 則稱尚有兩個多月。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "運動事件合約",
+    "聯邦優先適用",
+    "Kalshi",
+    "美國內華達州",
+    "美國"
+   ],
+   "related": [
+    "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+    "2026-12-15-fin-california-ag-kalshi-pi-motion"
+   ],
+   "sources": [
+    {
+     "label": "DeFi Rate 報導",
+     "url": "https://defirate.com/news/ninth-circuit-denies-mandate-stay-assad/",
+     "official": false
+    },
+    {
+     "label": "ByteWire 報導",
+     "url": "https://bytewire.news/ninth-circuit-denies-kalshi-stay-boosting-arizona-prosecution-prospects/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:30:59+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-california-ag-kalshi-pi-motion",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國加州",
+   "outlet": "加州檢察總長辦公室",
+   "outletCode": "CA-AG",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "加州檢察總長聲請初步禁制令，請求訴訟期間禁止 Kalshi 於加州提供運動事件合約",
+   "shortTitle": "加州聲請初步禁制令禁 Kalshi 運動合約",
+   "point": "12 月 15 日公布，依刑法第 337a 條及不正競爭法請求於訴訟期間停止運動下注",
+   "titleOriginal": "All (Illegal) Bets are Off! Attorney General Bonta Files Preliminary Injunction Against Kalshi",
+   "caseRef": "People v. KalshiEX LLC, No. 26CV029167（沙加緬度郡高等法院）",
+   "tldr": "加州 12 月初告了 Kalshi，現在進一步請法官在官司打完之前，就先禁止它讓加州人押注運動賽事。法官還沒有決定。",
+   "memo": "美國加州檢察總長 Rob Bonta 於 2026 年 12 月 15 日宣布，就對 Kalshi 之訴訟聲請初步禁制令，請求於訴訟進行期間禁止其於加州繼續經營州方所稱之非法運動博弈平台。依 MLQ 報導，本案為沙加緬度郡高等法院 People v. KalshiEX LLC（No. 26CV029167），聲請係以加州刑法第 337a 條（簿記、登錄運動下注及販售賭池份額）及不正競爭法為據，主張其事件合約與一般運動博彩業者之投注無從區別。法院尚未就聲請作成裁定。",
+   "context": "加州於 2026 年 12 月 2 日起訴 Kalshi，請求禁制令、返還消費者、民事罰款及沒收不法獲利。\n加州屬第九巡迴轄區，該巡迴法院於 Assad 案作成不利 Kalshi 之判決，並於 12 月 14 日駁回暫緩執行之聲請；同日麻薩諸塞州最高法院亦維持對 Kalshi 之初步禁制令。",
+   "facts": [
+    "檢察總長辦公室於 2026 年 12 月 15 日發布新聞稿；依 MLQ 報導，聲請文件日期為 12 月 11 日。",
+    "依 MLQ 報導，承審法官為 Richard C. Miadich。",
+    "依 MLQ 報導，聲請理由引用加州選民 2022 年否決擴大運動博弈之第 26 號及第 27 號提案。",
+    "新聞稿指該平台全天候提供運動事件合約，並提及青少年賭博增加之疑慮。"
+   ],
+   "issues": [
+    "運動事件合約是否構成加州刑法第 337a 條之簿記或受注行為？",
+    "CFTC 主張之專屬管轄是否排除州檢察總長依州法聲請禁制令？"
+   ],
+   "holding": "・請求：於訴訟期間禁止 KalshiEX LLC 及 Kalshi Inc. 允許加州境內任何人就運動賽事結果下注。\n・依據：依報導為刑法第 337a 條及不正競爭法。\n・州方主張：使用者須驗證所在地並存入資金，由 Kalshi 持有至賽事結算，與內華達州運動博彩並無區別。\n・援引 Assad 案：州方引用第九巡迴見解，主張運動下注即使改以其他名稱稱之，仍屬賭博。",
+   "significance": "加州為美國人口最多之州，若法院准許，將對 Kalshi 之運動合約業務造成重大影響。應留意聽審期日、Kalshi 是否聲請將案件移送聯邦法院，以及 CFTC 新規則於抗辯中之運用。",
+   "editorNote": "本網頁助理 註：檢察總長新聞稿未載案號、法院及聽審日，該等資訊引自 MLQ 報導。MLQ 稱公開文件之聽審日為空白，ByteWire 則轉述稱州方已預留 12 月 18 日聽審，未能以官方紀錄核對，故未列入行事曆。",
+   "tags": [
+    "預測市場",
+    "運動事件合約",
+    "Kalshi",
+    "州賭博法",
+    "聯邦優先",
+    "加州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-california-ag-sues-kalshi",
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay"
+   ],
+   "sources": [
+    {
+     "label": "加州檢察總長新聞稿（2026 年 12 月 15 日）",
+     "url": "https://oag.ca.gov/news/press-releases/all-illegal-bets-are-attorney-general-bonta-files-preliminary-injunction-against",
+     "official": true
+    },
+    {
+     "label": "MLQ 報導",
+     "url": "https://mlq.ai/news/california-asks-court-to-halt-kalshi-sports-bets-while-its-lawsuit-proceeds/",
+     "official": false
+    },
+    {
+     "label": "ByteWire 報導",
+     "url": "https://bytewire.news/ninth-circuit-denies-kalshi-stay-boosting-arizona-prosecution-prospects/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:30:59+08:00"
+  },
   {
    "id": "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
    "court": "SEC",
@@ -4991,7 +5316,8 @@
    ],
    "related": [
     "2026-10-23-fin-hsbc-redcoin-payme-launch",
-    "2026-11-16-fin-hkma-swift-ensemble-tokenised-deposits"
+    "2026-11-16-fin-hkma-swift-ensemble-tokenised-deposits",
+    "2026-12-15-fin-hkex-hkma-ehkd-after-hours-margin"
    ],
    "sources": [
     {
@@ -6306,7 +6632,8 @@
     "2026-11-04-fin-arkansas-ag-sues-kalshi",
     "2026-11-05-fin-cftc-impartial-access-geofencing",
     "2026-11-06-fin-blue-lake-rancheria-kalshi-injunction",
-    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee"
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
+    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay"
    ],
    "sources": [
     {
@@ -12914,7 +13241,8 @@
     "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml",
     "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
     "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
-    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action"
+    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
+    "2026-12-15-fin-finra-nantx-onchain-nms-ats"
    ],
    "sources": [
     {
@@ -13573,7 +13901,9 @@
     "香港金管局",
     "香港"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-fin-hkex-hkma-ehkd-after-hours-margin"
+   ],
    "sources": [
     {
      "label": "香港金管局新聞稿",
@@ -16554,7 +16884,8 @@
    ],
    "related": [
     "2026-12-03-fin-cftc-dco-customer-protection-nprm",
-    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee"
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
+    "2026-12-15-fin-california-ag-kalshi-pi-motion"
    ],
    "sources": [
     {
@@ -16687,7 +17018,8 @@
    "related": [
     "2026-11-23-fin-okxice-tsv-launches",
     "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
-    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action"
+    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
+    "2026-12-15-fin-finra-nantx-onchain-nms-ats"
    ],
    "sources": [
     {
@@ -17848,7 +18180,8 @@
    "related": [
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
-    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay"
    ],
    "sources": [
     {
@@ -20068,7 +20401,8 @@
    "related": [
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
-    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
+    "2026-12-15-fin-california-ag-kalshi-pi-motion"
    ],
    "sources": [
     {
@@ -21267,6 +21601,26 @@
    "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
    "relatedId": "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
    "caseId": "uk-cryptoasset-regime"
+  },
+  {
+   "id": "2027-01-13-eu-amla-blockchain-analytics-webinar",
+   "date": "2027-01-13",
+   "court": "EU",
+   "title": "AMLA 區塊鏈分析線上研討會",
+   "note": "歐洲中部時間 14:00 至 15:00，線上；1 月 6 日截止報名，由 AMLA 遴選參加者",
+   "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
+   "relatedId": "2026-12-15-fin-amla-crypto-thematic-risk-report",
+   "caseId": ""
+  },
+  {
+   "id": "2027-02-02-us-kalshi-assad-cert-deadline",
+   "date": "2027-02-02",
+   "court": "US",
+   "title": "KalshiEX v. Assad 案：Kalshi 向最高法院聲請調卷期限",
+   "note": "依 ByteWire 報導，並與 11 月 4 日駁回重審起算 90 日相符；期限得聲請延長",
+   "url": "https://bytewire.news/ninth-circuit-denies-kalshi-stay-boosting-arizona-prosecution-prospects/",
+   "relatedId": "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -21290,7 +21644,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -21367,7 +21721,7 @@
    "nameOriginal": "Hong Kong stablecoins and tokenised products",
    "caseRef": "Cap. 656",
    "summary": "香港依《穩定幣條例》核發穩定幣發行人牌照，證監會並開放代幣化基金於虛擬資產交易平台次級交易。",
-   "status": "《2026年虛擬資產服務法例（修訂）條例草案》12 月 2 日提交立法會首讀並動議二讀，將虛擬資產交易、意見、管理及託管納入證監會發牌，生效日待憲報公告；金管局 11 月 25 日推出 CMU 數碼資產平台，並推進 EnsembleTX 代幣化存款 24/7 交易及與 Swift 之跨境支付研究。"
+   "status": "《2026年虛擬資產服務法例（修訂）條例草案》12 月 2 日提交立法會首讀並動議二讀，將虛擬資產交易、意見、管理及託管納入證監會發牌，生效日待憲報公告；金管局 11 月 25 日推出 CMU 數碼資產平台，並推進 EnsembleTX 代幣化存款 24/7 交易及與 Swift 之跨境支付研究。香港交易所與金管局 12 月 15 日依報導推出批發層面數碼港元支付方案，供收市後衍生品交易繳付按金。"
   },
   {
    "id": "taiwan-vasp-act",
@@ -21411,7 +21765,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。"
   },
   {
    "id": "kr-tokenised-securities",
