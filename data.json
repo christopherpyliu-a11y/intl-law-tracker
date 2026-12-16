@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-16T23:09:06+08:00",
-  "lastRunLocal": "2026-12-16 23:09",
+  "lastRun": "2026-12-17T07:00:37+08:00",
+  "lastRunLocal": "2026-12-17 07:00",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 6 則：ECtHR 4（含補登 2）、ICJ 1（補登）、EJIL 評論 1；部分法院官網及 Opinio Juris 當日文章無法讀取"
+  "lastRunNote": "新增 3 則：ICC 1、ICJ 1、Opinio Juris 評論 1；部分法院官網及部落格頁面無法讀取"
  },
  "items": [
   {
@@ -6169,7 +6169,8 @@
    "addedAt": "2026-11-06T07:04:31+08:00",
    "related": [
     "2026-11-05-icc-duterte-rule68-tenth-application",
-    "2026-11-08-icc-duterte-defence-oppose-p1400"
+    "2026-11-08-icc-duterte-defence-oppose-p1400",
+    "2026-12-17-icc-duterte-email-decisions-unsealed"
    ]
   },
   {
@@ -10887,7 +10888,8 @@
    "related": [
     "2026-11-21-icc-duterte-defence-oppose-p0002",
     "2026-11-25-other-ph-sc-duterte-habeas-moot",
-    "2026-12-04-icc-duterte-ressa-alston-testimony"
+    "2026-12-04-icc-duterte-ressa-alston-testimony",
+    "2026-12-17-icc-duterte-email-decisions-unsealed"
    ]
   },
   {
@@ -12081,7 +12083,8 @@
     "2026-12-04-icc-duterte-ressa-alston-testimony",
     "2026-12-05-icc-duterte-defence-ressa-expert",
     "2026-12-08-icc-duterte-ressa-expert-ruling",
-    "2026-12-09-icc-duterte-iglesias-ends-lerma"
+    "2026-12-09-icc-duterte-iglesias-ends-lerma",
+    "2026-12-17-icc-duterte-email-decisions-unsealed"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -14187,7 +14190,10 @@
      "official": false
     }
    ],
-   "addedAt": "2026-12-15T23:04:18+08:00"
+   "addedAt": "2026-12-15T23:04:18+08:00",
+   "related": [
+    "2026-12-16-oj-propaganda-aggression-evidence"
+   ]
   },
   {
    "id": "2026-12-16-ecthr-cavallotti-macagnino-gc-hearing",
@@ -14557,6 +14563,196 @@
     }
    ],
    "addedAt": "2026-12-16T23:09:06+08:00"
+  },
+  {
+   "id": "2026-12-17-icc-duterte-email-decisions-unsealed",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-15",
+   "importance": 1,
+   "title": "杜特蒂案：國際刑事法院書記官處公開 50 份電子郵件附件，揭露審判分庭 9 月至 11 月間的程序指示，包括不准由律師代被告答辯",
+   "shortTitle": "杜特蒂案：分庭電郵裁示對外公開",
+   "point": "分庭准被告坐著聽取罪名，但依規約第 64 條要求親自答辯，不得由律師代為",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Registry report on email decisions of Trial Chamber III (50 annexes)",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "開審前後，法官有不少程序指示是用電子郵件下達的。法院書記官處把 9 月到 11 月的這些往來整理後公開，外界才知道：辯方曾想讓律師代替杜特蒂認罪或否認，法官沒有同意；檢方也把八名證人改為主要使用先前錄下的證詞，省下約 20 小時。",
+   "memo": "國際刑事法院書記官處於 2026 年 12 月 15 日就檢察官訴杜特蒂案公布報告及 50 份附件，彙整第三審判分庭於同年 9 月 1 日至 11 月 30 日間以電子郵件下達之指示及裁示。依報導，分庭准許被告於朗讀罪名時就坐，惟依羅馬規約第 64 條第 8 項第 a 款，駁回由辯護人代為答辯之請求；附件並顯示檢方將八名證人改依程序及證據規則第 68 條第 3 項提出先前錄製證詞，其中七名之聲請仍未公開。審判將於 2027 年 1 月 12 日續行。",
+   "context": "杜特蒂案審判於 2026 年 11 月 30 日開始，被告否認三項罪名（見本站前則）。審判前的準備期間，分庭與檢方、辯方、被害人共同法律代理人及書記官處常以電子郵件處理程序事項，外界無從得知。\n分庭指示書記官處將電子郵件裁示同時提出公開版與保密版，本次報告即依此指示公布；人員姓名與郵件地址已遮蔽。",
+   "facts": [
+    "11 月 27 日（開審前三日），辯方詢問被告可否在朗讀罪名時坐著，以及可否由律師代為答辯。",
+    "檢方資深出庭律師 Julian Nicholls 原擬讓學者 Sol Iglesias（P-1400）完整當庭作證，其後與另外七名證人（P-1198、P-1209、P-1210、P-1237、P-1304、P-1340、P-1341）一併改依規則第 68 條第 3 項處理；檢方稱可減少約 20 小時，逾原請求 193 小時的一成。",
+    "分庭於 11 月 20 日就 P-1400 的聲請作成裁定，至 12 月 10 日始公開；她已於 12 月 7 日作證。其餘七人的聲請仍未公開。",
+    "11 月 9 日，辯方表示無法在檢方所擬時程內回應 34 名預定 2027 年出庭證人的第 68 條第 3 項聲請，請求另定回應方式。",
+    "11 月 16 日曾舉行不公開狀態會議，被告得不出席。",
+    "辯方詢問首席律師 Peter Haynes 可否參加法院公共資訊單位的媒體活動，分庭准許，但限於一般背景，不得涉及審判實體事項。"
+   ],
+   "issues": [
+    "被告的答辯可否由辯護人代為（羅馬規約第 64 條第 8 項第 a 款）",
+    "以先前錄製證詞取代大部分主詰問的範圍及辯方回應期間（程序及證據規則第 68 條第 3 項）",
+    "以電子郵件下達的裁示應如何公開，以兼顧審判公開與證人保護"
+   ],
+   "holding": "・答辯方式：分庭准許被告就坐聽取罪名，但期待被告本人答辯；被告須起立、確認瞭解罪名後親自表示。\n・證人身分：檢方請求在 P-1400 抵達荷蘭前對其身分保密；分庭命檢方在其作證後二日內提出遮蔽較少的聲請版本。\n・專家 P-1071 與 P-1078：檢方第十一件同類聲請表示兩人不會重複作證，合計證詞預計不超過三至四小時。\n・保護措施：書記官處應每三個月就菲律賓的安全與政治情勢提出報告，重大發展應儘速通報，以協助分庭審酌保護聲請。",
+   "significance": "附件說明檢方如何壓縮審判時數，也顯示辯方對 2027 年大批證人聲請的回應時間已有爭執。法院自 12 月 18 日起冬季休庭，審判於 2027 年 1 月 12 日續行。",
+   "editorNote": "本網頁助理 註：本則僅依 GMA News 2026 年 12 月 17 日報導撰寫，未能取得書記官處報告及附件原文；報導未載文件編號及法官姓名，「第三審判分庭」依報導所稱。titleOriginal 為本網頁助理依報導內容擬定的描述，並非文件正式名稱。報導未說明辯方回應期間之請求結果。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "先前錄製證詞",
+    "規則第68條",
+    "審判程序",
+    "第64條"
+   ],
+   "sources": [
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012894/unsealed-icc-emails-shed-light-on-behind-the-scenes-rulings-in-rodrigo-duterte-trial/story/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-08-icc-duterte-p1400-iglesias",
+    "2026-11-30-icc-duterte-trial-opens",
+    "2026-11-05-icc-duterte-expert-reports-rule68-3"
+   ],
+   "addedAt": "2026-12-17T07:00:37+08:00"
+  },
+  {
+   "id": "2026-12-15-icj-guatemala-belize-hearings",
+   "court": "ICJ",
+   "kind": "程序進展",
+   "caseId": "guatemala-belize",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "title": "瓜地馬拉與貝里斯領土爭端：國際法院言詞辯論據報訂於 2027 年 2 月 22 日至 26 日，兩國擬於 1 月先在美洲國家組織會談",
+   "shortTitle": "瓜貝領土案預定 2 月底言詞辯論",
+   "point": "貝里斯接受美洲國家組織邀請，擬 1 月 19 日先與瓜國會談界河協調與判決後安排",
+   "titleOriginal": "Guatemala's Territorial, Insular and Maritime Claim (Guatemala/Belize)",
+   "caseRef": "General List No. 177",
+   "tldr": "瓜地馬拉長期主張對貝里斯的領土、島嶼和海域有權利，兩國都經公民投票同意交給國際法院裁判。開庭據報訂在明年 2 月底。由於兩國軍方近來在界河一帶發生摩擦，雙方準備 1 月先在美洲國家組織安排下見面，談怎麼避免衝突，以及判決後怎麼辦。",
+   "memo": "國際法院審理中之瓜地馬拉領土、島嶼及海域主張案（瓜地馬拉／貝里斯，總表第 177 號），據報導將於 2027 年 2 月 22 日至 26 日進行言詞辯論。貝里斯外交部長 Francis Fonseca 於 2026 年 12 月 15 日前後表示，該國已接受美洲國家組織邀請，將與瓜地馬拉於 2027 年 1 月舉行特別會議，該組織提議 1 月 19 日於華盛頓召開，議程包括薩爾斯通河之協調機制及判決後該組織之角色。該案係依 2008 年特別協定及 2015 年議定書提交，判決日期尚未公布。",
+   "context": "兩國於 2008 年 12 月 8 日在美洲國家組織簽署特別協定，2015 年 5 月 25 日以議定書修正，約定將瓜地馬拉的主張提交國際法院。瓜地馬拉於 2018 年 4 月 15 日、貝里斯於 2019 年 5 月 8 日先後以公民投票同意，法院於 2019 年 6 月受理。\n美洲國家組織自 2000 年起協助兩國維持對話，並在鄰接區設有辦事處，協助查證事件。\n另有貝里斯訴宏都拉斯的薩波迪拉礁島主權案，瓜地馬拉於 2026 年 3 月獲准以非當事國身分參加，據報言詞辯論訂於 2027 年 3 月 1 日至 5 日。",
+   "facts": [
+    "據報導，瓜地馬拉外交部於 2026 年 9 月 17 日公告，言詞辯論訂於 2027 年 2 月 22 日至 26 日。",
+    "2026 年 11 月，薩爾斯通島附近發生對峙：貝里斯指兩艘瓜地馬拉軍用船艇進入其水域並接近貝里斯國防軍巡邏隊，意在威嚇；巡邏隊安全返回，貝里斯增派船艇，並表示將提出正式抗議。",
+    "12 月 1 日，美洲國家組織秘書長 Albert Ramdin 與貝里斯外長 Fonseca 會面，其後並訪問瓜地馬拉。",
+    "12 月 15 日，貝里斯媒體報導該國已接受 1 月會談邀請，與會者包括兩國及一組「友好國家」。"
+   ],
+   "issues": [
+    "瓜地馬拉對貝里斯之領土與島嶼，及相關海域的主張有無法律依據",
+    "兩國各自的權利範圍與疆界為何",
+    "判決作成前，界河地區的軍事活動應如何協調"
+   ],
+   "holding": "法院尚未作成實體判斷。\n・貝里斯外長表示，雙方須為判決之後預作準備，並對瓜地馬拉就邊界軍事活動的說法表示不滿。\n・美洲國家組織秘書長對雙方公開言詞升溫表示關切。\n・所查報導未載瓜地馬拉對 1 月會談的正式回應。",
+   "significance": "言詞辯論結束後法院將進入評議，判決日期未公布。1 月會談若成局，將同時處理判決前的界河管理與判決後的履行安排。",
+   "editorNote": "本網頁助理 註：2 月 22 日至 26 日的庭期出自 Love FM 報導及民間網站轉述的瓜地馬拉外交部公告；國際法院首頁 12 月 16 日的版本仍顯示目前未排定公開庭，尚未見法院公告，請以法院公告為準。1 月 19 日及華盛頓為美洲國家組織的提議，Greater Belize 報導為既定日期，Love FM 則稱確切日期與地點尚未公布。11 月對峙的經過為貝里斯單方說法，報導未載確切日期。爭點係本網頁助理依次級來源對特別協定的轉述整理，未能讀取協定原文。",
+   "tags": [
+    "國際法院",
+    "瓜地馬拉",
+    "貝里斯",
+    "領土主權",
+    "海域劃界",
+    "特別協定",
+    "言詞辯論",
+    "美洲國家組織"
+   ],
+   "sources": [
+    {
+     "label": "國際法院案件文件頁（特別協定及議定書）",
+     "url": "https://www.icj-cij.org/case/177/institution-proceedings",
+     "official": true
+    },
+    {
+     "label": "Love FM 報導（1 月會談）",
+     "url": "https://lovefm.com/belize-accepts-oas-invitation-for-january-talks-with-guatemala/",
+     "official": false
+    },
+    {
+     "label": "Greater Belize 報導（1 月會談）",
+     "url": "https://www.greaterbelize.com/belize-guatemala-to-meet-ahead-of-icj-hearing/",
+     "official": false
+    },
+    {
+     "label": "Love FM 報導（庭期與薩爾斯通對峙）",
+     "url": "https://lovefm.com/minister-of-foreign-affairs-meets-with-oas-chief-over-sarstoon-tensions-and-icj-case/",
+     "official": false
+    },
+    {
+     "label": "Living in Guatemala 背景整理（庭期公告）",
+     "url": "https://livinginguatemala.com/guides/is-belize-part-of-guatemala/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:00:37+08:00"
+  },
+  {
+   "id": "2026-12-16-oj-propaganda-aggression-evidence",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Anna Vyshniakova（國際刑事律師，LingvaLexa 創辦人暨負責人）",
+   "title": "Opinio Juris 戰爭宣傳專題續篇：作者主張追訴侵略宣傳應查明整個體系，並指出烏克蘭侵略罪特別法庭規約未列幫助犯的缺口",
+   "shortTitle": "侵略宣傳的追訴與特別法庭缺口",
+   "point": "作者指出特別法庭規約第 4 條未列幫助犯，主張可由烏克蘭國內法院追訴補足",
+   "titleOriginal": "Symposium on Propaganda for War: Beyond the Talking Heads - Building Evidence of Propaganda-Related Crimes as a Coordinated System",
+   "caseRef": "",
+   "tldr": "追究戰爭宣傳時，大家多半只看到電視上的名嘴。作者認為，真正該查的是背後下令、出錢、協調的人。她也指出，為追訴俄羅斯侵略而設的特別法庭，規約沒有寫到「幫助犯」，可能難以處罰宣傳體系的主事者，建議由烏克蘭法院補上。",
+   "memo": "Anna Vyshniakova 於 Opinio Juris 撰文主張，與侵略相關之宣傳應作為協調運作之體系加以調查，蒐集足以連結決策、出資、協調及技術支援各層級人員與基礎犯罪之證據，而非僅追訴公開發言者。作者指出，烏克蘭侵略罪特別法庭規約第 4 條第 1 項涵蓋計畫、教唆、命令及實行，惟未列幫助犯，對宣傳主事者之追訴恐有不足，爰建議由烏克蘭國內法院以幫助侵略罪追訴，以資補充。",
+   "context": "本文是 Opinio Juris 戰爭宣傳專題的一篇，前幾篇討論公民與政治權利國際公約第 20 條第 1 項的適用時間與普遍管轄（見本站 12 月 15 日一則）。\n烏克蘭與歐洲理事會於 2025 年 6 月 25 日簽署協定，設立烏克蘭侵略罪特別法庭。",
+   "facts": [
+    "作者將國家宣傳體系分為五層：政治戰略、中央管理、組織協調、實際執行，以及技術與支援。",
+    "LingvaLexa 與烏克蘭檢察總長辦公室及一名社會心理學者合作，訪談 1,060 名俄羅斯戰俘；較相信宣傳者認為入侵完全正當的比例約為其他人的六倍（13% 對 2%）。作者稱訪談遵循刑事訴訟法及日內瓦第三公約。",
+    "烏克蘭刑法設有侵略戰爭宣傳（第 436 條）、煽動種族滅絕（第 442 條第 2 項）及侵略（第 437 條）等罪。"
+   ],
+   "issues": [
+    "宣傳體系中的上層人員如何與侵略等基礎犯罪建立刑事連結",
+    "烏克蘭侵略罪特別法庭規約第 4 條第 1 項未列幫助犯的影響",
+    "對大眾具思想影響力的人，能否成為侵略罪的行為人"
+   ],
+   "holding": "・歷史先例：紐倫堡法庭就煽動行為以迫害定罪 Streicher；盧安達國際刑事法庭曾就煽動種族滅絕定罪，但在媒體案中，上訴分庭對媒體主管僅維持上級責任部分，並撤銷共謀定罪。作者據此認為須有更完整的連結證據。\n・國內法：烏克蘭最高法院 2024 年 2 月判決認為，能以大眾影響塑造國家意識形態的人，也可能犯侵略罪。\n・特別法庭：規約列舉的參與形式不含幫助犯，使宣傳主事者較難納入；作者建議以國內的幫助侵略罪追訴替代。\n・證據方法：內容重複本身不足以證明協調，但敘事反覆依序出現並同步散布，可用來區分有組織的行動與各自表述；作者團隊正開發人工智慧輔助分析工具。",
+   "significance": "作者強調，重建整個宣傳體系是為了使歸責更精確，而不是擴大處罰範圍。若特別法庭開始運作，其規約缺口如何由國內法院補足，將影響侵略罪追訴的分工。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則依 Vyshniakova 一文撰寫；同專題同日另有兩篇談兒童軍事化灌輸的文章，本網頁助理無法讀取、未摘要，僅列為來源。作者為文中所介紹研究與分析工具之機構負責人，讀者宜留意其立場。",
+   "tags": [
+    "戰爭宣傳",
+    "侵略",
+    "侵略罪",
+    "烏克蘭侵略罪特別法庭",
+    "烏克蘭",
+    "俄羅斯",
+    "種族滅絕",
+    "證據"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-beyond-the-talking-heads-building-evidence-of-propaganda-related-crimes-as-a-coordinated-system/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（兒童與宣傳，12 月 16 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-a-view-from-ukraine-how-propaganda-turns-children-into-soldiers/",
+     "official": false
+    },
+    {
+     "label": "Opinio Juris 原文（軍事化灌輸，12 月 16 日，未摘要）",
+     "url": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-caging-minds-militarised-indoctrination-as-a-legal-wrong/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-15-oj-propaganda-for-war"
+   ],
+   "addedAt": "2026-12-17T07:00:37+08:00"
   }
  ],
  "agenda": [
@@ -14933,6 +15129,46 @@
    "url": "https://www.icj-cij.org/case/164",
    "relatedId": "2026-11-16-icj-iranian-assets-time-limits",
    "caseId": "certain-iranian-assets"
+  },
+  {
+   "id": "2027-02-22-icj-guatemala-belize-hearing",
+   "date": "2027-02-22",
+   "court": "ICJ",
+   "title": "瓜地馬拉／貝里斯領土、島嶼及海域主張案：言詞辯論（據報 2 月 22–26 日）",
+   "note": "海牙和平宮；日期依報導，尚未見法院公告",
+   "url": "https://www.icj-cij.org/case/177/institution-proceedings",
+   "relatedId": "2026-12-15-icj-guatemala-belize-hearings",
+   "caseId": "guatemala-belize"
+  },
+  {
+   "id": "2027-01-19-other-oas-belize-guatemala",
+   "date": "2027-01-19",
+   "court": "OTHER",
+   "title": "美洲國家組織提議之貝里斯與瓜地馬拉特別會議",
+   "note": "華盛頓（提議日期與地點，尚待確認）",
+   "url": "https://lovefm.com/belize-accepts-oas-invitation-for-january-talks-with-guatemala/",
+   "relatedId": "2026-12-15-icj-guatemala-belize-hearings",
+   "caseId": "guatemala-belize"
+  },
+  {
+   "id": "2027-03-24-ecthr-banca-sistema-gc",
+   "date": "2027-03-24",
+   "court": "ECtHR",
+   "title": "Banca Sistema 訴義大利：大法庭言詞辯論",
+   "note": "當地時間 9:15，史特拉斯堡；申請案號 37249/24；日期以法院公告為準",
+   "url": "https://www.echr.coe.int/calendar-of-hearings",
+   "relatedId": "2026-11-02-ecthr-banca-sistema-gc-referral",
+   "caseId": "ecthr-banca-sistema"
+  },
+  {
+   "id": "2027-02-09-ecthr-liechtenstein-czech",
+   "date": "2027-02-09",
+   "court": "ECtHR",
+   "title": "列支敦斯登訴捷克（國家間案件）：小法庭言詞辯論",
+   "note": "當地時間 9:00，史特拉斯堡；申請案號 35738/20；日期以法院公告為準",
+   "url": "https://www.echr.coe.int/calendar-of-hearings",
+   "relatedId": "",
+   "caseId": ""
   }
  ],
  "archives": [],
@@ -15188,7 +15424,7 @@
    "nameOriginal": "Banca Sistema S.p.A. v. Italy",
    "caseRef": "37249/24",
    "summary": "債權人對宣告財政破產之 Cosenza 市取得的確定支付命令長年無法執行，是否違反第 6 條第 1 項及第 1 議定書第 1 條。",
-   "status": "小法庭 2026 年 7 月 16 日認定違反，移送大法庭請求已於 11 月初受理，辯論日期未定。"
+   "status": "小法庭 2026 年 7 月 16 日認定違反，移送大法庭請求已於 11 月初受理，大法庭排定於 2027 年 3 月 24 日言詞辯論。"
   },
   {
    "id": "icc-harun",
@@ -15244,6 +15480,17 @@
    "caseRef": "61799/15, 62690/15; 29614/16 等",
    "summary": "申訴人爭執義大利不以刑事定罪為前提的預防性沒收制度是否符合歐洲人權公約。",
    "status": "大法庭排定於 2026 年 12 月 16 日言詞辯論，判決日期未定。"
+  },
+  {
+   "id": "guatemala-belize",
+   "type": "案件",
+   "court": "ICJ",
+   "forum": "國際法院",
+   "name": "瓜地馬拉與貝里斯領土、島嶼及海域主張案",
+   "nameOriginal": "Guatemala's Territorial, Insular and Maritime Claim (Guatemala/Belize)",
+   "caseRef": "General List No. 177",
+   "summary": "兩國依 2008 年特別協定及 2015 年議定書，請求國際法院裁判瓜地馬拉對貝里斯領土、島嶼及海域的主張。",
+   "status": "據報言詞辯論訂於 2027 年 2 月 22 日至 26 日，尚未見法院公告；兩國擬於 1 月先在美洲國家組織會談。"
   }
  ]
 }
