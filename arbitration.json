@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-16T07:03:16+08:00",
-  "lastRunLocal": "2026-12-16 07:03",
+  "lastRun": "2026-12-16T23:04:19+08:00",
+  "lastRunLocal": "2026-12-16 23:04",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 9 則：商務仲裁 5（立法 1、案件動態 1、評論 3）、投資仲裁 4（仲裁判斷 2、機構 1、案件動態 1）；部分來源網站無法開啟",
+  "lastRunNote": "新增 6 則：商務仲裁 3（法院裁判 2、評論 1）、投資仲裁 3（法院裁判 1、案件動態 2）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -2200,7 +2200,8 @@
    "related": [
     "2026-10-22-arb-dj-devas-nyc-state-immunity",
     "2026-10-23-arb-brussels-rreef-spain-eurocontrol-attachment-lifted",
-    "2026-11-05-arb-eon-spain-ddc-enforcement-petition"
+    "2026-11-05-arb-eon-spain-ddc-enforcement-petition",
+    "2026-12-15-arb-sicc-conocophillips-v-venezuela-denunciation"
    ],
    "sources": [
     {
@@ -5237,7 +5238,9 @@
     "英國仲裁法第69條",
     "海事保險"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-arb-dj-prestige-third-party-damages"
+   ],
    "sources": [
     {
      "label": "英國最高法院判決",
@@ -6228,7 +6231,8 @@
     "馬來西亞"
    ],
    "related": [
-    "2026-10-28-arb-insc-royal-construction-execution"
+    "2026-10-28-arb-insc-royal-construction-execution",
+    "2026-12-11-arb-delhi-hc-vedanta-rajasthan-award-set-aside"
    ],
    "sources": [
     {
@@ -9789,7 +9793,9 @@
     "機場特許",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-arb-sicc-conocophillips-v-venezuela-denunciation"
+   ],
    "sources": [
     {
      "label": "ICSID 案件頁",
@@ -12714,6 +12720,412 @@
     }
    ],
    "addedAt": "2026-12-15T23:12:35+08:00"
+  },
+  {
+   "id": "2026-12-15-arb-sicc-conocophillips-v-venezuela-denunciation",
+   "court": "COURT",
+   "field": "investment",
+   "kind": "法院裁判",
+   "caseId": "conocophillips-v-venezuela",
+   "jurisdiction": "新加坡",
+   "outlet": "新加坡國際商事法庭",
+   "outletCode": "SICC",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-04",
+   "importance": 3,
+   "author": "",
+   "title": "新加坡國際商事法庭：委內瑞拉退出 ICSID 公約，不影響其就退約前已同意之仲裁負擔的承認與執行義務，ConocoPhillips 判斷的登記維持",
+   "shortTitle": "委內瑞拉退出 ICSID，仍不得主張豁免",
+   "point": "公約第 72 條保留退約前同意所生義務，ConocoPhillips 判斷維持登記",
+   "titleOriginal": "ConocoPhillips Petrozuata B.V. and others v Bolivarian Republic of Venezuela [2026] SGHC(I) 27",
+   "caseRef": "[2026] SGHC(I) 27；SIC/OA 22/2026；HC/SUM 1027/2026；ICSID Case No. ARB/07/30",
+   "tldr": "ConocoPhillips 的荷蘭子公司在 ICSID 告贏委內瑞拉，並到新加坡登記判斷。委內瑞拉說自己 2012 年就退出 ICSID 公約，所以可以主張國家豁免。法院不接受：仲裁在退約前就開始了，由此產生的義務不會因退約而消失。",
+   "memo": "新加坡國際商事法庭於 2026 年 12 月 4 日就 ConocoPhillips Petrozuata B.V. v Venezuela 案（[2026] SGHC(I) 27）駁回委內瑞拉撤銷仲裁判斷登記命令之聲請，認定《ICSID 公約》第 72 條所保留「因同意中心管轄所生」之權利義務，包括第 53 條及第 54 條之遵守、承認與執行義務，不因退約而消滅；委內瑞拉加入公約仍構成新加坡《國家豁免法》第 4 條第 2 項之事先書面協議，不得主張管轄豁免。法院並認登記法院不得審查 ICSID 撤銷程序是否公正。",
+   "context": "ConocoPhillips 的荷蘭子公司依 1991 年荷蘭與委內瑞拉投資協定，於 2007 年 11 月 2 日提起 ICSID 仲裁，同年 12 月 13 日登記。委內瑞拉於 2012 年 1 月 24 日通知退出 ICSID 公約，同年 7 月 25 日生效。\n仲裁庭於 2019 年 3 月 8 日作成終局判斷，命委內瑞拉負責；撤銷委員會於 2025 年 1 月 22 日駁回委內瑞拉的撤銷聲請。\n新加坡上訴法院於 2026 年 10 月在 NextEra 訴西班牙案（[2026] SGCA 43）認定，加入 ICSID 公約即屬事先書面接受管轄。本案進一步處理「已退約的國家」是否仍受同一結論拘束。",
+   "facts": [
+    "2025 年 3 月 6 日，申請人依新加坡《仲裁（國際投資爭端）法》第 4 條聲請登記仲裁判斷，次日取得登記命令。",
+    "委內瑞拉於 2026 年 4 月 2 日聲請撤銷登記命令；案件於同年 5 月 8 日移送國際商事法庭，由 Andre Maniam、James Allsop 及 David W. Rivkin 三位法官審理。",
+    "撤銷程序中，一名委員在另案受任為申請人律師之共同代理人，經揭露後辭任；委內瑞拉聲請其餘兩名委員迴避，亦在 ICSID 內部遭駁回。",
+    "委內瑞拉承認仲裁判斷與撤銷決定仍然有效，也承認新加坡仍有承認與執行義務，但主張自己已不再接受外國法院管轄。"
+   ],
+   "issues": [
+    "ICSID 公約第 71 條、第 72 條：退約後，第 53 條與第 54 條之義務是否仍拘束退約國。",
+    "新加坡國家豁免法第 4 條：加入公約所生之「事先書面協議」是否因退約而失效。",
+    "登記法院可否以撤銷程序違反自然正義，或登記聲請時未揭露重要事實為由，撤銷登記命令。"
+   ],
+   "holding": "・第 72 條的「因同意中心管轄所生」範圍廣於第 25 條的同意本身，涵蓋就該仲裁所生之第 53 條、第 54 條義務。本案的同意在 2007 年 11 月即已完成，早於退約。\n・這項解讀符合《維也納條約法公約》第 31 條的善意與目的解釋。第 54 條義務及於所有締約國，不因判斷債務國退約而免除。\n・退約改變了互惠關係，但沒有使其消滅：委內瑞拉仍可請求他國執行對其有利的判斷，也須承受對其不利判斷的執行。若容許以豁免阻擋，將形成兩套無法調和的制度。\n・因此國家豁免法第 4 條的接受管轄例外成立；第 11 條仲裁例外無須判斷。\n・ICSID 制度自成體系，登記法院不得重審管轄權、實體，或撤銷程序的公正性。委員利益衝突問題已在 ICSID 內部處理，不得在登記階段再爭執，也不構成聲請人應揭露之重要事實。\n・主文：駁回委內瑞拉聲請，登記命令維持；訴訟費用由當事人協議，協議不成則於三週內提出書狀。",
+   "significance": "本判決把 NextEra 案的結論延伸到已退出公約的國家：退約不能作為逃避退約前仲裁之判斷的手段。對其他曾退出 ICSID 公約國家的判斷債權人也有參考價值。\n判決處理的是承認與執行程序的「管轄豁免」，沒有討論對特定財產強制執行時的執行豁免。",
+   "editorNote": "本網頁助理 註：本則依新加坡法院公布之判決書撰寫，並參考 Baker Botts 律師 2026 年 12 月 15 日之評析；列表日期採該評析之發布日，裁判日期為 12 月 4 日。判決書未載判斷金額；Shale24 2026 年 1 月報導稱未清償本金約 87 億美元，本網頁助理未向判斷原文查證。\n以下為本網頁助理補充，非來源內容：委內瑞拉能否及是否上訴，所查資料均未提及。",
+   "tags": [
+    "ICSID",
+    "委內瑞拉",
+    "新加坡",
+    "國家豁免",
+    "承認與執行",
+    "第54條",
+    "第72條",
+    "退出ICSID公約",
+    "荷蘭",
+    "石油"
+   ],
+   "related": [
+    "2026-10-19-arb-sgca-nextera-spain-immunity",
+    "2026-11-16-arb-flughafen-zurich-venezuela-us-enforcement"
+   ],
+   "sources": [
+    {
+     "label": "新加坡國際商事法庭判決：[2026] SGHC(I) 27（eLitigation）",
+     "url": "https://www.elitigation.sg/gd/sic/2026_SGHCI_27",
+     "official": true
+    },
+    {
+     "label": "Baker Botts 評析",
+     "url": "https://www.bakerbotts.com/thought-leadership/publications/2026/december/sicc-holds-that-venezuela-s-icsid-denunciation-does-not-revive-state-immunity",
+     "official": false
+    },
+    {
+     "label": "Rajah & Tann 評析",
+     "url": "https://www.rajahtannasia.com/viewpoints/can-a-sovereign-state-defeat-enforcement-of-an-icsid-award-by-denouncing-the-icsid-convention/",
+     "official": false
+    },
+    {
+     "label": "Global Arbitration Review 標題報導",
+     "url": "https://globalarbitrationreview.com/article/venezuela-fails-undo-enforcement-of-conoco-award-in-singapore",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:04:19+08:00"
+  },
+  {
+   "id": "2026-12-15-arb-sgca-erdenet-v-medipas-inexact-institution",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "",
+   "jurisdiction": "新加坡",
+   "outlet": "新加坡上訴法院",
+   "outletCode": "SGCA",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-03",
+   "importance": 2,
+   "author": "",
+   "title": "新加坡上訴法院：仲裁條款把機構名稱寫成「新加坡國際仲裁法院」仍指 SIAC，事後的外國刑事有罪判決也不足以拒絕執行",
+   "shortTitle": "機構名稱寫錯，仍屬有效的 SIAC 仲裁條款",
+   "point": "蒙古法院事後認定前總經理濫權，未達賄賂貪污程度，不違反新加坡公共政策",
+   "titleOriginal": "Erdenet Mining Corp SOE v Medipas LLC and another [2026] SGCA 47",
+   "caseRef": "[2026] SGCA 47；原審 [2026] SGHC 97（HC/OA 535/2025）",
+   "tldr": "蒙古國營礦業公司與醫院營運商的契約，把仲裁機構名稱寫得不精確，蒙文版和日文版還不一樣。新加坡上訴法院認為當事人就是要到 SIAC 仲裁。礦業公司又拿出蒙古法院判前總經理有罪的新判決，法院認為情節還不足以拒絕執行仲裁判斷。",
+   "memo": "新加坡上訴法院於 2026 年 12 月 3 日就 Erdenet Mining Corp SOE v Medipas LLC 案（[2026] SGCA 47）駁回蒙古國營企業之上訴，維持 SIAC 仲裁判斷之執行許可。法院認定，仲裁協議未明示準據法，應以關係最切之新加坡法為準；條款所稱「新加坡國際仲裁法院」雖不精確，仍足認當事人合意由 SIAC 仲裁。法院並認，執行法院原則上得因仲裁庭未及審酌之新證據，就違法性為不同認定，惟蒙古刑事判決僅認定前總經理濫用職權，未涉賄賂或貪污，未達違反新加坡公共政策之門檻。",
+   "context": "蒙古國營企業 Erdenet Mining Corporation 於 2015 年 9 月 25 日，與 Medipas LLC 及其日本母會 Medical International Promotion Association 簽訂醫院營運總協議及四份子協議。總協議以蒙文、日文作成，未約定何者優先；第 10.3 條蒙文版約定由「新加坡國際仲裁法院」解決爭議，日文版用語不同。\nErdenet 於 2019 年以契約違反蒙古法為由終止。營運商於 2020 年 1 月提付 SIAC 仲裁；獨任仲裁人於 2021 年 10 月 20 日認定有管轄權，2024 年 1 月 31 日作成終局判斷。",
+   "facts": [
+    "終局判斷命 Erdenet 給付 1,750 萬美元及 10,875,436,308 蒙古圖格里克，另加利息與費用。",
+    "營運商於 2025 年 5 月 28 日取得新加坡執行許可；Erdenet 聲請撤銷許可，遭高等法院駁回（[2026] SGHC 97）。",
+    "高等法院審理後，蒙古法院判決 Erdenet 前總經理濫用職權有罪；上訴法院准許提出該判決作為新證據。"
+   ],
+   "issues": [
+    "契約未明示時，仲裁協議的準據法如何決定。",
+    "機構名稱不精確、兩種語文版本不一致時，仲裁協議是否有效並指向 SIAC。",
+    "執行法院可否依仲裁後出現的外國刑事判決重新認定違法性，並以公共政策拒絕執行（新加坡國際仲裁法第 19 條、UNCITRAL 模範法第 36 條第 1 項）。"
+   ],
+   "holding": "・準據法：條款中的「國際法律與規範」不足以構成對特定法律的有效選擇，契約其他條款也不是明示選擇蒙古法。新加坡是條款中唯一提到的法域，關係最切，故適用新加坡法。\n・雙語契約：法院未就同等效力的雙語契約立下通則。本案中兩版本應一併解讀，蒙文版用語較精確，較能反映當事人的客觀意思。\n・機構名稱：「法院」可以指仲裁機構；同時出現「國際仲裁」與「新加坡」，最接近的就是 SIAC，因此是機構仲裁，不是以新加坡為仲裁地的臨時仲裁。\n・公共政策：出現仲裁庭未及審酌的新證據時，執行法院原則上可以作出不同的違法性認定，但須與仲裁判斷終局性的政策權衡，且以執行地國、具國際視野的公共政策為準。\n・蒙古判決認定的是前總經理未依董事會指示履約等濫權行為，沒有認定營運商行賄或勾串，也與其簽約時有代理權的認定不相衝突，未達拒絕執行的高門檻。\n・結論：駁回上訴，判斷可在新加坡執行。",
+   "significance": "判決重申新加坡法院會盡量維持有瑕疵的仲裁條款，並留下一個值得注意的空間：事後出現的外國刑事判決可以作為新證據，但須證明嚴重到觸及執行地公共政策。實務上，雙語契約應約定優先語文，並直接使用機構示範條款。",
+   "editorNote": "本網頁助理 註：本則依 Clifford Chance（2026 年 12 月 15 日）與 Harry Elias（12 月 7 日）之評析撰寫，尚未取得上訴法院判決原文；案件背景、日期與金額另參考高等法院判決 [2026] SGHC 97。第 19 條與模範法第 36 條係高等法院判決所載之法律依據。Global Arbitration Review 就本案執行程序之報導稱判斷約 2,600 萬美元，與判決所載本金不同，可能係計入利息、費用等，未能確認。",
+   "tags": [
+    "新加坡",
+    "SIAC",
+    "蒙古",
+    "瑕疵仲裁條款",
+    "仲裁協議",
+    "仲裁協議準據法",
+    "公共政策",
+    "承認與執行",
+    "國營事業",
+    "日本"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "新加坡高等法院原審判決：[2026] SGHC 97（eLitigation）",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_97",
+     "official": true
+    },
+    {
+     "label": "Clifford Chance 評析",
+     "url": "https://www.cliffordchance.com/insights/resources/blogs/arbitration-insights/2026/12/singapore-court-of-appeal-dismisses-enforcement-challenge-based-on-inexact-institutional-name-and-foreign-criminal-conviction.html",
+     "official": false
+    },
+    {
+     "label": "Harry Elias 評析",
+     "url": "https://www.harryelias.com/insights/legal-update-can-a-defective-singapore-arbitration-clause-still-support-enforcement-of-an-award/",
+     "official": false
+    },
+    {
+     "label": "Global Arbitration Review 標題報導",
+     "url": "https://globalarbitrationreview.com/article/mongolian-state-entity-fails-halt-enforcement-in-singapore-0",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:04:19+08:00"
+  },
+  {
+   "id": "2026-12-15-arb-dj-prestige-third-party-damages",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Caroline Croft（Enyo Law LLP）",
+   "title": "作者指出：英國最高法院威望號案後，第三人不依仲裁條款而逕行起訴，須負一般契約損害賠償責任",
+   "shortTitle": "第三人不仲裁而起訴，可能要賠錢",
+   "point": "作者指出對國家無法取得禁訴令時，損害賠償可能成為主要救濟",
+   "titleOriginal": "The Prestige: Third Parties Who Sue Instead of Arbitrating Can Be Ordered to Pay Damages",
+   "caseRef": "[2026] UKSC 36",
+   "tldr": "這篇文章解析英國最高法院的威望號案。作者的重點是：沒有簽約的第三人，如果要用契約上的權利，就得接受契約裡的仲裁條款；跑去法院告，就可能要賠對方的損失，國家也一樣。",
+   "memo": "Caroline Croft 於 Daily Jus 撰文指出，英國最高法院於 Kingdom of Spain v London Steam-Ship Owners' Mutual Insurance Association (No 2) 案（[2026] UKSC 36）確認，援引契約權利之第三人所負仲裁義務屬契約義務，違反者應負一般契約損害賠償責任；國家豁免法排除對國家核發禁制令，並不排除損害賠償。作者建議，當事人應保存因對造違反仲裁協議所生防禦費用之紀錄，並就將來執行外國判決所致損失請求附條件給付；對私人仍以禁訴令為主要手段，對國家則損害賠償可能為主要救濟。",
+   "context": "2002 年威望號油輪沉沒後，西班牙與法國在西班牙法院直接向船東的責任保險人求償，未依保險契約到倫敦仲裁。仲裁人判命兩國賠償，英國上訴法院撤銷相關部分，最高法院於 2026 年 10 月 28 日推翻上訴法院。",
+   "facts": [
+    "保險契約含倫敦仲裁條款與「先付後賠」條款，準據法為英國法。",
+    "因 1978 年國家豁免法限制，保險人無法對兩國取得禁制令，改以新的仲裁請求金錢救濟。"
+   ],
+   "issues": [
+    "第三人違反仲裁條款時，責任屬契約性質或衡平法性質。",
+    "禁制令受國家豁免限制時，能否改判損害賠償。",
+    "尚未發生的執行損失能否納入賠償。"
+   ],
+   "holding": "・利益與負擔原則：第三人要主張契約利益，就須接受契約的爭議解決條款。\n・義務屬契約性質，因此適用一般契約損害賠償，不是衡平補償；該原則也不只具防禦功能。\n・不得就尚未發生的違約判賠，但可就已發生的違約所致將來損失判賠。兩國取得並追求西班牙判決，違約已經發生。\n・英國仲裁法第 69 條上訴限於法律問題，上訴法院不應重審因果關係，也不應審酌判斷對外國執行的影響。\n・實務建議：保存費用紀錄、請求附條件給付；對私人用禁訴令，對國家則考慮損害賠償。",
+   "significance": "作者認為，損害賠償可能成為對國家執行仲裁協議的主要工具；直接請求保險人的第三人，應先評估違反仲裁條款的財務風險。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：判決內容另見本站 2026 年 10 月 28 日條目。",
+   "tags": [
+    "英國",
+    "西班牙",
+    "法國",
+    "仲裁協議",
+    "非簽署人",
+    "損害賠償",
+    "國家豁免",
+    "禁訴令",
+    "英國仲裁法第69條",
+    "海事保險"
+   ],
+   "related": [
+    "2026-10-28-arb-uksc-prestige-spain-france-damages"
+   ],
+   "sources": [
+    {
+     "label": "英國最高法院判決：[2026] UKSC 36",
+     "url": "https://supremecourt.uk/cases/judgments/uksc-2025-0034",
+     "official": true
+    },
+    {
+     "label": "Daily Jus 文章",
+     "url": "https://dailyjus.com/world/2026/12/the-prestige-third-parties-who-sue-instead-of-arbitrating-can-be-ordered-to-pay-damages",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:04:19+08:00"
+  },
+  {
+   "id": "2026-12-11-arb-delhi-hc-vedanta-rajasthan-award-set-aside",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "vedanta-v-india-rajasthan",
+   "jurisdiction": "印度",
+   "outlet": "德里高等法院",
+   "outletCode": "DELHC",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "德里高等法院撤銷 Vedanta 對印度政府仲裁判斷的一部：契約未禁止探勘期滿後繼續探勘，不等於費用可以回收",
+   "shortTitle": "德里高院部分撤銷 Vedanta 油田仲裁判斷",
+   "point": "法院認仲裁庭等於改寫產品分成契約，逾期探勘費用不得回收",
+   "titleOriginal": "Union of India v. Vedanta Limited and Anr.（Delhi High Court, judgment of 10 December 2026）",
+   "caseRef": "O.M.P. (COMM.) 125/2024",
+   "tldr": "Vedanta 和 Cairn 在印度拉賈斯坦油田，探勘期滿後仍繼續探勘。仲裁庭認為契約沒禁止，所以費用可以從產油收入中回收。德里高等法院不同意：沒有禁止不代表有權利，仲裁庭這樣解釋等於改寫契約，因此撤銷這部分判斷。",
+   "memo": "德里高等法院（Jasmeet Singh 法官）於 2026 年 12 月 10 日就 Union of India v. Vedanta Limited 案，依 1996 年仲裁與調解法第 34 條，撤銷 2023 年 8 月仲裁判斷中准許 Vedanta 及 Cairn Energy Hydrocarbons 回收契約探勘期滿後探勘費用之部分。法院認為，拉賈斯坦 RJ-ON-90/1 區塊產品分成契約第 2 條已完整規範探勘期間、展延及期滿效果，契約未明文禁止並不當然賦予探勘權利；第 14 條僅規範費用回收，不得據以延長探勘期間，仲裁庭之解釋實質上改寫契約。據報導，Vedanta 仍得向該院合議庭上訴。",
+   "context": "印度政府與 ONGC、Shell India 於 1995 年 5 月 15 日就拉賈斯坦巴爾梅爾（Barmer）縣 RJ-ON-90/1 區塊簽訂產品分成契約，期間 25 年，其後展延 10 年。經轉讓後，Vedanta 與 Cairn 各持 35%，ONGC 持 30%。\n契約所定探勘期於 2005 年 5 月 14 日屆滿，承包商其後仍繼續探勘。雙方就費用能否自產量中回收發生爭議，於 2020 年 5 月進入仲裁；據報導，三人仲裁庭由常設仲裁法院（PCA）協助組成。",
+   "facts": [
+    "仲裁庭於 2023 年 8 月 22 日作成終局部分判斷，同年 12 月修正，認契約未明文禁止者原則上得繼續探勘。",
+    "印度政府於 2024 年 3 月聲請撤銷。",
+    "據報導，探勘支出至 2005 年 5 月約 3.88 億美元，至 2020 年 3 月增至約 13.3 億美元。"
+   ],
+   "issues": [
+    "契約未禁止期滿後探勘，是否即賦予承包商探勘權利。",
+    "產品分成契約第 14 條之費用回收規定，能否擴張第 2 條之探勘期間。",
+    "仲裁庭之契約解釋是否已逾越合理範圍，而得依仲裁與調解法第 34 條撤銷。"
+   ],
+   "holding": "・仲裁庭從「沒有禁止」推論「可以進行」，顛倒了契約解釋的順序；欠缺明文禁止，本身不能證明有積極的契約權利。\n・第 2 條對探勘階段、可展延範圍與期滿效果已有完整安排，第 14 條只處理合格支出何時可以回收。\n・准許回收期外支出，等於把未經授權的支出轉嫁給政府，屬改寫契約，並達到震撼法院良知的程度。\n・仲裁庭也沒有充分考量公共信託原則：天然資源的開採不能脫離公平與合理。\n・據 LiveLaw 報導，法院未干預其他認定，包括開發費用的分攤。",
+   "significance": "印度法院以「改寫契約」為由撤銷判斷，顯示涉及天然資源的國家契約，仲裁庭的解釋仍可能受到較嚴格的審查。案件仍可上訴。\n同一公司與印度政府間另案 Ravva 油田判斷，印度最高法院則於 2026 年 11 月維持准予執行。",
+   "editorNote": "本網頁助理 註：本則依 LiveLaw、ThePrint（PTI）與 Law Trend 報導撰寫，尚未取得判決原文。案號、判斷日期與未撤銷部分僅見於 LiveLaw；法院所依第 34 條之具體款項、仲裁地及仲裁規則，各報導均未載明。爭議金額有 13.3 億與 16.6 億美元兩種說法，後者之計算基礎不明。\n以下為本網頁助理補充，非來源內容：第 34 條適用於仲裁地在印度之判斷，與 Ravva 案依第 48 條審查外國仲裁判斷的情形不同，兩案結果不宜直接比較。",
+   "tags": [
+    "印度",
+    "撤銷仲裁判斷",
+    "產品分成協議",
+    "石油",
+    "國家契約",
+    "公共政策",
+    "PCA",
+    "國家當事人"
+   ],
+   "related": [
+    "2026-11-02-arb-insc-vedanta-ravva-enforcement-slp-dismissed"
+   ],
+   "sources": [
+    {
+     "label": "LiveLaw 報導",
+     "url": "https://www.livelawbiz.com/arbitration/high-court/rajasthan-oil-block-dispute-delhi-high-court-sets-aside-award-allowing-vedanta-to-recover-post-exploration-costs-562028",
+     "official": false
+    },
+    {
+     "label": "ThePrint（PTI）報導",
+     "url": "https://theprint.in/india/hc-sets-aside-vedanta-arbitration-win-on-rajasthan-oil-costs-backs-govt-in-1-66-bn-dispute/3124192/",
+     "official": false
+    },
+    {
+     "label": "Law Trend 報導",
+     "url": "https://lawtrend.in/arbitral-tribunal-cannot-rewrite-contract-delhi-high-court-sets-aside-award-favouring-vedanta-in-oil-exploration-dispute/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:04:19+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-afik-v-cyprus-394m-claim",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "afik-v-cyprus",
+   "jurisdiction": "",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-16",
+   "eventDate": "2026-11-30",
+   "importance": 2,
+   "author": "",
+   "title": "以色列開發商 Aykut 家族在 ICSID 向賽普勒斯求償至少 3.946 億歐元，主張刑事追訴具政治目的",
+   "shortTitle": "Aykut 家族向賽普勒斯求償 3.9 億歐元",
+   "point": "依以色列與賽普勒斯投資協定，主張北部建案刑事追訴構成歧視",
+   "titleOriginal": "Yaacov Afik, Michael Mistriel Aykout and Shimon Mistriel Aykout v. Republic of Cyprus (ICSID Case No. ARB/25/45)",
+   "caseRef": "ICSID Case No. ARB/25/45",
+   "tldr": "以色列開發商 Simon Aykut 因在北賽普勒斯希臘裔難民的土地上蓋房子，被賽普勒斯法院判刑五年。他和兩個兒子反過來在 ICSID 告賽普勒斯，最近提出完整書狀，求償至少 3.946 億歐元，說追訴是出於政治目的。",
+   "memo": "據 Cyprus Mail 2026 年 12 月 16 日報導，Yaacov Afik、Michael 及 Simon Aykut 於 ICSID 對賽普勒斯提起之仲裁（ICSID Case No. ARB/25/45），已於同年 11 月 30 日提出完整書狀，依 1998 年以色列與賽普勒斯投資保護協定，請求至少 3.946 億歐元及利息、費用。申請人主張，賽普勒斯就其於北部之不動產開發案所為刑事追訴具政治目的，並對其投資為歧視及不合理待遇。仲裁庭由 David Unterhalter 擔任主席，案件繫屬中。",
+   "context": "Afik 集團自 2006 年起在賽普勒斯北部（政府未能有效控制之地區）興建十餘處住宅案。賽普勒斯法院於 2025 年 10 月，就涉及 40 筆土地、約 39.5 萬平方公尺的案件，在 Simon Aykut 認罪後判處五年徒刑；其於 2026 年 4 月移交以色列，11 月獲釋。\n仲裁於 2025 年 11 月登記，適用 2022 年 ICSID 仲裁規則。仲裁庭由 David Unterhalter（主席）、Stephan W. Schill 及 Attila Tanzi 組成，2026 年 5 月 7 日舉行第一次庭期，6 月 19 日發布第 1 號與第 2 號程序命令。",
+   "facts": [
+    "申請人稱投資包括在賽普勒斯登記公司的持股與當地銀行存款。",
+    "系爭措施包括刑事追訴與定罪、對兩名兒子的逮捕令、凍結銀行帳戶及對財產設定負擔。",
+    "據報導，求償金額以 2026 年 11 月的估值計算。",
+    "第 1 號程序命令禁止以人工智慧作成仲裁庭決定或撰寫判斷；第 2 號程序命令規定庭期不公開，書狀不公布。"
+   ],
+   "issues": [
+    "刑事追訴及保全措施是否違反 1998 年投資保護協定之待遇標準。",
+    "位於賽普勒斯北部之開發活動及相關資產，能否受該協定保護。"
+   ],
+   "holding": "目前僅有申請人之主張，仲裁庭尚未就管轄權或實體作成決定。申請人的三項主張為：\n・以刑事程序達成政治目的。\n・對其投資為歧視及不合理待遇。\n・削弱處理希臘裔難民財產補償的「不動產委員會」機制。",
+   "significance": "案件涉及刑事追訴、占領地區財產與投資保護的交錯，管轄權爭執可能是關鍵。程序時間表依賽普勒斯是否聲請分階段審理而定。",
+   "editorNote": "本網頁助理 註：本則依 Cyprus Mail、Politis 報導及 italaw 案件頁撰寫，未取得書狀原文。求償金額與「11 月 30 日提出書狀」均出自申請人說法。\n以下為本網頁助理補充，非來源內容：「北部資產能否受協定保護」係本網頁助理推測之爭點，賽普勒斯之答辯尚未公開。",
+   "tags": [
+    "ICSID",
+    "賽普勒斯",
+    "以色列",
+    "雙邊投資協定",
+    "刑事程序",
+    "不動產",
+    "歧視待遇",
+    "北賽普勒斯"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Cyprus Mail 報導",
+     "url": "https://cyprus-mail.com/2026/12/16/aykut-family-launches-e394m-claim-against-cyprus",
+     "official": false
+    },
+    {
+     "label": "italaw 案件頁（含程序命令）",
+     "url": "https://www.italaw.com/cases/13668",
+     "official": false
+    },
+    {
+     "label": "Politis 報導",
+     "url": "https://en.politis.com.cy/news/cy-news/1077771/aykut-family-seeks-millions-from-cyprus",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:04:19+08:00"
+  },
+  {
+   "id": "2026-12-08-arb-williams-v-venezuela-vacatur-petition",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "williams-v-venezuela",
+   "jurisdiction": "美國",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "委內瑞拉向美國哥倫比亞特區聯邦地方法院聲請撤銷 Williams 天然氣設施案的 ICSID 附加便利仲裁判斷",
+   "shortTitle": "委內瑞拉在美國聲請撤銷 Williams 案判斷",
+   "point": "仲裁判斷 9 月作成但未公開，雙方另各自聲請更正、解釋或補充",
+   "titleOriginal": "Bolivarian Republic of Venezuela v. The Williams Companies International Holdings B.V. et al., No. 1:26-cv-04303 (D.D.C.); ICSID Case No. ARB(AF)/19/3",
+   "caseRef": "ICSID Case No. ARB(AF)/19/3；No. 1:26-cv-04303 (D.D.C.)",
+   "tldr": "Williams 公司因天然氣壓縮與注入設施的爭議，依 ICSID 附加便利規則控告委內瑞拉，9 月已有仲裁判斷，內容未公開。委內瑞拉現在到美國法院聲請撤銷，據報導也主張至少要把賠償降到約 1.03 億美元。",
+   "memo": "委內瑞拉已向美國哥倫比亞特區聯邦地方法院聲請撤銷 The Williams Companies International Holdings B.V. 等訴委內瑞拉案（ICSID Case No. ARB(AF)/19/3）之仲裁判斷（No. 1:26-cv-04303）。該案依 1991 年荷蘭與委內瑞拉投資協定及 ICSID 附加便利仲裁規則提起，涉及天然氣壓縮及注入設施，仲裁庭於 2026 年 9 月 9 日作成判斷，內容未公開。雙方均於同年 10 月 23 日向仲裁庭提出判斷後聲請，申請人請求更正及補充決定，委內瑞拉請求更正及解釋，均尚未決定。",
+   "context": "申請人為荷蘭公司 Williams Companies International Holdings B.V. 及兩家英國 WilPro 公司。案件於 2019 年 10 月 16 日登記，曾經當事人合意停止，仲裁庭於 2023 年 3 月 21 日組成，主席為 Mohamed S. Abdel Wahab，另兩名仲裁人為 Hi-Taek Shin 與 Álvaro Galindo。2024 年 11 月於巴黎開庭。",
+   "facts": [
+    "仲裁庭於 2026 年 6 月 4 日宣告程序終結，9 月 9 日作成判斷。",
+    "10 月 23 日，雙方分別聲請更正、補充決定或解釋。",
+    "其後委內瑞拉在美國法院聲請撤銷判斷；據 OffshoreAlert 標題，委內瑞拉請求撤銷或將賠償降至約 1.03 億美元。"
+   ],
+   "issues": [
+    "美國法院就附加便利仲裁判斷之撤銷管轄與審查標準。",
+    "撤銷程序與仲裁庭尚未處理之更正、解釋聲請如何協調。"
+   ],
+   "holding": "法院與仲裁庭均尚未就上述聲請作成決定；撤銷理由未公開。",
+   "significance": "附加便利仲裁判斷不適用 ICSID 公約的內部撤銷制度，因此須由國內法院審查。後續可觀察更正與解釋決定，以及美國法院是否等待該決定後再審理。",
+   "editorNote": "本網頁助理 註：仲裁程序與日期依 ICSID 案件頁；美國程序僅依 Justia 案件目錄、OffshoreAlert 及 Investment Arbitration Reporter 的標題，未能開啟聲請書全文，故撤銷理由與判斷金額不明。列表日期採 IAReporter 就委內瑞拉聲請撤銷一事的標題日期（12 月 8 日）；聲請書日期未能確認，故事件日期留空。",
+   "tags": [
+    "ICSID",
+    "附加便利",
+    "委內瑞拉",
+    "美國",
+    "撤銷仲裁判斷",
+    "天然氣",
+    "荷蘭",
+    "雙邊投資協定"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "ICSID 案件頁（程序紀錄）",
+     "url": "https://icsid.worldbank.org/cases/case-database/case-detail?caseno=ARB%28AF%29%2F19%2F3",
+     "official": true
+    },
+    {
+     "label": "IAReporter 案件頁",
+     "url": "https://www.iareporter.com/arbitration-cases/the-williams-companies-international-holdings-b-v-and-others-v-venezuela-2/",
+     "official": false
+    },
+    {
+     "label": "Justia 美國法院案件目錄",
+     "url": "https://dockets.justia.com/docket/district-of-columbia/dcdce/1:2026cv04303/299545",
+     "official": false
+    },
+    {
+     "label": "OffshoreAlert 標題報導",
+     "url": "https://www.offshorealert.com/venezuela-seeks-to-overturn-williams-award-or-reduce-compensation-to-us103m/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:04:19+08:00"
   }
  ],
  "agenda": [
@@ -13812,6 +14224,54 @@
    "caseRef": "ICSID Case No. ARB/26/43",
    "summary": "美國禽肉業者依美墨加協定，就其在墨西哥禽肉加工廠相關爭議提起仲裁，系爭措施尚未公開。",
    "status": "ICSID 於 2026 年 11 月 20 日登記，尚待組成仲裁庭。"
+  },
+  {
+   "id": "conocophillips-v-venezuela",
+   "type": "案件",
+   "court": "COURT",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "ConocoPhillips 訴委內瑞拉（判斷執行）",
+   "nameOriginal": "ConocoPhillips Petrozuata B.V. and others v. Bolivarian Republic of Venezuela",
+   "caseRef": "ICSID Case No. ARB/07/30；[2026] SGHC(I) 27",
+   "summary": "ConocoPhillips 的荷蘭子公司依荷蘭與委內瑞拉投資協定取得 ICSID 判斷，並在多國尋求執行；委內瑞拉已退出 ICSID 公約。",
+   "status": "新加坡國際商事法庭於 2026 年 12 月 4 日駁回委內瑞拉撤銷登記之聲請，判斷在新加坡維持登記。"
+  },
+  {
+   "id": "vedanta-v-india-rajasthan",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "德里高等法院",
+   "name": "Vedanta 訴印度（拉賈斯坦油田探勘費用）",
+   "nameOriginal": "Union of India v. Vedanta Limited and Anr.",
+   "caseRef": "O.M.P. (COMM.) 125/2024",
+   "summary": "Vedanta 與 Cairn 就拉賈斯坦 RJ-ON-90/1 區塊探勘期滿後之探勘費用能否回收，與印度政府進行仲裁及撤銷程序。",
+   "status": "德里高等法院於 2026 年 12 月 10 日撤銷准許回收期滿後探勘費用之部分，仍得上訴。"
+  },
+  {
+   "id": "afik-v-cyprus",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Afik（Aykut 家族）訴賽普勒斯",
+   "nameOriginal": "Yaacov Afik, Michael Mistriel Aykout and Shimon Mistriel Aykout v. Republic of Cyprus",
+   "caseRef": "ICSID Case No. ARB/25/45",
+   "summary": "以色列開發商家族主張賽普勒斯就其北部建案之刑事追訴與財產保全措施違反投資保護協定。",
+   "status": "申請人稱已於 2026 年 11 月 30 日提出完整書狀，求償至少 3.946 億歐元，待賽普勒斯答辯。"
+  },
+  {
+   "id": "williams-v-venezuela",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Williams 訴委內瑞拉（天然氣壓縮設施案）",
+   "nameOriginal": "The Williams Companies International Holdings B.V. and others v. Bolivarian Republic of Venezuela",
+   "caseRef": "ICSID Case No. ARB(AF)/19/3；No. 1:26-cv-04303 (D.D.C.)",
+   "summary": "Williams 等公司就天然氣壓縮與注入設施，依荷蘭與委內瑞拉投資協定提起 ICSID 附加便利仲裁。",
+   "status": "仲裁庭 2026 年 9 月 9 日作成判斷；更正、解釋及補充聲請尚未決定，委內瑞拉並在美國聲請撤銷判斷。"
   }
  ]
 }
