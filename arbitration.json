@@ -1,13 +1,440 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-16T23:04:19+08:00",
-  "lastRunLocal": "2026-12-16 23:04",
+  "lastRun": "2026-12-17T07:02:37+08:00",
+  "lastRunLocal": "2026-12-17 07:02",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 6 則：商務仲裁 3（法院裁判 2、評論 1）、投資仲裁 3（法院裁判 1、案件動態 2）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 6 則：商務仲裁 4（法院裁判 1、立法 1、評論 2）、投資仲裁 2（仲裁判斷 1、案件動態 1）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
+  {
+   "id": "2026-12-16-arb-inversiones-continental-v-honduras-award",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "caseId": "inversiones-continental-v-honduras",
+   "jurisdiction": "",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 3,
+   "author": "",
+   "title": "ICSID 仲裁庭命宏都拉斯就 Banco Continental 強制清算案，賠償巴拿馬投資公司 3.872 億美元；宏都拉斯將聲請撤銷",
+   "shortTitle": "宏都拉斯清算銀行，遭判賠 3.872 億美元",
+   "point": "檢察總署擬聲請撤銷，主張最終受益人為本國國民、判斷理由矛盾",
+   "titleOriginal": "Inversiones Continental (Panamá), S.A. v. Republic of Honduras (ICSID Case No. ARB/18/40), Award",
+   "caseRef": "ICSID Case No. ARB/18/40",
+   "tldr": "2015 年宏都拉斯政府強制清算 Banco Continental，並接管同集團資產。銀行背後的巴拿馬投資公司告上 ICSID，如今獲判 3.872 億美元。宏都拉斯說真正的老闆是宏都拉斯人，仲裁庭根本不該受理，準備聲請撤銷。",
+   "memo": "依宏都拉斯檢察總署（PGR）2026 年 12 月 16 日之聲明及新聞報導，ICSID 仲裁庭於 Inversiones Continental (Panamá), S.A. v. Republic of Honduras 案（ICSID Case No. ARB/18/40）命宏都拉斯給付 3.872 億美元，該署於同年月 14 日受通知。爭議源於 2015 年 10 月以後對 Banco Continental 之強制清算及集團資產之管理，申請人原請求逾 4.45 億美元。宏都拉斯擬聲請撤銷判斷，主張仲裁庭逾越權限受理最終受益人為宏都拉斯國民之爭議，且關於責任與損害之理由相互矛盾。判斷全文、利息及費用尚未公開。",
+   "context": "申請人 Inversiones Continental (Panamá), S.A. 是巴拿馬公司，為宏都拉斯 Grupo Continental 的持股公司，據當地媒體報導由 Rosenthal 家族擁有。2015 年，美國財政部外國資產管制辦公室（OFAC）依毒梟制裁法制指定 Rosenthal 家族成員，指稱其透過 Banco Continental 提供洗錢服務；同年 10 月起，宏都拉斯主管機關強制清算該銀行，並接管集團其他資產。\n仲裁於 2018 年提起。italaw 將本案列於 2002 年《中美洲與巴拿馬自由貿易協定》項下；La Prensa 2023 年報導稱，聲請係依該協定第 12.09 條及第 12.19 條提出。\n聯合國貿易和發展會議（UNCTAD）資料庫所列仲裁庭成員為 R. E. Vinuesa、C. Núñez-Lagos 及 L. A. Low。",
+   "facts": [
+    "宏都拉斯於 2022 年 7 月 6 日就分階段審理的先決問題提出書狀，仲裁庭於 2024 年 5 月 6 日作成決定。",
+    "Rosenthal 家族 2024 年 6 月聲明稱，該決定一致駁回宏都拉斯的異議，包括涉及貪腐與違法的異議；此為申請人一方的說法。",
+    "最後的程序步驟於 2025 年 11 月完成，宏都拉斯檢察總署於 2026 年 12 月 14 日受通知仲裁判斷。",
+    "申請人求償逾 4.45 億美元，獲判 3.872 億美元。"
+   ],
+   "issues": [
+    "強制清算銀行及接管集團資產，是否違反自由貿易協定的投資保障（具體認定之違約條款尚未公開）。",
+    "申請人為巴拿馬公司，但據稱最終受益人為地主國國民，仲裁庭有無管轄權。",
+    "ICSID 公約第 52 條：宏都拉斯所稱逾越權限與理由矛盾，能否構成撤銷事由。"
+   ],
+   "holding": "・結果：仲裁庭命宏都拉斯給付 3.872 億美元。\n・目前公開來源沒有說明仲裁庭認定違反哪些義務、如何計算損害，也沒有提及利息、費用或不同意見。\n・宏都拉斯檢察總署的立場：仲裁庭受理最終受益人為宏都拉斯國民的爭議，已逾越權限；判斷關於責任與損害的理由也相互矛盾。該署將準備撤銷聲請。\n・該署另表示，將對行為導致國家敗訴的公務員提起求償訴訟。",
+   "significance": "判賠金額經當地媒體換算約 105 億倫皮拉。檢察總署只說正在準備撤銷聲請，截至 12 月 16 日的報導均未顯示已經提出。",
+   "editorNote": "本網頁助理 註：本則依宏都拉斯檢察總署聲明的新聞報導（Proceso Digital、Hondudiario、Radio América、El Libertador）撰寫，尚未取得判斷原文；判斷作成日期未見於各報導，故裁判日期留空。IAReporter 有同一事件的報導，但內文須訂閱，僅見標題。求償金額，2026 年報導為逾 4.45 億美元，UNCTAD 資料庫及 2024 年 Criterio.hn 則列 10 億美元；提起時間有 2018 年 9 月提出與同年 10 月登記兩種記載。\n以下為本網頁助理補充，非來源內容：依 ICSID 公約第 52 條第 2 項，撤銷聲請原則上應於判斷作成後 120 日內提出。宏都拉斯曾於 2024 年退出 ICSID 公約，但本案於退出前提起；退約不影響退約前同意所生義務，可參考本站所載新加坡 ConocoPhillips 案。",
+   "tags": [
+    "ICSID",
+    "宏都拉斯",
+    "巴拿馬",
+    "自由貿易協定",
+    "銀行清算",
+    "損害賠償",
+    "撤銷（annulment）",
+    "管轄權",
+    "制裁"
+   ],
+   "related": [
+    "2026-12-15-arb-sicc-conocophillips-v-venezuela-denunciation"
+   ],
+   "sources": [
+    {
+     "label": "Proceso Digital 報導：檢察總署將聲請撤銷",
+     "url": "https://proceso.hn/pgr-preparara-solicitud-de-anulacion-de-laudo-del-ciadi-que-condena-a-honduras-a-pagar-us-387-2-millones/",
+     "official": false
+    },
+    {
+     "label": "Hondudiario 報導（引述檢察總署聲明）",
+     "url": "https://www.hondudiario.com/2026/12/16/pgr-prepara-solicitud-para-anular-laudo-que-condena-a-honduras-al-pago-de-387-2-millones/",
+     "official": false
+    },
+    {
+     "label": "Radio América 報導（附檢察總署貼文）",
+     "url": "https://www.radioamerica.hn/pgr-anulacion-laudo-honduras-banco-continental/",
+     "official": false
+    },
+    {
+     "label": "IAReporter 報導（須訂閱）",
+     "url": "https://www.iareporter.com/articles/honduras-is-ordered-to-pay-387-million-usd-in-treaty-arbitration-lodged-by-panamanian-investor-state-plans-to-file-for-annulment/",
+     "official": false
+    },
+    {
+     "label": "UNCTAD 投資爭端資料庫案件頁",
+     "url": "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/921/inversiones-continental-v-honduras",
+     "official": false
+    },
+    {
+     "label": "La Prensa 2023 年背景報導",
+     "url": "https://www.laprensa.hn/premium/honduras-tres-nuevas-demandas-centro-internacional-arbitraje-BE12251743",
+     "official": false
+    },
+    {
+     "label": "El Pulso 2024 年報導：申請人家族聲明",
+     "url": "https://www.elpulso.hn/2024/06/28/familia-rosenthal-gana-derecho-en-demanda-al-estado-tras-confiscacion-hecha-por-joh/",
+     "official": false
+    },
+    {
+     "label": "Criterio.hn 2024 年背景報導",
+     "url": "https://criterio.hn/inversionistas-y-redes-criminales-el-contexto-de-las-demandas-contra-honduras-ante-el-ciadi/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:02:37+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-cass-cardno-v-central-bank-iraq",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "cardno-v-central-bank-of-iraq",
+   "jurisdiction": "法國",
+   "outlet": "法國最高法院（依新聞報導）",
+   "outletCode": "CASS",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "法國最高法院維持對伊拉克中央銀行的 ICC 仲裁判斷：刻意不參加仲裁，即拋棄嗣後以詐欺為由爭執的權利",
+   "shortTitle": "伊拉克央行缺席仲裁，不得再主張詐欺",
+   "point": "法國最高法院維持 ICC 判斷，認刻意缺席即拋棄詐欺抗辯",
+   "titleOriginal": "Cardno Middle East Limited v. Central Bank of Iraq, Judgment of the French Cour de cassation, 16 December 2026",
+   "caseRef": "ICC Case No. 26290/AYZ/ELU；原審：巴黎上訴法院 23/05511 號",
+   "tldr": "伊拉克中央銀行蓋新總部，請阿聯酋工程顧問公司監造，卻欠款被告到 ICC。央行全程不出席，等程序結束才說有詐欺。法國最高法院不接受：明明知道卻故意不來講，事後就不能再拿來推翻仲裁判斷。",
+   "memo": "依 IAReporter 報導，法國最高法院（Cour de cassation）於 2026 年 12 月 16 日就 Cardno Middle East Limited v. Central Bank of Iraq 案作成判決，維持 ICC 第 26290/AYZ/ELU 號仲裁判斷，認伊拉克中央銀行刻意不參加仲裁程序，已拋棄其詐欺之主張。巴黎上訴法院前於 2025 年 1 月 21 日以該行於程序終結前已知悉所稱詐欺為由，依法國民事訴訟法第 1466 條認其主張不合法，駁回撤銷聲請。",
+   "context": "阿聯酋工程公司 Cardno Middle East Limited 與伊拉克中央銀行於 2016 年簽訂顧問契約，負責監造由 Zaha Hadid 建築師事務所設計的巴格達新總部。契約準據法為伊拉克法，約定先調解後仲裁；仲裁由 ICC 管理，仲裁地為巴黎，獨任仲裁人為 Bassam Mirza。\nCardno 於 2021 年 6 月 2 日提付仲裁。央行未提答辯，也未出席審理。依 italaw 案件摘要，Cardno 有兩名員工在與央行總裁會談和解後，於伊拉克遭逮捕監禁。",
+   "facts": [
+    "仲裁程序於 2022 年 12 月 13 日終結。央行其後才以詐欺、仲裁協議無效為由聲請重開，獨任仲裁人於 2023 年 1 月 1 日認其聲請不合法。",
+    "2023 年 2 月 26 日的終局判斷命央行給付未付帳款約 584.8 萬美元、剩餘契約價值損失約 434.3 萬美元，另加年利率 5% 單利及仲裁費用。",
+    "阿姆斯特丹上訴法院於 2024 年 7 月 16 日准許在荷蘭承認與執行；巴黎上訴法院於 2025 年 1 月 21 日駁回撤銷聲請。",
+    "巴黎執行法官於 2026 年 7 月 17 日撤銷 Cardno 對央行在法國中央銀行所存資金的扣押，理由是外國央行資產推定享有執行豁免，Cardno 未能證明資金為央行自有且用於私法活動。"
+   ],
+   "issues": [
+    "法國民事訴訟法第 1466 條：當事人明知而未及時向仲裁庭提出異議，是否視為拋棄。",
+    "刻意缺席仲裁的當事人，可否在撤銷程序中首次主張詐欺或違反國際公共秩序。"
+   ],
+   "holding": "・依報導，最高法院維持仲裁判斷，認央行刻意置身仲裁之外，已拋棄詐欺的主張。\n・原審巴黎上訴法院的理由是：央行在程序終結前就知道所稱詐欺，卻未向仲裁庭提出，依第 1466 條不得再主張；關於正當程序與武器平等的指摘亦不成立。\n・最高法院判決的詳細理由尚未能查閱。",
+   "significance": "判斷在法國雖已通過撤銷審查，執行仍受央行資產豁免限制。Cardno 另於 2026 年 1 月 5 日在美國聲請承認與執行。",
+   "editorNote": "本網頁助理 註：最高法院判決僅見 IAReporter 報導標題與其文件清單所載日期，內文須訂閱，尚未取得判決原文；案件背景與先前裁判依 italaw 案件頁的摘要撰寫。\n以下為本網頁助理補充，非來源內容：以巴黎為仲裁地時，當事人缺席並不能保留爭點；已知悉的詐欺等事由，宜在程序中及時提出。",
+   "tags": [
+    "法國",
+    "伊拉克",
+    "ICC",
+    "撤銷仲裁判斷",
+    "詐欺",
+    "異議權拋棄",
+    "缺席仲裁",
+    "公共政策",
+    "執行豁免",
+    "中央銀行",
+    "營建爭議"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "IAReporter 報導（須訂閱）",
+     "url": "https://www.iareporter.com/articles/french-court-of-cassation-upholds-icc-award-against-iraqi-central-bank-finding-that-the-bank-waived-its-fraud-allegations-by-deliberately-sitting-out-the-arbitration/",
+     "official": false
+    },
+    {
+     "label": "italaw 案件頁（歷次裁判與摘要）",
+     "url": "https://www.italaw.com/cases/14432",
+     "official": false
+    },
+    {
+     "label": "原審巴黎上訴法院判決全文（PDF，italaw 收錄）",
+     "url": "https://www.italaw.com/sites/default/files/case-documents/italaw180829%20-%20Cardno%20v%20Central%20Bank%20of%20Iraq,%20Judgment%20of%20the%20Paris%20Court%20of%20Appeal,%20Jan%2021,%202025.pdf",
+     "official": false
+    },
+    {
+     "label": "ICC 終局仲裁判斷全文（PDF，italaw 收錄）",
+     "url": "https://www.italaw.com/sites/default/files/case-documents/italaw180826%20-%20Cardno%20v%20Central%20Bank%20of%20Iraq,%20Final%20Award,%20Feb%2026,%202023.pdf",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:02:37+08:00"
+  },
+  {
+   "id": "2026-12-14-arb-us-russian-litigation-act-passed",
+   "court": "LAW",
+   "field": "commercial",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "Steptoe 制裁週報",
+   "outletCode": "STEP",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-08",
+   "importance": 3,
+   "author": "",
+   "title": "美國國會通過《保護美國人免受俄羅斯訴訟法》：因遵守美國制裁所生爭議的外國判決與仲裁判斷，將不得在美國法院執行",
+   "shortTitle": "美國國會立法，封殺部分制裁相關判斷執行",
+   "point": "因守美國制裁而無法履約所生的外國判斷，一律不得在美執行，待總統簽署",
+   "titleOriginal": "Protecting Americans from Russian Litigation Act of 2025 (S. 2934, 119th Congress)",
+   "caseRef": "S. 2934（第 119 屆國會）",
+   "tldr": "俄羅斯法院常對遵守美國制裁的外國公司下重判。美國國會通過法案：只要爭議是因為遵守美國制裁而來，拿外國判決或外國仲裁判斷到美國法院要錢，法院都不受理。仲裁判斷也一起被封住，目前只差總統簽字。",
+   "memo": "美國聯邦眾議院於 2026 年 12 月 8 日以口頭表決通過《保護美國人免受俄羅斯訴訟法》（S. 2934），參議院前於同年 4 月 28 日以一致同意通過，法案已送交總統。該法禁止美國政府以外之人於聯邦或州法院提起民事訴訟，請求執行下列外國判決或外國仲裁判斷：（一）爭議係因遵守美國制裁或出口管制致妨礙契約履行而生；或（二）外國法院或仲裁庭係因美國制裁、出口管制或外國之反制立法而取得管轄。該法適用於公布施行日繫屬中及其後提起之案件；截至所查資料，尚未見總統簽署。",
+   "context": "俄羅斯 2020 年修正《仲裁程序法典》（商事法院程序法），增訂第 248.1 條及第 248.2 條，讓受制裁者得在俄國法院起訴，不受契約管轄或仲裁條款限制，並得聲請禁訴令與禁止仲裁令。評論者引述統計指出，俄國法院 2024 年援用第 248 條逾 200 次。\n媒體報導以俄羅斯外貿銀行（VTB）在俄國法院對摩根大通的訴訟，說明立法動機。眾議院曾於 2024 年 12 月通過另一版本（H.R. 9563），規範對象是實體請求，與本次針對「執行」不同。",
+   "facts": [
+    "參議員 John Cornyn 於 2025 年 9 月 29 日提案，Alex Padilla 共同提案；參議院 2026 年 4 月 28 日未經修正通過。",
+    "眾議院 2026 年 12 月 8 日以暫停議事規則程序口頭表決通過，登錄版（enrolled bill）日期為 12 月 10 日。",
+    "Padilla 參議員 12 月 10 日新聞稿與 Steptoe 12 月 14 日週報均稱，法案已送交總統。"
+   ],
+   "issues": [
+    "何種外國判決與仲裁判斷不得在美國執行。",
+    "全面禁止執行與美國依《紐約公約》及聯邦仲裁法第二章所負承認與執行義務的關係。",
+    "新法對已繫屬案件的適用。"
+   ],
+   "holding": "・適用情形一：爭議起因於當事人為遵守美國制裁或出口管制所採行為，妨礙契約履行。\n・適用情形二：外國法院或仲裁庭因美國制裁、出口管制，或外國為反制而制定的法律，取得管轄。\n・效果：符合任一情形，私人不得在聯邦或州法院請求執行。依 Steptoe 說明，被告可將州法院案件移送聯邦法院，聯邦法院應駁回。\n・例外：依 Transnational Litigation Blog 評析，不影響總統與 OFAC 等機關的權限、美國法上其他救濟，也不影響當事人約定在美國法院或以美國為仲裁地解決爭議的契約權利。\n・時間效力：適用於公布施行日仍繫屬及其後提起的案件。",
+   "significance": "依評析，法案同時涵蓋法院判決與仲裁判斷。\n評析作者指出，法案對仲裁判斷採「一律禁止」的作法，與聯邦仲裁法第二章及《紐約公約》的既有架構並存；法案本身不提供損害賠償請求權，也無法阻止俄國境內程序或影響美國境外資產。",
+   "editorNote": "本網頁助理 註：登錄版條文全文未能開啟，內容依國會立法資料所附摘要、Steptoe 週報（12 月 14 日）及 Transnational Litigation Blog 2026 年 5 月 12 日評析撰寫；該評析完成於眾議院通過前。列表日期採 Steptoe 週報日期，事件日期為眾議院通過日。\n以下為本網頁助理補充，非來源內容：《紐約公約》第 5 條限定拒絕承認與執行的事由，並無「爭議與制裁有關」一款。本法若用於公約判斷，可能引發是否符合公約義務的爭論；以美國以外為仲裁地、涉及制裁抗辯的契約，宜預先評估執行地。",
+   "tags": [
+    "美國",
+    "俄羅斯",
+    "制裁",
+    "承認與執行",
+    "紐約公約",
+    "OFAC",
+    "反制裁立法",
+    "仲裁立法",
+    "禁訴令"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "美國政府出版局：S. 2934 登錄版法案資料頁",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s2934enr",
+     "official": true
+    },
+    {
+     "label": "美國國會立法程序資料（含摘要）",
+     "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2934.xml",
+     "official": true
+    },
+    {
+     "label": "Padilla 參議員新聞稿",
+     "url": "https://www.padilla.senate.gov/newsroom/press-releases/becoming-law-padilla-cornyn-bill-to-protect-americans-from-russian-litigation-to-become-law/",
+     "official": true
+    },
+    {
+     "label": "Steptoe 制裁週報（2026 年 12 月 14 日）",
+     "url": "https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/sanctions-update-december-14-2026.html",
+     "official": false
+    },
+    {
+     "label": "Transnational Litigation Blog 評析",
+     "url": "https://tlblog.org/the-protecting-americans-from-russian-litigation-act/",
+     "official": false
+    },
+    {
+     "label": "Wisevoter 報導：眾議院通過法案",
+     "url": "https://wisevoter.com/world/us/2026/12/08/house-passes-bill-blocking-russian-judgments",
+     "official": false
+    },
+    {
+     "label": "Global Arbitration Review 標題報導",
+     "url": "https://globalarbitrationreview.com/article/us-set-bar-enforcement-of-sanctions-related-awards",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:02:37+08:00"
+  },
+  {
+   "id": "2026-12-14-arb-indo-gold-v-india-hearing",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "indo-gold-v-india",
+   "jurisdiction": "",
+   "outlet": "常設仲裁法院（PCA）（依新聞報導）",
+   "outletCode": "PCA",
+   "date": "2026-12-14",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "澳洲礦業公司 Indo Gold 就 Bhukia 金礦對印度求償約 15.8 億美元，條約仲裁第一階段在海牙開庭",
+   "shortTitle": "Bhukia 金礦案開庭，對印度求償 15.8 億美元",
+   "point": "第一階段審理管轄、責任與賠償原則，明年 1 月 11 日結辯",
+   "titleOriginal": "Indo Gold Pty Ltd v. Republic of India",
+   "caseRef": "",
+   "tldr": "一家澳洲礦業公司在印度拉賈斯坦邦探到金礦，印度修法後卻拿不到採礦的優先權，於是依投資條約告印度，求償約 15.8 億美元。案子已在海牙開庭，先決定印度有沒有責任，有責任才另外算錢。",
+   "memo": "依 2026 年 12 月 14 日報導，Panthera Resources plc 之澳洲子公司 Indo Gold Pty Ltd 依澳洲與印度雙邊投資協定對印度提起之仲裁，已於海牙進行第一階段言詞審理，預定至 12 月 19 日，範圍包括管轄權、責任及賠償之一般原則，並訂於 2027 年 1 月 11 日進行結辯。申請人主張印度就拉賈斯坦邦 Bhukia 金礦案之措施構成徵收、違反公平公正待遇及拒絕正義，求償約 15.8 億美元；賠償數額將視第一階段結果另行審理。",
+   "context": "Indo Gold 是倫敦上市公司 Panthera Resources 的澳洲子公司，在拉賈斯坦邦探勘 Bhukia 金礦。申請人主張，其探礦許可相關權利遭拒絕與削弱；2021 年印度修正《礦業與礦物（開發與管理）法》，刪除原有的優先權。其在拉賈斯坦高等法院的訴訟亦遭駁回。\n仲裁依澳洲與印度 1999 年雙邊投資協定提起，由常設仲裁法院管理，據報仲裁地為倫敦，於海牙開庭。",
+   "facts": [
+    "仲裁通知於 2024 年 7 月提出，申請人於 2025 年 5 月提出主書狀，書狀程序於 2026 年 10 月完成。",
+    "求償額扣除印度稅負後約 15.8 億美元，報導指日後可能調整。",
+    "申請人使用無追索權的第三方資助。"
+   ],
+   "issues": [
+    "仲裁庭有無管轄權、請求是否具容許性。",
+    "法律修正刪除採礦優先權，是否構成徵收或違反公平公正待遇。",
+    "印度法院程序是否構成拒絕正義。"
+   ],
+   "holding": "・目前沒有裁判。第一階段審理管轄權、實體責任與賠償的一般原則。\n・仲裁庭認定印度應負責時，才進入第二階段計算賠償數額。",
+   "significance": "結辯訂於 2027 年 1 月 11 日，第一階段決定的時程未公布。",
+   "editorNote": "本網頁助理 註：本則依 Mining See、TipRanks 及一份投資評論撰寫，內容多源自申請人母公司公告，印度立場未見公開說明；未能確認開庭首日，故事件日期留空，亦未取得 PCA 案號。Mining See 稱案件於 2025 年 5 月提出，另一來源則稱仲裁通知於 2024 年 7 月提出、2025 年 5 月提出的是主書狀，本則採後者。",
+   "tags": [
+    "印度",
+    "澳洲",
+    "PCA",
+    "金礦",
+    "礦業",
+    "雙邊投資協定",
+    "徵收",
+    "公平公正待遇",
+    "拒絕正義",
+    "第三方資助"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Mining See 報導：海牙開庭",
+     "url": "https://www.miningsee.eu/pantheras-e1-46-billion-india-gold-dispute-reaches-international-arbitration-hearing/",
+     "official": false
+    },
+    {
+     "label": "TipRanks 報導：開庭前程序進度",
+     "url": "https://www.tipranks.com/news/company-announcements/panthera-moves-bhukia-arbitration-toward-key-hearing-as-litigation-risks-loom",
+     "official": false
+    },
+    {
+     "label": "Legal Special Situations 背景評論",
+     "url": "https://legalspecialsituations.substack.com/p/this-35-million-company-is-demanding",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:02:37+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-kab-china-closed-rosters",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "中國大陸",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Wantao Yang（arbitration-world）",
+   "title": "中國大陸仲裁機構的封閉式仲裁人名冊：作者主張不必廢除，但名冊外選任應真正可行，入冊與續聘審查應可受檢驗",
+   "shortTitle": "中國仲裁人名冊制該怎麼改？",
+   "point": "作者主張保留名冊，但落實名冊外選任，續聘審查應附理由並留紀錄",
+   "titleOriginal": "The Practice of Closed Arbitrator Rosters in China: Reforming the Admissions and Renewals Process",
+   "caseRef": "",
+   "tldr": "在中國大陸仲裁，原則上只能從機構名冊挑仲裁人。作者認為，這等於由機構決定誰有資格斷案，所以入冊和續聘要更嚴格、更透明，名冊外選人的規定也要真的能用。",
+   "memo": "Wantao Yang 於 Kluwer Arbitration Blog 撰文主張，中國大陸仲裁機構之名冊實質上決定仲裁人之全部來源，惟無須廢除；應使名冊外選任成為實際可行之選項，並強化入冊與續聘審查。其理由為，各機構規則雖容許名冊外選任，實務上甚少使用，而封閉體系中機構審查失誤無法由當事人另行選任補正。作者建議採行事前公告與異議程序、明定除名事由與程序、建立共用揭露及警示登錄，並公開名冊管理方式。",
+   "context": "依作者說明，中國大陸《仲裁法》第 23 條要求仲裁機構設置仲裁人名冊，多數機構規則並要求自名冊中選任，僅設有限例外。仲裁判斷一裁終局，但對仲裁人的管理規範不如對法官完整。",
+   "facts": [
+    "作者整理的例外規定：CIETAC 2024 年規則第 26 條須當事人合意並經主任確認；上海國際仲裁中心（SHIAC）2024 年規則第 31 條容許推薦名冊外人選，經主任確認後就任。",
+    "深圳國際仲裁院（SCIA）2025 年規則第 28 條限於適用 UNCITRAL 規則或該院海事物流規則的案件；北京仲裁委員會 2026 年國際規則第 22 條及國內規則第 27 條，要求提交履歷並經確認。"
+   ],
+   "issues": [
+    "封閉式名冊下，入冊與續聘決定應受何種程序與審查標準拘束。",
+    "名冊外選任的例外規定為何難以發揮作用。"
+   ],
+   "holding": "・作者指出，名冊外選任在實務上很少使用；依其經驗，機構常以電子辦案平台未替名冊外人士設帳號、操作不便為由。\n・作者認為，封閉名冊反映由上而下的管理偏好與對結果可預測性的期待。\n・風險在於：開放體系中，當事人可以改選他人來修正機構的審查失誤；封閉體系則沒有這個機會。\n・續聘屬行政決定而非審判，標準偏低。作者指出，法律只處理喪失公職、律師執照或高級職稱等不再符合資格的情形。\n・作者提出審查時應問的五個問題：是否涵蓋過往行為、審查者是否獨立、未揭露是否列為不利因素、當事人能否提出異議並獲書面答覆、決定是否附理由並留存紀錄。\n・制度建議有四：選任前公告、可運作的除名機制、限於公開或正式通知事項的共用登錄，以及公開名冊管理方式。",
+   "significance": "作者結論是，這些建議不要求機構對個人作出裁判，只要求決定有紀錄、可檢驗，並對「列入名冊」負責；他不期待所有機構全盤採納。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：名冊外選任少見一節出自作者經驗，文中未提供統計；各規則條號依作者所引，未逐一核對。\n以下為本網頁助理補充，非來源內容：約定中國大陸機構仲裁的外國當事人如欲選任名冊外仲裁人，宜預留機構確認的時間，並考量不獲確認的風險。",
+   "tags": [
+    "中國大陸",
+    "CIETAC",
+    "SHIAC",
+    "SCIA",
+    "北京仲裁委員會",
+    "仲裁人選任",
+    "仲裁機構",
+    "仲裁人名冊",
+    "仲裁人揭露義務"
+   ],
+   "related": [
+    "2026-10-15-arb-cietac-emergency-arbitrator-interpretation"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 原文",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/the-practice-of-closed-arbitrator-rosters-in-china-reforming-the-admissions-and-renewals-process/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:02:37+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-dj-frand-hong-kong-seat",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "香港",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Aaditya Bajpai（Legum 101 共同創辦人）",
+   "title": "標準必要專利的全球禁訴令大戰如何脫身？作者主張中西方當事人可選香港仲裁，善用與內地的保全安排",
+   "shortTitle": "SEP 授權爭議，香港是理想仲裁地嗎？",
+   "point": "作者指出可直接向內地法院聲請保全，但用來阻擋禁訴令尚無先例",
+   "titleOriginal": "Escaping the FRAND Crossfire: Why the Mainland–Hong Kong Interim Measures Arrangement Makes Hong Kong the Natural Seat for Sino–Western SEP Disputes",
+   "caseRef": "",
+   "tldr": "手機通訊專利的授權費爭議，各國法院搶著定全球價格，還互相禁止對方審理。作者建議改用仲裁，並選香港，因為在香港仲裁可以直接請中國大陸法院先保全。不過這條路能否擋住禁訴令，還沒有人試過。",
+   "memo": "Aaditya Bajpai 於 Daily Jus 撰文主張，標準必要專利（SEP）公平、合理、無歧視（FRAND）授權爭議已演變為各國法院競相裁定全球條件並互發禁訴令，仲裁得由單一仲裁庭決定全球費率，而香港因 2019 年內地與香港仲裁保全安排，得使當事人直接向內地法院聲請財產、證據及行為保全，適為中西方當事人之仲裁地。惟作者亦指出，以行為保全對抗內地禁訴類命令尚無公開先例，且該優勢不及於印度、美國德州或歐洲統一專利法院之平行訴訟。",
+   "context": "標準必要專利具屬地性，但技術全球通用，各國法院因此各自裁定全球授權條件。作者列舉英國 Unwired Planet 案（[2020] UKSC 37）及 Panasonic 訴小米案（[2024] EWCA Civ 1143）、中國大陸最高人民法院華為訴 Conversant 案與 OPPO 訴夏普案，以及印度德里高等法院 2021 年 InterDigital 訴小米案的反禁訴令。\n《關於內地與香港特別行政區法院就仲裁程序相互協助保全的安排》於 2019 年 4 月 2 日簽署，同年 10 月 1 日生效，適用於以香港為仲裁地、由合資格機構（如 HKIAC）管理的仲裁。",
+   "facts": [
+    "作者指出，澳門自 2022 年 3 月 25 日起有近似安排，倫敦、新加坡、日內瓦與巴黎則沒有。",
+    "中國大陸新修正《仲裁法》於 2026 年 3 月 1 日施行；作者認為，其中第 39 條、第 81 條、第 82 條及第 86 條，均未賦予境外仲裁地案件向內地法院聲請保全的一般權利。"
+   ],
+   "issues": [
+    "SEP／FRAND 爭議是否適合以仲裁決定全球授權條件。",
+    "2019 年保全安排下的行為保全，能否用來保護香港仲裁程序免受內地禁訴類命令干擾。"
+   ],
+   "holding": "・作者認為，法院間的禁訴令、反禁訴令與執行禁令層層相疊，對各方都不利。\n・仲裁的優點是由單一仲裁庭決定全球費率，判斷可依《紐約公約》執行；但仲裁須有合意，部分法域不准仲裁專利有效性，競爭法或公共政策也可能成為執行障礙。\n・保密性與 FRAND 費率作為公開比較基準的功能存在緊張關係。\n・香港的特點是保全安排涵蓋財產、證據與行為保全。華為訴 Conversant 案的禁訴類命令就是以行為保全作成，因此理論上同一工具可用來保護香港仲裁。\n・作者承認此用法未經檢驗，多數聲請為財產保全；該優勢也管不到其他法域的訴訟，部分西方權利人對香港司法獨立仍有疑慮。\n・條款建議：約定由仲裁決定 FRAND 條件，必要時排除專利有效性與侵權；明定香港為仲裁地並選合資格機構；保留向有管轄權法院聲請保全的權利；互相承諾不提平行訴訟或聲請禁訴。",
+   "significance": "作者結論是，選擇仲裁地無法終結禁訴令競賽；香港提供的是與內地法院相連的管道，價值取決於條款設計，不應把有潛力的機制當成已獲驗證的機制。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：所引案例、法條與安排依作者所述，未逐一核對原文。\n以下為本網頁助理補充，非來源內容：臺灣企業在通訊標準專利授權中常為實施人；得否適用上述安排，以仲裁地與管理機構是否符合要件為準，應於簽約時確認。",
+   "tags": [
+    "標準必要專利",
+    "FRAND",
+    "專利仲裁",
+    "香港",
+    "中國大陸",
+    "HKIAC",
+    "禁訴令",
+    "臨時措施",
+    "保全安排",
+    "仲裁地"
+   ],
+   "related": [
+    "2026-10-20-arb-sep-sme-safeguards"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 原文",
+     "url": "https://dailyjus.com/world/2026/12/escaping-the-frand-crossfire-why-the-mainland-hong-kong-interim-measures-arrangement-makes-hong-kong-the-natural-seat-for-sino-western-sep-disputes",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:02:37+08:00"
+  },
   {
    "caseId": "sinolam-v-panama",
    "jurisdiction": "",
@@ -2142,7 +2569,9 @@
     "證據開示",
     "英國仲裁法第68條"
    ],
-   "related": [],
+   "related": [
+    "2026-12-16-arb-dj-frand-hong-kong-seat"
+   ],
    "sources": [
     {
      "label": "Kluwer Arbitration Blog（2026-10-20）",
@@ -8056,7 +8485,8 @@
     "機構規則"
    ],
    "related": [
-    "2026-11-12-arb-kab-crystal-optech-ea-power"
+    "2026-11-12-arb-kab-crystal-optech-ea-power",
+    "2026-12-16-arb-kab-china-closed-rosters"
    ],
    "sources": [
     {
@@ -12770,7 +13200,8 @@
    ],
    "related": [
     "2026-10-19-arb-sgca-nextera-spain-immunity",
-    "2026-11-16-arb-flughafen-zurich-venezuela-us-enforcement"
+    "2026-11-16-arb-flughafen-zurich-venezuela-us-enforcement",
+    "2026-12-16-arb-inversiones-continental-v-honduras-award"
    ],
    "sources": [
     {
@@ -13296,6 +13727,26 @@
    "note": "預計 2027 年初，於兩機構網站公布",
    "url": "https://www.unidroit.org/unidroit-and-icc-adopt-principles-and-model-clauses-for-international-investment-contracts/",
    "relatedId": "2026-12-14-arb-unidroit-icc-investment-contract-principles",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-11-award-indo-gold-india-closing",
+   "date": "2027-01-11",
+   "court": "AWARD",
+   "title": "Indo Gold 訴印度：第一階段言詞結辯",
+   "note": "依新聞報導；時間與地點未載明",
+   "url": "https://www.miningsee.eu/pantheras-e1-46-billion-india-gold-dispute-reaches-international-arbitration-hearing/",
+   "relatedId": "2026-12-14-arb-indo-gold-v-india-hearing",
+   "caseId": "indo-gold-v-india"
+  },
+  {
+   "id": "tbd-law-us-russian-litigation-act-signature",
+   "date": "",
+   "court": "LAW",
+   "title": "美國《保護美國人免受俄羅斯訴訟法》（S. 2934）待總統簽署",
+   "note": "國會兩院均已通過；適用於公布施行日繫屬中及其後提起的案件",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s2934enr",
+   "relatedId": "2026-12-14-arb-us-russian-litigation-act-passed",
    "caseId": ""
   }
  ],
@@ -14272,6 +14723,42 @@
    "caseRef": "ICSID Case No. ARB(AF)/19/3；No. 1:26-cv-04303 (D.D.C.)",
    "summary": "Williams 等公司就天然氣壓縮與注入設施，依荷蘭與委內瑞拉投資協定提起 ICSID 附加便利仲裁。",
    "status": "仲裁庭 2026 年 9 月 9 日作成判斷；更正、解釋及補充聲請尚未決定，委內瑞拉並在美國聲請撤銷判斷。"
+  },
+  {
+   "id": "inversiones-continental-v-honduras",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Inversiones Continental 訴宏都拉斯（Banco Continental 清算案）",
+   "nameOriginal": "Inversiones Continental (Panamá), S.A. v. Republic of Honduras",
+   "caseRef": "ICSID Case No. ARB/18/40",
+   "summary": "巴拿馬投資公司就宏都拉斯 2015 年強制清算 Banco Continental 及接管集團資產，依中美洲與巴拿馬自由貿易協定求償。",
+   "status": "仲裁庭命宏都拉斯給付 3.872 億美元，宏都拉斯於 2026 年 12 月 16 日表示將準備聲請撤銷。"
+  },
+  {
+   "id": "cardno-v-central-bank-of-iraq",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "法國最高法院",
+   "name": "Cardno 訴伊拉克中央銀行（ICC 判斷之撤銷與執行）",
+   "nameOriginal": "Cardno Middle East Limited v. Central Bank of Iraq",
+   "caseRef": "ICC Case No. 26290/AYZ/ELU",
+   "summary": "工程顧問公司就伊拉克央行新總部監造契約取得 ICC 判斷後，在法國、荷蘭與美國進行撤銷攻防及執行程序。",
+   "status": "法國最高法院於 2026 年 12 月 16 日維持仲裁判斷；Cardno 另於 2026 年 1 月在美國聲請承認與執行。"
+  },
+  {
+   "id": "indo-gold-v-india",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "常設仲裁法院（PCA）",
+   "name": "Indo Gold 訴印度（Bhukia 金礦案）",
+   "nameOriginal": "Indo Gold Pty Ltd v. Republic of India",
+   "caseRef": "",
+   "summary": "Panthera Resources 的澳洲子公司主張印度剝奪其拉賈斯坦邦 Bhukia 金礦權利，依澳洲與印度投資協定求償約 15.8 億美元。",
+   "status": "第一階段（管轄、責任與賠償原則）於 2026 年 12 月在海牙審理，訂於 2027 年 1 月 11 日結辯。"
   }
  ]
 }
