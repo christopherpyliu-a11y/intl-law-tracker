@@ -1,13 +1,324 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-16T23:30:59+08:00",
-  "lastRunLocal": "2026-12-16 23:30",
+  "lastRun": "2026-12-17T07:31:56+08:00",
+  "lastRunLocal": "2026-12-17 07:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：美國 3（司法案件 2、政策動態 1）、歐盟 1（研究報告 1）、香港 1（政策動態 1）；部分官方網站本次無法開啟"
+  "lastRunNote": "新增 5 則：美國 5（監理指引 1、政策動態 2、司法案件 1、執法案件 1）；部分官方網站本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-16-fin-sec-corpfin-onchain-lending-pools",
+   "court": "SEC",
+   "kind": "監理指引",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "美國證券交易委員會（SEC）",
+   "outletCode": "SEC",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 公司財務部發布鏈上借貸池聲明，認符合條件之無需許可借貸池活動不涉及證券之要約或銷售",
+   "shortTitle": "SEC 幕僚：特定鏈上借貸池非證券",
+   "point": "限非證券加密資產，且無人得以裁量實質影響報酬；屬幕僚意見，無法律效力",
+   "titleOriginal": "Statement on Onchain Lending Pools",
+   "caseRef": "",
+   "tldr": "SEC 負責公司申報的部門說，把加密貨幣放進「完全由程式運作、沒有人能左右收益」的借貸池，不算買賣證券，所以不必註冊。如果有人可以隨意調整利率、抵押品種類或清算門檻，就不在這個安全範圍內，要看個案。這只是幕僚看法，不是 SEC 委員會的正式規則。",
+   "memo": "美國證券交易委員會（SEC）公司財務部於 2026 年 12 月 16 日發布「Statement on Onchain Lending Pools」，表示無需許可、以智能合約借貸非證券加密資產之特定借貸池，其相關活動不涉及《1933 年證券法》第 2(a)(1) 條及《1934 年證券交易法》第 3(a)(10) 條所稱證券之要約或銷售，參與者毋庸註冊。適用範圍限於採不可變更且無存取控制之智能合約，或其存取權限不致使任何人得採取實質影響報酬行為之借貸池；得裁量調整利率參數、擔保資產、貸款成數、收益保留比例或移轉資產至他池者，不在涵蓋範圍，應依個案事實認定。該聲明為幕僚意見，未經委員會核准或否准，不具法律效力，亦不處理投資公司法及投資顧問法上之地位。",
+   "context": "鏈上借貸池係由智能合約彙集資產並自動撮合借貸，供給者通常取得池幣或帳冊紀錄以表彰其比例權益，借款人須提供超額擔保。\n公司財務部副主任 Gomez Abero 於 2026 年 12 月 8 日演說中已以「控制」作為 Howey 測試之核心，並表示正考慮提供一般性指引；本聲明為其後之幕僚正式文件。\nSEC 過去曾就 BlockFi（2022 年 2 月）及 TradeStation Crypto（2024 年 2 月）之收益計畫採取執法行動，聲明註腳將該等參與者對特定相對人享有固定請求權之安排與鏈上借貸池相區別。",
+   "facts": [
+    "聲明於 2026 年 12 月 16 日由公司財務部發布。",
+    "涵蓋範圍包括供給、借款，以及借貸池提供者、管理人、清算人、預言機等第三人與借貸池相關之活動。",
+    "涵蓋之借貸池分為兩類：採不可變更、無存取控制之智能合約（Non-Privileged Smart Contracts）者；及雖有存取控制（Privileged Smart Contracts），但不容許任何人採取實質影響報酬之行為者。",
+    "不涵蓋代幣化證券及受投資契約拘束之資產（包括作為擔保品），以及附有其他權利之池幣。",
+    "聲明未設意見徵詢期間；業者得向公司財務部首席法律顧問室提出詢問。"
+   ],
+   "issues": [
+    "借貸池供給者之權益是否構成票據、債務或投資契約？",
+    "管理人之何種權限足以構成 Howey 測試下他人之「必要經營努力」？",
+    "以治理投票或時間鎖限制之參數調整權，是否仍屬得實質影響報酬之裁量？"
+   ],
+   "holding": "・結論：涵蓋範圍內之借貸池活動不涉及證券之要約或銷售，毋庸依證券法註冊或適用豁免。\n・權益性質：供給者持有者為借貸池資產之受益所有權，並非票據、債務、選擇權、證券期貨、證券基礎交換或憑證。\n・Howey 分析：借貸池提供者及其他人均未提供必要之經營努力，報酬來自預先寫定之規則；部署前之開發工作於部署時即告終了。\n・實質影響報酬之行為（落於涵蓋範圍外）：調整利率參數、增減可借或擔保資產、調整放款或清算成數、變更保留利息比例、將資產移轉至他池。\n・不影響涵蓋之行為：技術升級、錯誤修補、資安更新、更換預言機、提供主要操作介面，以及無裁量地執行已揭露之預定規則。\n・範圍外之效果：具有實質影響報酬之權限，並不當然成立證券，仍須依具體事實適用 Howey 測試。\n・發行人：智能合約本身非證券法上之發行人或「人」，但控制合約之個人或團體可能為發行人。",
+   "significance": "此為 SEC 幕僚首度就 DeFi 借貸池之證券法定性提出書面意見，並列出可供設計者比對之管理權限清單，對不可變更型協定較為有利；採管理人、金庫策展或治理投票調整風險參數之協定，仍存有不確定性。聲明無拘束力，委員會日後得採不同見解，私人訴訟及州監理機關亦不受拘束。後續應留意投資管理部是否就投資公司法及投資顧問法地位另作說明，以及 Regulation Crypto Assets 草案之進展。",
+   "editorNote": "本網頁助理 註：依 SEC 官網聲明全文整理。部分媒體稱聲明適用 Howey 與 Reves 測試；聲明全文雖論及票據與債務，但未見明文引用 Reves 案。\n以下為本網頁助理補充，非來源內容：「首度」係就本站收錄範圍及所見報導而言；委員會、私人訴訟與州監理機關不受拘束，係由聲明之幕僚意見性質推論。",
+   "tags": [
+    "DeFi",
+    "借貸",
+    "證券定性",
+    "Howey 測試",
+    "智能合約",
+    "加密資產",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-08-fin-sec-abero-onchain-lending-remarks"
+   ],
+   "sources": [
+    {
+     "label": "SEC 公司財務部聲明全文",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+     "official": false
+    },
+    {
+     "label": "CoinAlertNews 分析",
+     "url": "https://coinalertnews.com/news/2026/12/16/sec-defi-lending-pool-rules",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:31:56+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-kalshi-scotus-gvr-petitions",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "NEXTPredict",
+   "outletCode": "NP",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "Kalshi 向聯邦最高法院提出兩件調卷聲請，請求撤銷第六、第九巡迴上訴法院判決並依 CFTC 新規則發回重審",
+   "shortTitle": "Kalshi 促最高法院撤銷兩巡迴判決",
+   "point": "12 月 15 日聲請撤銷並發回內華達、俄亥俄及田納西州案，不求立即為實體審理",
+   "titleOriginal": "Kalshi asks Supreme Court to vacate two appeals court rulings",
+   "caseRef": "KalshiEX v. Assad（9th Cir.）；KalshiEX v. Schuler、KalshiEX v. Orgel（6th Cir.）",
+   "tldr": "Kalshi 在兩個聯邦上訴法院輸給州政府後，向最高法院求救。但它不是要最高法院現在就判誰對誰錯，而是請最高法院把舊判決撤掉，讓下級法院考慮主管機關 CFTC 剛通過的新規則之後重新判。",
+   "memo": "依 NEXTPredict 及 DeFi Rate 報導，KalshiEX LLC 於 2026 年 12 月 15 日向美國聯邦最高法院提出兩件調卷聲請，請求准予受理、撤銷原判決並發回（GVR）。其一針對第九巡迴上訴法院於 KalshiEX v. Assad 案（內華達州）之 8 月判決，其二針對第六巡迴上訴法院就俄亥俄州及田納西州合併案件之 9 月判決；二判決均認運動事件合約非屬《商品交易法》所稱交換契約。Kalshi 主張，商品期貨交易委員會（CFTC）已於 12 月通過事件合約新規範，並提案將運動事件合約明文納入交換契約定義，應由下級法院先行審酌。",
+   "context": "第三巡迴上訴法院 4 月支持 Kalshi，第四、第六及第九巡迴則採不利見解。紐澤西州就第三巡迴判決聲請調卷（No. 26-299），Kalshi 於 12 月 7 日答辯請求駁回。\nCFTC 於 12 月 4 日通過事件合約公共利益認定最終規則，12 月 9 日刊登聯邦公報，訂於 2027 年 2 月 8 日生效；24 州已於 12 月 14 日起訴請求撤銷。\n第九巡迴於 12 月 14 日駁回 Kalshi 暫緩核發判決命令之聲請。",
+   "facts": [
+    "依報導，兩件聲請均於 2026 年 12 月 15 日（星期二）提出，由 Kalshi 法務長 Yaakov Roth 於社群媒體公布。",
+    "依 DeFi Rate，第九巡迴判決於 8 月 28 日、第六巡迴判決於 9 月 25 日作成；兩院分別於 11 月 4 日及 12 月 1 日駁回重新審理。",
+    "依 NEXTPredict，連同紐澤西州、Robinhood（No. 26-338）及 Crypto.com 衍生品交易所（No. 26-344）之聲請，最高法院目前共有五件相關聲請。",
+    "依 Sports Betting Dime 報導，截至其報導時兩件聲請尚未登載於最高法院案件系統。"
+   ],
+   "issues": [
+    "CFTC 於判決後通過之規則，是否足以構成撤銷原判決並發回之事由？",
+    "運動事件合約是否屬《商品交易法》之交換契約，並排除州博弈法之適用？",
+    "新規則本身遭 24 州起訴，其效力不確定是否影響最高法院之處理？"
+   ],
+   "holding": "・聲請：准予調卷、撤銷原判決並發回，使下級法院依新規範重新審酌。\n・理由：Kalshi 主張最高法院於全面審理前，宜由下級法院先考量已通過及研議中之 CFTC 規範。\n・與紐澤西州案之關係：依 DeFi Rate，Kalshi 主張駁回紐澤西州之聲請，並將第六、第九巡迴案件撤銷發回。\n・現況：最高法院尚未決定；撤銷發回並非對實體爭點之判斷。",
+   "significance": "若最高法院准予撤銷發回，州政府在第六、第九巡迴取得之有利先例將失其效力，爭議回到下級法院；若不受理，該等判決即維持。應留意州方答辯、最高法院是否併同處理五件聲請，以及俄亥俄南區聯邦地院對 CFTC 新規則之審理。",
+   "editorNote": "本網頁助理 註：未取得調卷聲請狀原文及案號，內容依媒體報導。\n以下為本網頁助理補充，非來源內容：「若最高法院准予撤銷發回，原判決失其先例效力」係就此類處置通常效果所為之說明。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "運動事件合約",
+    "聯邦優先適用",
+    "聯邦最高法院",
+    "Kalshi",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
+   ],
+   "sources": [
+    {
+     "label": "NEXTPredict 報導",
+     "url": "https://nextpredict.io/market-news/legal/kalshi-two-states-supreme-court/",
+     "official": false
+    },
+    {
+     "label": "DeFi Rate 報導",
+     "url": "https://defirate.com/news/kalshi-supreme-court-vacate-sixth-ninth-circuit-losses/",
+     "official": false
+    },
+    {
+     "label": "Sports Betting Dime 報導",
+     "url": "https://www.sportsbettingdime.com/news/industry/kalshi-files-petitions-with-scotus-to-remand-sixth-and-ninth-circuit-decisions-in-light-of-new-rules/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:31:56+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-michigan-kalshi-contempt-settlement",
+   "court": "US",
+   "kind": "執法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國密西根州",
+   "outlet": "密西根州博弈管制委員會（MGCB）",
+   "outletCode": "MGCB",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-11",
+   "importance": 1,
+   "author": "",
+   "title": "Kalshi 支付 15 萬美元與密西根州和解藐視法庭聲請，州政府主訴訟及初步禁制令不受影響",
+   "shortTitle": "Kalshi 付 15 萬美元和解密州藐視聲請",
+   "point": "和解 12 月 11 日生效，未承認責任；封鎖州內運動合約之禁制令續行",
+   "titleOriginal": "MGCB and Attorney General Nessel Reach Settlement with Kalshi Resolving Contempt Motion; State's Lawsuit Against Kalshi Continues",
+   "caseRef": "Nessel v. KalshiEX LLC, No. 26-1087-CZ（Ingham County Cir. Ct.）",
+   "tldr": "密西根州說 Kalshi 明明被法院禁止，還繼續在州內打廣告，要求法院處罰。雙方現在和解：Kalshi 付 15 萬美元，州政府撤回這項聲請。但州政府告 Kalshi 無照經營運動博弈的主要官司還在打，禁令也沒有解除。",
+   "memo": "美國密西根州博弈管制委員會（MGCB）及檢察總長 Dana Nessel 於 2026 年 12 月 15 日公布，與 KalshiEX LLC 就藐視法庭聲請達成和解，自同年 12 月 11 日生效。Kalshi 應於生效後七日內支付州政府 15 萬美元，以支應調查及聲請費用，並解決生效日前行為所涉之一切已主張或可能之違反情事；Kalshi 未承認責任。州政府原主張 Kalshi 違反暫時限制令及初步禁制令，持續向州內消費者投放廣告。Nessel v. KalshiEX LLC 案（No. 26-1087-CZ）仍繫屬 Ingham 郡巡迴法院，2026 年 9 月 1 日初步禁制令繼續有效。",
+   "context": "密西根州於 2026 年 3 月依該州《合法運動博弈法》（Lawful Sports Betting Act）起訴，主張 Kalshi 之運動事件合約屬未經許可之網路運動博弈。案件經移送聯邦法院後發回州法院，州法院於 6 月核發暫時限制令，9 月 1 日核發初步禁制令，要求封鎖位於該州之使用者並限制相關廣告。",
+   "facts": [
+    "州政府於 2026 年 9 月 29 日提出藐視法庭聲請，法院於 10 月 13 日命說明理由，11 月 24 日開庭並續行至 12 月 15 日。",
+    "雙方共同聲請撤回藐視法庭聲請，並請求取消 12 月 15 日之庭期。",
+    "承審法官為 Rosemarie E. Aquilina。",
+    "初步禁制令有效期間，州政府就未來廣告疑慮訴諸法院前，應先以書面通知 Kalshi 並給予至少五個營業日回應。"
+   ],
+   "issues": [
+    "受禁制令拘束之預測市場業者，其全國性廣告應如何避免觸及州內消費者？"
+   ],
+   "holding": "・金額：15 萬美元，生效後七日內支付。\n・範圍：僅解決藐視法庭聲請及生效日前行為，不及於主訴訟。\n・責任：Kalshi 爭執相關指控，未承認責任。\n・後續機制：州政府提出廣告爭議前，應給予至少五個營業日書面通知。\n・禁制令：內容不變，繼續有效。",
+   "significance": "本件顯示州政府除請求禁制令外，並以藐視法庭程序追究廣告行為。應留意主訴訟之實體審理，以及 Kalshi 是否依 CFTC 新規則聲請變更禁制令。",
+   "editorNote": "本網頁助理 註：依 MGCB 新聞稿整理，未取得和解書原文。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "運動事件合約",
+    "Kalshi",
+    "和解",
+    "藐視法庭",
+    "美國密西根州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-15-fin-california-ag-kalshi-pi-motion"
+   ],
+   "sources": [
+    {
+     "label": "密西根州博弈管制委員會新聞稿（2026 年 12 月 15 日）",
+     "url": "https://www.michigan.gov/mgcb/news/2026/12/15/kalshi-contempt-settlement",
+     "official": true
+    },
+    {
+     "label": "Gaming Intelligence 報導",
+     "url": "https://www.gamingintelligence.com/legal/239973-kalshi-pays-150000-to-settle-contempt-motion-in-michigan/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:31:56+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-robinhood-occ-trust-bank-application",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "icba-v-occ-trust-charters",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-08",
+   "importance": 1,
+   "author": "",
+   "title": "Robinhood 向 OCC 申請設立全國性信託銀行，擬提供受託性質之加密資產保管服務",
+   "shortTitle": "Robinhood 申請加密保管信託銀行執照",
+   "point": "依報導 12 月 8 日送件，公眾意見期至 2027 年 1 月 7 日，OCC 尚未決定",
+   "titleOriginal": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+   "caseRef": "OCC Control No. 2026-Charter-348687",
+   "tldr": "網路券商 Robinhood 想開一家聯邦信託銀行，專門幫自家客戶保管加密資產。目前只是送件，主管機關 OCC 還沒決定，外界可以在 1 月 7 日前表示意見。",
+   "memo": "依 The Block 及 Blockchainreporter 2026 年 12 月 16 日報導，Robinhood Markets 已向美國貨幣監理署（OCC）申請新設全國性信託銀行 Robinhood National Trust Bank（管制編號 2026-Charter-348687），申請日為同年 12 月 8 日，OCC 於次日收件，公眾意見期間至 2027 年 1 月 7 日。擬設銀行將向 Robinhood 客戶提供受託性質之加密資產保管及相關服務。申請書所引法律依據包括《國家銀行法》（12 U.S.C. §§ 21、24(Seventh)、92a）及 12 CFR 5.20。OCC 尚未作成決定。",
+   "context": "OCC 近一年陸續核准或附條件核准 Ripple、Coinbase、Payoneer、Payward（Kraken 母公司）等業者之信託銀行；美國獨立社區銀行家協會（ICBA）已於 2026 年 10 月 2 日起訴，主張 OCC 核發此類執照逾越《國家銀行法》授權。\n依 The Block，Robinhood 曾於 2019 年申請全國性銀行執照，其後撤回。",
+   "facts": [
+    "依 Blockchainreporter 引述申請資料，擬設銀行總部設於紐約，由 Robinhood Markets 全資持有。",
+    "現有 Robinhood Crypto, LLC 及 Bitstamp USA, Inc. 依報導持有州資金移轉及虛擬貨幣相關執照。",
+    "申請人依報導並請求豁免部分董事之居住地及國籍要求。",
+    "依 The Block，2025 年以來新設銀行申請計 56 件，截至 11 月 23 日核准 28 件、駁回 2 件。",
+    "依 Blockchainreporter，截至 12 月 16 日 OCC 數位資產相關待審申請計 15 件，包括 OKX、MoonPay 及 Galaxy。"
+   ],
+   "issues": [
+    "以加密資產保管為主之業務，是否屬《國家銀行法》所稱信託及受託業務？",
+    "ICBA 訴訟結果對審理中之申請有何影響？"
+   ],
+   "holding": "・申請類型：控股公司下新設全國性信託銀行。\n・業務：受託性質之加密資產保管及相關服務，包括依客戶指示之交易服務。\n・現況：OCC 已收件，尚未決定。\n・既有合作：依報導，新申請不改變 Robinhood 現行透過合作銀行提供之銀行服務。",
+   "significance": "大型零售券商加入申請行列，擴大 OCC 信託執照爭議之影響範圍。應留意公眾意見（2027 年 1 月 7 日截止）、OCC 之審查結果，以及 ICBA 案之進展。",
+   "editorNote": "本網頁助理 註：本次未能開啟 OCC 申請紀錄及申請書原件，管制編號、申請日與意見期間均引自 Blockchainreporter。",
+   "tags": [
+    "信託執照",
+    "加密資產",
+    "保管",
+    "OCC",
+    "Robinhood",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-occ-payward-corporate-decision-1399",
+    "2026-11-09-fin-coinbase-occ-final-trust-charter"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+     "official": false
+    },
+    {
+     "label": "Blockchainreporter 申請書內容分析",
+     "url": "https://blockchainreporter.net/robinhood-national-trust-bank-occ-filing/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T07:31:56+08:00"
+  },
+  {
+   "id": "2026-12-03-fin-occ-payward-corporate-decision-1399",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "icba-v-occ-trust-charters",
+   "jurisdiction": "美國",
+   "outlet": "美國貨幣監理署（OCC）",
+   "outletCode": "OCC",
+   "date": "2026-12-03",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "OCC 公開 Payward（Kraken 母公司）信託銀行附條件初步核准函，載明資本、流動性及 GENIUS Act 遵循等條件",
+   "shortTitle": "OCC 公開 Kraken 信託銀行核准條件",
+   "point": "前三年第一類資本至少 1,200 萬美元，穩定幣業務不合 GENIUS Act 者須停止或處分",
+   "titleOriginal": "Corporate Decision #1399, December 2026",
+   "caseRef": "OCC Corporate Decision #1399；Control No. 2026-Charter-345935",
+   "tldr": "先前只知道 Kraken 母公司拿到「附條件」的信託銀行核准，現在 OCC 的核准函公開了條件：要有足夠資本和現金準備，重大改變經營計畫前要先報備，穩定幣業務也必須符合新的聯邦穩定幣法。沒有在期限內增資或開業，核准就失效。",
+   "memo": "美國貨幣監理署（OCC）以 2026 年 12 月 3 日 Corporate Decision #1399，附條件初步核准 Payward, Inc. 設立 Payward National Trust Company（紐約）。主要條件包括：業務限於信託公司相關活動；穩定幣活動應依《GENIUS Act》調整、停止或處分；開業前及開業後前三年重大偏離營業計畫者，應於 60 日前通知並取得不反對意見；前三年第一類資本不得低於 1,200 萬美元，並應持有相當於 180 日營業費用之合格流動資產；任用董事及高階主管應先取得不反對意見。該公司未於初步核准後 12 個月內完成募資或 18 個月內開業者，核准失效。",
+   "context": "Payward 於 2026 年 12 月 4 日宣布獲附條件核准，當時報導未列出具體條件。\nOCC 信託執照之法定權限範圍，現由 ICBA 訴 OCC 案爭訟中。",
+   "facts": [
+    "核准函由 OCC 副審計長 Sebastian R. Astrada 署名，並准予豁免董事居住地要求。",
+    "業務包括保管、紀錄與結算，以及質押驗證、交易、三方擔保品管理等。",
+    "第一類資本中，以 50% 或 600 萬美元較高者應為合格流動資產。",
+    "OCC 於審查期間收到兩個同業公會及一個社區團體之意見。"
+   ],
+   "issues": [
+    "信託銀行從事質押、交易等活動，是否仍屬信託公司業務範圍？",
+    "信託銀行集團之穩定幣活動，應如何依 GENIUS Act 調整？"
+   ],
+   "holding": "・性質：附條件初步核准，最終核准及開業另須取得 OCC 同意。\n・業務限制：限於信託公司活動，且不得成為《銀行控股公司法》所稱銀行。\n・穩定幣：應依 GENIUS Act 調整、停止或處分相關活動，是否符合由 OCC 裁量認定。\n・資本與流動性：前三年第一類資本至少 1,200 萬美元，並維持 180 日營業費用之合格流動資產。\n・反對意見之處理：OCC 認《社區再投資法》不適用於未受存款保險之機構，並認穩定幣非屬《聯邦存款保險法》之存款；其餘意見不足以構成駁回事由。\n・失效：12 個月內未募足資本或 18 個月內未開業。",
+   "significance": "核准函提供加密業者申請信託銀行之具體條件範例，對 OKX、Robinhood 等待審申請人具參考價值。應留意 Payward 之開業進度與最終核准，以及 ICBA 訴訟是否影響已核發之核准。",
+   "editorNote": "本網頁助理 註：文件載「December 2026」，函件日期為 12 月 3 日，實際上網公開日期不明，故以函件日期列示；本站 12 月 4 日條目當時未能取得本文件，本則補充其條件。\n以下為本網頁助理補充，非來源內容：對其他待審申請人之參考價值，係本網頁助理之評估。",
+   "tags": [
+    "信託執照",
+    "加密資產",
+    "保管",
+    "GENIUS Act",
+    "OCC",
+    "Kraken",
+    "Payward",
+    "美國"
+   ],
+   "related": [
+    "2026-12-05-fin-occ-payward-trust-bank-conditional",
+    "2026-12-16-fin-robinhood-occ-trust-bank-application"
+   ],
+   "sources": [
+    {
+     "label": "OCC Corporate Decision #1399 全文（PDF）",
+     "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1399.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-17T07:31:56+08:00"
+  },
   {
    "id": "2026-12-15-fin-amla-crypto-thematic-risk-report",
    "court": "EU",
@@ -251,7 +562,8 @@
    "related": [
     "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
-    "2026-12-15-fin-california-ag-kalshi-pi-motion"
+    "2026-12-15-fin-california-ag-kalshi-pi-motion",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
    ],
    "sources": [
     {
@@ -312,7 +624,8 @@
    "related": [
     "2026-12-03-fin-california-ag-sues-kalshi",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
-    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay"
+    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
+    "2026-12-15-fin-michigan-kalshi-contempt-settlement"
    ],
    "sources": [
     {
@@ -693,7 +1006,8 @@
    "related": [
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
-    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
    ],
    "sources": [
     {
@@ -8111,7 +8425,8 @@
    "related": [
     "2026-10-26-fin-occ-ripple-trust-bank-final",
     "2026-11-24-fin-occ-payoneer-trust-bank-conditional",
-    "2026-12-05-fin-occ-payward-trust-bank-conditional"
+    "2026-12-05-fin-occ-payward-trust-bank-conditional",
+    "2026-12-16-fin-robinhood-occ-trust-bank-application"
    ],
    "sources": [
     {
@@ -16473,7 +16788,8 @@
    "related": [
     "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
     "2026-11-17-fin-ca4-kalshi-maryland-affirmed",
-    "2026-12-03-fin-california-ag-sues-kalshi"
+    "2026-12-03-fin-california-ag-sues-kalshi",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
    ],
    "sources": [
     {
@@ -17657,7 +17973,8 @@
    "related": [
     "2026-11-09-fin-coinbase-occ-final-trust-charter",
     "2026-11-24-fin-occ-payoneer-trust-bank-conditional",
-    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter"
+    "2026-12-04-fin-house-democrats-wlf-trust-charter-letter",
+    "2026-12-03-fin-occ-payward-corporate-decision-1399"
    ],
    "sources": [
     {
@@ -18181,7 +18498,8 @@
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
-    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay"
+    "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
    ],
    "sources": [
     {
@@ -19696,7 +20014,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-09-fin-sec-selway-trading-markets-agenda"
+    "2026-12-09-fin-sec-selway-trading-markets-agenda",
+    "2026-12-16-fin-sec-corpfin-onchain-lending-pools"
    ],
    "sources": [
     {
@@ -21613,14 +21932,24 @@
    "caseId": ""
   },
   {
-   "id": "2027-02-02-us-kalshi-assad-cert-deadline",
-   "date": "2027-02-02",
+   "id": "2027-01-07-occ-robinhood-trust-bank-comments",
+   "date": "2027-01-07",
+   "court": "OCC",
+   "title": "Robinhood National Trust Bank 設立申請公眾意見截止",
+   "note": "依 Blockchainreporter 引述申請資料；以 OCC 公告為準",
+   "url": "",
+   "relatedId": "2026-12-16-fin-robinhood-occ-trust-bank-application",
+   "caseId": "icba-v-occ-trust-charters"
+  },
+  {
+   "id": "2027-01-08-us-roman-storm-acquittal-ruling",
+   "date": "2027-01-08",
    "court": "US",
-   "title": "KalshiEX v. Assad 案：Kalshi 向最高法院聲請調卷期限",
-   "note": "依 ByteWire 報導，並與 11 月 4 日駁回重審起算 90 日相符；期限得聲請延長",
-   "url": "https://bytewire.news/ninth-circuit-denies-kalshi-stay-boosting-arizona-prosecution-prospects/",
-   "relatedId": "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
-   "caseId": "us-prediction-markets-preemption"
+   "title": "Tornado Cash 開發者 Roman Storm 無罪判決聲請：法院言詞宣示裁定",
+   "note": "依 The Block 12 月 15 日報導標題；日期可能變動",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+   "relatedId": "",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -21644,7 +21973,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -21655,7 +21984,7 @@
    "nameOriginal": "Independent Community Bankers of America v. Office of the Comptroller of the Currency (D.D.C.)",
    "caseRef": "",
    "summary": "美國獨立社區銀行家協會主張 OCC 核發不從事受託業務之全國性信託銀行執照（多為加密資產業者）逾越《國家銀行法》授權。",
-   "status": "ICBA 於 2026 年 10 月 2 日起訴，訴訟進行中；OCC 續於 10 月至 11 月最終核准 Ripple、Coinbase 之信託銀行，11 月 20 日附條件初步核准 Payoneer，Kraken 母公司 Payward 並於 12 月 4 日宣布獲附條件核准。"
+   "status": "ICBA 於 2026 年 10 月 2 日起訴，訴訟進行中；OCC 續於 10 月至 11 月最終核准 Ripple、Coinbase 之信託銀行，11 月 20 日附條件初步核准 Payoneer，Kraken 母公司 Payward 於 12 月 3 日獲附條件初步核准；Robinhood 依報導於 12 月 8 日提出申請。"
   },
   {
    "id": "mica-stablecoin-supervision",
@@ -21765,7 +22094,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。"
   },
   {
    "id": "kr-tokenised-securities",
