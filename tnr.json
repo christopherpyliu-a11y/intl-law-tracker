@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-16T07:16:48+08:00",
-  "lastRunLocal": "2026-12-16 07:16",
+  "lastRun": "2026-12-16T23:19:08+08:00",
+  "lastRunLocal": "2026-12-16 23:19",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 7 則：中國 2（司法案件 1、政府措施 1）、白俄羅斯 1（國際組織 1）、俄羅斯／拉脫維亞 1（政府措施 1）、泰國／緬甸 1（事件 1）、巴林／黎巴嫩 1（事件 1）、綜合 1（研究報告 1）"
+  "lastRunNote": "新增 5 則：中國 2（研究報告 1、事件 1）、俄羅斯 1（事件 1）、亞塞拜然／法國 1（事件 1）、塔吉克 1（調查報導 1）"
  },
  "items": [
   {
@@ -5224,7 +5224,8 @@
    ],
    "related": [
     "2026-11-10-tnr-hrw-tajikistan-upr",
-    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings"
+    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings",
+    "2026-12-10-tnr-correctiv-tajikistan-long-reach"
    ],
    "sources": [
     {
@@ -5438,7 +5439,7 @@
    "id": "2026-11-03-tnr-russia-nevzorov-family-eviction",
    "court": "RU",
    "kind": "事件",
-   "caseId": "",
+   "caseId": "nevzorov-russia-prosecutions",
    "jurisdiction": "俄羅斯",
    "outlet": "Meduza",
    "outletCode": "Meduza",
@@ -5477,7 +5478,8 @@
     "缺席審判"
    ],
    "related": [
-    "2026-10-23-tnr-russia-civil-death-registry"
+    "2026-10-23-tnr-russia-civil-death-registry",
+    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years"
    ],
    "sources": [
     {
@@ -7924,7 +7926,8 @@
    ],
    "related": [
     "2026-11-10-tnr-hrw-tajikistan-upr",
-    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings"
+    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings",
+    "2026-12-10-tnr-correctiv-tajikistan-long-reach"
    ],
    "sources": [
     {
@@ -10004,7 +10007,9 @@
     "探親利誘",
     "情報蒐集"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-tnr-amnesty-xinjiang-report-tnr-chapter"
+   ],
    "sources": [
     {
      "label": "BBC World 貼文（連結報導原文）",
@@ -10194,7 +10199,8 @@
    ],
    "related": [
     "2026-11-04-tnr-saidmamudov-germany-deportation",
-    "2026-10-22-tnr-hrw-tajik-boboev-sentenced"
+    "2026-10-22-tnr-hrw-tajik-boboev-sentenced",
+    "2026-12-10-tnr-correctiv-tajikistan-long-reach"
    ],
    "sources": [
     {
@@ -11012,7 +11018,10 @@
     "庇護",
     "民族團結進步促進法"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-tnr-amnesty-xinjiang-report-tnr-chapter",
+    "2026-12-11-tnr-zhou-zijie-white-paper-film-parents"
+   ],
    "sources": [
     {
      "label": "人權觀察新聞稿原文",
@@ -11209,7 +11218,8 @@
     "雨電視台"
    ],
    "related": [
-    "2026-12-05-tnr-russia-slepakov-interstate-wanted"
+    "2026-12-05-tnr-russia-slepakov-interstate-wanted",
+    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years"
    ],
    "sources": [
     {
@@ -12512,6 +12522,345 @@
     }
    ],
    "addedAt": "2026-12-16T07:16:48+08:00"
+  },
+  {
+   "id": "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years",
+   "court": "RU",
+   "kind": "事件",
+   "caseId": "nevzorov-russia-prosecutions",
+   "jurisdiction": "",
+   "outlet": "Mediazona",
+   "outletCode": "MZ",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "聖彼得堡法院以資助極端主義等罪缺席判處流亡記者 Nevzorov 5 年 8 月，與前案合併執行 11 年，其妻判 4 年",
+   "shortTitle": "俄缺席判流亡記者 Nevzorov 夫妻徒刑",
+   "point": "合併前案共執行 11 年、妻 4 年；起因是在網路募款資助自己的創作",
+   "titleOriginal": "Александру и Лидии Невзоровым вынесли заочный приговор по делу о сборе донатов самим себе",
+   "caseRef": "",
+   "tldr": "俄羅斯法院在本人不在場的情況下，再判已離開俄國的記者 Alexander Nevzorov 5 年 8 個月，加上 2023 年因批評戰爭被判的 8 年，合併執行 11 年；他的妻子 Lidia 也被判 4 年。理由是兩人貼出付款連結募款，而這對夫妻先前已被俄國法院認定為「極端主義組織」，替自己募款因此成了「資助極端主義」。",
+   "memo": "依 Mediazona 及俄羅斯法律通訊社（RAPSI）2026 年 12 月 16 日報導並引聖彼得堡法院新聞處，聖彼得堡濱海區法院以資助極端主義活動（俄羅斯《刑法》第 282.3 條第 1 項）及二次規避外國代理人義務（同法第 330.1 條第 2 項）罪，缺席判處流亡記者 Alexander Nevzorov 一般管理監獄有期徒刑 5 年 8 月，並與 2023 年 2 月莫斯科 Basmanny 區法院 8 年徒刑之前案合併執行 11 年；其妻 Lidia Nevzorova 以資助極端主義罪處 4 年。",
+   "context": "Nevzorov 為俄羅斯知名電視記者、前國家杜馬議員，依莫斯科時報，他現居國外並持有烏克蘭國籍。2022 年他因談及馬里烏波爾婦產醫院與布查事件的貼文，成為戰時言論管制下最早遭追訴的記者之一，2023 年 2 月遭缺席判處 8 年。\n依 Mediazona 與莫斯科時報，2024 年聖彼得堡法院將這對夫妻認定為「極端主義組織」並禁止其活動，據稱是首次以通常針對政治運動與宗教團體的規定認定一對夫妻；其土地、房屋等財產遭沒收。2026 年 11 月報導，法院另判令其家人遷出住宅。",
+   "facts": [
+    "依 Mediazona 與 RAPSI，Nevzorov 本案處 5 年 8 月，與前案合併後為一般管理監獄 11 年；RAPSI 另載 4 年內不得管理網站。",
+    "依兩家媒體，Lidia Nevzorova 僅就資助極端主義罪受審，處一般管理監獄 4 年。",
+    "依檢方說法，兩人於 2025 年 2 月 20 日前在通訊軟體頻道張貼付款連結，款項匯入其控制的帳戶，用於遭禁止的「極端主義組織」；報導未載募得金額。",
+    "依 RAPSI，法院 2026 年 8 月曾對兩人缺席裁定羈押 2 個月，自引渡或拘捕時起算；案件於 9 月移送法院。",
+    "各報導均未載當事人或辯護人的回應。"
+   ],
+   "issues": [
+    "將一對夫妻認定為「極端主義組織」，再以其自行募款論以資助極端主義，是否符合罪刑法定與言論自由的要求？",
+    "缺席裁定羈押既以引渡為起算點，他國收到俄方引渡或司法互助請求時，應如何審查政治犯罪例外？"
+   ],
+   "holding": "・罪名：資助極端主義活動；Nevzorov 另有兩次規避外國代理人義務。\n・刑度：Nevzorov 本案 5 年 8 月，合併 2023 年前案執行 11 年；其妻 4 年。\n・程序：均為缺席判決；報導未載當事人回應或是否上訴。",
+   "significance": "本案把「極端主義組織」認定、財產沒收與募款追訴串連起來，等於對流亡者及其配偶的經濟來源施加刑事風險，捐款給他們的俄國境內民眾也可能受牽連。可留意是否上訴，以及俄方是否據此尋求跨國通緝或引渡。",
+   "editorNote": "本網頁助理 註：「現居國外」及烏克蘭國籍依莫斯科時報；各報導未載現居國家，故發生地留空。兩案刑期單純相加為 13 年 8 月，11 年為部分合併之結果，報導未說明計算依據。\n以下為本網頁助理補充，非來源內容：「捐款者可能受牽連」及對引渡審查的說明為本網頁助理推論。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "外國代理人",
+    "缺席判決",
+    "極端主義",
+    "記者",
+    "家屬施壓"
+   ],
+   "related": [
+    "2026-11-03-tnr-russia-nevzorov-family-eviction",
+    "2026-12-07-tnr-russia-mongait-in-absentia"
+   ],
+   "sources": [
+    {
+     "label": "Mediazona 報導",
+     "url": "https://zona.media/news/2026/12/16/nevzorovs",
+     "official": false
+    },
+    {
+     "label": "俄羅斯法律通訊社（RAPSI）報導",
+     "url": "https://www.rapsinews.ru/judicial_news/20261216/312483767.html",
+     "official": false
+    },
+    {
+     "label": "莫斯科時報報導",
+     "url": "https://www.themoscowtimes.com/2026/12/16/exiled-journalist-alexander-nevzorov-and-wife-jailed-in-absentia-on-extremism-a812540",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:19:08+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-amnesty-xinjiang-report-tnr-chapter",
+   "court": "CN",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "哈薩克等國",
+   "outlet": "國際特赦組織",
+   "outletCode": "AI",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "國際特赦組織新疆報告設跨國鎮壓專章：15 名受訪者稱在境外遭中國官員監控、以引渡威脅或透過親屬施壓",
+   "shortTitle": "國際特赦新疆報告專章揭跨國鎮壓",
+   "point": "15 人詳述境外受壓；有人的親屬因其境外貼文遭關 42 天",
+   "titleOriginal": "China: “They have achieved what they wanted”: Government persecution of Uyghurs, Kazakhs and other predominantly Muslim groups in Xinjiang, China from 2023 to 2026（ASA 17/1694/2026）",
+   "caseRef": "ASA 17/1694/2026",
+   "tldr": "國際特赦組織發表新報告，認為中國 2023 至 2026 年仍在新疆犯下危害人類罪，並用一整章談「跨國鎮壓」。有受訪者說，人到了哈薩克，中國警察仍用微信傳訊息要他回去，否則就啟動引渡；也有人被要求監視當地維吾爾人，換取出售在新疆的房子和車子。該組織說去信中國政府後沒有收到回覆。",
+   "memo": "國際特赦組織 2026 年 12 月 15 日發布報告（ASA 17/1694/2026），依其對 44 人之訪談，認定中國政府於 2023 年至 2026 年間在新疆持續犯下迫害、監禁及酷刑等危害人類罪。報告第五章專論跨國鎮壓，稱 15 名受訪者詳述境外遭監控、以引渡相脅、招募為線民、透過在新疆親屬施壓或報復等情事，並建議中國停止對海外族群成員及其家屬之一切跨國鎮壓，促各國保護境內僑民社群並恪守不遣返原則。該組織稱 2026 年 11 月曾致函中國政府，至 12 月 10 日未獲回覆。",
+   "context": "本報告研究期間為 2025 年 10 月至 2026 年 10 月，受訪者多為曾居新疆的維吾爾人與哈薩克人，訪談在哈薩克、土耳其及數個歐洲國家進行，部分為遠距訪談；另檢視 93 名據報失蹤或遭拘押者的情況。\n中國政府長期否認在新疆侵害人權，稱相關政策係為反恐、去極端化與發展。2026 年 7 月施行的《民族團結進步促進法》第 63 條並規定，境外組織與個人亦得追究法律責任。",
+   "facts": [
+    "依報告，15 名受訪者提供構成跨國鎮壓行為的詳細資訊，其中 8 人稱對方持續要求其返國；2 人遭安全官員直接聯繫，7 人則經由親屬間接受壓。",
+    "依報告，受訪者 Nurlan 2023 年 12 月起居於哈薩克阿拉木圖州，2024 年 9 月收到一名警員的微信訊息，稱若拒絕返國將啟動中哈引渡條約。",
+    "依報告，受訪者 Abdurahman 稱對方以准許出售其在新疆的房屋與汽車為條件，要他回報維吾爾人店家與聚會情況。",
+    "依報告，受訪者 Perhat 在境外張貼維吾爾語內容後，一名親屬遭拘押 42 天；Gulmira 的親屬則在她受訪後於 2022 年至 2024 年間遭監禁，獲釋後 5 年內不得與境外聯繫或出境。",
+    "依報告，受訪者 Serik 2023 年初獲「官方邀請」返國後遭拘留兩日並遞解出境，期間警方出示其在哈薩克活動的監視影像。",
+    "依報告，國際特赦組織 2026 年 11 月致函中國政府，至 12 月 10 日未獲回覆。"
+   ],
+   "issues": [
+    "以在新疆的親屬、財產作為籌碼迫使境外者返國或噤聲，所在國可援引哪些刑事或外交手段？",
+    "中國以雙邊引渡條約相脅時，哈薩克等國應如何落實不遣返原則？"
+   ],
+   "holding": "・結論：認定 2023 年至 2026 年間中國在新疆持續犯下危害人類罪。\n・跨國鎮壓手法：通訊軟體監控與威脅、以引渡相脅、誘返、招募線民、親屬施壓與報復性拘押、拒絕入境。\n・對中國的建議：停止對海外族群成員及其家屬的一切跨國鎮壓、恐嚇與報復。\n・對各國的建議：積極保護境內僑民社群，不得將人強制遣返中國。",
+   "significance": "報告以第一手訪談記錄到 2025、2026 年仍在發生的境外施壓，可作為庇護、不遣返與引渡案件的國別資料。可留意中國政府回應，以及聯合國人權理事會是否採納其調查建議。",
+   "editorNote": "本網頁助理 註：本報告主題為新疆境內情勢，本則僅就其跨國鎮壓專章（第 91 至 96 頁）收錄。本網頁助理所讀原文為第 91 頁至第 94 頁前段；其後關於哈薩克當局追訴 Atajurt 成員等內容未能逐字核對，故未收錄。受訪者名多為化名。\n以下為本網頁助理補充，非來源內容：中國政府的一貫否認立場，以及報告可作為國別資料之說明，為本網頁助理所加。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "新疆",
+    "維吾爾",
+    "哈薩克",
+    "家屬施壓",
+    "引渡",
+    "線民招募",
+    "研究報告"
+   ],
+   "related": [
+    "2026-11-27-tnr-bbc-china-carrot-uyghur-tibetan-exiles",
+    "2026-12-03-tnr-hrw-kazakh-writer-reskhan"
+   ],
+   "sources": [
+    {
+     "label": "國際特赦組織報告全文（PDF）",
+     "url": "https://www.amnesty.org/en/wp-content/uploads/2026/12/ASA1716942026ENGLISH.pdf",
+     "official": false
+    },
+    {
+     "label": "國際特赦組織新聞稿",
+     "url": "https://www.amnesty.org/en/latest/news/2026/12/china-crimes-against-humanity-continue-in-xinjiang-as-muslim-groups-suffer-under-insidious-system-of-control-new-report/",
+     "official": false
+    },
+    {
+     "label": "國際特赦組織報告頁面",
+     "url": "https://www.amnesty.org/en/documents/ASA17/1694/2026/en",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:19:08+08:00"
+  },
+  {
+   "id": "2026-12-11-tnr-france-deports-yaman-azerbaijan",
+   "court": "OTHER",
+   "kind": "事件",
+   "caseId": "yaman-france-azerbaijan-deportation",
+   "jurisdiction": "法國",
+   "outlet": "Euronews",
+   "outletCode": "EN",
+   "date": "2026-12-11",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "律師稱法國將揭露亞塞拜然暗殺計畫的前情報人員 Ramazan Yaman 遣送巴庫，抵達後失聯",
+   "shortTitle": "法國遣返揭暗殺計畫的亞塞拜然前特工",
+   "point": "庇護上訴據報尚未審結即遭遣送，抵巴庫後失聯；法、亞兩國政府均未公開說明",
+   "titleOriginal": "Un ancien espion azerbaïdjanais expulsé par la France vers Bakou, selon son avocate",
+   "caseRef": "",
+   "tldr": "自稱是亞塞拜然前情報人員的 Ramazan Yaman，曾說自己被派到歐洲找人攻擊流亡的亞塞拜然異議者，後來轉而向法國當局提供名單並出庭作證。他的律師說，法國 12 月上旬把他經伊斯坦堡送回巴庫，之後就聯絡不上了。他先前申請庇護遭拒，據報上訴還在審理。人權觀察的官員說，若有遭酷刑的真實風險，法國就不該把人送回去。",
+   "memo": "依 Euronews 2026 年 12 月 11 日引法新社報導，亞塞拜然前情報人員 Ramazan Yaman（本名 Rovshan Aliyev）之律師 Christina Dirakis 稱，法國於 12 月 8 日至 9 日間將其經伊斯坦堡遣送巴庫，其憂遭酷刑或失蹤，向歐洲人權法院提出之緊急暫時措施聲請未及處理。Yaman 曾稱奉亞塞拜然國家安全局指派招募人員攻擊旅歐異議者，其法國庇護申請遭駁回；依 OC Media 報導，其向國家庇護法院提起之上訴尚未審結。Yaman 抵達後即告失聯，法、亞兩國政府均未公開說明。",
+   "context": "依各報導，Yaman 2023 年 9 月進入法國，稱曾受亞塞拜然國家安全局（DTX）指派在歐洲組織人手攻擊流亡部落客，並向法國當局提供可能遭攻擊者名單，其中包括 2024 年在法國東部遭刺殺身亡的前檢察官 Vidadi Isgandarli。他也曾在部落客 Mahammad Mirzali 2021 年於南特遇襲案中作證；依 JAMnews，雷恩的法院 2026 年 6 月就該案判處 8 名被告 5 年至 30 年徒刑。\n法方對他亦有安全疑慮：依 The Insider 引述 2024 年《解放報》報導，2023 年 5 月法國內部文件指其與伊斯蘭國有關；俄羅斯曾以資助恐怖主義通緝他，他否認。",
+   "facts": [
+    "依律師 Christina Dirakis 所述，她接到電話時 Yaman 已在巴黎往伊斯坦堡的班機上，手腳遭綁；她隨即向歐洲人權法院聲請緊急暫時措施，但為時已晚。",
+    "依 OC Media 與 JAMnews 引述非營利媒體 Forbidden Stories 的 Laurent Richard，Yaman 在伊斯坦堡拒絕登機並試圖逃離，仍被押上飛往巴庫的班機。",
+    "依 OC Media，庇護申請遭駁回後，他於 2025 年 4 月 15 日向國家庇護法院（CNDA）提起上訴，遣送時尚未審結。",
+    "依 OC Media，家屬無法與他取得聯繫；旅居柏林的記者 Afgan Mukhtarli 亦稱其下落不明。",
+    "依 The Insider，人權觀察歐洲暨中亞部副主任 Giorgi Gogia 表示，法國不得將面臨酷刑真實風險者送回，在上訴未決時遣送亦引發有效救濟的疑慮。",
+    "依 OC Media 與 JAMnews，法國內政部長辦公室未回覆詢問；亞塞拜然當局就本案亦未公開回應，惟一向否認政治迫害及涉入境外攻擊。"
+   ],
+   "issues": [
+    "庇護上訴未決即遣送，是否符合《歐洲人權公約》第 3 條禁止酷刑與第 13 條有效救濟？",
+    "跨國鎮壓案件的證人或吹哨者若同時有安全疑慮，所在國應如何兼顧保護義務與驅逐權限？"
+   ],
+   "holding": "・事件：依律師所述，Yaman 12 月上旬遭法國經伊斯坦堡遣送巴庫，之後失聯。\n・律師主張：其有遭酷刑、強制送精神病院或失蹤之虞。\n・人權觀察：有酷刑真實風險者不得送回。\n・官方：法國內政部長辦公室未回覆，亞塞拜然未就本案回應。",
+   "significance": "Yaman 是亞塞拜然在歐洲追殺異議者指控中的內部證人，遣送可能影響相關偵查，也可能使其他知情者不敢出面。可留意歐洲人權法院程序、國家庇護法院上訴與其下落是否獲證實。",
+   "editorNote": "本網頁助理 註：各來源對遣送日期所述不一：The Insider 稱 12 月 8 日，JAMnews 稱 8 日至 9 日夜間，OC Media 引述為週三（即 9 日），故 eventDate 留空。上訴繫屬機關亦有出入，JAMnews 另引 2025 年報導稱案件在巴黎上訴法院。遣送經過主要來自律師與 Laurent Richard，尚無官方證實。有評論推測與換囚有關，未獲任何一方證實。\n以下為本網頁助理補充，非來源內容：公約條文適用及對後續影響之說明為本網頁助理所加。",
+   "tags": [
+    "跨國鎮壓",
+    "亞塞拜然",
+    "法國",
+    "遣返",
+    "暗殺",
+    "庇護",
+    "證人"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Euronews 法文報導",
+     "url": "https://fr.euronews.com/2026/12/11/un-ancien-espion-azerbaidjanais-expulse-par-la-france-vers-bakou-selon-son-avocate",
+     "official": false
+    },
+    {
+     "label": "法新社報導（Yahoo 轉載）",
+     "url": "https://uk.news.yahoo.com/france-deports-spy-turned-dissident-162259798.html",
+     "official": false
+    },
+    {
+     "label": "OC Media 報導",
+     "url": "https://oc-media.org/france-reportedly-deports-azerbaijani-double-agent-who-warned-of-attacks-against-dissidents/",
+     "official": false
+    },
+    {
+     "label": "JAMnews 報導",
+     "url": "https://jam-news.net/ramazan-yaman-deported-to-azerbaijan/",
+     "official": false
+    },
+    {
+     "label": "The Insider 報導（Bytes Europe 轉載）",
+     "url": "https://www.byteseu.com/2581395/",
+     "official": false
+    },
+    {
+     "label": "Nasha Niva 報導",
+     "url": "https://nashaniva.com/amp/en/411350",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:19:08+08:00"
+  },
+  {
+   "id": "2026-12-11-tnr-zhou-zijie-white-paper-film-parents",
+   "court": "CN",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "德國之聲",
+   "outletCode": "DW",
+   "date": "2026-12-11",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "旅美導演周子傑稱，公開國保約談錄音紀錄片後，重慶警方找上其父母，他同意自 X 下架影片",
+   "shortTitle": "旅美導演周子傑稱警方找父母逼下架影片",
+   "point": "片中收錄國保約談錄音；為讓父母離開派出所，他同意自 X 下架並退出部分映後座談",
+   "titleOriginal": "政治抑鬱像「鼻炎」如影隨形：專訪中國紀錄片導演周子傑",
+   "caseRef": "",
+   "tldr": "人在美國的中國導演周子傑，把自己因為拍攝白紙運動而被中國國保約談的過程錄下來，剪成紀錄片《對不起我錄音了》。他告訴德國之聲，影片公開後，重慶老家的警察找上他的父母「喝茶」；為了讓父母離開警局，他答應把影片從自己的 X 帳號撤下，也退出部分映後座談。影片目前在中國數字時代網站仍看得到。",
+   "memo": "依德國之聲 2026 年 12 月 11 日專訪，現居美國之中國導演周子傑稱，其紀錄片《對不起我錄音了》公開後，重慶警方約談其父母，其為使父母得以離開，同意自個人 X 帳號下架該片並退出部分映後活動。該片收錄其因拍攝白紙運動，於 2025 年 8 月遭成都國保搜索住處、扣押設備並製作筆錄後之多次談話錄音；案件於 2025 年 11 月以行政處罰結案。報導未載中國官方回應。",
+   "context": "2022 年白紙運動期間，周子傑在洛杉磯就讀電影，拍攝聲援抗議的中國留學生，2024 年返國後繼續剪輯。依德國之聲與中國數字時代，2025 年 8 月 21 日十餘名國保進入其成都租屋處，扣押手機、電腦、硬碟與護照，並製作約三天筆錄；其後數月持續約談，據稱曾以 3 至 7 年刑期相脅。\n2026 年 6 月他發現自己未遭限制出境後赴美，完成影片，11 月於紐約首映，並於白紙運動四週年前後公開。",
+   "facts": [
+    "依德國之聲，周子傑稱感恩節當天接到父親多次急電，得知父母遭警方找去「喝茶」。",
+    "依德國之聲，他同意自個人 X 帳號下架影片並退出部分映後座談；目前家人未再受壓，但他不確定是否還會有第二、第三輪。",
+    "依中國數字時代，該片全長約 28 分鐘，自 2026 年 11 月 24 日起在該網站公開，仍可觀看。",
+    "依德國之聲，有關單位認定其原拍攝之素材有「嚴重政治不良傾向、意識形態反動」，以行政處罰結案，未予刑事追訴。",
+    "中國人權（HRIC）12 月 15 日每週簡報亦記載此事。報導未載中國官方回應。"
+   ],
+   "issues": [
+    "對境內父母施壓以促使境外者撤下言論，所在國法律能否評價為對其居民的脅迫？",
+    "境外平台與影展在創作者受家屬施壓時，應如何處理下架請求與作品保存？"
+   ],
+   "holding": "・當事人所述：影片公開後重慶警方約談其父母，他因此下架 X 上的影片並退出部分活動。\n・前情：2025 年 8 月遭成都國保搜索、約談，11 月以行政處罰結案。\n・官方：報導未載中國官方回應。",
+   "significance": "本案是以境內親屬迫使境外創作者撤下作品的典型「代理脅迫」，且施壓發生於影片公開後數日內。可留意其家人是否再受約談，以及協助放映與典藏的境外單位是否受影響。",
+   "editorNote": "本網頁助理 註：警方約談父母一事為當事人自述，尚無官方或獨立證實。報導僅稱發生於「感恩節那天」，依 2026 年日曆推算為 11 月 26 日，因屬推算故 eventDate 留空。中國數字時代以簡體字「周子杰」記載其名。\n以下為本網頁助理補充，非來源內容：「代理脅迫」之歸類及法律問題為本網頁助理分析。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "美國",
+    "家屬施壓",
+    "白紙運動",
+    "紀錄片",
+    "國保",
+    "言論自由"
+   ],
+   "related": [
+    "2026-12-03-tnr-hrw-kazakh-writer-reskhan"
+   ],
+   "sources": [
+    {
+     "label": "德國之聲專訪（Yahoo 轉載）",
+     "url": "https://tw.news.yahoo.com/%E6%94%BF%E6%B2%BB%E6%8A%91%E9%AC%B1%E5%83%8F-%E9%BC%BB%E7%82%8E-%E5%A6%82%E5%BD%B1%E9%9A%A8%E5%BD%A2-%E5%B0%88%E8%A8%AA%E4%B8%AD%E5%9C%8B%E7%B4%80%E9%8C%84%E7%89%87%E5%B0%8E%E6%BC%94%E5%91%A8%E5%AD%90%E5%82%91-095300462.html",
+     "official": false
+    },
+    {
+     "label": "中國數字時代影片與導演說明原文",
+     "url": "https://chinadigitaltimes.net/chinese/734235.html",
+     "official": false
+    },
+    {
+     "label": "中國人權（HRIC）每週簡報",
+     "url": "https://news.hrichina.org/p/hric-weekly-brief-2f5",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:19:08+08:00"
+  },
+  {
+   "id": "2026-12-10-tnr-correctiv-tajikistan-long-reach",
+   "court": "TJ",
+   "kind": "調查報導",
+   "caseId": "",
+   "jurisdiction": "德國、奧地利、波蘭",
+   "outlet": "Correctiv",
+   "outletCode": "CORRECTIV",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Khursand Khurramov（Correctiv）",
+   "title": "德國 Correctiv 報導：歐洲遣返助塔吉克跨國鎮壓，2023 年以來德、奧、波蘭遣返的異議者獲刑 7 至 23 年",
+   "shortTitle": "Correctiv 揭歐洲遣返助塔吉克鎮壓",
+   "point": "德國今年前 8 月遣返 27 人；維也納法院駁回塔方引渡 18 人請求",
+   "titleOriginal": "A Small State with a Long Reach: Tajikistan’s Transnational Repression",
+   "caseRef": "",
+   "tldr": "德國調查媒體 Correctiv 整理多起案件，指歐洲國家把塔吉克異議人士遣返回國，等於幫了塔吉克政府的忙：這些人回國後被判 7 到 23 年。塔吉克也要求奧地利引渡 18 人，但這些人都已在奧地利取得庇護，維也納的法院 9 月駁回了請求。",
+   "memo": "依德國調查媒體 Correctiv 2026 年 12 月 10 日報導，德國、奧地利與波蘭近年遣返多名塔吉克反對派人士，渠等返國後遭判處 7 年至 23 年徒刑，例如 2026 年 6 月 20 日遭德國遣返之 Asadullo Boboev 於同年 9 月 21 日遭判 17 年。該報導並稱，奧地利外交部 2026 年 4 月轉送塔國對 18 名已獲庇護者之引渡請求，且自行指出可能具政治動機，維也納法院於 9 月予以駁回；德國政府答覆國會稱 2026 年 1 月至 8 月共遣返 27 人至塔吉克。報導未載塔吉克政府對個案之回應。",
+   "context": "塔吉克總統拉赫蒙長期執政，反對派伊斯蘭復興黨與「24 小組」遭禁後，大量成員流亡俄羅斯與歐洲。依報導引述自由之家，2014 年至 2025 年記錄 94 起塔吉克當局對境外人士直接採取人身手段的事件。\n報導並引 BBC 與 Disclose 資料稱，2024 年 9 月塔吉克有 3,493 件有效的國際刑警紅色通緝，居全球第三。",
+   "facts": [
+    "依報導，Farrukh Ikromov 由德國依都柏林規則移交波蘭，2024 年 4 月遭遣返塔吉克，據報經不公開審判處 23 年。",
+    "依報導，Abdullohi Shamsiddin 2023 年 1 月遭德國遣返後判 7 年；Bilol Kurbonaliev 同年遭遣返後判 10 年；Asadullo Ergashev 2024 年 11 月遭遣返後判 8 年。",
+    "依報導，奧地利 2020 年遣返的 Shovalizoda 遭判 20 年，奧國法院事後認定該遣返違法，但他當時已在獄中。",
+    "依報導，塔吉克內政部稱 2025 年有 6,700 餘人遭通緝，835 人在外國協助下被帶回，其中俄羅斯引渡 134 人；報導指出這些數字也包含一般刑事案件。",
+    "依報導，德國聯邦憲法保衛局 2026 年 8 月為異議人士設立諮詢專線；聯邦政府則稱未掌握 Boboev 是否遭關押。"
+   ],
+   "issues": [
+    "各國庇護與遣返機關應如何把返國後遭判刑的先例納入不遣返原則的風險評估？",
+    "已獲庇護者仍遭引渡請求時，如何避免原籍國藉司法互助取得其行蹤？"
+   ],
+   "holding": "・主要發現：歐洲的遣返與塔吉克的引渡請求，客觀上協助塔國壓制境外異議者。\n・案例：遣返者返國後獲刑 7 年至 23 年，部分經不公開審理。\n・反例：維也納法院駁回引渡 18 名已獲庇護者的請求。\n・制度：德國雖設諮詢專線，人權機構指移民機關在跨國鎮壓協調機制中無固定角色。",
+   "significance": "報導把個別遣返案串成可比較的型態，並顯示法院審查（維也納）與行政遣返（德國）結果的落差。可留意德國是否調整對塔吉克的遣返作法。",
+   "editorNote": "本網頁助理 註：本則為 12 月 10 日報導，前次更新未及收錄，本次補收。Shovalizoda 案發生於 2020 年，不在報導所稱「2023 年以來」範圍。\n以下為本網頁助理補充，非來源內容：關於伊斯蘭復興黨流亡背景，以及法院與行政結果落差之評述，為本網頁助理所加。",
+   "tags": [
+    "跨國鎮壓",
+    "塔吉克",
+    "德國",
+    "奧地利",
+    "波蘭",
+    "遣返",
+    "引渡",
+    "紅色通緝",
+    "庇護"
+   ],
+   "related": [
+    "2026-11-30-tnr-hrw-germany-tajik-deportation-rulings",
+    "2026-10-22-tnr-hrw-tajik-boboev-sentenced",
+    "2026-11-04-tnr-saidmamudov-germany-deportation"
+   ],
+   "sources": [
+    {
+     "label": "Correctiv 英文報導",
+     "url": "https://correctiv.org/en/latest-stories/international-en/2026/12/10/a-small-state-with-a-long-reach-tajikistans-transnational-repression/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-16T23:19:08+08:00"
   }
  ],
  "agenda": [
@@ -12997,6 +13346,28 @@
    "caseRef": "",
    "summary": "反對緬甸軍政府身分證明中心的移工領袖 Suraj Giri，因涉嫌以不實文件取得泰國戶籍登記，2026 年 11 月 13 日投案後遭羈押。",
    "status": "兩次交保聲請均遭駁回，依緬甸民主之聲 12 月 11 日報導仍在押；支持者憂其遭遣送緬甸。"
+  },
+  {
+   "id": "nevzorov-russia-prosecutions",
+   "type": "案件",
+   "court": "RU",
+   "forum": "聖彼得堡濱海區法院",
+   "name": "俄羅斯追訴流亡記者 Nevzorov 夫妻案",
+   "nameOriginal": "Prosecutions of Alexander and Lidia Nevzorov",
+   "caseRef": "",
+   "summary": "俄羅斯流亡記者 Alexander Nevzorov 因批評戰爭遭缺席判刑，並與其妻被認定為「極端主義組織」，財產遭沒收、家人遭判令遷出住宅。",
+   "status": "2026 年 12 月 16 日法院以資助極端主義等罪缺席判處 Nevzorov 5 年 8 月，與前案合併執行 11 年，其妻處 4 年；是否上訴尚不明。"
+  },
+  {
+   "id": "yaman-france-azerbaijan-deportation",
+   "type": "案件",
+   "court": "OTHER",
+   "forum": "法國國家庇護法院、歐洲人權法院",
+   "name": "亞塞拜然前特工 Yaman 遭法國遣返案",
+   "nameOriginal": "Deportation of Ramazan Yaman (Rovshan Aliyev) from France to Azerbaijan",
+   "caseRef": "",
+   "summary": "自稱奉命在歐洲招募人員攻擊亞塞拜然流亡者、後轉為證人的 Ramazan Yaman，庇護申請遭法國駁回後，據其律師所述遭遣送巴庫。",
+   "status": "依 2026 年 12 月 10 日至 11 日報導，其抵達巴庫後失聯，庇護上訴據報尚未審結，法國與亞塞拜然政府均未公開說明。"
   }
  ]
 }
