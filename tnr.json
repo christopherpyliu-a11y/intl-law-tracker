@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T23:16:25+08:00",
-  "lastRunLocal": "2026-12-17 23:16",
+  "lastRun": "2026-12-18T07:17:00+08:00",
+  "lastRunLocal": "2026-12-18 07:17",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：多國 2（倡議 2）、中國／香港 1（研究報告 1）、俄羅斯 1（事件 1）"
+  "lastRunNote": "新增 5 則：伊朗 1（司法案件 1）、多國 1（立法動態 1）、厄利垂亞 1（事件 1）、其他 2（塞內加爾倡議 1、古巴評論 1）"
  },
  "items": [
   {
@@ -3361,7 +3361,8 @@
     "2026-11-06-tnr-aidinidis-iran-intl-not-guilty",
     "2026-11-16-tnr-uk-pm-iran-journalists-warning",
     "2026-11-19-tnr-irgc-iran-international-military-target",
-    "2026-12-11-tnr-lfi-report-iran-tnr-uk"
+    "2026-12-11-tnr-lfi-report-iran-tnr-uk",
+    "2026-12-17-tnr-iran-intl-trial-sentencing"
    ],
    "sources": [
     {
@@ -4695,7 +4696,8 @@
     "參議院"
    ],
    "related": [
-    "2026-12-10-tnr-canada-pakistan-petition-response"
+    "2026-12-10-tnr-canada-pakistan-petition-response",
+    "2026-12-16-tnr-canada-c219-royal-assent"
    ],
    "sources": [
     {
@@ -9058,7 +9060,8 @@
     "2026-10-22-tnr-iran-intl-trial-sepahvand-testimony",
     "2026-10-27-tnr-iran-intl-trial-prosecution-cross",
     "2026-11-02-tnr-iran-intl-trial-prosecution-closing",
-    "2026-11-12-tnr-iran-intl-trial-verdict"
+    "2026-11-12-tnr-iran-intl-trial-verdict",
+    "2026-12-17-tnr-iran-intl-trial-sentencing"
    ],
    "sources": [
     {
@@ -13329,6 +13332,319 @@
     }
    ],
    "addedAt": "2026-12-17T23:16:25+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-iran-intl-trial-sentencing",
+   "court": "IR",
+   "kind": "司法案件",
+   "caseId": "iran-intl-london-trial",
+   "jurisdiction": "英國",
+   "outlet": "倫敦警察廳、英國皇家檢察署",
+   "outletCode": "MET",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-17",
+   "importance": 3,
+   "author": "",
+   "title": "監視伊朗國際台記者案量刑：英國中央刑事法院判處 Sepahvand 9 年、Javadi Manesh 4 年有期徒刑",
+   "shortTitle": "兩男替伊朗監視記者遭英國判刑",
+   "point": "Sepahvand 判 9 年、Javadi Manesh 判 4 年，出獄後各加 1 年附條件監管",
+   "titleOriginal": "Two men convicted of spying for Iran jailed for total of 13 years",
+   "caseRef": "",
+   "tldr": "兩名伊朗男子替伊朗打探、拍攝在英國的伊朗國際台記者和一名律師的住處與行蹤，12 月 17 日被倫敦的法院判刑。主要組織者 Sepahvand 判 9 年，因為法院認定他準備對目標動用嚴重暴力；Javadi Manesh 判 4 年。",
+   "memo": "依倫敦警察廳 2026 年 12 月 17 日新聞稿及皇家檢察署說明，英國中央刑事法院於同日就監視伊朗國際台記者等人案量刑。Mostafa Sepahvand 因違反《2023 年國家安全法》第 18 條（預備行為）及第 3 條（協助外國情報機關），分別判處有期徒刑 9 年及 6 年，同時執行；Farhad Javadi Manesh 因違反同法第 3 條判處有期徒刑 4 年。二人出獄後均另受 1 年附條件監管。同案被告 Noori 前經陪審團裁決全部無罪。",
+   "context": "伊朗國際台是總部設於倫敦、長期批評德黑蘭政府的波斯語媒體。本案三名被告於 2025 年 5 月被捕，2026 年 10 月在伍利奇刑事法院受審，陪審團於 11 月 12 日作出裁決。\n《2023 年國家安全法》第 3 條處罰協助外國情報機關的行為，第 18 條處罰為特定犯罪所作的預備行為。",
+   "facts": [
+    "依倫敦警察廳，Sepahvand（41 歲）就第 18 條罪判 9 年、第 3 條罪判 6 年，同時執行；Javadi Manesh（46 歲）就第 3 條罪判 4 年，其第 18 條罪部分先前獲判無罪。",
+    "依倫敦警察廳，二人獲釋後須再接受 1 年附條件監管（licence）。",
+    "依倫敦警察廳，二人於 2024 年 8 月至 2025 年 3 月間進行監視、實地勘察與公開資料蒐集，目標為兩名伊朗國際台記者、一名任職於英國以色列律師協會的律師及一名媒體製作人員。",
+    "依檢警說明，Sepahvand 曾在語音訊息中索價 15 萬英鎊，表示可「了結」目標。",
+    "依 ITV 報導，目標包括記者 Mojtaba Pourmohsen、Kambiz Hosseini 及律師 Jonathan Turner；Hosseini 的被害人陳述於庭上宣讀，稱遭鎖定令人恐懼。",
+    "依 ITV 報導，安全事務部長 Dan Jarvis 稱判決是對替伊朗政權辦事者的嚴厲警告。"
+   ],
+   "issues": [
+    "以《國家安全法》預備犯規定處理尚未實行的攻擊計畫時，如何證明被告具有嚴重暴力的意圖？",
+    "受外國指使的代理人受重刑，能否對下指令的國家機關產生嚇阻？"
+   ],
+   "holding": "・Sepahvand：第 18 條 9 年、第 3 條 6 年，同時執行，合計執行 9 年。\n・Javadi Manesh：第 3 條 4 年。\n・依 ITV 報導，法官 Cheema-Grubb 認為這不是精密的情報行動，但實際目的是替伊朗確認、查核並回報其關注的人與地點；Sepahvand 為在英國的主要組織者。\n・法官並指出，報導、批評與異議的自由是英國社會的根本，此類行為可能使目標以外的人也不敢公開發言，因此量刑以懲罰、保護公眾與嚇阻為核心。\n・本次查閱的報導未載伊朗政府對量刑的回應。",
+   "significance": "法院把「使他人不敢發聲」的寒蟬效應納入量刑理由，對其他國家處理監視流亡記者的案件具有參考價值。後續觀察被告是否上訴，以及 2027 年 5 月預定開審的 Aidinidis 案。",
+   "editorNote": "本網頁助理 註：倫敦警察廳稱被告的伊朗聯絡人屬伊斯蘭革命衛隊（IRGC），皇家檢察署新聞稿則僅稱「伊朗國家」與伊朗情報機關。行為期間警方記為 2024 年 8 月至 2025 年 3 月，ITV 就預備行為記為至 2025 年 5 月，本則採警方說法。皇家檢察署網頁標示日期為 11 月 12 日，係在定罪新聞稿上更新量刑結果。本次未能取得法官量刑理由全文。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "英國",
+    "伊朗國際台",
+    "國家安全法",
+    "記者",
+    "監視",
+    "量刑",
+    "革命衛隊"
+   ],
+   "related": [
+    "2026-11-12-tnr-iran-intl-trial-verdict",
+    "2026-10-06-tnr-london-iran-international-trial"
+   ],
+   "sources": [
+    {
+     "label": "倫敦警察廳新聞稿",
+     "url": "https://news.met.police.uk/news/two-men-convicted-of-spying-for-iran-jailed-for-total-of-13-years-516245",
+     "official": true
+    },
+    {
+     "label": "英國皇家檢察署新聞稿（更新量刑結果）",
+     "url": "https://www.cps.gov.uk/national-news/news/updated-sentence-two-men-who-spied-journalists-and-lawyer-guilty-spying-behalf",
+     "official": true
+    },
+    {
+     "label": "ITV 報導",
+     "url": "https://www.itv.com/news/2026-12-17/two-iranian-nationals-who-spied-for-tehrans-intelligence-service-jailed",
+     "official": false
+    },
+    {
+     "label": "伊朗國際台報導",
+     "url": "https://www.iranintl.com/en/202612176928",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:17:00+08:00"
+  },
+  {
+   "id": "2026-12-16-tnr-canada-c219-royal-assent",
+   "court": "MULTI",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "加拿大",
+   "outlet": "加拿大國會",
+   "outletCode": "PARL",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 3,
+   "author": "",
+   "title": "加拿大 C-219 法案獲御准成為法律，將跨國鎮壓明定為制裁事由並於制裁法中加以定義",
+   "shortTitle": "加拿大立法將跨國鎮壓列制裁事由",
+   "point": "12 月 16 日御准；定義跨國鎮壓，沒收聲請限 24 個月內提出，罰金上限 10 萬加元",
+   "titleOriginal": "International Anti-Corruption and Human Rights Act (Sergei Magnitsky Law No. 3)",
+   "caseRef": "C-219 (45-1)；S.C. 2026, c. 28",
+   "tldr": "加拿大的新法 12 月 16 日正式成為法律。以後只要有人替外國政府恐嚇、騷擾、監視或傷害流亡者、記者和僑民，加拿大政府就能以「跨國鎮壓」為由制裁他，例如凍結資產。新法也要求外交部長每年公布人權工作報告。",
+   "memo": "依加拿大國會法案資訊系統（LEGISinfo），眾議員 James Bezan 提出之 C-219 號法案《國際反腐敗與人權法（第三部馬格尼茨基法）》於 2026 年 11 月 25 日經參議院三讀，同年 12 月 16 日獲御准，編為 2026 年法律第 28 章。依三讀文本，該法修正《外國貪腐官員受害者正義法》及《特別經濟措施法》，增訂跨國鎮壓之定義並列為制裁事由，規定外交部長應於扣押或限制處分後 24 個月內聲請沒收，違反制裁之簡易程序罪最高處罰金 10 萬加元或三年以下有期徒刑，或併科之。",
+   "context": "加拿大原有兩部制裁法：《特別經濟措施法》與 2017 年的馬格尼茨基法（《外國貪腐官員受害者正義法》）。C-219 為保守黨議員提出的私人法案，2025 年 9 月一讀，2026 年 10 月 8 日眾議院三讀。\n加拿大近年有多起被指涉及中國、印度、伊朗等國政府的跨國鎮壓案件。",
+   "facts": [
+    "依 LEGISinfo，參議院委員會 11 月 24 日未作修正提出報告，11 月 25 日三讀，12 月 16 日獲御准，為加拿大 2026 年法律第 28 章。",
+    "依三讀文本第 3 條及第 9 條，跨國鎮壓指外國用以恐嚇、騷擾、監視或威脅境外個人或團體，或對其造成身體傷害的手段；對象例示包括民選官員、異議人士、人權捍衛者、流亡記者、僑民社群、公民社會運動者與難民，目的在使異議噤聲。",
+    "依三讀文本，以外國代理人身分或代表外國從事跨國鎮壓，成為馬格尼茨基法的獨立制裁事由；另增列破壞國際和平、安全或穩定的事由。",
+    "依三讀文本，扣押或限制處分後 24 個月內應聲請沒收，沒收後 30 日內應處分財產；訴訟進行中者除外。",
+    "依三讀文本，外交部長每年至少公布一次報告，說明推動國際人權及支持良心犯、人權捍衛者的措施，首份應於施行後 12 個月內提出。"
+   ],
+   "issues": [
+    "「目的在使異議噤聲」的要件，在個案中需要何種程度的證明？",
+    "受制裁人對列名與資產沒收有何救濟途徑？",
+    "制裁事由擴大後，政府實際上會對哪些國家的官員或代理人適用？"
+   ],
+   "holding": "・明文定義跨國鎮壓，並列為兩部制裁法的制裁事由。\n・制裁命令與規則須提交國會兩院：馬格尼茨基法為 15 日內，《特別經濟措施法》為各院 5 個開議日內。\n・規定聲請沒收與處分財產的期限。\n・提高違反制裁的簡易程序罪刑度。\n・要求外交部長每年公布人權工作報告，並定義「良心犯」。\n・依加拿大保守黨新聞稿，這是加拿大法律首次明確定義跨國鎮壓。",
+   "significance": "加拿大成為在制裁法中明文定義跨國鎮壓的國家，定義涵蓋監視與騷擾，不限於暴力行為，可供台灣研議《反滲透法》修正時對照。後續觀察加拿大首件以此事由作成的制裁，以及首份年度人權報告。",
+   "editorNote": "本網頁助理 註：條文內容依國會網站的三讀版文本（眾議院通過版）整理；參議院未作修正，但本次未能開啟御准版文本，引用時請核對正式公布版本。文本未見施行日條款。部分網頁的舊版摘要仍提及限制制裁對象家屬簽證、廣播執照等規定，三讀文本中並無相關條文。",
+   "tags": [
+    "跨國鎮壓",
+    "加拿大",
+    "制裁",
+    "馬格尼茨基法",
+    "立法",
+    "參議院"
+   ],
+   "related": [
+    "2026-11-05-tnr-canada-c219-senate"
+   ],
+   "sources": [
+    {
+     "label": "加拿大國會 LEGISinfo 法案資訊",
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-219",
+     "official": true
+    },
+    {
+     "label": "法案三讀版文本全文",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-219/third-reading",
+     "official": true
+    },
+    {
+     "label": "加拿大保守黨新聞稿",
+     "url": "https://www.conservative.ca/conservative-bill-to-strengthen-magnitsky-sanctions-becomes-law/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:17:00+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-cfj-senegal-diaspora-audio",
+   "court": "OTHER",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "正義委員會（Committee for Justice）",
+   "outletCode": "CFJ",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-16",
+   "importance": 1,
+   "author": "",
+   "title": "正義委員會促塞內加爾調查疑似談論鎖定海外反對派的外流錄音，並警告跨國鎮壓風險；錄音真偽尚未經證實",
+   "shortTitle": "人權團體促查塞內加爾鎖定海外反對派錄音",
+   "point": "錄音據稱談及監視與強制遣返 PASTEF 支持者；真偽未經鑑定，聲明稱不能視為已證實",
+   "titleOriginal": "Senegal: CFJ Calls for an Investigation into Alleged Targeting of Political Opponents Abroad and Warns Against Transnational Repression",
+   "caseRef": "",
+   "tldr": "網路上流傳一段錄音，有人說是塞內加爾一名部長在談怎麼對付住在國外的反對派支持者。日內瓦的人權團體要求政府獨立調查並說清楚，但也強調錄音真假還沒有鑑定，不能當成已經證實的事。",
+   "memo": "正義委員會（Committee for Justice）於 2026 年 12 月 16 日自日內瓦發表聲明，就外流錄音據稱談及辨識、監視旅居境外之 PASTEF 黨支持者並促使其返回塞內加爾一事，依《公民與政治權利國際公約》及《非洲人權和民族權憲章》，要求塞國當局進行獨立調查、正式澄清並保護海外國民。該聲明同時指出，錄音尚待獨立技術鑑定，官方鎖定計畫不能視為已獲證實。另依 Senego 報導，在美團體 Africa First Inc. 表示已備妥向美國聯邦調查局之申告。",
+   "context": "PASTEF 是塞內加爾的主要政黨之一。依當地媒體報導，錄音在社群媒體流傳，被部分網友指為商業與工業部長的談話，並由旅居海外的 PASTEF 支持者轉傳。\n聲明援引的不遣返原則，禁止將人送往有遭受酷刑或不人道待遇風險的國家。",
+   "facts": [
+    "依正義委員會聲明，錄音據稱討論辨識、監視旅居境外的 PASTEF 運動者與支持者，以及可能促使其返國的措施；聲明並提及在美塞內加爾國民因政治意見遭鎖定的疑慮。",
+    "依 Senego 12 月 16 日報導，Africa First Inc. 的初步分析稱有 10 名在美塞內加爾人可能受影響，分布於紐約等 5 個美國轄區；該團體負責人 Malang Gassama 為其中之一。",
+    "依 Senego 報導，該團體稱錄音內容涉及恐嚇、非法監視、擄人與強制遣返，甚至可能涉及下毒或殺害；同時要求獨立鑑定並強調無罪推定。",
+    "依 Senego 12 月 17 日引述《Lii Quotidien》，被指為錄音中人的部長尚未回應，該報多次聯繫未果。"
+   ],
+   "issues": [
+    "未經鑑定的外流錄音，在何種條件下足以啟動刑事或國會調查？",
+    "若外國官員在境外策劃鎖定美國境內僑民，美國可依哪些法律處理？"
+   ],
+   "holding": "・要求獨立調查錄音，並由官方正式澄清。\n・要求保證國家機關與使領館不會用來對付反對者。\n・要求任何遣返均遵守正當程序與不遣返原則。\n・要求保護有風險者及其個人資料，並不得報復與人權機構合作的僑民。\n・聲明明確表示：官方計畫或實際監視、強制遣返行動均不能視為已獲證實；向美方申告的消息也不代表已開始調查。",
+   "significance": "若錄音經鑑定屬實，將涉及民選政府鎖定海外政黨支持者。後續觀察達卡檢察機關是否主動偵辦，以及部長本人或政府是否回應。",
+   "editorNote": "本網頁助理 註：本則涉及未經證實的指控；當地媒體未具名該部長，本則亦不推測其身分。報導稱對聯邦調查局的申告為「已備妥」，是否正式送件不明。",
+   "tags": [
+    "跨國鎮壓",
+    "塞內加爾",
+    "美國",
+    "PASTEF",
+    "監視",
+    "不遣返原則",
+    "擄人"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "正義委員會聲明原文",
+     "url": "https://www.cfjustice.org/senegal-cfj-calls-for-an-investigation-into-alleged-targeting-of-political-opponents-abroad-and-warns-against-transnational-repression/",
+     "official": false
+    },
+    {
+     "label": "Senego 報導（向 FBI 申告）",
+     "url": "https://senego.com/etats-unis-africa-first-inc-saisit-le-fbi-apres-des-menaces-presumees-contre-dix-senegalais-de-pastef_2035484.html",
+     "official": false
+    },
+    {
+     "label": "Senego 報導（部長未回應）",
+     "url": "https://senego.com/affaire-des-audios-attribues-a-un-ministre-dicko-pourrait-sautosaisir_2035873.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:17:00+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-fh-cuba-gutierrez-boronat",
+   "court": "OTHER",
+   "kind": "評論",
+   "caseId": "",
+   "jurisdiction": "美國、巴拿馬",
+   "outlet": "自由之家",
+   "outletCode": "FH",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Orlando Gutiérrez-Boronat（古巴民主指導委員會發言人，受訪者）",
+   "title": "自由之家專訪古巴流亡領袖 Gutiérrez-Boronat，指古巴政府以監視、抹黑、恐怖分子名單與外交人員騷擾追擊海外異議者",
+   "shortTitle": "古巴流亡領袖談哈瓦那跨國鎮壓",
+   "point": "自述 2015 年在巴拿馬遭毆致肋骨骨折，並遭古巴列入恐怖分子名單；籲制裁與拒發簽證",
+   "titleOriginal": "The Long Arm of the Cuban Dictatorship: Orlando Gutiérrez-Boronat on Repression Without Borders",
+   "caseRef": "",
+   "tldr": "一位流亡的古巴民主運動者接受自由之家訪問，說古巴政府會在國外監視、抹黑、恐嚇批評者。他自己 2015 年在巴拿馬被打傷，還被古巴列入恐怖分子名單。他希望民主國家制裁相關官員、不發簽證給他們。",
+   "memo": "依自由之家 2026 年 12 月 17 日刊登之專訪，古巴民主指導委員會（Cuban Democratic Directorate）發言人 Orlando Gutiérrez-Boronat 指稱，古巴政府以恐嚇、監視、抹黑、不實恐怖主義指控及政治性追訴等手段，對付海外批評者；其自述 2015 年於巴拿馬遭古巴官員及支持者毆傷，並遭列入古巴之恐怖分子名單。渠主張民主國家應對涉案官員施以制裁及簽證限制，並於行為地依當地法律展開刑事偵查。該文未載古巴政府回應。",
+   "context": "Gutiérrez-Boronat 也是古巴抵抗大會（Assembly of the Cuban Resistance）的創始成員，該組織集合島內外反對派。\n訪談並提到 2026 年秋季聯合國大會期間，古巴外交人員在紐約騷擾異議人士一事。",
+   "facts": [
+    "受訪者稱，2015 年他與其他古巴民主運動者在巴拿馬遭古巴官員與支持者攻擊，他因此肋骨骨折、膝蓋骨裂。",
+    "受訪者稱，古巴政府將包括他在內的非暴力倡議者列入所謂恐怖分子名單，揚言追訴，並聲稱掌握他們在美國等地的活動。",
+    "受訪者稱，2026 年秋季在紐約聯合國場合，古巴外交人員騷擾包括他在內的異議人士。",
+    "受訪者另指，古巴政府曾公開流亡者住家資訊並發動抹黑。"
+   ],
+   "issues": [
+    "各國應如何辨識以「反恐名單」包裝的政治追訴，並避免在簽證、金融或司法互助上予以承認？",
+    "外交人員在聯合國周邊騷擾異議者時，地主國如何兼顧豁免權與究責？"
+   ],
+   "holding": "・受訪者認為古巴的跨國鎮壓結合監視、抹黑、法律威脅與人身攻擊。\n・主張對負責官員施以制裁與簽證限制。\n・主張行為地國依當地法律展開刑事偵查。\n・呼籲增加對古巴人權捍衛者與記者的支持。",
+   "significance": "古巴較少出現在跨國鎮壓案例中，這篇訪談提供當事人角度的手法整理。可留意美國等國是否對相關外交人員採取措施。",
+   "editorNote": "本則為當事人自述，內容代表受訪者個人見解，非官方立場。\n本網頁助理 註：2015 年巴拿馬事件等情節僅依受訪者陳述，本次未另行查證；原文未載古巴政府回應。",
+   "tags": [
+    "跨國鎮壓",
+    "古巴",
+    "美國",
+    "巴拿馬",
+    "自由之家",
+    "流亡者",
+    "人身攻擊",
+    "反恐法",
+    "外交豁免"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "自由之家專訪原文",
+     "url": "https://freedomhouse.org/article/long-arm-cuban-dictatorship-orlando-gutierrez-boronat-repression-without-borders",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:17:00+08:00"
+  },
+  {
+   "id": "2026-12-15-tnr-amnesty-ghirmay-eritrea-return",
+   "court": "ER",
+   "kind": "事件",
+   "caseId": "ghirmay-eritrea-return",
+   "jurisdiction": "赤道幾內亞",
+   "outlet": "國際特赦組織",
+   "outletCode": "AI",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "國際特赦組織緊急呼籲：厄利垂亞基督徒難民 Filimon Ghirmay 遭美國移送赤道幾內亞後，恐於 12 月 20 日被遣返厄利垂亞",
+   "shortTitle": "厄利垂亞難民恐遭赤道幾內亞遣返",
+   "point": "國際特赦稱遣返訂於 12 月 20 日，返國將因信仰與政治理念受迫害",
+   "titleOriginal": "Equatorial Guinea: Christian refugee risks return to Eritrea: Filimon Ghirmay",
+   "caseRef": "AFR 24/1777/2026；UA 126.26",
+   "tldr": "一名厄利垂亞難民去年 11 月被美國送到赤道幾內亞，之後一直被關在旅館。國際特赦組織說，赤道幾內亞打算 12 月 20 日把他送回厄利垂亞，他回去可能因信仰和政治理念受到迫害，要求立刻停止。",
+   "memo": "依國際特赦組織 2026 年 12 月 15 日緊急行動文件（AFR 24/1777/2026），厄利垂亞難民 Filimon Ghirmay 於 2025 年 11 月遭美國移送至赤道幾內亞，其後被任意拘禁於馬拉博一處旅館，並受虐待、報復及威脅。該組織美國分會公布之陳情信範本載明，其遣返厄利垂亞之日期訂於 2026 年 12 月 20 日；國際特赦組織主張其返國將因基督信仰及政治理念遭受迫害，要求赤道幾內亞立即停止遣返，並核發有效旅行文件使其得前往安全國家。",
+   "context": "不遣返原則禁止將難民送往其生命或自由因宗教、政治意見等原因受威脅的國家，也禁止送往有酷刑風險之處。\n本案涉及「第三國移送」：美國將當事人移送至並非其母國的赤道幾內亞，再由該國遣返母國。",
+   "facts": [
+    "依國際特赦組織，Ghirmay 於 2025 年 11 月由美國移送至赤道幾內亞，該組織認為移送違法。",
+    "依國際特赦組織，他被任意拘禁於首都馬拉博的旅館，遭警察與保全人員虐待、報復與威脅。",
+    "依該組織美國分會的陳情信範本，他曾遭毆打與踢踹，並至少兩度感染瘧疾與傷寒，就醫延誤數日；遣返訂於 12 月 20 日。",
+    "兩份文件均未載赤道幾內亞、厄利垂亞或美國政府的回應。"
+   ],
+   "issues": [
+    "經第三國移送後再遣返母國，原移送國是否違反「連鎖遣返」的禁止？",
+    "赤道幾內亞對被移送而來的難民負有哪些程序保障義務？"
+   ],
+   "holding": "・國際特赦組織要求赤道幾內亞立即停止遣返，不得報復。\n・要求迅速核發有效旅行文件，使當事人得以前往安全國家。\n・要求讓其他由美國移送至該國者可接觸律師、電話，並取得食物、飲水與醫療。",
+   "significance": "遣返日期迫在眉睫，結果將顯示第三國移送安排能否避免難民被送回迫害國。後續觀察 12 月 20 日前後是否執行遣返。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：本案的遣返決定與移送分別涉及赤道幾內亞與美國；來源未指稱厄利垂亞政府主動要求遣返，因屬將異議者送回被指迫害國的情形而收錄，並歸於當事人母國厄利垂亞項下。\n本網頁助理 註：12 月 20 日的日期出自該組織美國分會的陳情信範本，其姓名拼法另作 Filmon。",
+   "tags": [
+    "跨國鎮壓",
+    "厄利垂亞",
+    "赤道幾內亞",
+    "美國",
+    "難民",
+    "遣返",
+    "不遣返原則",
+    "宗教自由"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "國際特赦組織緊急行動原文（AFR 24/1777/2026）",
+     "url": "https://www.amnesty.org/en/documents/afr24/1777/2026/en/",
+     "official": false
+    },
+    {
+     "label": "國際特赦組織美國分會聲明（UA 126.26）",
+     "url": "https://www.amnestyusa.org/urgent-actions/equatorial-guinea-christian-refugee-risks-return-to-eritrea/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:17:00+08:00"
   }
  ],
  "agenda": [
@@ -13409,7 +13725,7 @@
    "title": "伊朗國際台記者遭監視案兩名定罪被告量刑（英國）",
    "note": "倫敦中央刑事法院（Old Bailey）；日期依 Brit Brief 報導，可能變動",
    "url": "",
-   "relatedId": "2026-11-12-tnr-iran-intl-trial-verdict",
+   "relatedId": "2026-12-17-tnr-iran-intl-trial-sentencing",
    "caseId": "iran-intl-london-trial"
   },
   {
@@ -13501,6 +13817,16 @@
    "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Foreign_Affairs_Defence_and_Trade/Transnationalrepression",
    "relatedId": "2026-12-17-tnr-hrw-australia-protect-diasporas",
    "caseId": "australia-senate-tnr-inquiry"
+  },
+  {
+   "id": "2026-12-20-er-ghirmay-return",
+   "date": "2026-12-20",
+   "court": "ER",
+   "title": "赤道幾內亞據稱預定遣返厄利垂亞難民 Filimon Ghirmay",
+   "note": "日期出自國際特赦組織美國分會陳情信範本，未經官方證實，可能變動。",
+   "url": "https://www.amnestyusa.org/urgent-actions/equatorial-guinea-christian-refugee-risks-return-to-eritrea/",
+   "relatedId": "2026-12-15-tnr-amnesty-ghirmay-eritrea-return",
+   "caseId": "ghirmay-eritrea-return"
   }
  ],
  "archives": [],
@@ -13558,7 +13884,7 @@
    "nameOriginal": "R v Sepahvand, Javadi Manesh and Noori (Woolwich Crown Court)",
    "caseRef": "",
    "summary": "三名伊朗男子被控依英國《國家安全法》協助伊朗情報機關，監視伊朗國際台記者與一名英國律師。",
-   "status": "2026 年 11 月 12 日陪審團裁決：Sepahvand 兩罪成立、Javadi Manesh 協助外國情報機關罪成立，Noori 兩罪無罪；兩名定罪被告定於 12 月 17 日於中央刑事法院量刑。"
+   "status": "2026 年 12 月 17 日中央刑事法院判處 Sepahvand 有期徒刑 9 年、Javadi Manesh 4 年，出獄後各另受 1 年附條件監管；Noori 先前獲全部無罪；是否上訴尚不明。"
   },
   {
    "id": "pretoria-tibet-office-attacks",
@@ -13867,6 +14193,17 @@
    "caseRef": "",
    "summary": "澳洲參議院 2026 年 9 月 8 日交付委員會，調查外國政府在澳洲從事跨國鎮壓與外國干預的規模與手法、對僑民社群的影響，以及現行法制是否足夠。",
    "status": "意見書徵集據報已於 2026 年 10 月 19 日截止，最終報告據報應於 2027 年 5 月 31 日前提出；人權觀察 12 月 17 日公開呼籲制定跨國鎮壓專法。"
+  },
+  {
+   "id": "ghirmay-eritrea-return",
+   "type": "案件",
+   "court": "ER",
+   "forum": "",
+   "name": "厄利垂亞難民 Ghirmay 赤道幾內亞遣返案",
+   "nameOriginal": "Filimon Ghirmay (Equatorial Guinea/Eritrea)",
+   "caseRef": "",
+   "summary": "厄利垂亞基督徒難民 Filimon Ghirmay 於 2025 年 11 月遭美國移送至赤道幾內亞，國際特赦組織稱其面臨被遣返厄利垂亞的風險。",
+   "status": "依國際特赦組織 2026 年 12 月中旬資料，當事人仍被拘於馬拉博，遣返據稱訂於 12 月 20 日。"
   }
  ]
 }
