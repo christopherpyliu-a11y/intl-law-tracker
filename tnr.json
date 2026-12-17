@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T07:16:06+08:00",
-  "lastRunLocal": "2026-12-17 07:16",
+  "lastRun": "2026-12-17T23:16:25+08:00",
+  "lastRunLocal": "2026-12-17 23:16",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：巴林／黎巴嫩 1（事件 1）、伊朗 1（政府措施 1）、中國 1（評論 1）"
+  "lastRunNote": "新增 4 則：多國 2（倡議 2）、中國／香港 1（研究報告 1）、俄羅斯 1（事件 1）"
  },
  "items": [
   {
@@ -257,7 +257,8 @@
    ],
    "related": [
     "2026-10-21-tnr-taiwan-huang-yi-hao-indictment",
-    "2026-10-23-tnr-wanying-zhang-not-guilty-plea"
+    "2026-10-23-tnr-wanying-zhang-not-guilty-plea",
+    "2026-12-17-tnr-cecc-annual-report-hong-kong"
    ],
    "sources": [
     {
@@ -1954,7 +1955,8 @@
     "政府報告"
    ],
    "related": [
-    "2026-11-13-tnr-hong-kong-watch-bundestag-briefing"
+    "2026-11-13-tnr-hong-kong-watch-bundestag-briefing",
+    "2026-12-17-tnr-fh-tnr-watch-berlin"
    ],
    "sources": [
     {
@@ -9670,7 +9672,7 @@
    "id": "2026-11-23-tnr-australia-falun-gong-senate-submission",
    "court": "CN",
    "kind": "倡議",
-   "caseId": "",
+   "caseId": "australia-senate-tnr-inquiry",
    "jurisdiction": "澳洲",
    "outlet": "大紀元",
    "outletCode": "ET",
@@ -9709,7 +9711,9 @@
     "外國干預",
     "國會調查"
    ],
-   "related": [],
+   "related": [
+    "2026-12-17-tnr-hrw-australia-protect-diasporas"
+   ],
    "sources": [
     {
      "label": "大紀元報導",
@@ -11220,7 +11224,8 @@
    ],
    "related": [
     "2026-12-05-tnr-russia-slepakov-interstate-wanted",
-    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years"
+    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years",
+    "2026-12-17-tnr-russia-yelovsky-in-absentia"
    ],
    "sources": [
     {
@@ -12571,7 +12576,8 @@
    ],
    "related": [
     "2026-11-03-tnr-russia-nevzorov-family-eviction",
-    "2026-12-07-tnr-russia-mongait-in-absentia"
+    "2026-12-07-tnr-russia-mongait-in-absentia",
+    "2026-12-17-tnr-russia-yelovsky-in-absentia"
    ],
    "sources": [
     {
@@ -13044,7 +13050,8 @@
     "劉珈汶"
    ],
    "related": [
-    "2026-10-01-tnr-hrc63-hong-kong-exiles"
+    "2026-10-01-tnr-hrc63-hong-kong-exiles",
+    "2026-12-17-tnr-cecc-annual-report-hong-kong"
    ],
    "sources": [
     {
@@ -13054,6 +13061,274 @@
     }
    ],
    "addedAt": "2026-12-17T07:16:06+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-hrw-australia-protect-diasporas",
+   "court": "MULTI",
+   "kind": "倡議",
+   "caseId": "australia-senate-tnr-inquiry",
+   "jurisdiction": "澳洲",
+   "outlet": "人權觀察",
+   "outletCode": "HRW",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "人權觀察：澳洲現行外國干預法制不足以嚇阻跨國鎮壓，應與僑民社群共同制定專法",
+   "shortTitle": "人權觀察促澳洲立法保護僑民",
+   "point": "稱現行外國干預法不足嚇阻，籲訂專法並對涉事外國官員制裁、拒發簽證",
+   "titleOriginal": "Australia: Protect Diasporas from Cross-Border Abuses",
+   "caseRef": "",
+   "tldr": "人權觀察說，有些外國政府會騷擾、威脅住在澳洲的僑民，甚至找他們老家的親人麻煩，而澳洲現有的外國干預法擋不住。該組織要求澳洲和受影響的社群一起訂一部完整的法律，並制裁下手的外國官員。",
+   "memo": "依人權觀察 2026 年 12 月 17 日新聞稿，該組織認澳洲現行外國干預法制不足以嚇阻外國政府對在澳僑民之跨國鎮壓，並已於同年 10 月向澳洲參議院外交、國防暨貿易委員會提出意見書。該組織促請澳洲政府會同受影響社群研訂完整之跨國鎮壓法制，對應負責之外國官員採行定向制裁、旅行禁令及拒發簽證，於引渡請求、外交保證及監控合作中納入跨國鎮壓考量，並調查所有可信之通報。新聞稿未載澳洲政府或相關外國政府之回應。",
+   "context": "澳洲參議院於 2026 年 9 月 8 日將「跨國鎮壓與外國干預」交付委員會調查，依 NRI Affairs 報導，意見書徵集至 10 月 19 日，最終報告應於 2027 年 5 月 31 日前提出。\n人權觀察近年曾記錄中國、盧安達等國政府對海外國民的施壓，包括在澳洲的中國與香港留學生；2026 年 8 月並曾就中國政府威嚇在澳維吾爾人發表聲明。",
+   "facts": [
+    "人權觀察稱，受影響者包括在澳洲的衣索比亞、盧安達及中國社群，以及香港與中國留學生。",
+    "所述手法包括訊問、騷擾與威脅澳洲居民、報復其在原籍國的親屬，以及人肉搜索與散布不實訊息等數位手段。",
+    "部分人因此自我審查、迴避參與社會運動，或無法返鄉。",
+    "意見書於 2026 年 10 月提交澳洲參議院外交、國防暨貿易委員會。",
+    "亞洲部主任 Elaine Pearson 認為政府已展現處理意願，但仍須在各級政府持續投入。"
+   ],
+   "issues": [
+    "以「外國干預」為核心的刑事法制，能否涵蓋對僑民及其境外親屬的威脅與報復？",
+    "引渡、外交保證與監控合作應如何納入跨國鎮壓風險審查，以免地主國無意間協助鎮壓？"
+   ],
+   "holding": "・現行外國干預法制不足以嚇阻，對言論、結社與和平集會自由造成寒蟬效應。\n・應與受影響的僑民社群共同研訂完整的跨國鎮壓法制。\n・對應負責的外國官員採取定向制裁、旅行禁令與拒發簽證。\n・於雙邊協議、引渡請求、外交保證與監控合作中考量跨國鎮壓。\n・訓練決策者、外交人員與公務員辨識跨國鎮壓，並調查所有可信通報。",
+   "significance": "參議院調查的結論可能影響澳洲是否另訂跨國鎮壓專法。後續觀察委員會公聽會、最終報告及政府回應。",
+   "editorNote": "本網頁助理 註：本次未能開啟人權觀察意見書全文及澳洲國會調查網頁，內容依新聞稿；調查時程依 NRI Affairs 報導，未經國會網頁核對。",
+   "tags": [
+    "跨國鎮壓",
+    "澳洲",
+    "中國",
+    "香港",
+    "盧安達",
+    "衣索比亞",
+    "僑民",
+    "留學生",
+    "家屬施壓",
+    "外國干預",
+    "國會調查",
+    "制裁"
+   ],
+   "related": [
+    "2026-11-23-tnr-australia-falun-gong-senate-submission"
+   ],
+   "sources": [
+    {
+     "label": "人權觀察聲明",
+     "url": "https://www.hrw.org/news/2026/12/17/australia-protect-diasporas-from-cross-border-abuses",
+     "official": false
+    },
+    {
+     "label": "NRI Affairs 報導（參議院調查時程）",
+     "url": "https://www.nriaffairs.com/they-are-watching-me-senate-inquiry-opens-into-foreign-governments-silencing-people-in-australia/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:16:25+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-fh-tnr-watch-berlin",
+   "court": "MULTI",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "德國",
+   "outlet": "自由之家",
+   "outletCode": "FH",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "自由之家 TNR Watch：柏林自由週聚焦跨國鎮壓，肯定德國設通報專線與協調單位並籲定期接觸受害社群",
+   "shortTitle": "自由之家評析德國跨國鎮壓因應",
+   "point": "德國已設通報專線、宣導手冊與外交部協調單位；卡斯帕洛夫稱遭俄策劃暗殺而未到場",
+   "titleOriginal": "TNR Watch: Transnational Repression on the Agenda in Berlin",
+   "caseRef": "",
+   "tldr": "自由之家回顧 11 月的柏林自由週，說跨國鎮壓成為重要議題：西洋棋名將卡斯帕洛夫就因為自稱俄羅斯要暗殺他而沒有到場。文章整理了德國政府近來的做法，也建議警方多和受影響的人定期接觸，並推動歐洲一起應對。",
+   "memo": "自由之家於 2026 年 12 月 17 日發布 TNR Watch，回顧同年 11 月柏林自由週有關跨國鎮壓之討論。該文載明，卡斯帕洛夫（Garry Kasparov）以影片表示俄羅斯當局策劃對其暗殺，故未親自出席柏林自由會議。該文並整理德國政府措施，包括聯邦憲法保衛局設置通報專線、內政部發行宣導手冊，以及外交部設置協調單位並於宗教自由報告納入跨國鎮壓專章；建議執法機關定期與受影響者接觸，並由德國推動歐洲協調因應。",
+   "context": "TNR Watch 是自由之家的跨國鎮壓動態專欄。德國外交部 2026 年 11 月發布的宗教與信仰自由報告首次設跨國鎮壓專章（見本站相關則）。\n歐洲議會 2026 年曾依其報告（A-10-2026-0142）通過相關決議，文中並提及歐洲議會議員 Hannah Neumann。",
+   "facts": [
+    "卡斯帕洛夫原訂出席 11 月的柏林自由會議，後以影片說明俄羅斯當局策劃暗殺，且其到場可能危及他人。",
+    "伊朗裔運動者 Masih Alinejad 與香港倡議者劉珈汶（原文拼作 Carman Lau）在民主共同體（Community of Democracies）主辦的座談談跨國鎮壓。",
+    "自由之家另與從事此議題的團體舉行閉門工作坊。",
+    "德國聯邦憲法保衛局已設通報專線，內政部發行針對受影響社群的手冊，外交部設有協調單位。"
+   ],
+   "issues": [
+    "銀行終止往來、拒絕金融服務及濫用洗錢防制規定等「金融跨國鎮壓」，應如何規範？",
+    "地主國應如何蒐集跨國鎮壓資料，並使通報機制取得受害社群信任？"
+   ],
+   "holding": "・工作坊列出的優先事項：反制金融跨國鎮壓、改善政府資料蒐集、聯合倡議。\n・建議德國執法機關與受影響者定期接觸。\n・建議德國推動歐洲層級的協調回應。\n・建議強化與德國「反跨國鎮壓聯盟」的合作。",
+   "significance": "文章把德國分散於情報、內政與外交機關的措施彙整為可比較的地主國作法，對台灣規劃諮詢專線與跨部會因應方案亦具參考價值。後續觀察德國是否提出更完整的歐洲協調方案。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：significance 欄關於台灣諮詢專線之參照，係本網頁助理之連結，原文未提及台灣。\n本網頁助理 註：暗殺計畫為卡斯帕洛夫本人的說法；原文未載俄羅斯政府回應。",
+   "tags": [
+    "跨國鎮壓",
+    "德國",
+    "俄羅斯",
+    "伊朗",
+    "中國",
+    "香港",
+    "自由之家",
+    "通報專線",
+    "暗殺計畫",
+    "劉珈汶",
+    "卡斯帕洛夫"
+   ],
+   "related": [
+    "2026-11-18-tnr-germany-forb-report-tnr-chapter"
+   ],
+   "sources": [
+    {
+     "label": "自由之家 TNR Watch 原文",
+     "url": "https://freedomhouse.org/article/tnr-watch-transnational-repression-agenda-berlin",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:16:25+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-cecc-annual-report-hong-kong",
+   "court": "CN",
+   "kind": "研究報告",
+   "caseId": "hong-kong-overseas-wanted",
+   "jurisdiction": "美國、香港",
+   "outlet": "自由亞洲電台（RFA）",
+   "outletCode": "RFA",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "美國 CECC 2026 年度報告：香港持續以通緝、註銷護照與施壓親屬對付海外運動者，促制裁涉事官員並檢討港經貿辦特權",
+   "shortTitle": "美 CECC 年報批香港鎮壓海外運動者",
+   "point": "促制裁涉跨國鎮壓的港官、法官與金融業者，並檢討三個駐美經貿辦外交特權",
+   "titleOriginal": "From bookshelves to ballot boxes, Hong Kong’s security controls widen: report",
+   "caseRef": "",
+   "tldr": "美國國會的中國委員會在 2026 年度報告中說，香港當局仍用通緝、取消護照、限制金融往來和找家人麻煩等方式對付海外的運動者。報告建議制裁相關官員和金融業者，也要國會檢討香港在美國三個經貿辦事處是否還該享有外交特權。",
+   "memo": "依自由亞洲電台 2026 年 12 月 17 日報導，美國國會及行政當局中國委員會（CECC）2026 年度報告指出，香港當局持續以逮捕令、註銷護照、金融限制及對親屬施壓等手段針對海外運動者，並舉郭鳳儀遭註銷護照、其父因處理其保單於 2026 年 2 月遭判處 8 月徒刑為例。報告建議制裁涉及政治迫害及跨國鎮壓之香港官員、檢察官、法官、警察與金融業者，並促國會檢討香港駐美三個經濟貿易辦事處之外交特權。香港政府尚未回應本年度報告，惟曾駁斥前一年度報告之指摘為無根據且扭曲事實。",
+   "context": "CECC 由美國國會議員與行政部門官員組成，每年就中國人權與法治狀況提出報告。該會 2026 年 6 月另發布中國跨國鎮壓專題報告，12 月 14 日的《中國監測》第 9 期則談及對台跨國鎮壓（見本站相關則）。\n郭鳳儀為旅美香港倡議者，2020 年離港，遭香港國安警方懸紅通緝。",
+   "facts": [
+    "報告稱香港當局以逮捕令、註銷護照、金融限制與施壓親屬針對海外運動者。",
+    "郭鳳儀的護照於 2024 年遭註銷，其父 2025 年因處理她的保單被捕，2026 年 2 月被定罪並判處 8 個月徒刑。",
+    "報告稱 2026 年 7 月 1 日施行的民族團結法主張對境外個人與團體有管轄權，認為此舉使跨國鎮壓制度化。",
+    "報告並建議評估是否將香港認定為「主要洗錢關注」地區。",
+    "委員會的政治犯資料庫截至 2026 年 6 月 30 日計有 2,617 人。"
+   ],
+   "issues": [
+    "香港駐美經貿辦的特權與豁免，是否應因跨國鎮壓疑慮而限縮或撤銷？",
+    "對參與政治案件的法官、檢察官與金融業者施以制裁，法律要件與界線為何？",
+    "民族團結法的域外管轄主張，與他國主權及言論自由保障如何衝突？"
+   ],
+   "holding": "・香港的國安管控已由異議人士擴及書店、民調、監獄與社會治理，並延伸至海外。\n・建議制裁涉及政治迫害與跨國鎮壓的官員、檢察官、法官、警察與金融業者。\n・建議國會檢討三個駐美經貿辦的外交特權。\n・香港政府：尚未回應 2026 年度報告；先前駁斥 2025 年度報告內容。",
+   "significance": "報告的建議沒有拘束力，但可能成為國會推動制裁與經貿辦立法的依據。後續觀察相關法案進度與香港政府回應。",
+   "editorNote": "本網頁助理 註：本次查閱 CECC 網站存檔時尚未見 2026 年度報告，內容依自由亞洲電台報導，未能核對原文；Finexus 亦報導該報告發布，惟所載日期前後不一，故未填事件日期。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "香港",
+    "美國",
+    "CECC",
+    "懸紅通緝",
+    "護照",
+    "家屬施壓",
+    "制裁",
+    "香港經貿辦",
+    "民族團結法",
+    "郭鳳儀",
+    "國家安全法"
+   ],
+   "related": [
+    "2026-12-14-tnr-cecc-china-monitor-9-taiwan",
+    "2026-12-15-tnr-carmen-lau-jod-essay"
+   ],
+   "sources": [
+    {
+     "label": "自由亞洲電台報導",
+     "url": "https://www.rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
+     "official": false
+    },
+    {
+     "label": "Finexus 報導",
+     "url": "https://api.finexus.net/api/news/events/7c014ad3-9261-40d8-b6e7-91d8e2651c81/html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:16:25+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-russia-yelovsky-in-absentia",
+   "court": "RU",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Mediazona；OVD-Info",
+   "outletCode": "MZ",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "莫斯科法院以散布俄軍「假訊息」為由，缺席判處流亡記者、前雨電視台副總編輯 Dmitry Yelovsky 8 年徒刑",
+   "shortTitle": "俄缺席判流亡記者 Yelovsky 8 年",
+   "point": "因 3 則 Telegram 貼文以「假訊息」罪定罪，另禁止 4 年內管理網站",
+   "titleOriginal": "Журналиста Дмитрия Еловского заочно приговорили к 8 годам колонии за посты в Telegram‑канале",
+   "caseRef": "",
+   "tldr": "俄羅斯法院在本人不在場的情況下，判 2022 年起住在國外的記者 Dmitry Yelovsky 8 年徒刑，理由是他在 Telegram 發的 3 則貼文散布俄軍「假訊息」，其中有貼文談到布查平民遭殺害。他現在主持反對派人士霍多爾科夫斯基的節目頻道。",
+   "memo": "依 Mediazona、OVD-Info 及《生意人報》2026 年 12 月 17 日報導，莫斯科奧斯坦金諾區法院以散布俄軍「假訊息」罪（俄羅斯刑法第 207.3 條第 2 項），缺席判處前雨電視台副總編輯、現任 Khodorkovsky LIVE 主編 Dmitry Yelovsky 一般管理監獄 8 年，並禁止其 4 年內管理網站。論罪依據為其 Telegram 頻道 3 則貼文，其中涉及布查平民遭殺害事件。Yelovsky 自 2022 年起居於境外，2023 年 11 月遭列「外國代理人」，2026 年 8 月遭通緝、9 月遭缺席羈押。報導未載其對判決之回應。",
+   "context": "Yelovsky 曾任雨電視台（Dozhd）副總編輯。俄羅斯 2022 年增訂的「假訊息」罪與「外國代理人」制度，近年大量用於追訴已出境的記者與批評者。\n同月另有雨電視台記者 Mongait、記者 Nevzorov 夫妻遭缺席判刑（見本站相關則）；演員 Semyon Treskunov 亦於 12 月 14 日因未履行外國代理人義務遭缺席判處 1 年。",
+   "facts": [
+    "奧斯坦金諾區法院缺席判處 8 年，與檢方求刑相同，另禁止其 4 年內管理網站。",
+    "論罪依據為其個人 Telegram 頻道 3 則貼文，其中涉及布查平民遭殺害，另有一則轉發記者 Dmitry Kolezev 的內容。",
+    "依 OVD-Info，Yelovsky 自 2022 年起住在國外。",
+    "內政部於 2026 年 8 月將其列為通緝，法院 9 月裁定缺席羈押；《生意人報》稱其列入國際通緝。",
+    "他於 2023 年 11 月遭列「外國代理人」，並曾多次因貼文未加標示遭罰。"
+   ],
+   "issues": [
+    "對境外記者就戰爭言論以「假訊息」罪缺席判刑，是否構成對言論自由的域外限制？",
+    "他國面對俄方據此提出的引渡或國際通緝請求時，應如何審查其政治性？"
+   ],
+   "holding": "・罪名：散布俄軍「假訊息」（刑法第 207.3 條第 2 項）。\n・刑度：一般管理監獄 8 年，並禁止 4 年內管理網站。\n・程序：被告人在境外，全程缺席審理。\n・回應：所見報導未載 Yelovsky 或其律師對判決的說明。",
+   "significance": "本案延續 12 月以來對流亡記者密集缺席判刑的情形。判決使其入境俄羅斯或與俄有引渡合作的國家時風險升高；可留意是否上訴，以及是否列入「公民死亡」限制名單。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：significance 欄關於旅行風險的說明係本網頁助理之推論。\n本網頁助理 註：各報導均未載明判決確切日期，故 eventDate 留空。就 3 則貼文內容，各來源說法不一：OVD-Info 稱為普斯科夫遭無人機攻擊、布查及聶伯遭襲（轉發 Kolezev）；Mediazona 與自由歐洲電台引 Yelovsky 先前貼文，稱兩則提及布查、一則轉發 Kolezev 談 1999 年公寓爆炸案。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "缺席判決",
+    "記者",
+    "雨電視台",
+    "外國代理人",
+    "假訊息罪",
+    "通緝"
+   ],
+   "related": [
+    "2026-12-07-tnr-russia-mongait-in-absentia",
+    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years"
+   ],
+   "sources": [
+    {
+     "label": "Mediazona 報導",
+     "url": "https://zona.media/news/2026/12/17/elovsky",
+     "official": false
+    },
+    {
+     "label": "OVD-Info 報導",
+     "url": "https://ovd.info/en/express-news/2026/12/17/journalist-dmitry-yelovsky-was-sentenced-absentia-eight-years-prison-posts",
+     "official": false
+    },
+    {
+     "label": "《生意人報》報導",
+     "url": "https://www.kommersant.ru/doc/9187168",
+     "official": false
+    },
+    {
+     "label": "自由歐洲電台俄語部報導",
+     "url": "https://www.svoboda.org/a/zhurnalista-dmitriya-elovskogo-zaochno-prigovorili-k-8-godam-kolonii/33922587.html",
+     "official": false
+    },
+    {
+     "label": "Rambler 報導（Treskunov 案）",
+     "url": "https://news.rambler.ru/incidents/57593383-akter-inoagent-semen-treskunov-zaochno-prigovoren-k-godu-kolonii/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:16:25+08:00"
   }
  ],
  "agenda": [
@@ -13216,6 +13491,16 @@
    "url": "https://www.secretchina.com/news/b5/2026/12/16/1108896.html",
    "relatedId": "2026-12-08-tnr-australia-shen-yixin-mss-charges",
    "caseId": "shen-yixin-australia-case"
+  },
+  {
+   "id": "2027-05-31-multi-australia-senate-tnr-report",
+   "date": "2027-05-31",
+   "court": "MULTI",
+   "title": "澳洲參議院跨國鎮壓與外國干預調查最終報告提出期限",
+   "note": "日期依 NRI Affairs 報導，未經國會網頁核對，可能展延",
+   "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Foreign_Affairs_Defence_and_Trade/Transnationalrepression",
+   "relatedId": "2026-12-17-tnr-hrw-australia-protect-diasporas",
+   "caseId": "australia-senate-tnr-inquiry"
   }
  ],
  "archives": [],
@@ -13571,6 +13856,17 @@
    "caseRef": "",
    "summary": "自稱奉命在歐洲招募人員攻擊亞塞拜然流亡者、後轉為證人的 Ramazan Yaman，庇護申請遭法國駁回後，據其律師所述遭遣送巴庫。",
    "status": "依 2026 年 12 月 10 日至 11 日報導，其抵達巴庫後失聯，庇護上訴據報尚未審結，法國與亞塞拜然政府均未公開說明。"
+  },
+  {
+   "id": "australia-senate-tnr-inquiry",
+   "type": "議題",
+   "court": "MULTI",
+   "forum": "澳洲參議院外交、國防暨貿易委員會",
+   "name": "澳洲參議院跨國鎮壓與外國干預調查",
+   "nameOriginal": "Transnational repression and foreign interference (Senate inquiry)",
+   "caseRef": "",
+   "summary": "澳洲參議院 2026 年 9 月 8 日交付委員會，調查外國政府在澳洲從事跨國鎮壓與外國干預的規模與手法、對僑民社群的影響，以及現行法制是否足夠。",
+   "status": "意見書徵集據報已於 2026 年 10 月 19 日截止，最終報告據報應於 2027 年 5 月 31 日前提出；人權觀察 12 月 17 日公開呼籲制定跨國鎮壓專法。"
   }
  ]
 }
