@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T23:08:03+08:00",
-  "lastRunLocal": "2026-12-17 23:08",
+  "lastRun": "2026-12-18T07:01:39+08:00",
+  "lastRunLocal": "2026-12-18 07:01",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 4 則：ICC 1、ECtHR 1、IACtHR 1、EJIL 評論 1；部分法院官網及部落格頁面無法讀取"
+  "lastRunNote": "新增 4 則：ICC 1、Opinio Juris 評論 3；多數法院官網頁面無法直接讀取，歐洲人權法院 12 月 17 日三件裁判待下次補查"
  },
  "items": [
   {
@@ -12647,7 +12647,8 @@
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-26-icj-gambia-myanmar-partial-noncompliance",
     "2026-12-06-oj-gambia-myanmar-asean-manila-review",
-    "2026-12-12-other-myanmar-icj-steering-committee"
+    "2026-12-12-other-myanmar-icj-steering-committee",
+    "2026-12-17-oj-gambia-myanmar-enforcement-veto"
    ],
    "addedAt": "2026-12-09T06:58:41+08:00"
   },
@@ -13279,7 +13280,8 @@
     "2026-12-10-oj-gambia-myanmar-symposium-part2",
     "2026-12-08-oj-gambia-myanmar-symposium-intro",
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-12-oj-gambia-myanmar-fact-finding"
+    "2026-12-12-oj-gambia-myanmar-fact-finding",
+    "2026-12-17-oj-gambia-myanmar-enforcement-veto"
    ]
   },
   {
@@ -13352,7 +13354,8 @@
    "addedAt": "2026-12-13T06:57:23+08:00",
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
-    "2026-12-08-other-hrc-myanmar-special-session"
+    "2026-12-08-other-hrc-myanmar-special-session",
+    "2026-12-17-oj-gambia-myanmar-enforcement-veto"
    ]
   },
   {
@@ -13523,7 +13526,10 @@
      "official": false
     }
    ],
-   "addedAt": "2026-12-14T22:58:51+08:00"
+   "addedAt": "2026-12-14T22:58:51+08:00",
+   "related": [
+    "2026-12-17-oj-starlink-disruption-responsibility"
+   ]
   },
   {
    "id": "2026-12-14-icj-nicaragua-germany-myanmar-departure",
@@ -14500,7 +14506,8 @@
     }
    ],
    "related": [
-    "2026-10-28-ejil-eagle-s-eez-cable-jurisdiction"
+    "2026-10-28-ejil-eagle-s-eez-cable-jurisdiction",
+    "2026-12-17-oj-starlink-disruption-responsibility"
    ],
    "addedAt": "2026-12-16T23:09:06+08:00"
   },
@@ -15058,6 +15065,284 @@
     }
    ],
    "addedAt": "2026-12-17T23:08:03+08:00"
+  },
+  {
+   "id": "2026-12-18-icc-said-sentence-date",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-said",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "title": "國際刑事法院第六審判分庭將於 2027 年 1 月 20 日宣告前塞雷卡指揮官賽義德的刑度，檢方請求至少 20 年有期徒刑",
+   "shortTitle": "賽義德案：ICC 訂 1 月 20 日宣告刑度",
+   "point": "檢方求刑至少 20 年，辯方主張被告已羈押近六年、形同服刑完畢",
+   "titleOriginal": "The Prosecutor v. Mahamat Said Abdel Kani – Said case: Trial Chamber VI to deliver sentence on 20 January 2027",
+   "caseRef": "ICC-01/14-01/21",
+   "tldr": "中非共和國前叛軍「塞雷卡」指揮官賽義德，今年 9 月被國際刑事法院認定在班基一處拘留所犯下四項危害人類罪。法院現在排定 2027 年 1 月 20 日宣布要判多久。檢察官要求至少 20 年，辯護律師則說他已被關了將近六年。",
+   "memo": "國際刑事法院第六審判分庭公告，將於 2027 年 1 月 20 日就檢察官訴賽義德案（Mahamat Said Abdel Kani，中非共和國情勢二）宣告刑度。該分庭前於 2026 年 9 月 23 日認定被告就 2013 年 4 月至 8 月間在班基 OCRB 拘留所之監禁、酷刑、迫害及其他不人道行為成立危害人類罪，並就戰爭罪部分為無罪之諭知。檢方於同年 11 月量刑程序請求處至少 20 年有期徒刑，辯方則主張被告已受近六年之羈押。",
+   "context": "塞雷卡（Séléka）是以穆斯林為主的武裝聯盟，2013 年 3 月推翻中非共和國總統博齊澤（Bozizé）。被告負責管理首都班基的中央打擊匪盜局（OCRB）拘留所，被視為博齊澤支持者的平民在該處遭到關押與虐待。\n逮捕令於 2019 年 1 月 7 日密封核發，被告於 2021 年 1 月 24 日移交法院，審判於 2022 年 9 月 26 日開始，被告否認全部指控。\n人權觀察指出，這是國際刑事法院首度對塞雷卡高階指揮官作成判決；對立陣營反巴拉卡的耶卡通與恩蓋索納案則在上訴中。",
+   "facts": [
+    "2026 年 9 月 23 日，第六審判分庭認定被告以直接共同正犯身分，成立監禁、酷刑、迫害及其他不人道行為四項危害人類罪。",
+    "犯罪時間為 2013 年 4 月 12 日至 8 月 30 日，地點為班基的 OCRB。",
+    "戰爭罪部分全部無罪；據人權觀察，多數法官認為武裝衝突已隨博齊澤於 2013 年 3 月下台而結束。",
+    "2026 年 11 月 9 日當週進行量刑程序：檢方請求至少 20 年有期徒刑；被害人代表請求「重而公正」的刑度；辯方於 11 月 11 日陳述。",
+    "審判期間共 130 次開庭，檢方證人 58 名、辯方證人 3 名，32 名被害人獲准參與程序。"
+   ],
+   "issues": [
+    "危害人類罪的量刑：被告在拘留所的角色與加重、減輕事由（《羅馬規約》第 77 條、第 78 條）",
+    "已受羈押期間應如何折抵刑期（《羅馬規約》第 78 條第 2 項）"
+   ],
+   "holding": "刑度尚未宣告，目前僅排定宣告日期。\n・檢方：被告不只是監督，而是實際經營該拘留所；被關押者因政治、族群、宗教與性別等多重歧視理由成為目標，應處至少 20 年。\n・被害人代表 Sarah Pellet：司法無法抹去過去，但可以承認事實並回復倖存者的尊嚴。\n・辯方 Dov Jacobs：被告並非塞雷卡高層，重判會使他成為整個組織罪行的象徵性代罪羔羊；部分前塞雷卡人士現在政府任職，卻未受國際司法追究。",
+   "significance": "刑度宣告後，案件將進入賠償程序，當事人也可能就定罪或刑度上訴。據報導，定罪判決的上訴期間為 30 日；本次查閱的來源均未提及是否已有人上訴。",
+   "editorNote": "本網頁助理 註：未能開啟國際刑事法院公告頁面，宣告日期係依該頁標題（2027 年 1 月 20 日）；公告的發布日期、宣告時間與地點均無法查得，本則日期為本站查得該公告之日，並非其發布日。案情與量刑程序依 JFJ、Scottish Legal News、人權觀察、Quartz 法文版及 RFI（allAfrica 轉載）報導撰寫。檢方求刑日期，Quartz 記為 11 月 9 日（週一），RFI 記為 11 月 10 日（週二），兩者不一。無罪理由以人權觀察的說明為據，JFJ 則僅稱構成要件未獲證明。以下為本網頁助理補充，非來源內容：「爭點」所列規約條文係依量刑程序的性質整理。",
+   "tags": [
+    "國際刑事法院",
+    "中非共和國",
+    "賽義德",
+    "塞雷卡",
+    "危害人類罪",
+    "酷刑",
+    "迫害",
+    "量刑",
+    "羅馬規約"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院新聞稿（量刑宣告日期）",
+     "url": "https://www.icc-cpi.int/news/said-case-trial-chamber-vi-deliver-sentence-20-january-2027",
+     "official": true
+    },
+    {
+     "label": "國際刑事法院新聞稿（2026 年 9 月 23 日定罪）",
+     "url": "https://www.icc-cpi.int/news/mahamat-said-abdel-kani-found-guilty-crimes-against-humanity-committed-central-african",
+     "official": true
+    },
+    {
+     "label": "國際刑事法院賽義德案頁面",
+     "url": "https://www.icc-cpi.int/carII/said",
+     "official": true
+    },
+    {
+     "label": "RFI 報導（allAfrica 轉載，辯方量刑陳述）",
+     "url": "https://fr.allafrica.com/stories/202611120258.html",
+     "official": false
+    },
+    {
+     "label": "RFI 報導（allAfrica 轉載，檢方求刑）",
+     "url": "https://fr.allafrica.com/stories/202611110419.html",
+     "official": false
+    },
+    {
+     "label": "Quartz 法文版報導（檢方求刑）",
+     "url": "https://fr.qz.com/cpi-requiert-20-ans-prison-ex-commandant-seleka-111126",
+     "official": false
+    },
+    {
+     "label": "人權觀察評析定罪判決",
+     "url": "https://www.hrw.org/news/2026/09/23/central-african-republic-icc-verdict-in-seleka-commander-case",
+     "official": false
+    },
+    {
+     "label": "Journalists for Justice 報導",
+     "url": "https://jfjustice.net/said-abdel-kani-convicted-of-crimes-against-humanity-in-the-central-african-republic/",
+     "official": false
+    },
+    {
+     "label": "Scottish Legal News 報導",
+     "url": "https://www.scottishlegal.com/articles/icc-central-african-republic-militia-leader-convicted-of-crimes-against-humanity",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:01:39+08:00"
+  },
+  {
+   "id": "2026-12-17-oj-gambia-myanmar-enforcement-veto",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Carlo Carvajal Aguilar、Diego E. Sanchez Borjas（巴塞隆納龐培法布拉大學國際公法與國際關係研究團隊）",
+   "title": "緬甸案判決若送安理會執行恐遭否決，作者主張禁止種族滅絕屬強行規範，常任理事國有義務不動用否決權",
+   "shortTitle": "緬甸案判決執行：強行規範與否決權",
+   "point": "作者主張常任理事國否決執行草案，可能違反合作終止嚴重違反的義務",
+   "titleOriginal": "Enforcement, jus cogens and the Veto: The Future of the ICJ’s Gambia v. Myanmar Judgement",
+   "caseRef": "General List No. 178",
+   "tldr": "緬甸看來不打算照國際法院的種族滅絕判決去做，甘比亞可以去找安理會，但中國和俄羅斯很可能否決。兩位作者認為，既然法院已認定國家犯下種族滅絕，所有國家都有義務合作讓它停止，五大國也不例外；真的被否決，還可以轉到聯合國大會處理。",
+   "memo": "Carlo Carvajal Aguilar 與 Diego E. Sanchez Borjas 於 Opinio Juris 撰文主張，國際法院甘比亞訴緬甸案判決之執行，除得依聯合國憲章第 94 條第 2 項請求安全理事會處理外，亦得援引防止及懲治種族滅絕罪公約第 8 條。法院既認定緬甸違反具強行規範性質之義務，各國依國家責任條款第 41 條負有合作終止嚴重違反之義務，常任理事國否決執行草案即可能引發國家責任；如遭否決，得由聯合國大會依「團結維持和平」決議提出建議。",
+   "context": "國際法院於 2026 年 11 月 19 日判決緬甸對羅興亞人實施種族滅絕，判決有拘束力，但法院沒有執行手段。緬甸其後表示不會完全履行，並自行成立委員會檢討判決（見本站 12 月 12 日一則）。\n據 Eleven Media 報導，安理會於 12 月 7 日討論該判決，中國與俄羅斯為緬甸辯護，英國與法國要求執行判決；報導未提及任何決議或聲明。",
+   "facts": [
+    "作者指出，緬甸目前以法院認為不符公約第 5 條的法律進行調查（判決第 574 段）。",
+    "安理會過去唯一一次處理國際法院判決執行的嘗試，是尼加拉瓜案決議草案（S/18428），遭當事國美國否決。",
+    "安理會關於緬甸的唯一決議（第 2669（2022）號）支持東協調解，從未認定緬甸情勢構成憲章第七章的情勢。",
+    "中國與俄羅斯曾在聯合國大會對譴責侵害羅興亞人人權的決議草案投下反對票。",
+    "法國與墨西哥提出、主張在大規模暴行情形自我節制否決權的政治聲明，已有 128 國支持。"
+   ],
+   "issues": [
+    "甘比亞能否及如何請求安理會執行判決（聯合國憲章第 94 條第 2 項、第 27 條第 3 項）",
+    "種族滅絕公約第 8 條能否作為促請安理會行動的另一依據",
+    "國家責任條款第 41 條的合作義務，是否限制常任理事國行使否決權",
+    "否決是否引發該國及聯合國本身的國際責任"
+   ],
+   "holding": "・第 94 條第 2 項途徑：甘比亞須先證明緬甸不履行，再請求安理會作成一般性或具體的決議。本案沒有常任理事國是當事國，但否決的風險並未因此消失。\n・公約第 8 條途徑：法院 2022 年的先決性抗辯判決已肯定此條可以適用，並承認聯合國機關有裁量。作者認為爭端已由判決解決，剩下的是依憲章第 2 條第 2 項善意履行，第六章的和平解決規定不再適用；並以 1994 年盧安達決議（第 955 號）為例，支持援引第七章。\n・強行規範：判決第 601 段確認禁止種族滅絕的強行規範性質，作者認為這是首件在訴訟案件中直接認定國家違反此類規範的判決，因此適用國家責任條款第 41 條的加重責任。\n・否決權：各國須合作終止違反、不得承認或協助維持該情勢。作者援引 2024 年占領巴勒斯坦領土諮詢意見，認為常任理事國應投贊成票或棄權；投下否決可能使該國負責，也可能使聯合國負責。\n・替代途徑：否決後聯合國大會應於 10 日內集會（第 76/262 號決議），可依第 377(V) 號決議建議集體措施，也可就否決權的行使請求諮詢意見。",
+   "significance": "作者承認執行面臨重大政治障礙，但認為強行規範的加重責任會提高節制否決權的壓力；若仍遭否決，聯合國大會的行動可降低聯合國本身的責任風險。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則依作者原文撰寫。「背景」中安理會 12 月 7 日會議部分依 Eleven Media（Asia News Network 轉載）報導，未能取得聯合國會議紀錄核對。以下為本網頁助理補充，非來源內容：國家責任條款第 41 條是否及於否決權的行使，學說上仍有爭議，憲章第 27 條第 3 項並未明文設此限制。",
+   "tags": [
+    "國際法院",
+    "種族滅絕公約",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人",
+    "判決履行",
+    "安理會",
+    "否決權",
+    "強行規範",
+    "國家責任",
+    "聯合國憲章第94條",
+    "聯合國大會",
+    "中國",
+    "俄羅斯"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/17/enforcement-jus-cogens-and-the-veto-the-future-of-the-icjs-gambia-v-myanmar-judgement/",
+     "official": false
+    },
+    {
+     "label": "Asia News Network 轉載 Eleven Media 報導（安理會 12 月 7 日會議）",
+     "url": "https://asianews.network/china-and-russia-defend-myanmar-against-icj-genocide-ruling-at-un-security-council/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-12-oj-gambia-myanmar-symposium-part4",
+    "2026-12-12-other-myanmar-icj-steering-committee",
+    "2026-12-08-other-hrc-myanmar-special-session"
+   ],
+   "addedAt": "2026-12-18T07:01:39+08:00"
+  },
+  {
+   "id": "2026-12-17-oj-starlink-disruption-responsibility",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Ludovica Di Lullo（義大利佩魯賈大學國際法兼任教授）",
+   "title": "星鏈在烏克蘭戰場服務中斷，作者認為以外太空條約第 6 條追究美國未盡監督義務，比主張共犯責任可行",
+   "shortTitle": "星鏈中斷：美國的監督責任或共犯責任",
+   "point": "作者認為外太空條約第 6 條是特別法，不必證明美國實際控制 SpaceX",
+   "titleOriginal": "Starlink’s Services Disruption in the Ukraine War: Direct Responsibility or Complicity of the State?",
+   "caseRef": "",
+   "tldr": "烏克蘭軍隊和防空很依賴 SpaceX 的星鏈衛星網路。據報今年 10 月服務中斷，影響了偵測攻擊的能力。作者問：私人公司的行為，美國要負責嗎？她認為依太空條約，國家本來就要監督本國的民間太空活動，走這條路比證明美國「協助」俄羅斯違法容易得多。",
+   "memo": "Ludovica Di Lullo 於 Opinio Juris 撰文主張，星鏈（Starlink）服務於烏克蘭戰爭中中斷，可能引發美國之國家責任。外太空條約第 6 條規定國家對其非政府實體之太空活動負國際責任，並須予以授權及持續監督，屬國家責任條款第 55 條所稱特別法，無須依第 8 條證明有效控制。至於國家責任條款第 16 條之協助責任，因須證明知悉、協助意圖及促成效果，難以成立；違反監督義務之直接責任較為可行。",
+   "context": "2022 年 2 月以來，SpaceX 的星鏈及其軍用部門 Starshield 支援烏克蘭的無人機作戰、飛彈攔截與部隊協調。\n一般國家責任法原則上不把私人行為歸屬於國家，但 1967 年外太空條約第 6 條對太空活動另設規定，要求國家授權並持續監督本國非政府實體的活動。",
+   "facts": [
+    "據作者引述的報導，2026 年 10 月星鏈服務中斷，影響占領區內無人機的運作，並降低偵測對烏克蘭城市攻擊的能力，期間有基礎設施受損與平民傷亡。",
+    "SpaceX 與美國政府就中斷是否出於故意互相指責，也有烏克蘭違反契約的說法。",
+    "作者指出，各方在事件中的角色至今沒有清楚區分。"
+   ],
+   "issues": [
+    "限制用於保護平民的衛星服務，是否引發國家責任",
+    "責任基礎是盡職調查義務或國際人道法（日內瓦公約共同第 1 條、第一附加議定書第 52 條）",
+    "外太空條約第 6 條與國家責任條款第 8 條、第 55 條的關係",
+    "國家是否構成國家責任條款第 16 條的協助，或違反第 41 條第 2 項"
+   ],
+   "holding": "・外太空條約第 6 條：國家須授權並持續監督民間太空活動。作者認為這是盡職調查性質的行為義務，且屬特別法，消除了公、私行為的區別，要求比一般規則更嚴。\n・一般歸屬規則：依國際法院波士尼亞訴塞爾維亞案第 400 段，須證明對個別行動的有效控制；目前看不出美國對馬斯克的決定有此控制。\n・國際人道法：共同第 1 條要求國家採取積極措施，但並非各國與學者都接受此解釋。作者認為中斷供平民使用的服務，可能牴觸民用物體的保護，甚至引發共同交戰與中立法問題。\n・協助責任：第 16 條須有知悉、協助意圖，且協助須顯著促成不法行為。國際法院認為共犯須有積極行為，不作為能否構成仍有爭論；意圖尤其難以證明。\n・替代依據：第 41 條第 2 項禁止協助維持嚴重違反強行規範所造成的情勢，對意圖的要求較低。",
+   "significance": "作者的結論是，非國家實體的太空活動可以引發主管國家的責任，以直接違反監督與控制義務主張最有可能成立；但新科技帶來的許多問題仍待釐清。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則依作者原文撰寫。服務中斷的原因與後果係作者引述報導，未經本網頁助理另行查證；中斷是否出於故意，各方說法不一。",
+   "tags": [
+    "太空法",
+    "外太空條約",
+    "國家責任",
+    "星鏈",
+    "美國",
+    "烏克蘭",
+    "俄羅斯",
+    "國際人道法",
+    "盡職調查",
+    "第一附加議定書"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/17/starlinks-services-disruption-in-the-ukraine-war-direct-responsibility-or-complicity-of-the-state/",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-16-ejil-cables-satellites-itu-continuity",
+    "2026-12-08-ejil-internet-blackout-self-created-infeasibility"
+   ],
+   "addedAt": "2026-12-18T07:01:39+08:00"
+  },
+  {
+   "id": "2026-12-17-oj-accountability-without-arrest",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Mohsen al Attar",
+   "title": "國際刑事法院對普丁與納坦雅胡的逮捕令雖未執行，作者比較兩人出訪紀錄，認為已實質限縮其行動空間",
+   "shortTitle": "ICC 逮捕令未執行仍限縮領袖行動",
+   "point": "作者指出納坦雅胡自逮捕令後至 2026 年初僅出訪八次，七次赴非締約國美國",
+   "titleOriginal": "Accountability Without Arrest: The Shrinking Worlds of Benjamin Netanyahu and Vladimir Putin",
+   "caseRef": "",
+   "tldr": "很多人說國際刑事法院的逮捕令抓不到人就沒用。作者比對普丁和納坦雅胡收到逮捕令前後的出國紀錄，發現兩人能去的地方明顯變少，有時還得繞路飛行或改用視訊開會。他認為，沒有逮捕也是一種程度較輕的究責。",
+   "memo": "Mohsen al Attar 於 Opinio Juris 撰文主張，國際刑事法院逮捕令縱未執行，仍對被通緝之國家領導人產生實質拘束。作者比較普丁與納坦雅胡於逮捕令核發前後之出訪、航線及會議參與情形，提出「空間拘限」與「外交失能」二項概念，認為其行動限縮於非締約國或承諾不執行之締約國，構成「漸進式究責」；惟此效果取決於第三國之態度，能否於政府更迭及美國制裁下持續，仍待觀察。",
+   "context": "國際刑事法院沒有自己的警察，逮捕須仰賴各國合作。法院先後對俄羅斯總統普丁及以色列總理納坦雅胡核發逮捕令，兩人均未到案。\n懷疑論者認為未執行的逮捕令沒有實效，表意論者則重視其譴責與污名作用；作者認為兩派都忽略了逮捕令對當事人行動的直接影響。",
+   "facts": [
+    "普丁在逮捕令後多訪問中國、越南、阿聯、沙烏地阿拉伯、北韓等非締約國；蒙古雖為締約國，但事先給予不執行的保證。",
+    "普丁以視訊參加 2023 年南非及 2025 年巴西的金磚國家峰會。",
+    "納坦雅胡 2017 年出訪 19 次、2018 年 14 次；逮捕令後至 2026 年初共八次，七次赴美國，一次赴匈牙利（當時的奧班政府保證不執行）。",
+    "納坦雅胡赴美航班曾避開數個歐洲國家的領空。",
+    "據作者所述，匈牙利新任總理 Magyar 已承諾執行逮捕令。"
+   ],
+   "issues": [
+    "未執行的國際刑事法院逮捕令有無實際的究責效果",
+    "締約國的合作態度如何決定逮捕令的效力"
+   ],
+   "holding": "・方法：比對兩人逮捕令前後的出訪、取消與代理出席情形，資料來自外交公報、媒體報導與飛航紀錄；選擇兩人是因為同為核武國家的在任領導人，且均涉戰爭罪。\n・空間拘限：世界被劃分為安全區與危險區，當事人自行調整行程。\n・外交失能：缺席峰會使其影響力下降。作者認為這與污名不同，是直接作用於當事人行為、可以觀察的效果。\n・第三國的角色：南非未獲法院准許免除逮捕義務後讓步，巴西一度動搖後也退回；蒙古與匈牙利則為例外。巴席爾案中，非洲聯盟採取不執行立場，巴席爾出訪反而增加。\n・作者借用 Feeley「程序即懲罰」的說法，但強調只作結構上的類比，研究屬描述性質，不評價這些代價是否正當。",
+   "significance": "作者認為「漸進式究責」有助於理解法院的實際影響；未解的問題包括對知名度較低的被通緝者是否同樣有效，以及政府、檢察官更替與美國制裁後效果能否維持。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：本則依作者原文撰寫；文章以作者與 Omar Kamel 合著、即將發表於 Journal of International Criminal Justice 的論文為基礎，出訪次數等數據未經本網頁助理另行核對。原文頁面未載明作者所屬機構。以下為本網頁助理補充，非來源內容：「背景」中關於法院沒有警察、逮捕仰賴各國合作及兩人均未到案的說明。",
+   "tags": [
+    "國際刑事法院",
+    "逮捕令",
+    "國際合作",
+    "普丁",
+    "納坦雅胡",
+    "俄羅斯",
+    "以色列",
+    "非締約國",
+    "匈牙利",
+    "蒙古",
+    "南非"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/17/accountability-without-arrest-the-shrinking-worlds-of-benjamin-netanyahu-and-vladimir-putin/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:01:39+08:00"
   }
  ],
  "agenda": [
@@ -15484,6 +15769,16 @@
    "url": "https://eldiario.com/2026/12/17/cpi-ordenes-arresto-contra-mandos-militares-crimenes-venezuela/",
    "relatedId": "2026-12-17-icc-venezuela-granko-hernandez-warrants",
    "caseId": "icc-venezuela-i"
+  },
+  {
+   "id": "2027-01-20-icc-said-sentence",
+   "date": "2027-01-20",
+   "court": "ICC",
+   "title": "賽義德案：第六審判分庭宣告刑度",
+   "note": "海牙國際刑事法院；檢方請求至少 20 年有期徒刑。宣告時間尚未查得。",
+   "url": "https://www.icc-cpi.int/news/said-case-trial-chamber-vi-deliver-sentence-20-january-2027",
+   "relatedId": "2026-12-18-icc-said-sentence-date",
+   "caseId": "icc-said"
   }
  ],
  "archives": [],
@@ -15817,6 +16112,17 @@
    "caseRef": "ICC-02/18",
    "summary": "國際刑事法院調查委內瑞拉 2014 年以後對異議者所犯的危害人類罪；第一預審分庭已對軍事反情報總局兩名主管核發逮捕令。",
    "status": "兩件逮捕令於 2026 年 12 月 17 日公開，二人均未到案；委內瑞拉退出羅馬規約據報將於 2027 年 7 月 24 日生效。"
+  },
+  {
+   "id": "icc-said",
+   "type": "案件",
+   "court": "ICC",
+   "forum": "國際刑事法院",
+   "name": "賽義德案（中非共和國情勢二）",
+   "nameOriginal": "The Prosecutor v. Mahamat Said Abdel Kani",
+   "caseRef": "ICC-01/14-01/21",
+   "summary": "國際刑事法院審理前塞雷卡指揮官賽義德 2013 年在班基 OCRB 拘留所對平民所犯危害人類罪的案件。",
+   "status": "第六審判分庭已於 2026 年 9 月 23 日認定四項危害人類罪成立，將於 2027 年 1 月 20 日宣告刑度。"
   }
  ]
 }
