@@ -1,13 +1,541 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T23:02:49+08:00",
-  "lastRunLocal": "2026-12-17 23:02",
+  "lastRun": "2026-12-18T07:11:29+08:00",
+  "lastRunLocal": "2026-12-18 07:11",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 3 則：商務仲裁 2（法院裁判 2）、投資仲裁 1（案件動態 1）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 8 則：商務仲裁 1（案件動態 1）、投資仲裁 7（立法動態 1、程序決定 1、案件動態 1、機構 1、評論 3）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
+  {
+   "id": "2026-12-17-arb-csn-mineracao-gulf-suspension",
+   "court": "NEWS",
+   "field": "commercial",
+   "kind": "案件動態",
+   "caseId": "csn-mineracao-v-gulf-industrial",
+   "jurisdiction": "",
+   "outlet": "IAReporter 與巴西媒體報導",
+   "outletCode": "IAR",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "巴西礦商 CSN Mineração 與巴林 Gulf Industrial Investment 協議暫停鐵礦砂供應仲裁，對方求償約 10 億美元",
+   "shortTitle": "CSN Mineração 的 10 億美元鐵礦砂仲裁暫停",
+   "point": "公司為暫停協議提列約 7.77 億里爾，雙方另尋協商解決",
+   "titleOriginal": "CSN Mineração S.A. / Gulf Industrial Investment Co.（iron ore supply arbitration）",
+   "caseRef": "",
+   "tldr": "巴西鐵礦公司 CSN Mineração 和巴林買家因長期供貨契約打了五年仲裁，對方求償約 10 億美元。據報雙方同意先暫停仲裁、改談和解，CSN Mineração 為此認列約 1.5 億美元。",
+   "memo": "據 IAReporter 2026 年 12 月 17 日報導，一家巴西礦業公司揭露約 10 億美元之仲裁程序已暫停；依巴西媒體報導，該案為 CSN Mineração S.A. 與巴林 Gulf Industrial Investment Co. 間之鐵礦砂長期供應契約爭議。母公司 CSN 之財務報告載明，仲裁於 2021 年第一季開始，對方當時求償約 10 億美元，雙方均提有仲裁請求。CSN Mineração 於 2026 年第三季就暫停程序之協議提列 7.77 億里爾（約 1.5 億美元），協議條件未公開。仲裁機構、仲裁地及仲裁庭組成均未揭露。",
+   "context": "CSN Mineração 是巴西鋼鐵集團 CSN 的礦業子公司。El Fondo 報導，爭議契約為 2009 年至 2034 年的 25 年期球團用鐵礦粉供應契約，最低承諾量 1.833 億公噸。\nCSN 2026 年第一季財務報告記載，公司於 2021 年第一季接獲仲裁開始的通知，對方主張違反鐵礦砂供應契約；公司認為對方並無損害，請求無據，並將敗訴風險列為「可能」，未提列準備。",
+   "facts": [
+    "第三季財報認列 7.77 億里爾，列為流動負債；El Fondo 報導，這是因暫停仲裁的協議而提列。",
+    "公司在第三季法說會表示希望友好解決；兩件仲裁程序均始於 2021 年初。",
+    "Brasil 247 報導，協商方案可能包括終止供應契約。",
+    "Plox 與 O Tempo 則報導公司已於 10 月付款，並提供逾 10 億里爾的擔保。"
+   ],
+   "issues": [
+    "長期供應契約的供貨義務是否違反，以及買方有無實際損害。",
+    "暫停仲裁的協議能否轉為終局和解。"
+   ],
+   "holding": "・公開資料未揭露仲裁庭的認定。\n・暫停協議的期間、條件與後續付款均未公開；公司表示受保密條款拘束。",
+   "significance": "若協商成功，雙方可能以新的商業安排取代原契約；若破局，求償約 10 億美元的仲裁將恢復進行。",
+   "editorNote": "本網頁助理 註：IAReporter 內文須訂閱，僅取得標題，標題未點名公司，係依金額、產業與暫停情節比對巴西媒體報導後認定。各報導對案件現況說法不一：Plox 稱公司已敗訴、對方正在巴西聲請執行判斷；Brasil 247 稱付款是暫停協議的一部分，風險仍列為「可能」。因無法查證有無判斷，本則不採敗訴之說。El Fondo 稱一份契約，法說會資料則稱兩份契約、兩件仲裁。",
+   "tags": [
+    "巴西",
+    "巴林",
+    "礦業",
+    "鐵礦砂",
+    "長期供應契約",
+    "停止訴訟",
+    "和解",
+    "損害賠償"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "IAReporter 報導（標題，內文須訂閱）",
+     "url": "https://www.iareporter.com/articles/brazilian-mining-company-discloses-suspension-of-1-billion-usd-arbitration-reportedly-filed-by-company-linked-to-gulf-cooperation-council/",
+     "official": false
+    },
+    {
+     "label": "El Fondo 報導：因暫停協議提列 7.77 億里爾",
+     "url": "https://www.el-fondo.com/en/news/csn-mineracao-provisions-777m-reais-over-gulf-arbitration",
+     "official": false
+    },
+    {
+     "label": "CSN 2026 年第一季財務報告（美國 SEC 6-K，附註 20）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001049659/000129281426003249/siditr1q26_6k.htm",
+     "official": false
+    },
+    {
+     "label": "CSN Mineração 第三季法說會逐字稿",
+     "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-csn-mineracao-posts-q3-2026-miss-as-shares-slip-93CH-4956906",
+     "official": false
+    },
+    {
+     "label": "Brasil 247 報導（葡萄牙文）",
+     "url": "https://www.brasil247.com/economia/crise-da-csn-ameaca-legado-industrial-da-era-getulio-vargas/",
+     "official": false
+    },
+    {
+     "label": "Plox 報導（葡萄牙文）",
+     "url": "https://plox.com.br/noticia/26/11/2026/disputa-csn-mineracao-gulf",
+     "official": false
+    },
+    {
+     "label": "O Tempo 報導（葡萄牙文）",
+     "url": "https://www.otempo.com.br/economia/2026/12/7/csn-registra-mudancas-na-cupula-e-passa-por-arbitragem-internacional",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-minerali-v-tunisia-bifurcation-denied",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "caseId": "minerali-industriali-v-tunisia",
+   "jurisdiction": "",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-16",
+   "eventDate": "2026-10-28",
+   "importance": 1,
+   "author": "",
+   "title": "義大利礦商 Minerali Industriali 訴突尼西亞：ICSID 仲裁庭拒絕分階段審理，管轄權異議併入實體審理",
+   "shortTitle": "突尼西亞聲請分階段審理遭 ICSID 仲裁庭駁回",
+   "point": "砂石出口稅爭議求償約 3,100 萬歐元，管轄權異議併入實體審理",
+   "titleOriginal": "Minerali Industriali SRL v. Republic of Tunisia (ICSID Case No. ARB/24/52), Procedural Order No. 3",
+   "caseRef": "ICSID Case No. ARB/24/52",
+   "tldr": "義大利公司在突尼西亞採砂出口，當地開徵高額出口稅後，公司提起國際仲裁求償約 3,100 萬歐元。突尼西亞想先審「仲裁庭有沒有權管」，仲裁庭不同意，決定和實體問題一起審。",
+   "memo": "據報導，ICSID 仲裁庭（主任仲裁人 Peter Turner KC，仲裁人 David W. Rivkin、Hélène Ruiz Fabri）於 2026 年 10 月 28 日就 Minerali Industriali SRL 訴突尼西亞案（ICSID Case No. ARB/24/52）作成第三號程序命令，駁回突尼西亞所提分階段審理之聲請，其管轄權異議將與實體爭議合併審理。本案依 1985 年義大利與突尼西亞雙邊投資協定提起，爭執突尼西亞對砂石出口課徵之稅捐，求償約 1.04 億第納爾（約 3,100 萬歐元）。該命令未就賠償責任作成認定。",
+   "context": "申請人是義大利礦業集團，所涉投資為 Minerali Industriali Tunisia 與 Les Carrières de Oueslatia。突尼西亞開徵每公噸 100 第納爾的砂石出口稅，後來降為 50 第納爾。\n案件於 2024 年 12 月 23 日登記，仲裁庭於 2026 年 2 月 11 日組成，適用 2022 年 ICSID 仲裁規則，程序地為巴黎。",
+   "facts": [
+    "申請人於 2026 年 7 月提出實體書狀；突尼西亞於 8 月 13 日聲請分階段審理。",
+    "仲裁庭駁回聲請。IAReporter 標題指出，仲裁庭考量了有關反射性損失的先例。",
+    "申請人另於 10 月 28 日聲請暫時性措施；雙方其後分別於 11 月 30 日及 12 月 10 日提出意見。",
+    "依第二號程序命令，突尼西亞不同意公開判斷全文，因此將來只公布摘錄。"
+   ],
+   "issues": [
+    "管轄權異議應否先於實體問題單獨審理。",
+    "股東就當地公司所受損失求償（反射性損失）的抗辯，是否適合在先行階段處理。"
+   ],
+   "holding": "・仲裁庭拒絕分階段審理，管轄權異議併入實體審理。\n・報導未載明仲裁庭的詳細理由；由 IAReporter 標題可知，反射性損失的案例法是考量因素之一。",
+   "significance": "程序將直接進入管轄權與實體合併審理，突尼西亞無法在早期單獨爭取駁回。暫時性措施聲請的結果尚未見報導。",
+   "editorNote": "本網頁助理 註：本則依 Webdo、Financial Afrik 等報導及 arbitration.org 案件頁撰寫，尚未取得第三號程序命令原文。命令日期僅見於 Webdo，與申請人聲請暫時性措施同日，未能另行核對。出口稅開徵年度，Webdo 稱 2023 年財政法，African Manager 稱 2022 年。IAReporter 與 Financial Afrik 內文須訂閱，僅取得標題與導言。",
+   "tags": [
+    "ICSID",
+    "突尼西亞",
+    "義大利",
+    "雙邊投資協定",
+    "分階段審理",
+    "管轄權",
+    "反射性損失",
+    "礦業",
+    "租稅措施",
+    "暫時性措施"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Webdo 報導（法文）",
+     "url": "https://www.webdo.tn/fr/actualite/national/mines-minerali-industriali-reclame-104-millions-de-dinars-a-la-tunisie/408825/",
+     "official": false
+    },
+    {
+     "label": "IAReporter 報導（標題，內文須訂閱）",
+     "url": "https://www.iareporter.com/articles/icsid-tribunal-declines-to-bifurcate-sand-mining-arbitration-against-tunisia-taking-into-account-case-law-on-reflective-loss/",
+     "official": false
+    },
+    {
+     "label": "Financial Afrik 報導（內文須訂閱）",
+     "url": "https://www.financialafrik.com/en/2026/12/15/tunisia-procedural-setback-against-italian-minerali-industriali/",
+     "official": false
+    },
+    {
+     "label": "arbitration.org 案件資料頁",
+     "url": "https://arbitration.org/node/14503",
+     "official": false
+    },
+    {
+     "label": "African Manager 報導：仲裁庭組成（法文）",
+     "url": "https://africanmanager.com/laffaire-du-sable-tunisien-portee-devant-le-cirdi-par-litalien-minerali/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-11-20-arb-unga-advisory-centre-statute",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "isds-reform-wg3",
+   "jurisdiction": "",
+   "outlet": "聯合國",
+   "outletCode": "UN",
+   "date": "2026-11-20",
+   "eventDate": "",
+   "importance": 3,
+   "author": "",
+   "title": "聯合國大會通過《國際投資爭端解決諮詢中心規約》，並通過電子仲裁判斷、示範法修正等五項 UNCITRAL 決議",
+   "shortTitle": "聯合國大會通過投資爭端諮詢中心規約",
+   "point": "中心可代理會員國應訴；須 20 國批准且分攤比例達標才生效",
+   "titleOriginal": "Statute of the Advisory Centre on International Investment Dispute Resolution (A/C.6/81/L.6; A/81/17, Annex I)",
+   "caseRef": "A/C.6/81/L.5 至 L.10",
+   "tldr": "聯合國要設一個「諮詢中心」，幫開發中國家應付外國投資人的求償案，從評估案件到代打官司都可以。規約已獲聯合國大會通過，但還要等至少 20 國批准才會生效。大會同時通過了承認電子仲裁判斷的相關文件。",
+   "memo": "聯合國大會第六委員會於 2026 年 11 月 20 日未經表決通過六項 UNCITRAL 決議草案；聯合國新聞處（維也納）其後發布新聞稿，宣布大會已通過《國際投資爭端解決諮詢中心規約》及其他五項決議。依規約定稿，該中心提供技術協助、能力建構，並得依會員之請求提供法律諮詢與代理，低度開發國家優先；規約於 20 件批准文書（其中至少 5 件來自附件二所列國家）交存，且締約方最高分攤比例合計達百分之百後六個月生效，不得保留。其他決議涉及投資爭端程序補充規定、電子仲裁判斷之紐約公約解釋建議及國際商務仲裁示範法修正。",
+   "context": "諮詢中心是 UNCITRAL 第三工作組 ISDS 改革的一環。規約於 2024 年原則通過，2026 年 7 月在委員會第 59 屆會議定稿，送請聯合國大會通過。常設第一審與上訴法庭的規約草案仍在協商。",
+   "facts": [
+    "第六委員會於 11 月 20 日審議 UNCITRAL 第 59 屆會議報告，六項決議草案 L.5 至 L.10 均未經表決通過。",
+    "L.6 為諮詢中心規約；L.7 為《解決國際投資爭端程序補充規定》，建議各國於談判投資協定及國內立法時採用。",
+    "L.8 為就電子形式仲裁判斷解釋紐約公約的建議；L.9 為《國際商務仲裁示範法》修正及相關說明文件。",
+    "L.5 為年度報告決議，L.10 為 UNCITRAL 成立 60 週年紀念決議。"
+   ],
+   "issues": [
+    "規約第 7 條：中心提供法律諮詢與代理的範圍及優先順序。",
+    "規約第 9 條：總部所在地由聯合國大會決定。",
+    "規約第 12、13 條：簽署時間待存放機關決定，以及生效門檻。"
+   ],
+   "holding": "・服務（第 6、7 條）：技術協助對會員免費；法律服務包括案件初步評估、選任仲裁人與專家、準備書狀證據及代理出庭，費用不得超過成本，並依會員組別遞增。\n・治理（第 5 條）：設理事會、執行委員會與秘書處；決策先求共識，表決須出席並投票者五分之四同意。\n・財務（第 8 條、附件一）：會員分五組，單一會員分攤上限依組別為預算的 1%、2.5%、5%、7.5% 與 10%。\n・獨立性（第 3 條）：中心不受外部不當影響，包括捐助者。\n・電子仲裁判斷：依 Triadr 整理，建議不得僅因判斷為電子形式而拒絕承認或執行；示範法第 2、3、31、35 條配合修正。",
+   "significance": "中心要實際運作，仍須確定總部、開放簽署並達到生效門檻。UNCITRAL 的說明文件曾預估，簽署儀式可能在 2027 年中至年底舉行。電子判斷的建議本身不具條約拘束力，示範法修正則須各國立法採納。",
+   "editorNote": "本網頁助理 註：聯合國大會通過一事，依聯合國新聞處（維也納）新聞稿標題；該新聞稿內文無法開啟，故大會通過日期、決議文號及最終條文均未能查證，裁判／事件日期欄留空。列表日期採第六委員會通過草案之日。該次會議內容依聯合國自動轉錄稿撰寫，非正式紀錄。規約內容依委員會定稿（A/81/17 附件一），大會如有增修，本則未能反映。\n以下為本網頁助理補充，非來源內容：臺灣並非聯合國會員國；若有意利用中心服務，須視規約締約資格或非會員參與規則而定。",
+   "tags": [
+    "UNCITRAL",
+    "ISDS改革",
+    "第三工作組",
+    "諮詢中心",
+    "聯合國大會",
+    "電子仲裁判斷",
+    "紐約公約",
+    "示範法",
+    "開發中國家"
+   ],
+   "related": [
+    "2026-10-16-arb-uncitral-wg3-55th-session",
+    "2026-12-14-arb-dj-icc-france-uncitral-60"
+   ],
+   "sources": [
+    {
+     "label": "聯合國新聞處新聞稿：大會通過諮詢中心規約",
+     "url": "https://unis.unvienna.org/unis/en/pressrels/2026/unisl407.html",
+     "official": true
+    },
+    {
+     "label": "諮詢中心規約全文（UNCITRAL 定稿，PDF）",
+     "url": "https://uncitral.un.org/sites/default/files/2026-09/annex_i_-_e.pdf",
+     "official": true
+    },
+    {
+     "label": "第六委員會第 42 次會議轉錄稿",
+     "url": "https://transcripts.un.org/en/ga/c6/81/42",
+     "official": true
+    },
+    {
+     "label": "UNCITRAL 諮詢中心網頁",
+     "url": "https://uncitral.un.org/en/multilateraladvisorycentre",
+     "official": true
+    },
+    {
+     "label": "UNCITRAL 秘書處說明（A/CN.9/1265）",
+     "url": "https://uncitral.un.org/sites/default/files/2026-02/acn.9.1265_ver._9_jan_for_webpage.pdf",
+     "official": true
+    },
+    {
+     "label": "美國國際法學會（ASIL）簡介",
+     "url": "https://asil.org/ilib/uncitral-finalizes-advisory-centre-statute-and-adopts-supplementary-isds-provisions/",
+     "official": false
+    },
+    {
+     "label": "Triadr 說明：電子仲裁判斷與示範法修正",
+     "url": "https://www.triadr.com/en/post/the-united-nations-commission-on-international-trade-law-uncitral-has-just-adopted-amendments-to-t",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-12-07-arb-scotiabank-v-peru-hearing",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "scotiabank-v-peru",
+   "jurisdiction": "",
+   "outlet": "ICSID",
+   "outletCode": "ICSID",
+   "date": "2026-12-07",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "加拿大豐業銀行訴秘魯：ICSID 公告開庭，僅存國民待遇請求，求償逾 1 億美元稅款遲延利息",
+   "shortTitle": "豐業銀行訴秘魯稅務利息案開庭",
+   "point": "徵收與公平公正待遇請求先前已遭駁回，只剩國民待遇",
+   "titleOriginal": "Bank of Nova Scotia v. Republic of Peru (ICSID Case No. ARB/22/30) – Hearing",
+   "caseRef": "ICSID Case No. ARB/22/30",
+   "tldr": "加拿大豐業銀行認為，秘魯稅務機關向其當地子行多收了超過 1 億美元的遲延利息，因此提起國際仲裁。多數請求 2024 年已被提前駁回，現在只審秘魯是否對外資差別待遇。",
+   "memo": "ICSID 於 2026 年 12 月 7 日公告 Bank of Nova Scotia 訴秘魯案（ICSID Case No. ARB/22/30）開庭。申請人依加拿大與秘魯自由貿易協定第八章，就其子行 Scotiabank Perú 於 2013 年至 2014 年異議繳納之稅捐遲延利息，請求返還逾 1 億美元及利息。仲裁庭（主任仲裁人 Lucy Reed，仲裁人 Kaj Hobér、Zachary Douglas KC）前於 2024 年 5 月 31 日依第 41 條以多數決駁回徵收及公平公正待遇之請求，僅國民待遇請求續行。",
+   "context": "1999 年，秘魯稅務機關（SUNAT）就 Banco Wiese 於 1997 年至 1998 年的黃金交易核定銷售稅及遲延利息。該行後來由 Scotiabank Perú 承繼，豐業銀行持股 99.31%。子行繳款後提起憲法救濟，秘魯憲法法院 2021 年以三比一駁回。",
+   "facts": [
+    "仲裁庭 2025 年 2 月的第四號程序命令，原排定 2026 年 12 月 8 日至 16 日開庭。",
+    "依自貿協定第 805 條（公平公正待遇）與第 812 條（徵收）的請求，已於 2024 年駁回，Hobér 提出部分不同意見。",
+    "續行的是第 803 條國民待遇請求。"
+   ],
+   "issues": [
+    "秘魯法院與稅務機關對遲延利息的處理，是否使申請人的待遇低於處於類似情況的本國投資人（自貿協定第 803 條）。"
+   ],
+   "holding": "・本則為開庭公告，尚無實體認定。\n・2024 年的第 41 條決定縮減了爭點，只留下國民待遇。",
+   "significance": "下一步是仲裁庭就國民待遇請求作成判斷，時程未見公布。",
+   "editorNote": "本網頁助理 註：ICSID 公告內文無法開啟，僅確認標題與日期；開庭期間出自 2025 年的程序命令，其後可能調整，未能確認是否如期進行。案件背景依 arbitration.org 案件頁，該頁註明摘要由人工智慧依公開文件產生。",
+   "tags": [
+    "ICSID",
+    "秘魯",
+    "加拿大",
+    "自由貿易協定",
+    "國民待遇",
+    "租稅措施",
+    "銀行",
+    "第41條"
+   ],
+   "related": [
+    "2026-12-17-arb-gestion-peru-icsid-2026"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 開庭公告（2026 年 12 月 7 日）",
+     "url": "https://icsid.worldbank.org/news-and-events/news-releases/bank-nova-scotia-v-republic-peru-icsid-case-no-arb2230-hearing",
+     "official": true
+    },
+    {
+     "label": "arbitration.org 案件資料頁",
+     "url": "https://arbitration.org/award/1183",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-12-07-arb-pca-secretary-general-reelected",
+   "court": "INST",
+   "field": "investment",
+   "kind": "機構動態",
+   "caseId": "",
+   "jurisdiction": "荷蘭",
+   "outlet": "常設仲裁法院（PCA）",
+   "outletCode": "PCA",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-03",
+   "importance": 1,
+   "author": "",
+   "title": "常設仲裁法院秘書長 Marcin Czepelak 獲共識連任，任期 2027 年至 2032 年",
+   "shortTitle": "PCA 秘書長 Czepelak 連任至 2032 年",
+   "point": "秘書長職務包括指定 UNCITRAL 仲裁規則下的選任機關",
+   "titleOriginal": "215th Meeting of PCA Administrative Council and Re-election of PCA Secretary-General",
+   "caseRef": "",
+   "tldr": "常設仲裁法院的秘書長 Czepelak 獲得連任。這個職位不只管行政，當事人談不攏仲裁人時，也常由他指定誰來選人。",
+   "memo": "常設仲裁法院（PCA）於 2026 年 12 月 7 日公告，行政理事會於同月 3 日在海牙舉行第 215 次會議，以共識決連任波蘭籍秘書長 Marcin Czepelak，任期為 2027 年至 2032 年。會議並任命瓜地馬拉大使 Ana Cristina Rodríguez Pineda 為 2027 年至 2028 年行政理事會代理主席，另任命財務協助基金董事會四名新成員。",
+   "context": "PCA 國際事務局由秘書長領導，員工逾百人，來自 43 個國籍，為國家間、投資人與國家間及契約型仲裁提供行政服務。",
+   "facts": [
+    "連任決定由行政理事會以共識作成。",
+    "斯洛維尼亞大使 Marko Rakovec 獲任 2027 年預算委員會主席。",
+    "財務協助基金新任董事為Seung Wha Chang、Joan E. Donoghue、Makane Moïse Mbengue 與 Mónica Pinto；Aruna Narain 續任。"
+   ],
+   "issues": [
+    "秘書長在 UNCITRAL 仲裁規則下擔任或指定選任機關的職能。"
+   ],
+   "holding": "・秘書長連任，任期 2027 年至 2032 年。\n・公告指出，秘書長的職務包括 UNCITRAL 仲裁規則所定職能，以及指定選任機關。",
+   "significance": "PCA 領導階層維持連續，對現行案件管理與選任機關的指定，公告未提及政策變動。",
+   "editorNote": "本網頁助理 註：PCA 同時服務國家間、投資及商務仲裁，本則暫歸投資仲裁。",
+   "tags": [
+    "PCA",
+    "仲裁機構",
+    "UNCITRAL",
+    "仲裁人選任"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "PCA 新聞稿",
+     "url": "https://pca-cpa.org/en/news/re-election-of-pca-secretary-general/",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-12-17-arb-kab-insolvency-attribution-art5",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "學術評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Anton Kolpakov（莫斯科國立羅蒙諾索夫大學）",
+   "title": "破產管理人獨立執行職務，國家就不必負責嗎？作者主張國家責任條款第 5 條應看所行使的權力，而非獨立性",
+   "shortTitle": "破產管理人的行為可歸責於國家嗎？",
+   "point": "作者主張獨立性只是證據，關鍵在是否行使法律授予的公權力",
+   "titleOriginal": "Does Independence Exclude Attribution? Article 5 ARSIWA in Insolvency-Related Investment Arbitration",
+   "caseRef": "",
+   "tldr": "外國投資人的公司破產後，資產被管理人賤賣，能不能怪到國家頭上？作者說，管理人不受政府指揮，不代表國家一定沒責任，要看他用的是不是法律給的公權力。",
+   "memo": "Anton Kolpakov 於 Kluwer Arbitration Blog 撰文主張，破產管理人獨立於國家指揮，並不當然排除其行為依《國家責任條款》第 5 條歸責於國家。其理由為，第 8 條著眼於國家之指示、指揮或控制，第 5 條則以國內法授予政府權力並以該身分行事為要件，無須證明國家控制。作者認為，仲裁庭應逐一辨明系爭行為所依據之法定權力及其是否屬政府權力；法院選任或受高度監管，均不足以單獨成立歸責。對監督法院之指摘，則應另依第 4 條審查。",
+   "context": "國際法委員會《國家責任條款》第 4 條規範國家機關，第 5 條規範經法律授權行使政府權力的個人或實體，第 8 條規範受國家指示、指揮或控制的行為。投資人常在公司破產後，就管理人處分資產或法院監督不周向地主國求償。",
+   "facts": [
+    "Vöcklinghaus 訴捷克：仲裁庭以管理人獨立、自負責任、報酬來自變賣資產等為由，否定依第 4 條與第 5 條歸責。",
+    "Oostergetel 訴斯洛伐克：一併審查第 5 條與第 8 條，著重管理人的獨立性與法院有限的角色。",
+    "A.M.F. Aircraftleasing 訴捷克：依捷克憲法實務，認定管理人執行法律委任的公共職務，依第 5 條歸責，但不成立第 8 條。",
+    "Dan Cake 訴匈牙利：認為清算人強制出售帶有公權力成分，但未決定是否屬第 5 條的政府權力；違反條約之處在於法院拒絕召開和解會議。"
+   ],
+   "issues": [
+    "《國家責任條款》第 5 條的「政府權力」如何認定。",
+    "管理人的獨立性在第 5 條與第 8 條各有何作用。",
+    "法院監督破產程序的行為應如何另依第 4 條評價。"
+   ],
+   "holding": "・作者先區分兩條文：第 8 條看國家有無介入特定行為；第 5 條看法律有無授予公權力。\n・國際法委員會的註釋容許受授權者獨立決定，但要求具體的法律授權，僅受監管並不足夠。\n・作者認為，Vöcklinghaus 與 Oostergetel 都沒有說獨立性當然排除歸責。\n・強制性有助於認定公權力，但不是推定；保全資產、選定買受人、強制移轉所有權應逐一分析。\n・管理人行為不可歸責時，對監督法院的請求仍可能成立，但須有法院自身的作為或不作為，並違反條約。",
+   "significance": "作者結論是，申請人應指明系爭行為的法定權力來源；被申請國提出的獨立性證據，也須放在對應的歸責規則下評價。如此既保留國家對授權行為的責任，也避免把一般私人破產管理都算到國家頭上。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：各案見解依作者整理，未逐一核對判斷原文。作者並提及 Rami Levy 等訴保加利亞案（ICSID Case No. ARB/18/47）的撤銷程序，該案判斷尚未公開，作者未說明其歸責認定。",
+   "tags": [
+    "國家責任",
+    "國家責任條款第5條",
+    "歸責",
+    "破產",
+    "捷克",
+    "匈牙利",
+    "斯洛伐克",
+    "保加利亞",
+    "投資條約仲裁",
+    "ICSID"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 原文",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/does-independence-exclude-attribution-article-5-arsiwa-in-insolvency-related-investment-arbitration/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-12-17-arb-klgates-asia-treaty-protection",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "K&L Gates",
+   "outletCode": "KLG",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Raja Bose、Maria Kostytska、Joseph D. Nayar、Rodolphe Ruffié-Farrugia、Christopher Tung（K&L Gates）",
+   "title": "亞洲投資人從被告方轉為求償方：律師建議在爭端可預見之前就安排好投資協定保護",
+   "shortTitle": "亞洲投資人提告國家的案件變多了",
+   "point": "作者指出 2023 至 2025 年亞洲投資人提 18 案，亞洲國家被訴 9 案",
+   "titleOriginal": "Investment Treaty Protection in Asia: The Current Landscape",
+   "caseRef": "",
+   "tldr": "以前多是外國人告亞洲國家，近三年反過來，亞洲投資人告別國的更多。作者提醒，想靠投資協定保護，公司架構要在出事前就安排好，事後才搬家多半無效。",
+   "memo": "Raja Bose 等五人於 K&L Gates 撰文指出，依聯合國貿易和發展會議資料，2023 年至 2025 年亞洲投資人提起 18 件投資條約仲裁，同期該區域國家被訴 9 件，與截至 2022 年底被訴 109 件、提起 60 件之情形相反。作者並以 Philip Morris Asia 訴澳洲案及 Zeph Investments 訴澳洲案說明，爭端可預見後始重組架構，可能構成權利濫用；未投入經濟資源之控股公司，亦可能不受協定保護。作者建議於爭端發生前確認並安排協定保護。",
+   "context": "投資協定通常只保護締約他方的投資人，因此投資架構中控股公司的所在地，會決定能否提起仲裁。",
+   "facts": [
+    "該 18 件中有 14 件是告區域外國家。",
+    "截至 2025 年底，全球已知投資條約仲裁共 1,463 件，作者稱亞洲投資人提起者約占 5%。",
+    "截至 2026 年 12 月，香港簽有 25 項投資協定，涵蓋 34 個經濟體，各協定對香港公司的定義不同。",
+    "長江和記於 2026 年 8 月宣布，依投資協定就港口投資對巴拿馬提付仲裁。"
+   ],
+   "issues": [
+    "爭端可預見後的架構重組，是否構成權利濫用。",
+    "控股公司是否須實際投入資源，才算協定所稱的投資人或投資。"
+   ],
+   "holding": "・作者先以統計說明，亞洲投資人的角色已由被訴一方轉向求償一方。\n・Philip Morris Asia 案：香港公司因在爭端可預見後才取得投資，請求遭認定為權利濫用而不受理。\n・Zeph 案：仲裁庭 2025 年 9 月認為新加坡申請人未投入經濟資源，依東協—澳紐自貿協定無管轄權；瑞士聯邦最高法院 2026 年 6 月駁回對該判斷的撤銷聲請。",
+   "significance": "作者結論是，協定保護應在爭端出現前取得，並逐一核對協定對投資人與投資的定義。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：統計為作者引用 UNCTAD 與 ICSID 資料，未另行核對；「亞洲」範圍依作者界定。\n以下為本網頁助理補充，非來源內容：臺灣企業常經由新加坡等第三地控股公司投資，Zeph 案對僅具名義功能的控股公司尤具參考價值。",
+   "tags": [
+    "投資條約仲裁",
+    "亞洲",
+    "投資架構",
+    "權利濫用",
+    "管轄權",
+    "香港",
+    "新加坡",
+    "澳洲",
+    "巴拿馬",
+    "案件統計"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "K&L Gates 評析原文",
+     "url": "https://www.klgates.com/thought-leadership/Investment-Treaty-Protection-in-Asia-The-Current-Landscape-12-17-2026",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
+  {
+   "id": "2026-12-17-arb-gestion-peru-icsid-2026",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Gestión（秘魯財經報）",
+   "outletCode": "GEST",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Cristina Arizmendi（Bullard Falla Ezcurra）、Micaela Ossio Maguiña（Reed Smith）",
+   "title": "秘魯與 ICSID 的 2026 年回顧：21 件案件繫屬中，近半源自契約，新公私合夥契約開始改選 ICC",
+   "shortTitle": "秘魯 ICSID 案件為何這麼多？",
+   "point": "作者指出 21 件中 10 件屬契約仲裁，公私合夥契約條款是主因",
+   "titleOriginal": "El Perú y el CIADI: balance del 2026",
+   "caseRef": "",
+   "tldr": "秘魯是被告上 ICSID 最多的國家之一。作者說，原因不只是投資協定，還因為秘魯自己在公共建設契約裡就寫了 ICSID 條款。現在新契約開始改用 ICC。",
+   "memo": "Cristina Arizmendi 與 Micaela Ossio Maguiña 於秘魯《Gestión》撰文指出，2026 年底秘魯有 21 件 ICSID 案件繫屬中，次於墨西哥，其中 10 件以契約為基礎；如僅計條約案件則為 11 件，與宏都拉斯、巴拿馬相當。作者認為案件偏多主要源自公私合夥契約普遍約定 ICSID 仲裁：2002 年至 2024 年間締結之 107 件契約中，71% 就逾一定金額之爭議選擇 ICSID。作者並指出，秘魯近來已改採逐案選擇仲裁機構，部分新契約約定 ICC 仲裁。",
+   "context": "ICSID 仲裁的合意可來自投資協定、投資法或契約。秘魯的特許契約常將特許公司視為外國控制的「他方締約國國民」，使當地設立的公司也能提起 ICSID 仲裁。",
+   "facts": [
+    "秘魯 9 月時居繫屬案件數首位，11 月墨西哥新增兩案後退居第二；哥倫比亞為 19 件。",
+    "利馬地鐵 2 號線特許公司已三度對秘魯提起仲裁。",
+    "2026 年不利秘魯的判斷包括 SMM Cerro Verde 案（1.412 億美元加計利息），以及 Enagás 第二案（命解除股利凍結並返還 6,500 萬美元保證）。",
+    "Anillo Vial Periférico 與 Longitudinal de la Sierra 第 4 標契約改選 ICC。"
+   ],
+   "issues": [
+    "國家在公私合夥契約中選擇 ICSID 或其他機構的利弊。",
+    "契約型案件應如何納入各國被訴統計。"
+   ],
+   "holding": "・作者認為，只看案件總數會高估秘魯違反投資協定的情形，契約型案件應分開計算。\n・比較法上，哥倫比亞 2025 年以總統指令反對 ICSID 條款。\n・秘魯沒有全面退出 ICSID 條款，而是逐案決定，作者預期轉變會是漸進的。",
+   "significance": "若新契約持續改選 ICC，契約型 ICSID 案件可能逐步減少；既有契約的條款仍會持續產生案件。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：案件數與比例依作者所述，未與 ICSID 資料庫逐一核對。",
+   "tags": [
+    "ICSID",
+    "ICC",
+    "秘魯",
+    "國家契約",
+    "公私合夥",
+    "特許契約",
+    "案件統計",
+    "拉丁美洲"
+   ],
+   "related": [
+    "2026-12-07-arb-scotiabank-v-peru-hearing",
+    "2026-10-21-arb-smm-cerro-verde-peru-award",
+    "2026-11-18-arb-enagas-v-peru-tgp-dividends-award",
+    "2026-11-24-arb-kab-icsid-contract-based-data"
+   ],
+   "sources": [
+    {
+     "label": "Gestión 評論原文（西班牙文）",
+     "url": "https://gestion.pe/opinion/el-peru-y-el-ciadi-balance-del-2026-noticia/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:11:29+08:00"
+  },
   {
    "id": "2026-12-08-arb-celebi-v-india-notice",
    "court": "NEWS",
@@ -896,7 +1424,9 @@
    "eventDate": "",
    "author": "Dahm Lee、Haya Abdelmeguid、Lokmen Kassim（Sciences Po）",
    "caseRef": "",
-   "related": [],
+   "related": [
+    "2026-11-20-arb-unga-advisory-centre-statute"
+   ],
    "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，統計與各項進度均為與會者陳述，未另行查核。",
    "importance": 1,
    "id": "2026-12-14-arb-dj-icc-france-uncitral-60",
@@ -2490,7 +3020,8 @@
     "損害賠償"
    ],
    "related": [
-    "2026-10-22-arb-freeport-peru-interpretation"
+    "2026-10-22-arb-freeport-peru-interpretation",
+    "2026-12-17-arb-gestion-peru-icsid-2026"
    ],
    "sources": [
     {
@@ -3306,7 +3837,8 @@
    ],
    "related": [
     "2026-10-07-arb-ejil-runaway-interest-isds",
-    "2026-12-12-arb-kab-nyaw-2026-damages-ai"
+    "2026-12-12-arb-kab-nyaw-2026-damages-ai",
+    "2026-11-20-arb-unga-advisory-centre-statute"
    ],
    "sources": [
     {
@@ -10536,7 +11068,9 @@
     "天然氣",
     "Enagás"
    ],
-   "related": [],
+   "related": [
+    "2026-12-17-arb-gestion-peru-icsid-2026"
+   ],
    "sources": [
     {
      "label": "Enagás 2026 年上半年合併財報（含本案程序說明，PDF）",
@@ -11281,7 +11815,9 @@
    "eventDate": "",
    "importance": 1,
    "caseRef": "",
-   "related": [],
+   "related": [
+    "2026-12-17-arb-gestion-peru-icsid-2026"
+   ],
    "addedAt": "2026-11-24T23:00:27+08:00",
    "id": "2026-11-24-arb-kab-icsid-contract-based-data",
    "field": "investment",
@@ -14113,7 +14649,7 @@
    "nameOriginal": "UNCITRAL Working Group III — Investor-State Dispute Settlement Reform",
    "caseRef": "",
    "summary": "聯合國國際貿易法委員會研議投資人與國家間爭端解決的改革，包括諮詢中心、常設機制、程序條款與賠償計算。",
-   "status": "第 55 屆會議已於 2026 年 10 月 16 日結束；第 56 屆會議訂於 2027 年 1 月 11 日舉行，損害賠償草案據報未列入該會期議程。"
+   "status": "聯合國大會已通過諮詢中心規約，待各國簽署批准；第三工作組第 56 屆會議訂於 2027 年 1 月 11 日舉行，損害賠償草案據報未列入該會期議程。"
   },
   {
    "id": "doups-v-mexico",
@@ -15038,6 +15574,42 @@
    "caseRef": "No. 1:24-cv-01379 (D. Del.)；ICC Case No. 25004/JPA/AJP",
    "summary": "設備供應商持仲裁判斷，在美國對委內瑞拉國家石油公司及其採購子公司聲請確認與執行。",
    "status": "據報法院於 2026 年 12 月 11 日撤銷缺席裁判並重啟案件，待續行審理。"
+  },
+  {
+   "id": "csn-mineracao-v-gulf-industrial",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "commercial",
+   "forum": "",
+   "name": "CSN Mineração 與 Gulf Industrial Investment（鐵礦砂供應契約）",
+   "nameOriginal": "CSN Mineração S.A. / Gulf Industrial Investment Co.",
+   "caseRef": "",
+   "summary": "巴西礦商與巴林公司就長期鐵礦砂供應契約互提仲裁，對方求償約 10 億美元。",
+   "status": "據報雙方已協議暫停仲裁並協商解決，條件未公開。"
+  },
+  {
+   "id": "minerali-industriali-v-tunisia",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Minerali Industriali 訴突尼西亞（砂石出口稅）",
+   "nameOriginal": "Minerali Industriali SRL v. Republic of Tunisia",
+   "caseRef": "ICSID Case No. ARB/24/52",
+   "summary": "義大利礦商依 1985 年義大利與突尼西亞投資協定，就砂石出口稅求償約 3,100 萬歐元。",
+   "status": "仲裁庭據報於 2026 年 10 月 28 日拒絕分階段審理，管轄權異議併入實體審理，申請人另聲請暫時性措施。"
+  },
+  {
+   "id": "scotiabank-v-peru",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "豐業銀行訴秘魯（稅款遲延利息）",
+   "nameOriginal": "The Bank of Nova Scotia v. Republic of Peru",
+   "caseRef": "ICSID Case No. ARB/22/30",
+   "summary": "加拿大豐業銀行依加拿大與秘魯自由貿易協定，請求返還子行異議繳納的逾 1 億美元遲延利息。",
+   "status": "徵收與公平公正待遇請求已於 2024 年駁回，國民待遇請求於 2026 年 12 月由 ICSID 公告開庭。"
   }
  ]
 }
