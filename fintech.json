@@ -1,13 +1,419 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T07:31:56+08:00",
-  "lastRunLocal": "2026-12-17 07:31",
+  "lastRun": "2026-12-17T23:32:50+08:00",
+  "lastRunLocal": "2026-12-17 23:32",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：美國 5（監理指引 1、政策動態 2、司法案件 1、執法案件 1）；部分官方網站本次無法開啟"
+  "lastRunNote": "新增 6 則：歐盟 2（立法動態 1、政策動態 1）、英國 1（草案諮詢 1）、美國 1（執法案件 1）、日本 1（政策動態 1）、杜拜 1（法規發布 1）；部分官方網站本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto",
+   "court": "EU",
+   "kind": "立法動態",
+   "caseId": "eu-russia-crypto-sanctions",
+   "jurisdiction": "歐盟；吉爾吉斯",
+   "outlet": "歐盟理事會",
+   "outletCode": "EU",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-17",
+   "importance": 3,
+   "author": "",
+   "title": "歐盟理事會正式通過第 22 輪對俄制裁，首度對吉爾吉斯啟用加密資產反規避工具，依報導並禁止與 KuCoin 交易",
+   "shortTitle": "歐盟通過第 22 輪制裁禁吉爾吉斯加密平台",
+   "point": "首次以整個國家為對象；依報導 2027 年 1 月 7 日起適用，KuCoin 亦列入交易禁令",
+   "titleOriginal": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
+   "caseRef": "依報導：Regulation (EU) 2026/2846；Decision (CFSP) 2026/2847",
+   "tldr": "歐盟正式通過新一輪對俄制裁。其中一項是第一次把「整個國家」的加密貨幣平台列為禁止往來對象，這個國家是吉爾吉斯，理由是它被當成繞過制裁的管道。大型交易所 KuCoin 依報導也被列入，歐盟的人和公司不能再和它交易；KuCoin 表示不服，會提起法律救濟。",
+   "memo": "歐盟理事會於 2026 年 12 月 17 日通過第 22 輪對俄羅斯限制性措施，首度對吉爾吉斯啟用加密資產反規避工具，並針對多與已受制裁之 A7 支付網路有關之加密業者、平台及錢包採取措施，增訂得列名支援俄羅斯加密資產基礎設施者之標準；另對 63 家俄羅斯及第三國金融機構實施交易禁令，經濟制裁展延 36 個月至 2029 年 12 月底。依 Coindoo 引述公報文本，自 2027 年 1 月 7 日起，受歐盟法拘束者不得直接或間接與設於吉爾吉斯之加密資產服務提供者或平台交易。依 TRM Labs 等報導，KuCoin（營運主體 Peken Global Limited）亦列入交易禁令。",
+   "context": "第 21 輪制裁（2026 年 7 月）建立得以國家為單位禁止加密資產交易之工具，本輪為首次啟用。\n歐盟外長於 2026 年 12 月 14 日就第 22 輪方案達成政治協議；此前路透社報導草案點名 KuCoin 及另 16 家業者。\n依報導，奧地利金融市場監理局（FMA）於 12 月 7 日禁止 KuCoin EU Exchange GmbH 營業，該公司與本次列名之 KuCoin Global 為不同法律主體。",
+   "facts": [
+    "理事會於 2026 年 12 月 17 日通過第 22 輪方案，並稱相關法律文件將儘速刊登歐盟公報。",
+    "理事會新聞稿所列受指定實體所在地包括俄羅斯、阿拉伯聯合大公國、吉爾吉斯、哈薩克、烏茲別克、哥斯大黎加、土克凱可群島、加拿大、土庫曼、塞爾維亞及越南。",
+    "63 家俄羅斯及第三國金融機構列入交易禁令，另有 6 家俄羅斯銀行遭凍結資產。",
+    "依 TRM Labs，遭列名之加密業者包括 KuCoin、Cryptomus、Heleket、Asterium 及 TokenSpot。",
+    "依 TRM Labs 及 Crypto Times，對 KuCoin 之交易禁令自 2026 年 12 月 18 日起生效；KuCoin 則建議歐盟用戶於 2027 年 1 月 7 日前提領資產。",
+    "依 Finance Magnates，KuCoin 稱該措施為交易禁令而非資產凍結，並將請求理事會揭露理由及尋求包括歐盟法院在內之救濟。"
+   ],
+   "issues": [
+    "以國家為單位禁止與所有加密資產服務提供者交易，是否符合比例原則？",
+    "歐盟業者應如何辨識間接交易及交易對手之設立地？",
+    "列名理由未事先揭露，是否影響受處分人之防禦權及司法救濟？"
+   ],
+   "holding": "・國別禁令：啟用加密資產反規避工具於吉爾吉斯；依報導禁止與當地加密資產服務提供者及平台直接或間接交易。\n・個別列名：針對與 A7 網路有關之加密業者、平台及錢包；依報導包括 KuCoin 等。\n・列名標準：新增得制裁支援俄羅斯加密資產基礎設施者；依 TRM Labs，範圍並及於加密貨幣挖礦。\n・金融機構：63 家俄羅斯及第三國機構列入交易禁令。\n・期間：經濟制裁展延 36 個月至 2029 年 12 月底。",
+   "significance": "歐盟加密資產業者之制裁篩檢，須由比對個別名單擴及判斷平台設立國。應留意公報所載之適用日與緩衝期、KuCoin 之救濟程序，以及其他第三國是否陸續列入。",
+   "editorNote": "本網頁助理 註：通過事實及整體內容依理事會新聞稿；新聞稿未點名 KuCoin，亦未載明加密措施之生效日。法規文號僅見於 Crypto Times，吉爾吉斯禁令之適用日僅見於 Coindoo，未能以公報原文核對。KuCoin 禁令生效日（12 月 18 日）與其所稱提領期限（1 月 7 日）之關係，各來源均未說明。\n以下為本網頁助理補充，非來源內容：「制裁篩檢須擴及判斷平台設立國」係依國別禁令性質所為之推論。",
+   "tags": [
+    "加密資產",
+    "制裁",
+    "對俄制裁",
+    "洗錢防制",
+    "KuCoin",
+    "吉爾吉斯",
+    "歐盟理事會",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-14-fin-eu-22nd-sanctions-political-agreement",
+    "2026-12-08-fin-eu-22nd-sanctions-kucoin"
+   ],
+   "sources": [
+    {
+     "label": "歐盟理事會新聞稿原文（第 22 輪制裁）",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+     "official": true
+    },
+    {
+     "label": "TRM Labs 分析",
+     "url": "https://www.trmlabs.com/resources/blog/eu-s-22nd-sanctions-package-targets-crypto-businesses-including-kucoin-and-applies-its-third",
+     "official": false
+    },
+    {
+     "label": "Coindoo 報導（吉爾吉斯禁令適用日）",
+     "url": "https://coindoo.com/eu-sanctions-russias-crypto-network-in-11-jurisdictions/",
+     "official": false
+    },
+    {
+     "label": "Crypto Times 報導（法規文號）",
+     "url": "https://www.cryptotimes.io/2026/12/17/eu-bans-transactions-with-kucoin-in-22nd-russia-sanctions-package/",
+     "official": false
+    },
+    {
+     "label": "Finance Magnates 報導（KuCoin 回應）",
+     "url": "https://www.financemagnates.com/cryptocurrency/kucoin-rejects-russia-sanctions-allegations-plans-eu-legal-challenge/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:32:50+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-esas-dora-ctpp-second-designation",
+   "court": "EBA",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "outlet": "歐洲銀行管理局（EBA）",
+   "outletCode": "EBA",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "歐洲三大監理機關依 DORA 公布第二次年度指定，19 家資通訊第三方業者列為關鍵供應商",
+   "shortTitle": "歐盟指定 19 家關鍵 ICT 供應商",
+   "point": "第二次年度指定，家數維持 19 家；2027 年起以 Oracle、Digital Realty 集團新主體替換兩家",
+   "titleOriginal": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+   "caseRef": "",
+   "tldr": "歐盟三個金融監理機關公布今年的「關鍵科技供應商」名單，共 19 家，包括亞馬遜、Google 和微軟的雲端公司。銀行、保險公司高度依賴這些業者，所以監理機關會直接監督它們的風險管理。和去年相比，只有 Oracle 和 Digital Realty 兩個集團換了被指定的公司。",
+   "memo": "歐洲銀行管理局（EBA）、歐洲保險及職業年金管理局（EIOPA）與歐洲證券及市場管理局（ESMA）於 2026 年 12 月 16 日，依《數位營運韌性法》（DORA）公布第二次年度指定結果，將 19 家資通訊技術（ICT）第三方服務提供者列為關鍵供應商，納入三機關之聯合監督。相較前次名單有兩項替換，均自 2027 年起生效：Oracle EMEA Holdings Limited 取代 Oracle Nederland BV，Digital Realty Trust 取代 InterXion HeadQuarters B.V.。三機關將於 2027 年間與各業者進行監督互動，評估其風險管理及治理安排是否有助於營運韌性。",
+   "context": "DORA 授權歐洲監理機關指定對歐盟金融體系具關鍵性之 ICT 第三方業者並實施監督，評估資料來自金融機構申報之資訊登記冊。本次為第二次年度指定。",
+   "facts": [
+    "名單於 2026 年 12 月 16 日公布，共 19 家。",
+    "包括 Accenture、Amazon Web Services EMEA、Bloomberg、Capgemini、Colt、Deutsche Telekom、Digital Realty Trust、Equinix (EMEA)、Fidelity National Information Services、Google Cloud EMEA。",
+    "另包括 IBM、Kyndryl、LSEG Data and Risk、Microsoft Ireland Operations、NTT DATA、Oracle EMEA Holdings、Orange、SAP 及 Tata Consultancy Services。",
+    "兩項替換均為同集團內之主體變更，自 2027 年起生效。"
+   ],
+   "issues": [
+    "關鍵供應商受監督後，金融機構自身之第三方風險管理責任是否減輕？",
+    "集團內主體變更時，監督範圍與契約義務如何銜接？"
+   ],
+   "holding": "・指定：19 家業者因向銀行、保險、年金及證券市場等金融機構提供廣泛重要之 ICT 服務而列為關鍵。\n・方法：依 DORA 所定方法，以金融機構資訊登記冊為基礎，由三機關會同主管機關評估。\n・監督：由聯合 DORA 監督機制執行，2027 年間持續與業者互動。\n・變動：Oracle 及 Digital Realty 集團各替換一個受指定主體。",
+   "significance": "使用名單內雲端、資料或支付核心服務之金融科技業者及加密資產服務提供者，宜留意供應商受監督後之契約與資訊提供變化。後續應觀察 2027 年之監督結果及建議。",
+   "editorNote": "本網頁助理 註：依 EBA 新聞稿整理，名單 PDF 未另行開啟。\n以下為本網頁助理補充，非來源內容：「對金融科技業者及加密資產服務提供者之影響」係依 DORA 適用於此類金融實體所為之說明。",
+   "tags": [
+    "DORA",
+    "營運韌性",
+    "第三方風險",
+    "雲端服務",
+    "EBA",
+    "ESMA",
+    "EIOPA",
+    "歐盟"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "EBA 新聞稿原文",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+     "official": true
+    },
+    {
+     "label": "關鍵 ICT 第三方業者名單（PDF）",
+     "url": "https://www.eba.europa.eu/sites/default/files/2026-12/06450422-44da-4ea2-893a-2326c9797c89/List%20of%20CTPPs.pdf",
+     "official": true
+    },
+    {
+     "label": "ESMA 新聞稿",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-17T23:32:50+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-hmt-pesar-call-for-input",
+   "court": "HMT",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "Global Regulation Tomorrow（Norton Rose Fulbright）",
+   "outletCode": "RT",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "英國財政部回應支付及電子貨幣機構特別管理制度獨立審查，接受整體建議並就改革方案徵詢意見",
+   "shortTitle": "英國財政部擬改革支付機構破產制度",
+   "point": "接受獨立審查整體建議，聚焦加速返還客戶資金；意見徵詢至 2027 年 2 月 26 日",
+   "titleOriginal": "PESAR: Response to the independent review and Call for Input",
+   "caseRef": "",
+   "tldr": "支付公司或電子錢包公司倒閉時，英國有一套專門程序處理客戶的錢。政府請人檢討後認為這套制度是進步，但還可以更快、更省錢。英國財政部大致接受建議，現在公開徵求意見，截止日是 2027 年 2 月 26 日。",
+   "memo": "依 Global Regulation Tomorrow 2026 年 12 月 16 日報導，英國財政部於 2026 年 12 月 15 日發布對「支付及電子貨幣機構特別管理制度」（PESAR）獨立審查之回應，接受審查報告之整體建議，並在有限修正或例外下接受其多數具體主張；同時發布意見徵詢，就如何落實該等建議徵求各界意見，重點在協助破產執業人員維持對客戶之服務、降低程序成本及加速返還客戶資金，徵詢期間至 2027 年 2 月 26 日止。",
+   "context": "PESAR 係依 2021 年《支付及電子貨幣機構破產規則》建立之特別管理程序，於支付機構或電子貨幣機構失敗時適用。獨立審查係依法定要求辦理，於 2024 年委託、2025 年完成。",
+   "facts": [
+    "回應文件由英國財政部於 2026 年 12 月 15 日發布。",
+    "審查認為 PESAR 為重大進步，但宜以針對性之行政改革提升效能與效率。",
+    "財政部接受整體建議，並在有限修正或例外下接受多數具體主張。",
+    "意見徵詢截止日為 2027 年 2 月 26 日。"
+   ],
+   "issues": [
+    "如何在維持服務連續性與儘速返還客戶資金間取得平衡？",
+    "程序費用應如何分擔，方不致減損客戶資金？"
+   ],
+   "holding": "・方向：落實獨立審查建議，以針對性改革為主。\n・徵詢重點：協助破產執業人員維持服務、降低破產成本、加速返還客戶資金。\n・開放議題：各界得提出其他可提升制度效率與效能之改革。",
+   "significance": "此制度決定支付及電子貨幣業者倒閉時客戶取回資金之速度與成本，與客戶資金保障規範相互配合。應留意 2027 年 2 月 26 日截止後財政部是否提出修正規則。",
+   "editorNote": "本網頁助理 註：內容依 Norton Rose Fulbright 之摘要整理，未能開啟財政部文件原文核對具體提案及問題；官方連結取自該文。",
+   "tags": [
+    "支付服務",
+    "電子貨幣",
+    "破產",
+    "客戶資金保障",
+    "英國財政部",
+    "英國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "英國財政部獨立審查與回應頁面（GOV.UK）",
+     "url": "https://www.gov.uk/government/publications/independent-review-of-the-payment-and-electronic-money-institution-insolvency-regulations-2021",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 分析",
+     "url": "https://www.regulationtomorrow.com/2026/12/pesar-response-to-the-independent-review-and-call-for-input/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:32:50+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-dfsa-cp174-token-definitions-final",
+   "court": "OTHER",
+   "kind": "法規發布",
+   "caseId": "",
+   "jurisdiction": "阿拉伯聯合大公國（杜拜國際金融中心）",
+   "outlet": "RegReportingDesk",
+   "outletCode": "RRD",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "杜拜金融服務管理局（DFSA）定案代幣定義修正，法幣加密代幣之準備資產須與錨定貨幣同幣別，2027 年 1 月 1 日生效",
+   "shortTitle": "杜拜 DFSA 增訂穩定幣準備資產要件",
+   "point": "準備須為錨定貨幣或同幣別金融資產，2027 年 1 月 1 日生效，無過渡期間",
+   "titleOriginal": "DFSA Token Definitions: CP 174 Final Rules From 2027",
+   "caseRef": "CP 174；GEN Rule-Making Instrument No. 447 (2026)；CIR No. 448；GLO No. 449",
+   "tldr": "杜拜國際金融中心的監理機關改了穩定幣的定義：要算「法幣穩定幣」，背後的準備金必須全部是它錨定的那種貨幣，或以那種貨幣計價的資產。例如錨定美元的幣不能拿歐元債券當準備。不符合的幣不是全面禁用，但要由業者自行評估是否適合。",
+   "memo": "依 RegReportingDesk 及 Stablecoin Insider 報導，杜拜金融服務管理局（DFSA）於 2026 年 12 月 15 日發布第 174 號諮詢文件（CP 174）第二部分意見回應及法規修正公告，修正杜拜國際金融中心（DIFC）之代幣定義，自 2027 年 1 月 1 日生效。法幣加密代幣須為藉持有所錨定之法幣或以該法幣計價之金融資產作為準備，以維持與單一法幣掛鉤之代幣；未符合者仍屬一般加密代幣，得於業者完成適合性評估後使用。修正並刪除隱私代幣專屬定義及禁止條文，相關管控改由洗錢防制等規則處理；投資代幣則改定義為以代幣形式發行之證券或衍生性商品。DFSA 認已核准之法幣加密代幣均符合新定義，未設過渡期間。",
+   "context": "CP 174 於 2026 年 7 月 9 日發布，意見徵詢至 8 月 24 日；10 月 5 日先就信用評等機構及審慎申報部分發布回應，本次為加密及投資代幣部分。\n舊定義僅要求代幣價值聲稱參照單一法幣決定，未設準備資產要件。\nDFSA 管轄 DIFC；杜拜其他區域由 VARA 監理，支付代幣由阿聯中央銀行監理。",
+   "facts": [
+    "修正於 2026 年 12 月 15 日公布，2027 年 1 月 1 日生效。",
+    "修正 GEN 規則 A2.5.5 之法幣加密代幣定義。",
+    "依 Stablecoin Insider，DFSA 政策聲明附件所列已核准代幣為 EURC、USDC 及 RLUSD。",
+    "刪除隱私代幣及隱私裝置定義與 GEN 3A.2.2 禁止條文；DFSA 稱原受禁止之代幣仍不得使用。",
+    "投資代幣定義刪除「實質類似」之判斷標準。"
+   ],
+   "issues": [
+    "準備資產含其他幣別之穩定幣，應如何辦理適合性評估？",
+    "刪除隱私代幣專條後，改以洗錢防制規則管控是否足以達成相同效果？",
+    "投資代幣定義限縮後，近似證券之代幣如何定性？"
+   ],
+   "holding": "・法幣加密代幣：須持有錨定法幣或以其計價之金融資產為準備，以維持與單一法幣掛鉤。\n・不符者：不得列為法幣加密代幣，但仍屬加密代幣，得依業者適合性評估使用。\n・隱私代幣：刪除專屬定義與禁止條文，改由交易監控、移轉盡職調查及一般規則處理。\n・投資代幣：指以代幣形式發行之證券或衍生性商品。\n・過渡：未設過渡期間。",
+   "significance": "新定義將準備資產組成納入代幣定性，於 DIFC 營業之業者應於 2027 年 1 月 1 日前確認所用穩定幣之準備資產幣別。",
+   "editorNote": "本網頁助理 註：DFSA 意見回應文件及公告本次無法開啟，內容依 RegReportingDesk、Stablecoin Insider 及 crypto.news 之整理；部分媒體標題稱杜拜「禁止」隱私代幣，惟依前開整理，本次係刪除專屬條文並改由其他規則管控。\n以下為本網頁助理補充，非來源內容：應於生效前確認準備資產幣別之提醒，係依未設過渡期間所為之推論。",
+   "tags": [
+    "穩定幣",
+    "準備資產",
+    "隱私代幣",
+    "代幣化",
+    "證券定性",
+    "DFSA",
+    "杜拜",
+    "阿拉伯聯合大公國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "DFSA 法規修正公告（2026 年 12 月）",
+     "url": "https://www.dfsa.ae/news/notice-amendments-legislation-december-2026-1",
+     "official": true
+    },
+    {
+     "label": "DFSA CP 174 第二部分意見回應（PDF）",
+     "url": "https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/Feedback_statement_on_CP174_part_2.pdf",
+     "official": true
+    },
+    {
+     "label": "RegReportingDesk 分析",
+     "url": "https://regreportingdesk.com/dfsa-token-definitions-fiat-crypto-investment/",
+     "official": false
+    },
+    {
+     "label": "Stablecoin Insider 分析",
+     "url": "https://stablecoininsider.org/dfsa-fiat-crypto-token-reserve-rules-2027-difc/",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:32:50+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-nebraska-sues-og-underdog",
+   "court": "US",
+   "kind": "執法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國內布拉斯加州",
+   "outlet": "Gambling Insider",
+   "outletCode": "GI",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "內布拉斯加州檢察總長起訴 Crypto.com 旗下 OG.com 及 Underdog 預測市場，繼 Kalshi 後一週內第三件；兩業者已先於聯邦法院起訴",
+   "shortTitle": "內布拉斯加州起訴兩家預測市場",
+   "point": "12 月 16 日提告 OG.com 與 Underdog，加計 Kalshi 共三案；兩業者 14 日已先訴諸聯邦法院",
+   "titleOriginal": "Nebraska Sues Crypto.com's OG.com and Underdog Over Prediction Markets",
+   "caseRef": "State of Nebraska v. Kalshi、OG.com、Underdog（Lancaster County District Court）；North American Derivatives Exchange v. Hilgers；Underdog Exchange DCM v. Hilgers（D. Neb.）",
+   "tldr": "內布拉斯加州檢察總長認為，在預測市場上押注球賽、選舉就是非法線上賭博，一週內告了三家業者。其中兩家搶先兩天到聯邦法院提告，主張自己由聯邦機關 CFTC 管，州法管不到。目前法院都還沒有裁定。",
+   "memo": "依 Gambling Insider 報導，內布拉斯加州檢察總長 Mike Hilgers 於 2026 年 12 月 16 日向蘭開斯特郡地方法院分別起訴 OG.com（Crypto.com 旗下）及 Underdog，主張其提供之運動事件合約違反該州《Racetrack Gaming Act》及禁止推廣賭博之規定，並准許未滿 21 歲者參與，請求暫時及永久禁制令，範圍及於運動、選舉及娛樂獎項合約；該州已於 12 月 11 日以類似理由起訴 Kalshi。OG.com 及 Underdog 之營運公司則於 12 月 14 日先行向內布拉斯加聯邦地方法院起訴，請求確認州賭博法對其適用應受聯邦法優先適用原則排除。截至報導時，各案均未有裁定。",
+   "context": "內布拉斯加州選民於 2026 年 11 月否決兩項線上運動博弈提案。該州亦為 12 月 14 日在俄亥俄州聯邦法院起訴請求撤銷 CFTC 預測市場最終規則之 24 州之一。\n第四、第六、第九巡迴上訴法院對運動事件合約採不利業者見解，第三巡迴則支持 Kalshi；Kalshi 已於 12 月 15 日請求聯邦最高法院撤銷第六、第九巡迴判決並發回。",
+   "facts": [
+    "12 月 11 日：州檢察總長於蘭開斯特郡地方法院起訴 Kalshi。",
+    "12 月 14 日：North American Derivatives Exchange（營運 OG.com）及 Underdog Exchange DCM 等於聯邦法院起訴檢察總長及該州賽馬與博弈委員會七名委員。",
+    "12 月 16 日：州檢察總長起訴 OG.com 及 Underdog。",
+    "州方稱該州運動投注年齡下限為 21 歲，業者准許 18 歲者參與。",
+    "州方表示不挑戰正當之商業事件合約，例如以利率或商品價格為標的者（Kalshi 案新聞稿）。"
+   ],
+   "issues": [
+    "CFTC 對指定契約市場之專屬管轄是否排除州博弈法？",
+    "州方於州法院、業者於聯邦法院之平行訴訟，何者先為實體判斷？",
+    "州方訴狀限於州法主張，能否避免移送聯邦法院？"
+   ],
+   "holding": "・州方主張：未經許可之運動投注違反《Racetrack Gaming Act》，並構成推廣賭博；訴求僅依據州法。\n・州方請求：暫時及永久禁制令，禁止對州內之人提供運動、選舉及娛樂獎項合約。\n・業者主張：OG.com 稱其為受 CFTC 監理之指定契約市場，CFTC 享有專屬管轄；請求宣告州法受優先適用原則排除並核發永久禁制令。\n・現況：依報導，各案均尚無法院裁定。",
+   "significance": "預測市場之聯邦與州管轄爭議再擴及一州，且州與業者同時於不同法院起訴。應留意案件是否移送聯邦法院、初步禁制令聲請，以及聯邦最高法院對相關調卷聲請之處理。",
+   "editorNote": "本網頁助理 註：州檢察總長對 OG.com 及 Underdog 之訴狀與聯邦訴狀本次未能取得，內容依媒體報導及檢察總長辦公室發布之內容；各方主張均尚未經法院認定。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "運動事件合約",
+    "聯邦優先適用",
+    "Crypto.com",
+    "Underdog",
+    "Kalshi",
+    "內布拉斯加州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
+   ],
+   "sources": [
+    {
+     "label": "內布拉斯加州檢察總長新聞稿（起訴 Kalshi）",
+     "url": "https://ago.nebraska.gov/news/attorney-general-hilgers-sues-kalshi-stop-illegal-online-gambling-nebraska",
+     "official": true
+    },
+    {
+     "label": "Gambling Insider 報導",
+     "url": "https://www.gamblinginsider.com/news/224574/nebraska-sues-og-crypto-com-underdog-prediction-markets",
+     "official": false
+    },
+    {
+     "label": "Central Nebraska Today 刊載檢察總長辦公室新聞稿",
+     "url": "https://www.centralnebraskatoday.com/2026/12/16/nebraska-ag-sues-two-more-prediction-markets-to-stop-illegal-online-gambling/",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:32:50+08:00"
+  },
+  {
+   "id": "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration",
+   "court": "JP",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "日本",
+   "outlet": "NADA NEWS",
+   "outletCode": "NADA",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "依報導，日本金融廳傾向准許三大銀行登記為電子支付手段等交易業者，將為銀行首例",
+   "shortTitle": "日本擬准三大銀行登記穩定幣交易業",
+   "point": "依 NADA NEWS 獨家報導，將為銀行首例；金融廳尚未公開證實",
+   "titleOriginal": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初",
+   "caseRef": "",
+   "tldr": "日本媒體報導，金融廳打算讓三菱UFJ、三井住友、瑞穗三家大銀行登記成為可以買賣、保管穩定幣的業者，這會是第一次有銀行取得這種資格。三家銀行計畫在 2027 年 3 月底前開始實際使用共同發行的穩定幣。這是消息人士說法，官方還沒證實。",
+   "memo": "依 NADA NEWS 2026 年 12 月 17 日引述多名關係人士報導，日本金融廳傾向准許三菱UFJ銀行、三井住友銀行及瑞穗銀行分別登記為「電子決済手段等取引業」（電子支付手段等交易業）業者，如獲登記，將為銀行首例；現行登記業者僅 SBI VC Trade 及 Coincheck 二家。三銀行規劃之穩定幣採信託型架構，由三銀行共同擔任委託人、信託銀行擔任受託人兼發行人，並維持於 2026 會計年度內（至 2027 年 3 月）開始實際交易之目標。該報導尚未經金融廳或各銀行公開證實。",
+   "context": "該業別制度於 2023 年 6 月施行，為用戶買賣或保管穩定幣之業者須經登記。\n三銀行於 2026 年 6 月公布共同穩定幣計畫，7 月以三菱UFJ信託銀行為受託人進行實證，10 月表示將以存款為準備並限經身分確認之客戶使用。",
+   "facts": [
+    "報導於 2026 年 12 月 17 日刊出，消息來源為多名未具名關係人士。",
+    "三銀行擬分別申請登記。",
+    "依報導，現有登記業者為 SBI VC Trade 及 Coincheck 二家。",
+    "三銀行目標為 2026 會計年度內開始實際交易。"
+   ],
+   "issues": [
+    "銀行兼營穩定幣交易與保管，應如何隔離風險並防止利益衝突？",
+    "信託型穩定幣以存款為準備，與存款代幣化之界線為何？"
+   ],
+   "holding": "・報導內容：金融廳傾向准許三銀行登記，登記條件未見報導。\n・架構：三銀行為共同委託人，信託銀行為受託人兼發行人；依報導，因採此架構，銀行須另行登記始得從事相關業務。\n・現況：尚未登記，亦無官方公告。",
+   "significance": "如獲登記，日本銀行將可直接向客戶提供穩定幣交易與保管服務。應留意金融廳登記名冊之更新及三銀行申請進度。",
+   "editorNote": "本則依媒體獨家報導，金融廳及各銀行尚未公開證實，不代表已作成決定。",
+   "tags": [
+    "穩定幣",
+    "電子支付手段",
+    "信託型穩定幣",
+    "銀行",
+    "執照",
+    "日本金融廳",
+    "日本"
+   ],
+   "related": [
+    "2026-11-02-fin-japan-fsa-stablecoin-review"
+   ],
+   "sources": [
+    {
+     "label": "NADA NEWS 獨家報導（日文）",
+     "url": "https://www.nadanews.com/396908/",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/japan-three-major-banks-stablecoin-trading-approval",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:32:50+08:00"
+  },
   {
    "id": "2026-12-16-fin-sec-corpfin-onchain-lending-pools",
    "court": "SEC",
@@ -123,7 +529,8 @@
     "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
     "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
-    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
+    "2026-12-16-fin-nebraska-sues-og-underdog"
    ],
    "sources": [
     {
@@ -1007,7 +1414,8 @@
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
-    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions",
+    "2026-12-16-fin-nebraska-sues-og-underdog"
    ],
    "sources": [
     {
@@ -1240,7 +1648,7 @@
    "id": "2026-12-14-fin-eu-22nd-sanctions-political-agreement",
    "court": "EU",
    "kind": "立法動態",
-   "caseId": "",
+   "caseId": "eu-russia-crypto-sanctions",
    "jurisdiction": "歐盟；吉爾吉斯",
    "outlet": "Agence Europe",
    "outletCode": "AE",
@@ -1280,7 +1688,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-12-08-fin-eu-22nd-sanctions-kucoin"
+    "2026-12-08-fin-eu-22nd-sanctions-kucoin",
+    "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto"
    ],
    "sources": [
     {
@@ -6888,7 +7297,8 @@
     "日本"
    ],
    "related": [
-    "2026-11-26-fin-japan-fsa-defi-study-group-3"
+    "2026-11-26-fin-japan-fsa-defi-study-group-3",
+    "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration"
    ],
    "sources": [
     {
@@ -18734,7 +19144,7 @@
    "id": "2026-12-08-fin-eu-22nd-sanctions-kucoin",
    "court": "EU",
    "kind": "政策動態",
-   "caseId": "",
+   "caseId": "eu-russia-crypto-sanctions",
    "jurisdiction": "歐盟；奧地利",
    "outlet": "crypto.news",
    "outletCode": "CNWS",
@@ -18777,7 +19187,8 @@
     "奧地利"
    ],
    "related": [
-    "2026-12-14-fin-eu-22nd-sanctions-political-agreement"
+    "2026-12-14-fin-eu-22nd-sanctions-political-agreement",
+    "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto"
    ],
    "sources": [
     {
@@ -21885,11 +22296,11 @@
    "id": "2026-12-17-eu-22nd-sanctions-publication",
    "date": "2026-12-17",
    "court": "EU",
-   "title": "歐盟第 22 輪對俄制裁（含加密資產措施）預計正式通過並刊登公報",
-   "note": "依 Agence Europe 引述歐盟消息人士；日期可能變動",
-   "url": "",
-   "relatedId": "2026-12-14-fin-eu-22nd-sanctions-political-agreement",
-   "caseId": ""
+   "title": "歐盟理事會通過第 22 輪對俄制裁（含加密資產措施）",
+   "note": "已於 12 月 17 日通過",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+   "relatedId": "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto",
+   "caseId": "eu-russia-crypto-sanctions"
   },
   {
    "id": "2026-12-31-hmt-dss-amendment-effective",
@@ -21949,6 +22360,46 @@
    "note": "依 The Block 12 月 15 日報導標題；日期可能變動",
    "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
    "relatedId": "",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-01-other-dfsa-token-definitions-effective",
+   "date": "2027-01-01",
+   "court": "OTHER",
+   "title": "杜拜 DFSA 代幣定義修正（CP 174）生效",
+   "note": "法幣加密代幣須以同幣別資產為準備；未設過渡期間",
+   "url": "https://www.dfsa.ae/news/notice-amendments-legislation-december-2026-1",
+   "relatedId": "2026-12-15-fin-dfsa-cp174-token-definitions-final",
+   "caseId": ""
+  },
+  {
+   "id": "2027-01-07-eu-kyrgyzstan-crypto-ban-effective",
+   "date": "2027-01-07",
+   "court": "EU",
+   "title": "歐盟禁止與吉爾吉斯加密平台交易開始適用",
+   "note": "依媒體引述公報文本，尚待以公報原文確認",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+   "relatedId": "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto",
+   "caseId": "eu-russia-crypto-sanctions"
+  },
+  {
+   "id": "2027-01-07-esma-ccp-tokenised-collateral-hearing",
+   "date": "2027-01-07",
+   "court": "ESMA",
+   "title": "ESMA 就 CCP 代幣化擔保品意見徵詢舉行公聽會",
+   "note": "意見徵詢至 2027 年 1 月 15 日",
+   "url": "https://www.esma.europa.eu/press-news/hearings/public-hearing-call-evidence-ccp-tokenised-collateral",
+   "relatedId": "",
+   "caseId": ""
+  },
+  {
+   "id": "2027-02-26-hmt-pesar-call-for-input-deadline",
+   "date": "2027-02-26",
+   "court": "HMT",
+   "title": "英國財政部支付機構特別管理制度（PESAR）意見徵詢截止",
+   "note": "日期依 Norton Rose Fulbright 摘要",
+   "url": "https://www.gov.uk/government/publications/independent-review-of-the-payment-and-electronic-money-institution-insolvency-regulations-2021",
+   "relatedId": "2026-12-15-fin-hmt-pesar-call-for-input",
    "caseId": ""
   }
  ],
@@ -22094,7 +22545,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。"
   },
   {
    "id": "kr-tokenised-securities",
@@ -22194,6 +22645,17 @@
    "caseRef": "",
    "summary": "金管會與中央銀行推動以聯盟鏈建置實體資產代幣化平台，先以黃金及債券代幣進行擬真交易，央行並規劃跨行結算代幣。",
    "status": "金管會 12 月 10 日表示黃金代幣擬真交易年底前啟動、債券代幣 2027 年第一季跟進，暫不對外開放；央行同日表示將規劃跨行結算代幣並共促平台治理。"
+  },
+  {
+   "id": "eu-russia-crypto-sanctions",
+   "type": "議題",
+   "court": "EU",
+   "forum": "歐盟理事會；歐盟執委會",
+   "name": "歐盟對俄制裁之加密資產措施",
+   "nameOriginal": "EU restrictive measures against Russia – crypto-asset measures",
+   "caseRef": "Regulation (EU) No 833/2014；Regulation (EU) No 269/2014",
+   "summary": "歐盟為防止規避對俄制裁，陸續禁止與特定加密資產業者、平台及第三國之加密資產服務提供者交易。",
+   "status": "理事會 2026 年 12 月 17 日通過第 22 輪制裁，首度對吉爾吉斯啟用國別加密資產禁令（依報導 2027 年 1 月 7 日起適用），KuCoin 依報導列入交易禁令並表示將尋求救濟。"
   }
  ],
  "archives": []
