@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T07:00:37+08:00",
-  "lastRunLocal": "2026-12-17 07:00",
+  "lastRun": "2026-12-17T23:08:03+08:00",
+  "lastRunLocal": "2026-12-17 23:08",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 3 則：ICC 1、ICJ 1、Opinio Juris 評論 1；部分法院官網及部落格頁面無法讀取"
+  "lastRunNote": "新增 4 則：ICC 1、ECtHR 1、IACtHR 1、EJIL 評論 1；部分法院官網及部落格頁面無法讀取"
  },
  "items": [
   {
@@ -14753,6 +14753,311 @@
     "2026-12-15-oj-propaganda-for-war"
    ],
    "addedAt": "2026-12-17T07:00:37+08:00"
+  },
+  {
+   "id": "2026-12-17-icc-venezuela-granko-hernandez-warrants",
+   "court": "ICC",
+   "kind": "逮捕令",
+   "caseId": "icc-venezuela-i",
+   "date": "2026-12-17",
+   "eventDate": "2025-10-20",
+   "importance": 3,
+   "title": "國際刑事法院公開對委內瑞拉兩名軍事反情報部門主管 Hernández Dala 與 Granko Arteaga 的逮捕令，罪名為監禁、酷刑、強制性交及迫害等危害人類罪",
+   "shortTitle": "ICC 公開對委內瑞拉兩軍官逮捕令",
+   "point": "去年 10 月密封核發，涉軍事反情報局對異議者的酷刑等六類罪行",
+   "titleOriginal": "Situation in Venezuela I: ICC judges unseal arrest warrants against Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala",
+   "caseRef": "ICC-02/18",
+   "tldr": "國際刑事法院去年 10 月就已秘密核發兩張逮捕令，對象是委內瑞拉軍事反情報局的前局長，以及該局負責特別行動的主管，到今天才對外公開。法官認為有合理理由相信，兩人參與一項打壓反對者的共同計畫，讓被抓的人在拘禁處所遭到酷刑和性暴力。兩人目前都沒有被逮捕，能否到案要看委內瑞拉或其他國家是否合作。",
+   "memo": "國際刑事法院於 2026 年 12 月 17 日公開第一預審分庭於 2025 年 10 月 20 日就委內瑞拉情勢 I 密封核發之兩件逮捕令，對象為軍事反情報總局（DGCIM）前局長 Iván Rafael Hernández Dala 及該局特別事務部門主管 Alexander Enrique Granko Arteaga。據報導，分庭認有合理理由相信二人以間接共同正犯身分，參與鎮壓反對者之共同計畫，涉犯監禁、酷刑、強制性交、其他形式性暴力、其他不人道行為及迫害等危害人類罪，行為期間為 2017 年 3 月至 2020 年 5 月。二人均未到案，執行有賴各國合作。",
+   "context": "阿根廷、加拿大、哥倫比亞、智利、巴拉圭與秘魯於 2018 年 9 月將委內瑞拉情勢移交國際刑事法院，範圍為 2014 年 2 月以後的行為。檢察官於 2021 年 11 月開啟調查；委內瑞拉要求由本國先行偵辦，第一預審分庭於 2023 年 6 月 27 日准許檢方恢復調查，上訴分庭於 2024 年 3 月 1 日駁回委內瑞拉的上訴。\n據報導，委內瑞拉已於 2026 年 7 月 24 日正式通知退出羅馬規約，將於 2027 年 7 月 24 日生效。退出不影響法院就其為締約國期間的犯罪行使管轄，也不免除既有程序中的合作義務。\n據美聯社報導，前總統馬杜洛已於 2026 年 1 月遭美國拘捕，在美國面對毒品犯罪指控；本次逮捕令並非針對馬杜洛。",
+   "facts": [
+    "Hernández Dala 自 2014 年起任軍事反情報總局局長，並曾兼任總統榮譽衛隊指揮官；據報導兩職均於 2024 年 10 月卸任，現主持國營電信公司 CANTV。",
+    "Granko Arteaga 為該局特別事務部門主管；據路透社報導，他仍在該局擔任要職。",
+    "逮捕令所涉期間為 2017 年 3 月至 2020 年 5 月，地點為該局位於卡拉卡斯 Boleíta 的總部，以及卡拉卡斯周邊其他官方或秘密拘禁處所。",
+    "被害人包括示威者、社運人士、學者、反對黨成員、被懷疑不忠的軍人，以及反對者的親屬。據報導，檢方估計該期間至少有 118 人遭該局監禁。",
+    "逮捕令於 2025 年 10 月 20 日密封核發；據報導，檢方於 2026 年 11 月 17 日請求解除保密，法院於 12 月 17 日公開遮蔽版。"
+   ],
+   "issues": [
+    "是否有合理理由相信嫌疑人犯法院管轄權內之罪（羅馬規約第 58 條第 1 項）",
+    "對平民人口之廣泛或有系統攻擊及國家政策要件，以及監禁、酷刑、性暴力、迫害與其他不人道行為（第 7 條）",
+    "間接共同正犯之責任形式（第 25 條第 3 項第 a 款）",
+    "締約國退出規約後，既有程序與合作義務是否受影響（第 127 條）"
+   ],
+   "holding": "・分庭認定有合理理由相信，二人所涉行為屬依國家政策對平民人口所為之廣泛且有系統攻擊的一部分。\n・二人被認為是共同計畫的間接共同正犯，對犯罪有重要貢獻：Granko Arteaga 除下令及便利犯罪外，並親自參與酷刑；Hernández Dala 則指揮針對反對者的行動、掩飾虐待情事，並拔擢涉案官員。\n・關於公開理由，據報導分庭認為公布遮蔽版有助於被害人、各國與公眾瞭解程序進展，並可能鼓勵證人合作，同時已採取措施降低被害人與證人的風險。\n・代理檢察官 Mame Mandiaye Niang 稱逮捕令是終結委內瑞拉有罪不罰的第一步，並請委內瑞拉、其他國家及國際組織協助逮捕與移交。\n・委內瑞拉政府未立即回應路透社的詢問。",
+   "significance": "據報導，這是委內瑞拉情勢 I 首次公開的逮捕令。國際刑事法院沒有自己的警力，能否執行取決於委內瑞拉及二人可能前往國家的合作；委內瑞拉退出規約的生效日（2027 年 7 月 24 日）將近，合作意願是後續觀察重點。",
+   "editorNote": "本網頁助理 註：未能讀取國際刑事法院新聞稿及檢察官辦公室聲明全文，本則依美聯社、路透社、EFE、BBC Mundo、VOZ 及 Cubanos por el Mundo 等報導撰寫；解除保密的請求日期、公開理由及分庭名稱僅見於 VOZ。案件編號未見報導，欄位所列 ICC-02/18 為情勢編號。Granko Arteaga 所屬單位，各報導有「司」與「處」等不同稱呼。「爭點」中第 7 條、第 58 條及第 127 條的條號，以及「背景」關於退出效力的條文歸屬，為本網頁助理依規約補充；「裁判／事件日期」欄所列為逮捕令核發日，公開日為 2026 年 12 月 17 日。另據報導，Cubanos por el Mundo 引法院文件列出各罪名至少 44 名監禁、41 名酷刑、13 名強制性交被害人，與檢方估計的 118 名遭監禁者屬不同統計。",
+   "tags": [
+    "國際刑事法院",
+    "委內瑞拉",
+    "逮捕令",
+    "危害人類罪",
+    "酷刑",
+    "迫害",
+    "性暴力",
+    "預審分庭",
+    "退出羅馬規約",
+    "國際合作"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院新聞稿",
+     "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko",
+     "official": true
+    },
+    {
+     "label": "國際刑事法院檢察官辦公室聲明",
+     "url": "https://www.icc-cpi.int/news/icc-office-prosecutor-arrest-warrants-mark-first-step-towards-ending-impunity-venezuela",
+     "official": true
+    },
+    {
+     "label": "美聯社報導（ABC News 轉載）",
+     "url": "https://abcnews.com/International/wireStory/icc-unseals-arrest-warrants-2-venezuelan-officials-crimes-138999903",
+     "official": false
+    },
+    {
+     "label": "路透社報導（Jerusalem Post 轉載）",
+     "url": "https://www.jpost.com/international/article-918566",
+     "official": false
+    },
+    {
+     "label": "VOZ 報導",
+     "url": "https://voz.us/en/world/261217/1001427/venezuela-the-icc-issues-arrest-warrants-for-two-high-ranking-regime-officials-for-crimes.html",
+     "official": false
+    },
+    {
+     "label": "EFE 報導（El Diario 轉載，西班牙文）",
+     "url": "https://eldiario.com/2026/12/17/cpi-ordenes-arresto-contra-mandos-militares-crimenes-venezuela/",
+     "official": false
+    },
+    {
+     "label": "BBC Mundo 報導（Yahoo 轉載，西班牙文）",
+     "url": "https://es-us.noticias.yahoo.com/corte-penal-internacional-ordena-arrestar-125713622.html",
+     "official": false
+    },
+    {
+     "label": "Cubanos por el Mundo 報導（西班牙文）",
+     "url": "https://cubanosporelmundo.com/cpi-ordenes-detencion-hernandez-dala-granko",
+     "official": false
+    },
+    {
+     "label": "維基百科：國際刑事法院委內瑞拉調查（程序沿革）",
+     "url": "https://en.wikipedia.org/wiki/International_Criminal_Court_investigation_in_Venezuela",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:08:03+08:00"
+  },
+  {
+   "id": "2026-12-17-ecthr-bevan-czech-adoption",
+   "court": "ECtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-17",
+   "importance": 2,
+   "title": "歐洲人權法院判決捷克拒絕承認同性伴侶在英國完成的收養，未具體評估兒童最佳利益，違反公約第 8 條",
+   "shortTitle": "捷克不承認英國同性收養遭判違約",
+   "point": "國內法院只依法條文義駁回，未評估兒童最佳利益；應賠三人各 5,000 歐元",
+   "titleOriginal": "Bevan and Others v. the Czech Republic",
+   "caseRef": "",
+   "tldr": "一對捷克與英國籍的男同志伴侶 2019 年在英國合法收養一名男孩，捷克法院卻不承認這項收養，因為捷克法律當時只准夫妻共同收養。歐洲人權法院一致認為捷克違反公約：法院只看法條，沒有認真考慮怎樣對孩子最好。捷克要賠給兩位父親和孩子每人 5,000 歐元。",
+   "memo": "歐洲人權法院於 2026 年 12 月 17 日就 Bevan 等人訴捷克案作成小法庭判決，一致認定捷克法院拒絕承認申訴人二人於英國完成之共同收養，侵害其等及養子受歐洲人權公約第 8 條保障之私人及家庭生活。理由略以：國內機關僅依法律文義駁回，未具體評估兒童最佳利益，所持理由既非相關亦不充分，政府亦未證明該干預係民主社會所必要。法院命捷克賠償申訴人三人各 5,000 歐元之非財產上損害。判決尚未確定，當事人得於三個月內請求移送大法庭。",
+   "context": "捷克法律僅准夫妻共同收養；外國收養若依捷克法不可能成立，即不予承認，而捷克迄今未開放同性婚姻。捷克憲法法院先前在 Pl. ÚS 6/20 案的全院裁判中，已就登記伴侶的外國收養承認問題表示立場，並有不同意見。\n捷克民法修正自 2025 年 1 月起，准許登記伴侶收養他方的子女。政府主張申訴人可循此途徑，申訴人則認為該制度僅適用於他方的親生子女。",
+   "facts": [
+    "申訴人二人分別為捷克籍與英國籍，自 2007 年起共同生活，2012 年至 2014 年間曾住在捷克，並在當地擁有房屋與土地。",
+    "2019 年，英國利物浦的家事法院准許二人共同收養一名男童。",
+    "捷克法院，包括最高法院與憲法法院，均拒絕承認該收養；憲法法院於 2023 年 2 月駁回其憲法訴願。",
+    "男童因此未能取得捷克國籍。若全家遷居捷克，二人可能無法取得其醫療資訊，或代為同意治療。"
+   ],
+   "issues": [
+    "拒絕承認在外國合法成立的同性伴侶共同收養，是否構成對私人及家庭生活的干預（歐洲人權公約第 8 條）",
+    "該干預是否為民主社會所必要，國內機關是否已考量兒童最佳利益",
+    "申訴人另主張違反禁止歧視規定（第 14 條）"
+   ],
+   "holding": "・七名法官組成的小法庭一致認定，捷克就申訴人三人均違反第 8 條。\n・不承認收養直接妨礙申訴人在捷克發展家庭關係及與祖母等親屬往來；擔心家庭在捷克遭拆散，也對其家庭生活造成真實而重大的不利影響，男童並處於法律上的不確定狀態。\n・有正當目的不等於有必要。法院不認為存在迫切的社會需要，也不認為已達成公平衡量。\n・國內機關未具體評估兒童最佳利益，僅依法律文義決定，其理由既非相關亦不充分。\n・命捷克賠償三人各 5,000 歐元，合計 15,000 歐元；申訴人原請求每人 10,000 歐元。",
+   "significance": "判決尚未確定，當事人得於三個月內請求移送大法庭。據報導，法院是以個案中欠缺兒童利益評估為主要理由；2025 年修法能否解決外國收養的承認問題，報導未見法院表示意見。",
+   "editorNote": "本網頁助理 註：本則依捷克媒體 Česká justice、iRozhlas、Seznam Zprávy 及法新社（L'essentiel 轉載）報導撰寫，未能讀取判決原文；申請案號、第 14 條的處理結果及訴訟費用均未見報導。HUDOC 連結係捷克媒體報導所附，本網頁助理未能開啟確認。Česká justice 另指出，承審法官 Kateřina Šimáčková 曾任捷克憲法法院法官，並於 Pl. ÚS 6/20 案提出不同意見。",
+   "tags": [
+    "第8條",
+    "收養",
+    "兒童最佳利益",
+    "家庭生活",
+    "同性伴侶",
+    "外國裁判承認",
+    "捷克",
+    "英國",
+    "歐洲人權法院"
+   ],
+   "sources": [
+    {
+     "label": "歐洲人權法院判決（HUDOC，依報導所附連結）",
+     "url": "https://hudoc.echr.coe.int/eng?i=001-254053",
+     "official": true
+    },
+    {
+     "label": "Česká justice 報導（捷克文）",
+     "url": "https://www.ceska-justice.cz/2026/12/eslp-cesko-neuznalo-dva-otce/",
+     "official": false
+    },
+    {
+     "label": "iRozhlas 報導（捷克文）",
+     "url": "https://www.irozhlas.cz/zpravy-domov/cesko-musi-odskodnit-stejnopohlavni-par-rozhodl-lidskopravni-soud-neuznalo_2612171447_mst",
+     "official": false
+    },
+    {
+     "label": "Seznam Zprávy 報導（捷克文）",
+     "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-cesko-ma-podle-soudu-odskodnit-stejnopohlavni-par-neuznalo-adopci-ditete-z-britanie-323234",
+     "official": false
+    },
+    {
+     "label": "法新社報導（L'essentiel 轉載，法文）",
+     "url": "https://www.lessentiel.lu/fr/story/republique-tcheque-un-couple-gay-touche-10-000-euros-pour-une-adoption-non-reconnue-103687245",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:08:03+08:00"
+  },
+  {
+   "id": "2026-12-16-iacthr-maes-de-cabo-frio-brazil",
+   "court": "IACtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 2,
+   "title": "美洲人權法院判決巴西就卡波弗里歐新生兒加護病房 64 名嬰兒死亡事件的調查與司法程序失靈負國際責任",
+   "shortTitle": "巴西新生兒集體死亡案遭判違約",
+   "point": "究責程序各階段均失靈，法官並以性別刻板印象把死因歸咎於母親",
+   "titleOriginal": "Caso Mães de Cabo Frio Vs. Brasil",
+   "caseRef": "",
+   "tldr": "1996 到 1997 年間，巴西卡波弗里歐一家民營診所的新生兒加護病房有 96 名嬰兒死亡，家屬多年求償無門，被起訴的醫師全部無罪。美洲人權法院認為巴西在追究責任的每個階段都失職，法官還毫無證據地怪罪母親，因此命巴西道歉、賠償並提供醫療與心理協助。",
+   "memo": "美洲人權法院於 2026 年 12 月 16 日公布 Mães de Cabo Frio 訴巴西案判決，就 1996 年至 1997 年間卡波弗里歐 Clipel 診所新生兒加護病房之 64 名嬰兒死亡事件，認定巴西於究責程序各階段均有缺失，侵害家屬之司法保障、司法保護、真相權、人身完整及家庭保護等權利，並因司法人員無據將死因歸咎於母親而構成基於性別刻板印象之歧視。法院命巴西提供醫療及心理治療、公開承認責任、公布判決、設置紀念牌、製作紀錄片並賠償損害。",
+   "context": "Clipel 是由 Unimed Cabo Frio 經營的民營小兒科診所，受巴西公共醫療體系（SUS）委託提供服務。\n巴西於 1998 年 12 月承認美洲人權法院的訴訟管轄權，而嬰兒死亡發生於此之前。美洲人權委員會其後將本案提交法院。",
+   "facts": [
+    "1996 年至 1997 年間，該診所新生兒加護病房有 96 名嬰兒死亡。據當地媒體 Folha dos Lagos 報導，曾爆發克雷伯氏肺炎菌感染，病房過度擁擠，且缺乏隔離與洗手設施。",
+    "檢察機關其後以過失致死起訴診所負責人及醫師；2003 年全數獲判無罪，並經上訴審維持（Folha dos Lagos 稱為 2005 年）。",
+    "民事調查據報導於 2006 年結案歸檔。",
+    "審理中，法官在欠缺證據下，將死因歸於母親先前的疾病或產前照護。",
+    "2026 年 12 月 16 日，美洲人權法院公布判決。"
+   ],
+   "issues": [
+    "國家對受託提供公共醫療之民營機構發生集體死亡事件，是否已盡調查與究責義務（司法保障、司法保護）",
+    "家屬的真相權、人身完整及家庭保護是否受侵害",
+    "司法程序以性別刻板印象歸咎母親，是否構成歧視",
+    "死亡發生於巴西承認法院管轄權之前，法院的時間管轄範圍"
+   ],
+   "holding": "・法院認定巴西在究責的各個階段均有制度性缺失與不作為，侵害司法保障、司法保護、真相權、人身完整及家庭保護等權利。\n・卷證顯示死亡與病房的技術缺失有關聯，法院就其中 64 名嬰兒認定國家責任。\n・將死因無據歸咎於母親，構成基於性別刻板印象的歧視；Folha dos Lagos 並稱法院認定違反《貝倫杜帕拉公約》。\n・事件加深家屬痛苦，並影響其中九名親屬的生涯計畫。\n・賠償措施：醫療、心理及精神治療；公開承認國際責任的儀式；公布判決全文及官方摘要；設置紀念「卡波弗里歐母親」的牌匾；製作紀錄片及資助集體記憶網站；賠償物質與非物質損害及生涯計畫損害。\n・據 JOTA 報導，巴西應於一年內就每名死亡子女，向其父、母各支付 5 萬美元。",
+   "significance": "本案涉及國家對受託執行公共醫療之民營機構所負的調查與究責義務，並將司法人員的性別刻板印象列為違反公約的因素。巴西後續須履行上述賠償措施。",
+   "editorNote": "本網頁助理 註：本則依 Agência Brasil、Migalhas、O Tempo、Folha dos Lagos 及 JOTA 報導撰寫，未能讀取判決原文或法院新聞稿；判決作成日期、公約條號、表決及先決性抗辯結果均未見報導，案件名稱亦依報導所載。JOTA 報導僅能讀取標題與副標。各報導有兩處不一致：（一）多數報導稱法院認定國家對 64 名嬰兒死亡負責，Folha dos Lagos 則稱法院無權就 1998 年 12 月以前的死亡本身裁判，僅就其後的司法與行政不作為課責，本則標題採較限縮的說法；（二）病房死亡率有 24.4% 與 1996 年 12 月 52.9% 兩種數字，被起訴醫師人數亦有出入。",
+   "tags": [
+    "巴西",
+    "美洲人權公約",
+    "司法保護",
+    "真相權",
+    "性別刻板印象",
+    "歧視",
+    "醫療",
+    "兒童",
+    "賠償",
+    "管轄權"
+   ],
+   "sources": [
+    {
+     "label": "Agência Brasil 報導（葡萄牙文）",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes",
+     "official": false
+    },
+    {
+     "label": "Migalhas 報導（葡萄牙文）",
+     "url": "https://www.migalhas.com.br/quentes/470738/maes-de-cabo-frio-corte-idh-condena-brasil-por-morte-de-64-bebes",
+     "official": false
+    },
+    {
+     "label": "判決 PDF（Migalhas 轉載，未能開啟確認）",
+     "url": "https://arq.migalhas.com.br/arquivos/2026/12/ce015183_corte-idh-caso-mes-de-cabo-fro-vs-brasil-excepciones-prelimi.pdf",
+     "official": false
+    },
+    {
+     "label": "Folha dos Lagos 報導（葡萄牙文）",
+     "url": "https://www.folhadoslagos.com/saude/2026/12/16/corte-interamericana-condena-o-brasil-pela-morte-de-64-bebes-na-clipel-em-cabo-frio.html",
+     "official": false
+    },
+    {
+     "label": "JOTA 報導（葡萄牙文）",
+     "url": "https://www.jota.info/coberturas-especiais/direitos-humanos/maes-de-cabo-frio-brasil-e-condenado-por-falhas-em-acoes-sobre-morte-de-64-bebes",
+     "official": false
+    },
+    {
+     "label": "O Tempo 報導（葡萄牙文）",
+     "url": "https://www.otempo.com.br/brasil/2026/12/16/corte-interamericana-condena-o-brasil-por-morte-de-64-bebes-em-cabo-frio",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:08:03+08:00"
+  },
+  {
+   "id": "2026-12-17-ejil-kosovo-unmik-persona-non-grata",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Bernhard Knoll-Tudor（柏林 Hertie School）",
+   "title": "科索沃宣告兩名聯合國特派團人員及一名俄羅斯聯絡處官員為不受歡迎人物，作者認為其無此權限，且不影響豁免",
+   "shortTitle": "科索沃無權將聯合國人員列不受歡迎人物",
+   "point": "作者認為科索沃境內的聯合國人員豁免只能由秘書長拋棄，驅逐決定牴觸 UNMIK 規章",
+   "titleOriginal": "PNG-ing International Personnel: Kosovo’s Challenge to UNMIK",
+   "caseRef": "",
+   "tldr": "科索沃外交部長 12 月 2 日宣布，聯合國科索沃特派團的兩名職員和一名俄羅斯聯絡處官員是「不受歡迎人物」，要他們 48 小時內離開。作者認為，這是國家對外國外交官才有的權力；這些人的地位來自聯合國特派團時期的規章，科索沃不能片面終止，這樣做會產生國際責任。",
+   "memo": "Bernhard Knoll-Tudor 於 EJIL:Talk! 撰文主張，科索沃於 2026 年 12 月 2 日宣告兩名聯合國科索沃特派團（UNMIK）人員及一名俄羅斯聯絡處官員為不受歡迎人物，欠缺權限依據。俄羅斯聯絡處之地位源自 UNMIK 第 2000/42 號規章，召回應由秘書長特別代表依該規章第 3 條請求；UNMIK 人員之豁免依第 2000/47 號規章僅得由秘書長拋棄，規章並無地主國宣告不受歡迎人物之程序。安理會第 1244（1999）號決議之授權既未終止，上開決定與該法律架構不符，並引發科索沃之國際責任。",
+   "context": "科索沃於 2008 年宣布獨立，但安理會第 1244（1999）號決議所設的聯合國特派團（UNMIK）任務並未終止，特派團時期的規章部分仍有效。不受歡迎人物制度見於 1961 年維也納外交關係公約，原本適用於派遣國與接受國之間。\n據 EUalive 報導，聯合國發言人表示該制度不適用於聯合國人員。俄羅斯其後請求安理會閉門磋商，並提出支持特派團人員的新聞聲明草案，因數個西方理事國不支持而未獲通過。",
+   "facts": [
+    "2026 年 12 月 2 日，科索沃外交部長宣告三人為不受歡迎人物，限 48 小時內離境並永久禁止入境；所持理由為國家安全、憲政法律秩序及戰略利益，未公布證據。",
+    "據報導，聯合國事前未獲通知，係由社群媒體得知。",
+    "科索沃援引 2008 年第 03/L-033 號法律第 4 條第 4 項、第 5 項；作者指出，相關決定均未引用 UNMIK 的規章。",
+    "科索沃於 2019 年及 2021 年也曾對聯合國人員作出類似宣告，聯合國均不接受。"
+   ],
+   "issues": [
+    "國內法上宣告不受歡迎人物的權限，是否及於聯合國人員與依 UNMIK 規章設立的聯絡處官員",
+    "UNMIK 第 2000/42 號及第 2000/47 號規章在科索沃是否仍有效",
+    "聯合國人員的豁免由何人拋棄，1946 年聯合國特權及豁免公約是否適用於科索沃",
+    "科索沃的決定是否引發國際責任"
+   ],
+   "holding": "・作者指出，科索沃 2008 年法律雖將聯合國人員及聯絡處列入規範，但並未明確把宣告不受歡迎人物的權限延伸至這兩類人員。\n・關於俄羅斯聯絡處：其地位依據是第 2000/42 號規章，而非維也納外交關係公約。規章第 3 條把請求召回的權限交給秘書長特別代表；科索沃憲法第 145 條第 2 項使既有規章在廢止或被取代前繼續有效，2008 年的法律也沒有明文廢止該規章。\n・關於 UNMIK 人員：即使國內法賦予權限，也不能決定其國際法上的效果。第 2000/47 號規章把拋棄豁免的權力交給秘書長，且沒有地主國宣告不受歡迎人物的程序；聯合國法律事務廳在 2006 年及 2016 年的意見亦採相同立場。\n・作者承認，1946 年公約是否適用於科索沃仍有爭議。\n・結論是這些決定與現行法律架構不符，科索沃應負國際責任。",
+   "significance": "作者認為，宣告不會改變科索沃與特派團的制度關係，也不會消滅豁免，但會造成實際運作上的摩擦，壓縮剩餘國際機制的空間。他並指出一項弔詭：國際領土管理培植了當地機構，這些機構卻回頭挑戰存續至今的國際安排，而安理會近二十年來無法就結束特派團達成共識。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：「背景」中聯合國發言人表態與安理會磋商部分，依 EUalive 於 12 月 17 日之報導；聯合國秘書長相關新聞稿頁面未能讀取內容。以下為本網頁助理補充，非來源內容：「背景」中關於不受歡迎人物制度原適用於派遣國與接受國之間的說明。",
+   "tags": [
+    "科索沃",
+    "聯合國",
+    "不受歡迎人物",
+    "國際組織豁免",
+    "豁免拋棄",
+    "國際組織法",
+    "安理會",
+    "國家責任",
+    "俄羅斯"
+   ],
+   "sources": [
+    {
+     "label": "聯合國秘書長新聞稿（SG/SM/23400）",
+     "url": "https://press.un.org/en/2026/sgsm23400.doc.htm",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/png-ing-international-personnel-kosovos-challenge-to-unmik/",
+     "official": false
+    },
+    {
+     "label": "EUalive 報導",
+     "url": "https://eualive.net/western-members-block-russian-draft-supporting-un-staff-expelled-by-kosovo/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:08:03+08:00"
   }
  ],
  "agenda": [
@@ -15169,6 +15474,16 @@
    "url": "https://www.echr.coe.int/calendar-of-hearings",
    "relatedId": "",
    "caseId": ""
+  },
+  {
+   "id": "2027-07-24-icc-venezuela-withdrawal",
+   "date": "2027-07-24",
+   "court": "ICC",
+   "title": "委內瑞拉退出羅馬規約生效",
+   "note": "據 EFE 報導；不影響既有程序與合作義務",
+   "url": "https://eldiario.com/2026/12/17/cpi-ordenes-arresto-contra-mandos-militares-crimenes-venezuela/",
+   "relatedId": "2026-12-17-icc-venezuela-granko-hernandez-warrants",
+   "caseId": "icc-venezuela-i"
   }
  ],
  "archives": [],
@@ -15491,6 +15806,17 @@
    "caseRef": "General List No. 177",
    "summary": "兩國依 2008 年特別協定及 2015 年議定書，請求國際法院裁判瓜地馬拉對貝里斯領土、島嶼及海域的主張。",
    "status": "據報言詞辯論訂於 2027 年 2 月 22 日至 26 日，尚未見法院公告；兩國擬於 1 月先在美洲國家組織會談。"
+  },
+  {
+   "id": "icc-venezuela-i",
+   "type": "案件",
+   "court": "ICC",
+   "forum": "國際刑事法院",
+   "name": "委內瑞拉情勢 I（Hernández Dala、Granko Arteaga 逮捕令）",
+   "nameOriginal": "Situation in the Bolivarian Republic of Venezuela I",
+   "caseRef": "ICC-02/18",
+   "summary": "國際刑事法院調查委內瑞拉 2014 年以後對異議者所犯的危害人類罪；第一預審分庭已對軍事反情報總局兩名主管核發逮捕令。",
+   "status": "兩件逮捕令於 2026 年 12 月 17 日公開，二人均未到案；委內瑞拉退出羅馬規約據報將於 2027 年 7 月 24 日生效。"
   }
  ]
 }
