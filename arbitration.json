@@ -1,13 +1,255 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T07:02:37+08:00",
-  "lastRunLocal": "2026-12-17 07:02",
+  "lastRun": "2026-12-17T23:02:49+08:00",
+  "lastRunLocal": "2026-12-17 23:02",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 6 則：商務仲裁 4（法院裁判 1、立法 1、評論 2）、投資仲裁 2（仲裁判斷 1、案件動態 1）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 3 則：商務仲裁 2（法院裁判 2）、投資仲裁 1（案件動態 1）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
+  {
+   "id": "2026-12-08-arb-celebi-v-india-notice",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "celebi-v-india",
+   "jurisdiction": "",
+   "outlet": "土耳其公開揭露平台（KAP）",
+   "outletCode": "KAP",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "土耳其地勤公司 Çelebi 依 1998 年印土投資協定對印度提付仲裁，爭執 2025 年撤銷機場安全許可",
+   "shortTitle": "土耳其地勤公司 Çelebi 對印度提付仲裁",
+   "point": "爭執以國安為由撤銷機場安全許可；協定已終止，但設有十年存續條款",
+   "titleOriginal": "Çelebi Hava Servisi A.Ş. v. Republic of India (UNCITRAL), Notice of Arbitration of 8 December 2026",
+   "caseRef": "",
+   "tldr": "印度 2025 年 5 月以國家安全為由，撤銷土耳其 Çelebi 集團在印度機場的安全許可，公司因此丟了地勤與貨運生意。在印度打官司敗訴後，母公司改依投資協定對印度提起仲裁，要求賠償，但沒有公布金額。",
+   "memo": "土耳其 Çelebi Hava Servisi A.Ş. 於 2026 年 12 月 8 日向印度提出仲裁通知，依 1998 年印度與土耳其相互促進及保護投資協定及 UNCITRAL 仲裁規則提付仲裁，就印度撤銷其印度子公司安全許可及相關特許契約遭片面終止所生損失，請求賠償、利息及費用，金額未揭露。該公司前於 2025 年 12 月 5 日提出爭端通知。該協定業於 2019 年 7 月 9 日終止，惟第 10 條第 4 項規定，終止前所為之投資於終止後十年內仍適用協定其他條文。仲裁庭尚未組成。",
+   "context": "Çelebi Hava Servisi 是土耳其上市的機場地勤公司，據印度媒體報導自 2009 年進入印度市場，子公司在多座機場經營地勤與貨運。\n2025 年 5 月 15 日，印度民航安全局（BCAS）以國家安全為由，撤銷其印度事業的安全許可；德里機場公司（DIAL）同日終止貨運站特許契約。\n印度子公司隨後向德里高等法院起訴。法院於 2025 年 7 月 7 日以重大國家安全考量為由駁回兩家子公司的請求，7 月 31 日再駁回第三家子公司的請求。\n1998 年協定於 2007 年 10 月 18 日生效，2019 年 7 月 9 日終止。",
+   "facts": [
+    "公司於 2025 年 12 月 5 日向印度提出爭端通知，但依董事會同年 11 月 26 日決議延後揭露，至 2026 年 12 月 8 日才一併公告。",
+    "2026 年 12 月 8 日，公司向印度提出仲裁通知，適用 UNCITRAL 仲裁規則。",
+    "爭執的措施有二：撤銷印度子公司的安全許可，以及子公司所訂特許契約遭片面終止。",
+    "請求賠償損失、利息及費用；公告未揭露金額，也未說明仲裁地與管理機構。"
+   ],
+   "issues": [
+    "協定第 10 條第 4 項：終止前的投資在終止後十年內是否仍受保護，並得依第 6 條提付仲裁。",
+    "協定第 8 條第 2 項：地主國得為重大安全利益採取措施，但須依其法律且以正常、合理、不歧視的方式適用；撤銷許可是否符合。",
+    "印度法院以國家安全為由駁回請求，對條約仲裁的影響。"
+   ],
+   "holding": "・依公司公告，仲裁庭將依協定及 UNCITRAL 仲裁規則組成。\n・協定第 6 條規定，爭端先協商六個月；協商不成，投資人得選擇當地法院或國際仲裁，後者包括依 UNCITRAL 規則進行的臨時仲裁，判斷具終局拘束力。\n・公告未指明主張印度違反協定哪些條文。",
+   "significance": "本案可能檢驗已終止投資協定的存續條款，以及安全例外條款的審查標準。下一步是組成仲裁庭；截至所查報導，尚未見印度政府公開回應。",
+   "editorNote": "本網頁助理 註：本則依公司在土耳其公開揭露平台的英文版公告（以土耳其文版為準）、協定條文及新聞報導撰寫，尚未取得仲裁通知原文。撤銷機關，公告稱印度政府，報導稱 BCAS。關於存續條款，Legal 500 刊載的一篇 2026 年 9 月評論稱該協定沒有此類條款，但協定第 10 條第 4 項明文規定十年存續期，本則以條文為準。\n以下為本網頁助理補充，非來源內容：依終止日起算，十年存續期至 2029 年 7 月屆滿。協定第 6 條讓投資人在當地法院與國際仲裁間選擇，印度可能主張子公司既已在德里起訴，投資人即不得再提仲裁；但兩者的當事人與請求依據並不相同。",
+   "tags": [
+    "印度",
+    "土耳其",
+    "UNCITRAL",
+    "雙邊投資協定",
+    "存續條款",
+    "國家安全",
+    "安全例外",
+    "機場",
+    "特許契約"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Çelebi 公司重大訊息公告（土耳其公開揭露平台 KAP）",
+     "url": "https://kap.org.tr/en/Bildirim/1708130",
+     "official": false
+    },
+    {
+     "label": "1998 年印度—土耳其投資協定全文（EDIT 資料庫）",
+     "url": "https://edit.wti.org/document/show/7d347651-6289-42e7-9bd1-34c092f8c854?textBlockId=64d15a3c-da4e-484f-981a-7b45cfdaab7c&page=1",
+     "official": false
+    },
+    {
+     "label": "UNCTAD 投資協定資料頁",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/1964/india---turkey-bit-1998-",
+     "official": false
+    },
+    {
+     "label": "Bar & Bench 報導",
+     "url": "https://www.barandbench.com/news/litigation/turkish-aviation-firm-elebi-initiates-arbitration-against-india-over-security-clearance-revocation",
+     "official": false
+    },
+    {
+     "label": "Logistics Insider 報導（含印度訴訟經過）",
+     "url": "https://www.logisticsinsider.in/celebi-arbitration-against-india/",
+     "official": false
+    },
+    {
+     "label": "Outlook India 報導：協定終止與存續條款",
+     "url": "https://www.outlookindia.com/amp/story/international/celebi-india-arbitration-turkey-operation-sindoor-investment-treaty",
+     "official": false
+    },
+    {
+     "label": "Legal 500 評論：後投資協定時代的 Çelebi 案",
+     "url": "https://www.legal500.com/intelligence/india/government-public-sector/investment-protection-in-a-post-bit-world-the-%C3%A7elebi-case-and-the-new-frontier-of-foreign-investor-rights-in-india",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:02:49+08:00"
+  },
+  {
+   "id": "2026-12-14-arb-insc-reliance-india-gas-migration-settlement",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "reliance-v-india-gas-migration",
+   "jurisdiction": "印度",
+   "outlet": "印度最高法院",
+   "outletCode": "INSC",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-11",
+   "importance": 3,
+   "author": "",
+   "title": "印度最高法院准 Reliance 與政府就 KG-D6 天然氣竄流爭議和解：2018 年仲裁判斷的命令部分失效，Reliance 據報付約 17.7 億美元",
+   "shortTitle": "Reliance 與印度和解天然氣竄流仲裁案",
+   "point": "仲裁勝訴方反付約 17.7 億美元；BP、Niko 相關案件仍在調解",
+   "titleOriginal": "Reliance Industries Limited v. Union of India and Others, 2026 INSC 1350",
+   "caseRef": "2026 INSC 1350；SLP (C) No. 17584/2025",
+   "tldr": "印度政府說，Reliance 抽走了隔壁國營公司礦區流過來的天然氣，要求付錢。Reliance 2018 年仲裁打贏，2025 年卻被德里高等法院翻盤。官司打到最高法院後，雙方經調解和解，據報由 Reliance 付給政府約 17.7 億美元。",
+   "memo": "印度最高法院於 2026 年 12 月 11 日就 Reliance Industries Limited v. Union of India 案（2026 INSC 1350）作成命令，依當事人同年月 10 日之和解協議終結上訴。法院諭知仲裁程序視為撤回，2018 年 7 月 24 日仲裁判斷所為命令及德里高等法院獨任法官、合議庭裁判之命令均予撤銷，並刪除高等法院裁判中對當事人不利之認定。和解不含違法或責任之承認，其協議構成命令之一部，違反者得以藐視法庭論處。條款密封保存；據報導，Reliance 應給付 1,637.1 億盧比（約 17.7 億美元）。BP 與 Niko 相關案件之調解仍在進行。",
+   "context": "印度政府與 Reliance、Niko 於 2000 年 4 月 12 日就克里希納—戈達瓦里盆地 KG-DWN-98/3 礦區（通稱 KG-D6）簽訂產品分成契約，BP 其後受讓 Reliance 的部分權益。\n2013 年，國營 ONGC 指稱其相鄰礦區的天然氣竄流至該礦區。經第三方技術審查與 Shah 委員會報告後，政府於 2016 年 11 月 3 日要求承包商付款，Reliance 於同月 11 日提付仲裁。\n仲裁庭於 2018 年 7 月 24 日以二比一的多數作成有利於 Reliance 的判斷。德里高等法院獨任法官於 2023 年 5 月 9 日駁回政府的撤銷聲請；合議庭於 2025 年 2 月 14 日改判，撤銷仲裁判斷。Reliance 等承包商上訴最高法院。",
+   "facts": [
+    "最高法院依當事人提議將案件交付調解，由前最高法院法官 Ranjana Prakash Desai 擔任唯一調解人，並有兩名領域專家協助。",
+    "Reliance 與政府於 2026 年 12 月 10 日簽訂和解協議，次日由最高法院作成命令。",
+    "據報導，Reliance 給付 1,637.1 億盧比，對應其 66.67% 的權益，分兩期於 2026 年 12 月及 2027 年 4 月各付一半。",
+    "BP 持有 33.33% 權益，不在本次和解範圍；BP 表示仍與各方持續協商。"
+   ],
+   "issues": [
+    "法院能否依當事人和解，撤銷已遭下級法院撤銷、仍在上訴中的仲裁判斷所為命令。",
+    "和解對仍在進行的關聯上訴有何影響。"
+   ],
+   "holding": "・仲裁程序視為撤回，仲裁判斷的命令撤銷。\n・德里高等法院獨任法官與合議庭裁判的命令均撤銷，其中對任一方不利的認定一併刪除。\n・雙方不得再就天然氣竄流請求，對他方提起或續行民事、刑事程序。\n・和解是終局解決，Reliance 不承認違法或責任；付款後，對 Reliance 的相關請求全部消滅。\n・和解協議是法院命令的一部分，違反可能構成藐視法庭；副本密封交由書記官保存。\n・SLP (C) Nos. 17613/2025、17953/2025 兩件關聯案繼續調解，本次和解仍受該二案最終命令拘束。",
+   "significance": "德里高等法院 2025 年撤銷本案判斷的裁判，其命令與不利認定均已除去，最高法院並未就撤銷仲裁判斷的實體爭點表示意見。後續須看 BP 與 Niko 的調解結果，以及 Reliance 是否依期付款。",
+   "editorNote": "本網頁助理 註：判決內容依 AdvocateKhoj 與 Verdictum 登載的命令內容撰寫；命令稱和解條款保密，未載金額，金額與分期付款均出自新聞報導。列表日期採 Verdictum 所載命令公開日（12 月 14 日）。所查來源均未載明仲裁地、仲裁規則與仲裁人姓名。命令用語是撤銷判斷的「命令」，IBC Laws 則概稱撤銷判斷本身。",
+   "tags": [
+    "印度",
+    "和解",
+    "調解",
+    "撤銷仲裁判斷",
+    "國家契約",
+    "產品分成協議",
+    "天然氣",
+    "國家當事人",
+    "印度仲裁法第34條"
+   ],
+   "related": [
+    "2026-12-11-arb-delhi-hc-vedanta-rajasthan-award-set-aside"
+   ],
+   "sources": [
+    {
+     "label": "印度最高法院命令全文（AdvocateKhoj 登載）",
+     "url": "https://www.advocatekhoj.com/library/judgments/index.php?go=2026%2Fdecember%2Freliance-industries-ltd-vs-union-of-india-35",
+     "official": false
+    },
+    {
+     "label": "Verdictum 報導（附命令檔案）",
+     "url": "https://www.verdictum.in/supreme-court/reliance-industries-limited-v-union-of-india-litigation-arbitration-heritage-1627721",
+     "official": false
+    },
+    {
+     "label": "IBC Laws 評析：案件經過與和解要點",
+     "url": "https://ibclaw.in/supreme-court-accepts-gas-migration-settlement-vacates-arbitral-award/",
+     "official": false
+    },
+    {
+     "label": "Splash247 報導：金額與分期付款",
+     "url": "https://splash247.com/reliance-agrees-1-77bn-settlement-in-offshore-gas-dispute",
+     "official": false
+    },
+    {
+     "label": "ad-hoc-news 報導：BP 的立場",
+     "url": "https://ad-hoc-news.de/boerse/news/corporate-news/bp-stock-india-gas-mediation-continues-after-reliance-settlement/70666175",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:02:49+08:00"
+  },
+  {
+   "id": "2026-12-11-arb-ddel-pdvsa-bariven-defaults-vacated",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "asia-genius-v-bariven",
+   "jurisdiction": "美國",
+   "outlet": "美國德拉瓦聯邦地方法院（依新聞標題）",
+   "outletCode": "DDEL",
+   "date": "2026-12-11",
+   "eventDate": "2026-12-11",
+   "importance": 1,
+   "author": "",
+   "title": "美國德拉瓦聯邦地院重啟對委內瑞拉國家石油公司的判斷執行案，據報撤銷合計約 2.43 億美元的缺席裁判",
+   "shortTitle": "美國法院重啟對 PDVSA 的判斷執行案",
+   "point": "據報撤銷約 2.43 億美元缺席裁判，供應商須重新爭取執行",
+   "titleOriginal": "Asia Genius Investment Limited v. Bariven, S.A. et al., No. 1:24-cv-01379 (D. Del.); Serama, S.A. v. Bariven, S.A. et al. (D. Del.), Order of 11 December 2026",
+   "caseRef": "No. 1:24-cv-01379 (D. Del.)；ICC Case No. 25004/JPA/AJP",
+   "tldr": "兩家設備供應商拿著仲裁判斷，到美國向委內瑞拉國家石油公司集團要錢，對方一度沒有應訴而被判輸。據報法院現在撤銷了這些缺席裁判，案件要重新審理。",
+   "memo": "依 IAReporter 文件清單，美國德拉瓦聯邦地方法院於 2026 年 12 月 11 日就 Asia Genius 及 Serama 分別對 Bariven 與委內瑞拉國家石油公司（PDVSA）所提案件作成命令；另據 Law360 及 Global Arbitration Review 標題，對該公司合計約 2.43 億美元之缺席裁判經撤銷，執行案件重啟。Asia Genius 案所涉 ICC 判斷作成於 2023 年 3 月 20 日，據報導命 Bariven 給付約 5,678 萬美元及利息、費用；聲請人於 2024 年 12 月 16 日聲請確認，並以人格混同為由請求 PDVSA 負責。命令理由尚未能查閱。",
+   "context": "Bariven 是 PDVSA 的採購子公司。據委內瑞拉媒體報導，香港公司 Asia Genius 於 2012 至 2014 年間出售設備給 Bariven，大部分貨款未獲支付，遂於 2019 年提付 ICC 仲裁，仲裁地為海牙。Bariven 未出席，仲裁庭於 2023 年 3 月 20 日作成判斷。\nAsia Genius 於 2024 年 12 月 16 日依美國聯邦仲裁法第 207 條，在德拉瓦聲請確認判斷。法院管轄的依據，是 PDVSA 透過控股公司間接持有的 CITGO 股權。",
+   "facts": [
+    "Asia Genius 判斷本金為 56,780,663.80 美元，另加利息與費用；在美國聲請的金額為 131,053,484.75 美元。",
+    "IAReporter 的文件清單載有 2026 年 12 月 11 日德拉瓦聯邦地院就 Serama 案與 Asia Genius 案所作的命令。",
+    "Law360 標題稱委內瑞拉石油公司使約 2.43 億美元的缺席裁判遭撤銷；Global Arbitration Review 標題稱美國法院重啟對 PDVSA 的執行案件。"
+   ],
+   "issues": [
+    "缺席裁判應否撤銷，使債務人得以應訴。",
+    "可否以人格混同為由，對未列名於判斷的母公司 PDVSA 執行。"
+   ],
+   "holding": "・結果：據標題報導，法院撤銷缺席裁判並重啟案件。\n・命令的理由與附帶條件，目前公開來源無法查閱。",
+   "significance": "聲請人須重新就判斷的確認及 PDVSA 應否負責進行攻防。",
+   "editorNote": "本網頁助理 註：尚未取得命令原文；Law360 與 Global Arbitration Review 的內文須訂閱，僅見標題，故本則從簡。標題未列當事人，是本網頁助理依法院、標的與 IAReporter 文件清單的日期，推認三者指同一命令。案件背景依案件登錄資料與委內瑞拉媒體 2025 年 3 月報導。Serama 案的案號與判斷內容尚未查得。",
+   "tags": [
+    "美國",
+    "委內瑞拉",
+    "PDVSA",
+    "ICC",
+    "承認與執行",
+    "缺席裁判",
+    "人格混同",
+    "國營事業",
+    "CITGO"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Law360 標題報導：2.43 億美元缺席裁判遭撤銷（須訂閱）",
+     "url": "https://www.law360.com/internationalarbitration/articles/2566813",
+     "official": false
+    },
+    {
+     "label": "Global Arbitration Review 標題報導（須訂閱）",
+     "url": "https://globalarbitrationreview.com/article/us-court-reopens-enforcement-cases-against-pdvsa",
+     "official": false
+    },
+    {
+     "label": "IAReporter 首頁文件清單（載有命令日期）",
+     "url": "https://www.iareporter.com/",
+     "official": false
+    },
+    {
+     "label": "Justia 案件登錄資料：Asia Genius v. Bariven",
+     "url": "https://dockets.justia.com/docket/delaware/dedce/1:2024cv01379/87659",
+     "official": false
+    },
+    {
+     "label": "Venezuela Política 2025 年背景報導",
+     "url": "https://www.venezuelapolitica.info/subasta-de-citgo-empresa-de-hong-kong-asia-genius-busca-cobrar-laudo-a-su-favor-contra-bariven-y-pdvsa-con-acciones-de-la-refineria/",
+     "official": false
+    },
+    {
+     "label": "喬治城大學委內瑞拉債務文件彙編",
+     "url": "https://publicdebtispublic.mdi.georgetown.edu/wp/resources/venezuela-debt-documentation-agreements-awards-and-judgments/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-17T23:02:49+08:00"
+  },
   {
    "id": "2026-12-16-arb-inversiones-continental-v-honduras-award",
    "court": "AWARD",
@@ -13405,7 +13647,8 @@
     "國家當事人"
    ],
    "related": [
-    "2026-11-02-arb-insc-vedanta-ravva-enforcement-slp-dismissed"
+    "2026-11-02-arb-insc-vedanta-ravva-enforcement-slp-dismissed",
+    "2026-12-14-arb-insc-reliance-india-gas-migration-settlement"
    ],
    "sources": [
     {
@@ -14759,6 +15002,42 @@
    "caseRef": "",
    "summary": "Panthera Resources 的澳洲子公司主張印度剝奪其拉賈斯坦邦 Bhukia 金礦權利，依澳洲與印度投資協定求償約 15.8 億美元。",
    "status": "第一階段（管轄、責任與賠償原則）於 2026 年 12 月在海牙審理，訂於 2027 年 1 月 11 日結辯。"
+  },
+  {
+   "id": "celebi-v-india",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "",
+   "name": "Çelebi 訴印度（機場安全許可撤銷）",
+   "nameOriginal": "Çelebi Hava Servisi A.Ş. v. Republic of India",
+   "caseRef": "",
+   "summary": "土耳其地勤公司主張印度 2025 年以國家安全為由撤銷其子公司安全許可，並使特許契約遭終止，依 1998 年印土投資協定請求賠償。",
+   "status": "申請人於 2026 年 12 月 8 日提出仲裁通知，適用 UNCITRAL 仲裁規則，仲裁庭尚未組成。"
+  },
+  {
+   "id": "reliance-v-india-gas-migration",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "印度最高法院",
+   "name": "Reliance 等訴印度（KG-D6 天然氣竄流）",
+   "nameOriginal": "Reliance Industries Limited v. Union of India and Others",
+   "caseRef": "2026 INSC 1350；SLP (C) Nos. 17584, 17613, 17953/2025",
+   "summary": "印度政府指承包商開採自相鄰國營礦區竄流的天然氣而要求付款，2018 年仲裁判斷有利於承包商，其後遭德里高等法院撤銷。",
+   "status": "Reliance 已於 2026 年 12 月與政府和解，最高法院撤銷判斷與高等法院裁判的命令；BP 與 Niko 相關案件仍在調解。"
+  },
+  {
+   "id": "asia-genius-v-bariven",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "美國德拉瓦聯邦地方法院",
+   "name": "Asia Genius、Serama 訴 Bariven 與 PDVSA（判斷執行）",
+   "nameOriginal": "Asia Genius Investment Limited v. Bariven, S.A. et al.; Serama, S.A. v. Bariven, S.A. et al.",
+   "caseRef": "No. 1:24-cv-01379 (D. Del.)；ICC Case No. 25004/JPA/AJP",
+   "summary": "設備供應商持仲裁判斷，在美國對委內瑞拉國家石油公司及其採購子公司聲請確認與執行。",
+   "status": "據報法院於 2026 年 12 月 11 日撤銷缺席裁判並重啟案件，待續行審理。"
   }
  ]
 }
