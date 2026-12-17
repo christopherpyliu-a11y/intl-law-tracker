@@ -1,13 +1,268 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-17T23:32:50+08:00",
-  "lastRunLocal": "2026-12-17 23:32",
+  "lastRun": "2026-12-18T07:30:55+08:00",
+  "lastRunLocal": "2026-12-18 07:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 6 則：歐盟 2（立法動態 1、政策動態 1）、英國 1（草案諮詢 1）、美國 1（執法案件 1）、日本 1（政策動態 1）、杜拜 1（法規發布 1）；部分官方網站本次無法開啟"
+  "lastRunNote": "新增 4 則：美國 1（執法案件 1）、巴西 1（立法動態 1）、俄羅斯 1（立法動態 1）、越南 1（法規發布 1）；多數官方新聞頁面本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-17-fin-block-doj-dpa-964m",
+   "court": "US",
+   "kind": "執法案件",
+   "caseId": "block-cash-app-bsa-dpa",
+   "jurisdiction": "美國",
+   "outlet": "美國司法部（DOJ）",
+   "outletCode": "DOJ",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-17",
+   "importance": 3,
+   "author": "",
+   "title": "Block 承認違反《銀行秘密法》，與美國司法部簽署三年緩起訴協議並同意支付逾 9.64 億美元",
+   "shortTitle": "Block 認洗錢防制違法付 9.64 億美元",
+   "point": "三年緩起訴；沒收 7.64 億加罰金 2 億美元，罰金以 2025 年已付款項抵充",
+   "titleOriginal": "Block, Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures",
+   "caseRef": "DOJ Press Release No. 26-1503",
+   "tldr": "經營 Cash App 的 Block 正式承認，多年來明知洗錢防制有漏洞卻沒有好好處理，並和美國司法部達成約 9.64 億美元的和解。其中 2 億美元用先前已付給監理機關的錢抵充。只要三年內守約，司法部就會請求撤銷刑事指控。",
+   "memo": "美國司法部於 2026 年 12 月 17 日宣布，Block, Inc.（Cash App 營運商）就故意未維持有效洗錢防制計畫、違反《銀行秘密法》之刑事指控，簽署為期三年之緩起訴協議，並同意沒收 764,432,110 美元及支付刑事罰金 2 億美元，合計 964,432,110 美元；政府同意以 Block 2025 年為解決類似行為之監理調查所付 2 億美元抵充。違規期間自 2019 年 11 月起至約 2023 年 3 月止。Block 應持續配合政府、強化洗錢防制控制、逐年提出改善報告，並於期滿時出具認證；履約完成者，政府將聲請撤銷指控。",
+   "context": "Block 於 2026 年 11 月 3 日之第三季申報文件中，已揭露與司法部達成原則性和解，並提列扣除抵充後之 7.64 億美元；本次為正式協議之公布。\n《銀行秘密法》要求金融機構（含資金移轉業者）建立合理設計之洗錢防制計畫，包括客戶身分確認與可疑交易監控；故意違反者得負刑事責任。\n紐約州金融服務署及多州監理機關曾於 2025 年就 Cash App 之洗錢防制缺失對 Block 裁處或和解。",
+   "facts": [
+    "司法部新聞稿於 2026 年 12 月 17 日發布（第 26-1503 號），由刑事司洗錢、毒品及沒收組與紐約南區聯邦檢察官辦公室承辦。",
+    "金額：沒收 764,432,110 美元，刑事罰金 200,000,000 美元，合計 964,432,110 美元；後者以 2025 年已付之監理和解款抵充，新聞稿未指明受領機關。",
+    "違規期間：至少自 2019 年 11 月至約 2023 年 3 月。",
+    "依司法部所述，2022 年 1 月至 2023 年 2 月 Cash App 比特幣點對點移轉量約 47%（423,958,224 美元）涉及其後遭停權或終止之帳戶客戶。",
+    "依內部估計，2020 年 9 月至 2021 年 5 月自某銀行匯入 Cash App 帳戶之 ACH 移轉至少 50% 涉及詐欺所得。",
+    "2020 年 7 月，法遵主管估計逾 20 億美元之詐領州失業救濟金曾流經 Cash App。",
+    "Block 未獲自願揭露之優惠，但其配合及改善措施已反映於罰金。"
+   ],
+   "issues": [
+    "支付業者為追求用戶成長而移除風險控制，何時構成《銀行秘密法》之「故意」違反？",
+    "比特幣點對點移轉應達何種交易監控程度？",
+    "先前監理和解款項抵充聯邦刑事罰金之範圍為何？"
+   ],
+   "holding": "・違規行為：故意未維持合理設計之有效洗錢防制計畫，致 Cash App 被用於洗錢。\n・控制缺失：移除封鎖不法使用者之控制、允許單一客戶開立不限數量帳戶、客戶身分確認不足、交易監控（含比特幣）有缺陷。\n・帳戶上限：2023 年 1 月始設定每一社會安全號碼 10 個帳戶之上限，惟公司已知持有 5 個以上帳戶者多涉可疑活動。\n・處置：三年緩起訴協議，沒收及罰金合計約 9.64 億美元，其中 2 億美元得抵充。\n・持續義務：配合政府、維持並強化洗錢防制控制、提交年度報告及期滿認證。\n・效果：完全履約者，政府於三年後聲請撤銷指控。",
+   "significance": "此案顯示大型支付應用程式業者因系統性洗錢防制缺失，亦可能面臨公司刑事責任與高額沒收，且比特幣移轉監控被明列為缺失之一。後續應留意緩起訴協議及事實陳述之全文、年度報告之履行情形，以及對 Block 各項執照之影響。",
+   "editorNote": "本網頁助理 註：內容依司法部新聞稿及 CoinDesk 報導整理；本次未能開啟起訴書（Information）與緩起訴協議全文，管轄法院、案號、所涉條文及有無獨立監察人均未經核實，前述兩來源亦未提及監察人。媒體標題所稱「10 億美元」為約數。\n以下為本網頁助理補充，非來源內容：扣除 2 億美元抵充後，新增支付額應約為 7.64 億美元，與 Block 11 月揭露之提列數相符。",
+   "tags": [
+    "洗錢防制",
+    "支付服務",
+    "銀行秘密法",
+    "緩起訴協議",
+    "比特幣",
+    "Block",
+    "Cash App",
+    "司法部",
+    "美國"
+   ],
+   "related": [
+    "2026-11-05-fin-block-doj-aml-settlement"
+   ],
+   "sources": [
+    {
+     "label": "美國司法部新聞稿全文（No. 26-1503）",
+     "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+     "official": true
+    },
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:30:55+08:00"
+  },
+  {
+   "id": "2026-12-17-fin-russia-duma-usdt-vat-exemption",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "ru-crypto-market-regime",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Interfax",
+   "outletCode": "INTERFAX",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-17",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯國家杜馬三讀通過稅法修正，溯及自 9 月 1 日起免除 USDT 等外國數位工具交易之增值稅",
+   "shortTitle": "俄國家杜馬通過 USDT 交易免增值稅",
+   "point": "溯及 2026 年 9 月 1 日；尚待聯邦委員會通過及總統簽署",
+   "titleOriginal": "Дума приняла закон об освобождении сделок с USDT от НДС с обратной силой с 1 сентября",
+   "caseRef": "依 ForkLog 為第 1222105-8 號法案",
+   "tldr": "俄羅斯交易所 12 月 1 日開始讓人買賣加密貨幣，但買 USDT 要另外加 22% 的增值稅。國家杜馬 12 月 17 日通過修法取消這筆稅，而且回溯到 9 月 1 日。法案還要上院通過、總統簽署才算數。",
+   "memo": "依 Interfax 及 ForkLog 2026 年 12 月 17 日報導，俄羅斯國家杜馬於同日二讀及三讀通過稅法修正案，免除非交割型外國數位工具（如 USDT）銷售之增值稅，惟以交易所已揭露該工具僅表彰金錢請求權為要件，並溯及適用於 2026 年 9 月 1 日以後發生之法律關係。依 ForkLog 報導，該法並將以低於市價取得加密資產之利益納入個人所得稅課稅範圍，且以加密資產兌換業者為扣繳義務人；該法尚待聯邦委員會通過及總統簽署，自正式公布日起生效。",
+   "context": "俄羅斯央行將 USDT 列為得於有組織市場交易之外國數位工具；交易所自 2026 年 12 月 1 日起開辦加密資產交易，依 Interfax 報導，莫斯科交易所集團之國家清算中心同日起就 USDT 交易加計 22% 增值稅。\n俄羅斯總統普丁於 2026 年 12 月 1 日促請於年底前完成加密資產課稅相關立法。",
+   "facts": [
+    "國家杜馬於 2026 年 12 月 17 日通過二讀及三讀。",
+    "免稅客體為「非交割型外國數位工具」之銷售，報導以 USDT 為例。",
+    "要件為交易所已揭露該工具僅表彰金錢請求權。",
+    "溯及適用於 2026 年 9 月 1 日以後之法律關係，並自正式公布日起生效。",
+    "依 FinScans 轉述，加計增值稅致 USDT 於開辦時未有成交。"
+   ],
+   "issues": [
+    "法幣穩定幣於稅法上應視為貨物、財產權或支付工具？",
+    "溯及免稅時，已收取之增值稅如何處理？"
+   ],
+   "holding": "・增值稅：符合要件之外國數位工具銷售免稅，溯及 2026 年 9 月 1 日。\n・揭露要件：須由交易所揭露該工具僅表彰金錢請求權。\n・個人所得稅（依 ForkLog）：以低於市價買入加密資產之差額視為應稅利益，不再限於關係人間交易；於俄國有組織市場交易者，以交易所成交量加權平均價為準。\n・扣繳義務（依 ForkLog）：加密資產兌換業者須計算並扣繳客戶之個人所得稅。",
+   "significance": "該法移除穩定幣於俄羅斯受監理市場交易之主要稅務障礙。後續應留意聯邦委員會表決、總統簽署及公布日期。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理，未能核對國家杜馬官方文本。法案案號各報導不一：ForkLog 連結第 1222105-8 號，Interfax 則引用第 1205301-8 號作為一讀版本。Cointelegraph 俄文版標題並稱 USDC 亦適用，本網頁助理未能核實。",
+   "tags": [
+    "穩定幣",
+    "稅制",
+    "加密資產",
+    "USDT",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-12-01-fin-russia-putin-crypto-tax-rules",
+    "2026-12-01-fin-russia-exchanges-start-crypto-trading"
+   ],
+   "sources": [
+    {
+     "label": "Interfax 報導（俄文）",
+     "url": "https://www.interfax.ru/russia/1136209",
+     "official": false
+    },
+    {
+     "label": "ForkLog 報導（俄文）",
+     "url": "https://forklog.com/news/gosduma-odobrila-otmenu-nds-na-sdelki-s-usdt-zadnim-chislom",
+     "official": false
+    },
+    {
+     "label": "FinScans 報導",
+     "url": "https://finscans.com/news/2026/12/17/russia-and-brazil-advance-crypto-bills-to-close-regulatory",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:30:55+08:00"
+  },
+  {
+   "id": "2026-12-17-fin-brazil-senate-asset-segregation-bill",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "br-vasp-authorisation",
+   "jurisdiction": "巴西",
+   "outlet": "Atlas Público",
+   "outletCode": "AP-BR",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "巴西參議院通過第 4.932/2023 號法案，要求虛擬資產服務商將客戶資產與自有資產分離",
+   "shortTitle": "巴西參院通過加密客戶資產分離法案",
+   "point": "客戶資產不列入業者破產財產；眾院先前已通過，送請總統批准",
+   "titleOriginal": "Senado aprova regras para separar patrimônio de usuários e prestadoras de ativos virtuais",
+   "caseRef": "PL 4.932/2023",
+   "tldr": "巴西國會通過法案，規定加密貨幣業者必須把客戶的錢和幣跟公司自己的分開。公司倒閉時，債主不能拿客戶的資產抵債。現在只等總統批准。",
+   "memo": "依 Atlas Público 2026 年 12 月 17 日報導，巴西參議院於同年 12 月 15 日以象徵性表決通過第 4.932/2023 號法案（PL 4.932/2023），要求虛擬資產服務商將自有資產與用戶資產分離，用戶與業者間之資金移轉應透過以用戶名義開立之個別存款或支付帳戶為之；用戶資金及虛擬資產不屬業者財產，不得用以清償業者債務，於破產或清算時亦同。該案並修正第 13.506/2017 號法律，禁止業者未經巴西證券交易委員會（CVM）許可提供衍生性商品。眾議院先前已通過，現送請總統批准。",
+   "context": "巴西第 14,478/2022 號法律建立虛擬資產服務商之基本規範，中央銀行並以 2025 年決議建立許可制。依 Exame 報導，中央銀行之下位規範已要求資產分離，惟法律位階之規定可提高破產程序中之確定性。",
+   "facts": [
+    "參議院院會於 2026 年 12 月 15 日以象徵性表決通過，未逐一計票。",
+    "法案由眾議院送交參議院，依報導不再返回眾議院，逕送總統批准。",
+    "依 Exame 報導，業者不得以客戶餘額從事自營交易或清償債務。",
+    "兩篇報導均未載明罰則、儲備證明義務或施行日期。"
+   ],
+   "issues": [
+    "客戶加密資產於保管機構破產時之財產歸屬。",
+    "以行政規則或法律規範資產分離，對抗第三債權人之效力有何差異？",
+    "虛擬資產衍生性商品之管轄應如何劃分予 CVM？"
+   ],
+   "holding": "・資產分離：業者應將自有資產與用戶資產分開管理。\n・個別帳戶：法幣移轉須經以用戶名義開立之個別存款或支付帳戶。\n・破產隔離：用戶資金與虛擬資產不屬業者財產，不得用以清償其債務。\n・禁止挪用：依 Exame 報導，不得以客戶餘額進行自營交易。\n・衍生性商品：未經 CVM 許可，不得提供、准許交易或登錄。",
+   "significance": "若經批准，客戶資產之破產隔離將由央行規則提升至法律位階。後續應留意總統批准或部分否決之結果，以及央行與 CVM 之配套規定。",
+   "editorNote": "本網頁助理 註：本次未能開啟參議院官方新聞及法案文本，內容依 Atlas Público（引述參議院）與 Exame 報導整理。",
+   "tags": [
+    "加密資產",
+    "虛擬資產服務商",
+    "客戶資產分離",
+    "破產隔離",
+    "巴西中央銀行",
+    "巴西"
+   ],
+   "related": [
+    "2026-10-29-fin-brazil-psav-authorisation-deadline"
+   ],
+   "sources": [
+    {
+     "label": "Atlas Público 報導（葡文）",
+     "url": "https://atlaspublico.com.br/senado/noticias/senado-aprova-regras-para-separar-patrimonio-de-usuarios-e-112081",
+     "official": false
+    },
+    {
+     "label": "Exame 報導（葡文）",
+     "url": "https://exame.com/future-of-money/senado-aprova-lei-que-obriga-empresas-a-cripto-a-fazerem-segregacao-patrimonial/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:30:55+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-vietnam-circular-165-crypto-disclosure",
+   "court": "OTHER",
+   "kind": "法規發布",
+   "caseId": "vn-crypto-asset-pilot",
+   "jurisdiction": "越南",
+   "outlet": "LuatVietnam",
+   "outletCode": "LVN",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "越南財政部第 165/2026/TT-BTC 號通知 12 月 18 日施行，規範加密資產市場之申報與資訊揭露",
+   "shortTitle": "越南加密資產申報揭露規則施行",
+   "point": "12 月 18 日生效；交易日報須於 15 時前申報，資安事故 24 小時內通報",
+   "titleOriginal": "Thông tư số 165/2026/TT-BTC hướng dẫn một số nội dung về chế độ báo cáo, công bố thông tin trên thị trường tài sản mã hóa",
+   "caseRef": "Thông tư 165/2026/TT-BTC",
+   "tldr": "越南從 12 月 18 日起，要求有執照的加密貨幣交易業者每天公開行情、每天向證券主管機關回報交易，出系統事故也要 24 小時內通報。不過依報導，到 12 月初還沒有任何業者拿到試辦執照。",
+   "memo": "越南財政部於 2026 年 10 月 31 日發布第 165/2026/TT-BTC 號通知，規範加密資產市場之申報及資訊揭露，自同年 12 月 18 日施行。依 LuatVietnam 等報導，該通知係為執行第 05/2025/NQ-CP 號決議之加密資產市場試點，服務提供者應於交易時段公開行情及至少三檔最佳買賣價，每日 15 時前向國家證券委員會申報前一交易日交易情形，每週一申報保管資料，每月 10 日提出月報；影響客戶交易之資訊系統事故應於發現後 24 小時內通報；資產上架或下架應至少於 7 日前揭露，並以越南文及英文揭露，兩者不一致時以越南文為準。",
+   "context": "越南政府以第 05/2025/NQ-CP 號決議建立為期五年之加密資產市場試點。依 Crypto Briefing 2026 年 12 月 16 日報導，截至 12 月初尚無業者依試點取得執照。",
+   "facts": [
+    "通知由財政部長於 2026 年 10 月 31 日簽發，2026 年 12 月 18 日生效。",
+    "第 10 條第 1 項：交易時段應公開可交易資產種類與狀態、成交價量、至少三檔最佳買賣價量及外國投資人買賣金額。",
+    "第 10 條第 2 項：每日應公開前一交易日之交易資料。",
+    "依報導，公開說明書變更應於 24 小時內揭露；發行結果應於結束後 7 日內公布。",
+    "依報導，業者之董事、執行長、技術長及關係人買賣業者自行上架之資產，應於至少 3 日前申報。",
+    "依報導，文件及電子資料至少保存 10 年。"
+   ],
+   "issues": [
+    "尚無持牌業者時，申報與揭露義務之實際適用範圍。",
+    "月報資料提供公安部及國家銀行，與客戶資料保護如何調和？"
+   ],
+   "holding": "・即時揭露：交易時段持續公開價量及買賣檔位。\n・每日申報：15 時前向國家證券委員會申報前一交易日交易。\n・每週申報：每週一提出前一週保管資料。\n・每月申報：每月 10 日提出市場交易月報及股東名單；依報導月報並送公安部及國家銀行。\n・上架及下架：至少 7 日前揭露。\n・事故通報：影響客戶交易之系統事故於發現後 24 小時內通報，並附改善計畫。\n・語言：越南文與英文同時揭露，以越南文為準。",
+   "significance": "該通知將證券市場式之揭露與申報制度適用於加密資產交易業者，並為試點發照後之日常監理建立基礎。後續應留意首批執照之核發時程。",
+   "editorNote": "本網頁助理 註：生效日與簽發日依越南國家證券委員會研究培訓中心網站公告；各項期限依 LuatVietnam、Kinh tế Chứng khoán 及 Crypto Briefing 報導，本次未能開啟通知全文逐條核對。日期欄採 LuatVietnam 報導日，事件日為施行日。",
+   "tags": [
+    "加密資產",
+    "資訊揭露",
+    "虛擬資產服務商",
+    "申報義務",
+    "越南"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "越南證券研究培訓中心公告（通知簽發及生效日）",
+     "url": "https://nhadautu.srtc.org.vn/p/bo-tai-chinh-ban-hanh-thong-tu-so-1652026tt-btc-ngay-31102026-huong-dan-mot-so-noi-dung-ve-che-do-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa",
+     "official": true
+    },
+    {
+     "label": "LuatVietnam 分析（越南文）",
+     "url": "https://luatvietnam.vn/tin-van-ban-moi/nhom-thong-tin-giao-dich-tai-san-ma-hoa-phai-cong-khai-trong-gio-giao-dich-tu-18-12-2026-186-117270-article.html",
+     "official": false
+    },
+    {
+     "label": "Kinh tế Chứng khoán 報導（越南文）",
+     "url": "https://kinhtechungkhoan.vn/tang-yeu-cau-minh-bach-tren-thi-truong-tai-san-ma-hoa-giam-sat-chat-giao-dich-va-luu-ky",
+     "official": false
+    },
+    {
+     "label": "Crypto Briefing 報導",
+     "url": "https://cryptobriefing.com/vietnam-crypto-rules-monthly-reports-providers/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T07:30:55+08:00"
+  },
   {
    "id": "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto",
    "court": "EU",
@@ -5364,7 +5619,9 @@
     "巴西中央銀行",
     "巴西"
    ],
-   "related": [],
+   "related": [
+    "2026-12-17-fin-brazil-senate-asset-segregation-bill"
+   ],
    "sources": [
     {
      "label": "Finsiders Brasil 報導（38 家業者申請）",
@@ -7756,7 +8013,7 @@
    "id": "2026-11-05-fin-block-doj-aml-settlement",
    "court": "US",
    "kind": "執法案件",
-   "caseId": "",
+   "caseId": "block-cash-app-bsa-dpa",
    "jurisdiction": "美國",
    "outlet": "Bitcoin Magazine",
    "outletCode": "BM",
@@ -7796,7 +8053,9 @@
     "司法部",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-17-fin-block-doj-dpa-964m"
+   ],
    "sources": [
     {
      "label": "Block 第三季 10-Q 申報文件（SEC EDGAR）",
@@ -8593,7 +8852,7 @@
    "id": "2026-11-06-fin-bank-of-russia-retail-crypto-access",
    "court": "OTHER",
    "kind": "法規發布",
-   "caseId": "",
+   "caseId": "ru-crypto-market-regime",
    "jurisdiction": "俄羅斯",
    "outlet": "ForkLog",
    "outletCode": "FL",
@@ -13436,7 +13695,7 @@
    "id": "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
    "court": "OTHER",
    "kind": "法規發布",
-   "caseId": "",
+   "caseId": "ru-crypto-market-regime",
    "jurisdiction": "俄羅斯",
    "outlet": "The Paypers",
    "outletCode": "PAY",
@@ -16113,7 +16372,7 @@
    "id": "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
    "court": "OTHER",
    "kind": "法規發布",
-   "caseId": "",
+   "caseId": "ru-crypto-market-regime",
    "jurisdiction": "俄羅斯",
    "outlet": "TokenPost；Tron Weekly",
    "outletCode": "TP",
@@ -16410,7 +16669,7 @@
    "id": "2026-12-01-fin-russia-exchanges-start-crypto-trading",
    "court": "OTHER",
    "kind": "政策動態",
-   "caseId": "",
+   "caseId": "ru-crypto-market-regime",
    "jurisdiction": "俄羅斯",
    "outlet": "Blockhead",
    "outletCode": "BH",
@@ -16450,7 +16709,8 @@
    ],
    "related": [
     "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
-    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban"
+    "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
+    "2026-12-17-fin-russia-duma-usdt-vat-exemption"
    ],
    "sources": [
     {
@@ -16859,13 +17119,15 @@
    ]
   },
   {
-   "caseId": "",
+   "caseId": "ru-crypto-market-regime",
    "jurisdiction": "俄羅斯",
    "author": "",
    "eventDate": "",
    "caseRef": "",
    "editorNote": "本網頁助理 註：本則依媒體報導，本網頁助理未核對克里姆林宮官方紀錄，普丁發言確切日期未經確認。",
-   "related": [],
+   "related": [
+    "2026-12-17-fin-russia-duma-usdt-vat-exemption"
+   ],
    "addedAt": "2026-12-02T07:31:46+08:00",
    "importance": 1,
    "id": "2026-12-01-fin-russia-putin-crypto-tax-rules",
@@ -21470,7 +21732,7 @@
    "note": "莫斯科交易所目標 12 月 1 日試辦交易，日期可能變動（依媒體報導）",
    "url": "https://forklog.com/en/bank-of-russia-approves-list-of-cryptocurrencies-for-retail-investors/",
    "relatedId": "2026-11-06-fin-bank-of-russia-retail-crypto-access",
-   "caseId": ""
+   "caseId": "ru-crypto-market-regime"
   },
   {
    "id": "2026-11-18-fca-cp26-36-gc26-7-deadline",
@@ -21810,7 +22072,7 @@
    "note": "依 CoinDesk 報導，日期可能變動",
    "url": "https://www.coindesk.com/markets/2026/11/16/fomc-minutes-nvidia-earnings-russia-s-retail-crypto-rules-crypto-week-ahead",
    "relatedId": "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
-   "caseId": ""
+   "caseId": "ru-crypto-market-regime"
   },
   {
    "id": "2026-11-23-us-senators-cftc-geofencing-reply",
@@ -22110,7 +22372,7 @@
    "note": "依報導之期間；俄羅斯央行可能延長",
    "url": "https://www.tokenpost.com/news/regulation/65125",
    "relatedId": "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
-   "caseId": ""
+   "caseId": "ru-crypto-market-regime"
   },
   {
    "id": "2027-01-01-other-china-cross-border-gambling-regulation",
@@ -22223,12 +22485,12 @@
    "caseId": "genius-act-implementation"
   },
   {
-   "id": "tbd-sec-broker-dealer-crypto-comments",
-   "date": "",
+   "id": "2027-02-16-sec-broker-dealer-crypto-comments",
+   "date": "2027-02-16",
    "court": "SEC",
    "title": "SEC 券商加密資產財務責任規則草案意見徵詢截止",
-   "note": "刊登聯邦公報後 60 日，刊登日未定。",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "note": "2026 年 12 月 17 日刊登聯邦公報（91 FR 83412；Release No. 34-107081；File No. S7-2026-41）",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
    "relatedId": "2026-12-08-fin-sec-broker-dealer-crypto-proposal",
    "caseId": "us-crypto-market-structure"
   },
@@ -22401,6 +22663,26 @@
    "url": "https://www.gov.uk/government/publications/independent-review-of-the-payment-and-electronic-money-institution-insolvency-regulations-2021",
    "relatedId": "2026-12-15-fin-hmt-pesar-call-for-input",
    "caseId": ""
+  },
+  {
+   "id": "2026-12-18-other-vietnam-circular-165-effective",
+   "date": "2026-12-18",
+   "court": "OTHER",
+   "title": "越南加密資產申報與揭露通知（165/2026/TT-BTC）施行",
+   "note": "越南財政部通知",
+   "url": "https://nhadautu.srtc.org.vn/p/bo-tai-chinh-ban-hanh-thong-tu-so-1652026tt-btc-ngay-31102026-huong-dan-mot-so-noi-dung-ve-che-do-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa",
+   "relatedId": "2026-12-15-fin-vietnam-circular-165-crypto-disclosure",
+   "caseId": "vn-crypto-asset-pilot"
+  },
+  {
+   "id": "tbd-other-brazil-segregation-bill-sanction",
+   "date": "",
+   "court": "OTHER",
+   "title": "巴西總統就客戶資產分離法案（PL 4.932/2023）批准或否決",
+   "note": "參議院已通過；日期未定",
+   "url": "",
+   "relatedId": "2026-12-17-fin-brazil-senate-asset-segregation-bill",
+   "caseId": "br-vasp-authorisation"
   }
  ],
  "cases": [
@@ -22424,7 +22706,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -22567,7 +22849,7 @@
    "nameOriginal": "Brazil SPSAV authorisation regime (Law 14,478/2022; BCB Resolutions 519/520/521)",
    "caseRef": "",
    "summary": "巴西中央銀行依第 14,478/2022 號法律及 2025 年 11 月發布的決議，對虛擬資產服務商實施許可制，2026 年 2 月 2 日生效。",
-   "status": "既有業者第一階段申請期限已於 2026 年 10 月 30 日屆至，依報導約 38 家申請；金融機構往來限制將於 11 月 6 日施行。"
+   "status": "既有業者第一階段申請期限已於 2026 年 10 月 30 日屆至，金融機構往來限制自 11 月 6 日施行；參議院 12 月 15 日通過客戶資產分離法案（PL 4.932/2023），送請總統批准。"
   },
   {
    "id": "binance-2026-hack-response",
@@ -22656,6 +22938,39 @@
    "caseRef": "Regulation (EU) No 833/2014；Regulation (EU) No 269/2014",
    "summary": "歐盟為防止規避對俄制裁，陸續禁止與特定加密資產業者、平台及第三國之加密資產服務提供者交易。",
    "status": "理事會 2026 年 12 月 17 日通過第 22 輪制裁，首度對吉爾吉斯啟用國別加密資產禁令（依報導 2027 年 1 月 7 日起適用），KuCoin 依報導列入交易禁令並表示將尋求救濟。"
+  },
+  {
+   "id": "block-cash-app-bsa-dpa",
+   "type": "案件",
+   "court": "US",
+   "forum": "美國司法部",
+   "name": "Block（Cash App）洗錢防制緩起訴案",
+   "nameOriginal": "United States / Block, Inc. (Cash App) BSA deferred prosecution agreement",
+   "caseRef": "",
+   "summary": "美國司法部就 Cash App 營運商 Block 故意未維持有效洗錢防制計畫提出《銀行秘密法》刑事指控，並以緩起訴協議處理。",
+   "status": "2026 年 12 月 17 日公布三年緩起訴協議，金額合計約 9.64 億美元，Block 應逐年提出改善報告。"
+  },
+  {
+   "id": "ru-crypto-market-regime",
+   "type": "議題",
+   "court": "OTHER",
+   "forum": "俄羅斯中央銀行、國家杜馬",
+   "name": "俄羅斯加密資產交易與課稅制度",
+   "nameOriginal": "Russia crypto-asset trading and tax regime",
+   "caseRef": "",
+   "summary": "俄羅斯於 2026 年開放受監理之加密資產交易，並由央行及國會陸續訂定投資人限制、交易所規則與課稅規定。",
+   "status": "交易所已於 2026 年 12 月 1 日開辦交易；國家杜馬 12 月 17 日依報導三讀通過 USDT 等交易免增值稅，待聯邦委員會通過及總統簽署。"
+  },
+  {
+   "id": "vn-crypto-asset-pilot",
+   "type": "議題",
+   "court": "OTHER",
+   "forum": "越南財政部、國家證券委員會",
+   "name": "越南加密資產市場試點",
+   "nameOriginal": "Vietnam crypto-asset market pilot (Resolution 05/2025/NQ-CP)",
+   "caseRef": "",
+   "summary": "越南依第 05/2025/NQ-CP 號決議試辦加密資產市場五年，由財政部及國家證券委員會監理。",
+   "status": "第 165/2026/TT-BTC 號申報及揭露通知於 2026 年 12 月 18 日施行；依報導截至 12 月初尚未核發執照。"
   }
  ],
  "archives": []
