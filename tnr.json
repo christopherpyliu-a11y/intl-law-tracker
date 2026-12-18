@@ -1,13 +1,215 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T07:17:00+08:00",
-  "lastRunLocal": "2026-12-18 07:17",
+  "lastRun": "2026-12-18T23:15:13+08:00",
+  "lastRunLocal": "2026-12-18 23:15",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：伊朗 1（司法案件 1）、多國 1（立法動態 1）、厄利垂亞 1（事件 1）、其他 2（塞內加爾倡議 1、古巴評論 1）"
+  "lastRunNote": "新增 3 則：中國 2（司法案件 1、政府措施 1）、厄利垂亞 1（國際組織 1）"
  },
  "items": [
+  {
+   "id": "2026-12-18-tnr-bajiong-surveillance-guilty-pleas",
+   "court": "CN",
+   "kind": "司法案件",
+   "caseId": "bajiong-minnan-wolf-surveillance",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "跟監八炯、閩南狼案開庭：徵信社經理與兩名外務員在新北地院認罪，2027 年 1 月 26 日宣判",
+   "shortTitle": "跟監八炯案徵信社 3 人認罪",
+   "point": "新北地院定 2027 年 1 月 26 日宣判，主嫌王秉宏 10 萬元交保並限制出境",
+   "titleOriginal": "徵信社3人認助中共跟監八炯、閩南狼 2027年1月宣判",
+   "caseRef": "",
+   "tldr": "替中國公安跟拍網紅八炯和閩南狼的徵信社經理與兩名員工，12 月 18 日在新北地院全部認罪並向八炯道歉，法院明年 1 月 26 日宣判。八炯說，台灣現在只能用個資法處罰這種行為，呼籲立法重罰。",
+   "memo": "依中央社、聯合新聞網及自由時報 2026 年 12 月 18 日報導，新北地方法院於同日審理徵信業者王秉宏及吳姓、劉姓外務員涉嫌受上海市公安局人員指示，蒐集網路人士温子渝（八炯）、陳柏源（閩南狼）及其親屬共 7 人個人資料並跟監拍攝之違反《個人資料保護法》案件。三名被告均認罪，法院改行簡式審判程序並辯論終結，定 2027 年 1 月 26 日宣判；王秉宏經裁定以新臺幣 10 萬元具保，並限制出境、出海。",
+   "context": "八炯（温子渝）與閩南狼（陳柏源）是批評中共的台灣網路創作者。新北地檢署 2026 年 11 月 17 日起訴本案 3 名被告，對王秉宏求刑 3 年 6 月（見本站相關則）。\n依自由時報，王秉宏 2025 年 11 月初赴中國交付資料後，福建省泉州市公安局於同月 13 日以涉煽動分裂國家為由對兩人發布懸賞通告，金額人民幣 5 萬至 25 萬元。\n法務部研擬的《反滲透法》修正草案擬增訂跨國鎮壓罪，已送行政院審查。",
+   "facts": [
+    "依檢方調查，王秉宏 2025 年 6 月起受微信暱稱「廈門阿豪」者委任，調查兩人行蹤與基本資料，並從一台存有全國戶役政資料的筆記型電腦查得兩人及親屬共 7 人的個資。",
+    "依檢方調查，王秉宏派吳、劉二人於 2025 年 7 月 12 日台中晚會跟拍，一路跟至餐廳與住處等處；同年 10 月 2 日再派吳姓外務員至台北圓山大飯店拍攝閩南狼。",
+    "依檢方調查，王秉宏 2025 年 11 月 4 日至 6 日赴中國，將個資與照片交給上海市公安局官員。",
+    "依自由時報，王秉宏當庭向八炯鞠躬道歉；吳、劉二人起初主張在公開場合跟拍不構成犯罪，經與律師討論及法官說明後改為認罪。",
+    "依自由時報，三人均未與八炯、閩南狼達成和解。",
+    "王秉宏原遭羈押，辯論終結後獲裁定以新臺幣 10 萬元交保，並限制出境、出海。"
+   ],
+   "issues": [
+    "在公開場合跟拍並交付外國公安機關，如何該當《個資法》的非法蒐集、處理與利用？",
+    "在跨國鎮壓尚無專門罪名時，受外國指使的情節能在量刑上反映到什麼程度？",
+    "被告起初否認、審理中才認罪，對量刑有何影響？"
+   ],
+   "holding": "・罪名：三人均依違反《個人資料保護法》起訴。\n・答辯：三人均認罪；吳、劉二人於庭中先爭執主觀犯意，後改認罪，並請求從輕量刑。\n・檢方：請法院參酌各被告犯後態度量處適當之刑；依自由時報，對王秉宏的求刑為 3 年 6 月。\n・被害人：八炯請法官依法判決；庭後表示現行法無從加重處罰配合境外敵對勢力的協力者，呼籲立法重罰。\n・程序：改行簡式審判程序，辯論終結，2027 年 1 月 26 日宣判。",
+   "significance": "判決將顯示法院如何評價受中國公安委託蒐集個資的在地協力行為，也可作為《反滲透法》增訂專罪的討論依據。後續觀察 2027 年 1 月 26 日判決刑度，以及行政院會何時通過修正草案。",
+   "editorNote": "本網頁助理 註：庭審細節主要依自由時報；三家報導對王秉宏任職公司的記載略有出入（國華徵信社，或一統及國華徵信社）。本次查閱的報導未載中國方面對本次開庭的回應。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "八炯",
+    "閩南狼",
+    "徵信業者",
+    "跟監",
+    "懸賞通緝",
+    "個人資料保護法"
+   ],
+   "related": [
+    "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf",
+    "2026-12-04-tnr-taiwan-pi-industry-regulation",
+    "2026-11-18-tnr-taiwan-moj-tnr-crime-draft-ey"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/asoc/202612180330.aspx",
+     "official": false
+    },
+    {
+     "label": "聯合新聞網報導",
+     "url": "https://udn.com/news/story/7321/9949358",
+     "official": false
+    },
+    {
+     "label": "自由時報報導",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5677186",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:15:13+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-hk-govt-rejects-cecc-report",
+   "court": "CN",
+   "kind": "政府措施",
+   "caseId": "hong-kong-overseas-wanted",
+   "jurisdiction": "香港",
+   "outlet": "香港商報",
+   "outletCode": "HKCD",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 1,
+   "author": "",
+   "title": "香港政府駁斥美國 CECC 2026 年度報告：稱國安法域外效力符合國際法，並否認以「連坐」對付潛逃者親屬",
+   "shortTitle": "港府駁美 CECC 報告否認連坐",
+   "point": "稱通緝潛逃者於法有據，郭鳳儀之父獲罪與親屬身分無關，反指美方才是「跨境鎮壓」",
+   "titleOriginal": "特區政府強烈不滿和反對美國「國會及行政當局中國委員會」報告",
+   "caseRef": "",
+   "tldr": "美國國會的中國委員會批評香港用通緝和找家人麻煩來對付海外運動者，香港政府 12 月 18 日發聲明反駁。港府說通緝潛逃海外的人是依法辦事，國安法管到境外也符合國際慣例，郭鳳儀的父親被定罪並不是因為他是家屬。",
+   "memo": "依香港商報及香港電台 2026 年 12 月 18 日報導，香港特別行政區政府就美國國會及行政當局中國委員會（CECC）2026 年度報告發表聲明，表示強烈譴責並予反對。聲明主張《香港國安法》及《維護國家安全條例》所定罪行之域外效力符合國際法原則及國際慣例，警方有責任追究境外涉嫌危害國家安全之行為；並稱郭鳳儀之父所犯處理潛逃者資產罪，與其是否為潛逃者親屬無關，不存在「連坐」懲罰。",
+   "context": "CECC 於 12 月 17 日發布年度報告，指香港當局以逮捕令、註銷護照、金融限制與施壓親屬針對海外運動者，並建議制裁涉事官員、法官、檢察官與金融業者（見本站相關則）。\n郭鳳儀為旅美香港倡議者，遭香港國安警方懸紅通緝；其父因處理她的保單，2026 年 2 月被判處 8 個月徒刑。",
+   "facts": [
+    "依香港電台與香港商報，聲明於 12 月 18 日發布；依《南華早報》，反駁全文逾 4,400 字，於當日凌晨發出。",
+    "聲明稱潛逃者遭通緝，是因其在境外繼續從事危害國家安全的活動，並稱美國等國也會對通緝犯採取措施。",
+    "聲明稱多名潛逃海外人員及境外組織在大埔宏福苑火災後散播假新聞、煽動情緒，政府會依法採取果斷執法行動。",
+    "聲明稱處理潛逃者資產罪的目的，在防止他人代為處理其資產，並增加其回港受審的機會。",
+    "聲明要求美方立即停止干涉香港事務，並批評美方濫施制裁與長臂管轄。"
+   ],
+   "issues": [
+    "國安法罪行的域外效力，是否及於外國人在外國的言論，與國際法上的管轄原則如何相容？",
+    "處理潛逃者資產罪適用於親屬時，如何區分資產管制與對家屬的施壓？"
+   ],
+   "holding": "・港府：國安罪行訂有適當的域外效力，符合國際法原則與國際慣例。\n・港府：郭鳳儀之父獲罪與是否為潛逃者親屬無關，不存在「連坐」懲罰。\n・港府：反指美方跨境擄走乃至擊殺他國領導人，才是「跨境鎮壓」。\n・CECC 報告：認為香港對海外運動者的手段構成跨國鎮壓，建議以制裁回應。",
+   "significance": "港府明確提出域外效力與親屬獲罪兩點的法律主張，可與各國政府及人權團體的批評對照。後續觀察美國國會是否依報告推動制裁或檢討香港駐美經貿辦特權。",
+   "editorNote": "本網頁助理 註：聲明內容依香港商報所載較完整版本整理，本次未能在香港政府新聞公報網站查得原文。所查版本未提及懸紅金額、註銷護照或經貿辦。前一則 CECC 報告條目刊出時港府尚未回應，本則為其後續。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "香港",
+    "美國",
+    "CECC",
+    "懸紅通緝",
+    "家屬施壓",
+    "域外效力",
+    "郭鳳儀",
+    "國家安全法",
+    "維護國家安全條例"
+   ],
+   "related": [
+    "2026-12-17-tnr-cecc-annual-report-hong-kong",
+    "2026-12-04-tnr-hk-security-bureau-absconders-disaster"
+   ],
+   "sources": [
+    {
+     "label": "香港商報刊載港府聲明",
+     "url": "https://www.hkcd.com/hkcdweb/content/2026/12/18/content_8791194.html",
+     "official": false
+    },
+    {
+     "label": "香港電台報導",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1881999-20261218.htm",
+     "official": false
+    },
+    {
+     "label": "南華早報報導（KioskNews 轉載）",
+     "url": "https://kiosknews.app/article/4abd390be3722c7b",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:15:13+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-un-experts-ghirmay-eritrea",
+   "court": "ER",
+   "kind": "國際組織",
+   "caseId": "ghirmay-eritrea-return",
+   "jurisdiction": "赤道幾內亞",
+   "outlet": "聯合國人權事務高級專員辦事處",
+   "outletCode": "OHCHR",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "聯合國與區域人權專家促赤道幾內亞停止遣返厄利垂亞難民 Ghirmay，警告其恐遭迫害、酷刑與強迫失蹤",
+   "shortTitle": "聯合國專家促停止遣返 Ghirmay",
+   "point": "專家稱 12 月 20 日遣返班機已訂，促改協助他前往願收容的第三國",
+   "titleOriginal": "Human rights experts urge Equatorial Guinea to halt imminent deportation of Eritrean Christian refugee at risk of persecution",
+   "caseRef": "",
+   "tldr": "聯合國和區域人權專家要求赤道幾內亞不要在 12 月 20 日把厄利垂亞難民 Ghirmay 送回母國。專家說，美國的移民法官早已裁定不能把他送回厄利垂亞，他回去可能遭迫害、酷刑，甚至被失蹤。",
+   "memo": "依 National Tribune 2026 年 12 月 18 日轉載之聯合國人權事務高級專員辦事處新聞稿，聯合國及區域人權專家呼籲赤道幾內亞停止將厄利垂亞基督徒難民 Filimon Ghirmay（26 歲）遣返厄利垂亞。專家指出，當事人前經美國移民法官給予免遭遣返厄利垂亞之保護，仍於 2025 年 11 月遭移送赤道幾內亞，並被任意拘禁於馬拉博一處旅館；據保安當局告知，遣返班機訂於 2026 年 12 月 20 日。專家警告其返國有遭迫害、酷刑及強迫失蹤之風險，要求暫停遣返、避免報復，並協助其前往第三國。",
+   "context": "國際特赦組織 12 月中旬已就本案發出緊急呼籲（見本站相關則）。依 Immigration Analytics，Ghirmay 為五旬節派基督徒，2021 年逃離厄利垂亞，2024 年抵達美國。\n不遣返原則禁止將人送往有遭迫害或酷刑風險的國家，經由第三國轉送亦同。",
+   "facts": [
+    "專家稱 Ghirmay 遭任意拘禁，並受不當對待、醫療不足。",
+    "專家曾於 2026 年 4 月 23 日、6 月 15 日及 8 月 31 日致函；赤道幾內亞於 5 月 18 日及 10 月 14 日回覆，轉載稿未載回覆內容。",
+    "專家稱，非洲人權和人民權利委員會於 2026 年 7 月命臨時措施，要求赤道幾內亞在案件審理期間不得強制移送聲請人，或將其送往有酷刑或不當對待風險的國家。",
+    "依 Immigration Analytics，赤道幾內亞大使館未回覆路透社的詢問。"
+   ],
+   "issues": [
+    "原移送國法官已給予免遭遣返保護時，經第三國再遣返母國是否違反不遣返原則？",
+    "非洲人權和人民權利委員會的臨時措施對赤道幾內亞有何拘束力？"
+   ],
+   "holding": "・要求赤道幾內亞暫停遣返。\n・要求避免對當事人報復。\n・要求協助其前往願意收容的第三國。\n・專家表示正與赤道幾內亞政府聯繫。",
+   "significance": "聲明在預定遣返日前兩天發布，顯示本案已由非政府組織呼籲提升至聯合國人權機制的公開干預。後續觀察 12 月 20 日遣返是否執行。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：來源未指稱厄利垂亞政府主動要求遣返；因屬將難民送回被指迫害國的情形而收錄，並歸於當事人母國厄利垂亞項下。\n本網頁助理 註：本次未能在聯合國人權辦公室網站查得原文，內容依轉載稿整理；轉載稿未列專家姓名與職務，也未說明非洲委員會的臨時措施是否直接涉及 Ghirmay。原稿發布日以轉載日期為準，故事件日期留空。",
+   "tags": [
+    "跨國鎮壓",
+    "厄利垂亞",
+    "赤道幾內亞",
+    "美國",
+    "聯合國",
+    "難民",
+    "遣返",
+    "不遣返原則",
+    "宗教自由"
+   ],
+   "related": [
+    "2026-12-15-tnr-amnesty-ghirmay-eritrea-return"
+   ],
+   "sources": [
+    {
+     "label": "聯合國專家聲明（National Tribune 轉載）",
+     "url": "https://www.nationaltribune.com.au/human-rights-experts-urge-equatorial-guinea-to-halt-imminent-deportation-of-eritrean-christian-refugee-at-risk-of-persecution",
+     "official": false
+    },
+    {
+     "label": "Immigration Analytics 分析",
+     "url": "https://immigration-analytics.com/2026/12/17/third-country-removal-eritrea-equatorial-guinea/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:15:13+08:00"
+  },
   {
    "id": "2026-12-15-tnr-mwaipaya-amin-contempt-dismissed",
    "court": "OTHER",
@@ -660,7 +862,8 @@
     "個人資料保護法"
    ],
    "related": [
-    "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf"
+    "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf",
+    "2026-12-18-tnr-bajiong-surveillance-guilty-pleas"
    ],
    "sources": [
     {
@@ -2033,7 +2236,8 @@
     "2026-11-11-tnr-tao-anti-infiltration-evil-law",
     "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf",
     "2026-11-24-tnr-mac-advisory-tnr-special-law",
-    "2026-12-02-tnr-taiwan-civic-groups-anti-infiltration-amendment"
+    "2026-12-02-tnr-taiwan-civic-groups-anti-infiltration-amendment",
+    "2026-12-18-tnr-bajiong-surveillance-guilty-pleas"
    ],
    "sources": [
     {
@@ -2097,7 +2301,8 @@
     "2026-11-05-tnr-taiwan-mac-nine-patterns",
     "2026-11-18-tnr-taiwan-moj-tnr-crime-draft-ey",
     "2026-11-26-tnr-winnie-xi-vendor-threats-indictment",
-    "2026-12-04-tnr-taiwan-pi-industry-regulation"
+    "2026-12-04-tnr-taiwan-pi-industry-regulation",
+    "2026-12-18-tnr-bajiong-surveillance-guilty-pleas"
    ],
    "sources": [
     {
@@ -10771,7 +10976,9 @@
     "軟對抗",
     "宏福苑火災"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-tnr-hk-govt-rejects-cecc-report"
+   ],
    "sources": [
     {
      "label": "中央社報導",
@@ -13240,7 +13447,8 @@
    ],
    "related": [
     "2026-12-14-tnr-cecc-china-monitor-9-taiwan",
-    "2026-12-15-tnr-carmen-lau-jod-essay"
+    "2026-12-15-tnr-carmen-lau-jod-essay",
+    "2026-12-18-tnr-hk-govt-rejects-cecc-report"
    ],
    "sources": [
     {
@@ -13631,7 +13839,9 @@
     "不遣返原則",
     "宗教自由"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-tnr-un-experts-ghirmay-eritrea"
+   ],
    "sources": [
     {
      "label": "國際特赦組織緊急行動原文（AFR 24/1777/2026）",
@@ -13827,6 +14037,16 @@
    "url": "https://www.amnestyusa.org/urgent-actions/equatorial-guinea-christian-refugee-risks-return-to-eritrea/",
    "relatedId": "2026-12-15-tnr-amnesty-ghirmay-eritrea-return",
    "caseId": "ghirmay-eritrea-return"
+  },
+  {
+   "id": "2027-01-26-cn-bajiong-surveillance-verdict",
+   "date": "2027-01-26",
+   "court": "CN",
+   "title": "徵信業者受託跟監八炯、閩南狼案一審宣判（新北地方法院）",
+   "note": "新北地方法院；日期依中央社、自由時報報導，可能變動",
+   "url": "https://www.cna.com.tw/news/asoc/202612180330.aspx",
+   "relatedId": "2026-12-18-tnr-bajiong-surveillance-guilty-pleas",
+   "caseId": "bajiong-minnan-wolf-surveillance"
   }
  ],
  "archives": [],
@@ -14011,12 +14231,12 @@
    "id": "bajiong-minnan-wolf-surveillance",
    "type": "案件",
    "court": "CN",
-   "forum": "新北地檢署",
+   "forum": "新北地方法院（新北地檢署起訴）",
    "name": "徵信業者受託跟監八炯、閩南狼案",
    "nameOriginal": "Private investigators' surveillance of Bajiong and Minnan Wolf for Shanghai public security",
    "caseRef": "",
    "summary": "新北地檢署指徵信社經理王秉宏受上海公安人員委託，派員跟拍網路人士八炯、閩南狼並蒐集其與親屬個資交付中方。",
-   "status": "2026 年 11 月 17 日以違反《個資法》起訴 3 人，主嫌求刑 3 年 6 月，待新北地院審理。"
+   "status": "2026 年 12 月 18 日新北地院開庭，3 名被告均認罪並辯論終結，定 2027 年 1 月 26 日宣判；主嫌王秉宏以 10 萬元交保並限制出境、出海。"
   },
   {
    "id": "north-macedonia-greece-iran-plot",
@@ -14203,7 +14423,7 @@
    "nameOriginal": "Filimon Ghirmay (Equatorial Guinea/Eritrea)",
    "caseRef": "",
    "summary": "厄利垂亞基督徒難民 Filimon Ghirmay 於 2025 年 11 月遭美國移送至赤道幾內亞，國際特赦組織稱其面臨被遣返厄利垂亞的風險。",
-   "status": "依國際特赦組織 2026 年 12 月中旬資料，當事人仍被拘於馬拉博，遣返據稱訂於 12 月 20 日。"
+   "status": "聯合國與區域人權專家 2026 年 12 月 18 日要求停止遣返；當事人仍被拘於馬拉博，遣返班機據稱訂於 12 月 20 日。"
   }
  ]
 }
