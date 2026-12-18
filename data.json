@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T23:00:56+08:00",
-  "lastRunLocal": "2026-12-18 23:00",
+  "lastRun": "2026-12-19T07:01:53+08:00",
+  "lastRunLocal": "2026-12-19 07:01",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 2 則：ECtHR 1、EJIL 評論 1；歐洲人權法院 12 月 17 日對俄羅斯八件衝突相關裁判（97 件申請）、Çay 訴土耳其及 Cammarata 等訴義大利案，官網頁面未能讀取，待下次補查"
+  "lastRunNote": "新增 6 則：ICJ 1、ICC 2、ECtHR 2、EJIL 評論 1；歐洲人權法院 12 月 17 日對俄羅斯八件衝突相關裁判（97 件申請）、Çay 訴土耳其及 Cammarata 等訴義大利案仍未能讀取，待下次補查"
  },
  "items": [
   {
@@ -8669,7 +8669,8 @@
     "2026-12-12-other-myanmar-icj-steering-committee",
     "2026-12-14-icj-nicaragua-germany-myanmar-departure",
     "2026-12-15-ejil-gambia-myanmar-nvc-restitution",
-    "2026-12-12-oj-gambia-myanmar-fact-finding"
+    "2026-12-12-oj-gambia-myanmar-fact-finding",
+    "2026-12-18-ejil-gambia-myanmar-nationality-law"
    ]
   },
   {
@@ -11490,7 +11491,8 @@
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-02-ejil-gambia-myanmar-reparation-observations",
     "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
-    "2026-12-15-ejil-gambia-myanmar-nvc-restitution"
+    "2026-12-15-ejil-gambia-myanmar-nvc-restitution",
+    "2026-12-18-ejil-gambia-myanmar-nationality-law"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11632,7 +11634,8 @@
    "related": [
     "2026-11-30-icc-asp25-opens",
     "2026-12-01-other-dawn-icc-referrals-trump-rubio",
-    "2026-12-07-icc-asp25-concludes-contact-group"
+    "2026-12-07-icc-asp25-concludes-contact-group",
+    "2026-12-18-icc-japan-asp-proposals-hrw"
    ],
    "addedAt": "2026-12-05T23:00:34+08:00"
   },
@@ -12024,7 +12027,8 @@
     "2026-12-04-icc-asp25-general-debate-sanctions",
     "2026-11-27-oj-asp25-guide",
     "2026-12-10-other-pillay-nobel-icc-sanctions",
-    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute",
+    "2026-12-18-icc-japan-asp-proposals-hrw"
    ],
    "addedAt": "2026-12-08T06:58:10+08:00"
   },
@@ -12790,7 +12794,8 @@
    ],
    "related": [
     "2026-12-09-icc-duterte-iglesias-ends-lerma",
-    "2026-12-11-icc-duterte-defence-opposes-late-evidence"
+    "2026-12-11-icc-duterte-defence-opposes-late-evidence",
+    "2026-12-18-icc-duterte-sitting-schedule"
    ],
    "addedAt": "2026-12-11T07:01:46+08:00"
   },
@@ -13728,7 +13733,8 @@
    "related": [
     "2026-11-05-icc-duterte-rule68-tenth-application",
     "2026-11-03-icc-duterte-rule68-3-new-requests",
-    "2026-12-15-icc-duterte-late-evidence-rejected"
+    "2026-12-15-icc-duterte-late-evidence-rejected",
+    "2026-12-18-icc-duterte-sitting-schedule"
    ]
   },
   {
@@ -14044,7 +14050,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-04-oj-gambia-myanmar-citizenship",
-    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
+    "2026-12-18-ejil-gambia-myanmar-nationality-law"
    ]
   },
   {
@@ -15459,6 +15466,399 @@
     }
    ],
    "addedAt": "2026-12-18T23:00:56+08:00"
+  },
+  {
+   "id": "2026-12-18-icc-duterte-sitting-schedule",
+   "court": "ICC",
+   "kind": "裁定",
+   "caseId": "icc-duterte",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-17",
+   "importance": 2,
+   "title": "國際刑事法院審判分庭縮減杜特蒂案庭期：1 月起原則每週開庭四天、每天兩節，但維持原定證據調查期間",
+   "shortTitle": "杜特蒂案：分庭縮減每週開庭時間",
+   "point": "每週四天、每天兩節各 1.5 小時；分庭認無新醫療證據，調整係為確保被告持續出庭",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Trial Chamber III decision on the Defence request for reconsideration of the sitting schedule",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂的律師說他在第一階段審判後身體變差，請法官減少開庭。法官認為沒有新的醫療證據，但為了讓他能繼續出庭，仍同意從明年 1 月 12 日起每週原則上只開四天、每天兩節。整體審判期程沒有改變，因此雙方必須更精簡地舉證。",
+   "memo": "國際刑事法院第三審判分庭於 2026 年 12 月 17 日就檢察官訴杜特蒂案辯方重新考量庭期之聲請作成決定，並於翌日公開遮蔽版，准予部分調整：自 2027 年 1 月 12 日續行審判起，原則上每週開庭四日、星期三不開庭，每日二節，每節一小時三十分。分庭認並無足以變更庭期之新醫療證據，惟為確保被告持續參與程序，調整每日庭期係屬適當；既定證據調查期間則予維持，並促請當事人聚焦實質爭點、精簡舉證。",
+   "context": "杜特蒂被控三項危害人類罪，涉及 85 件既遂謀殺與兩件未遂謀殺，已否認犯罪。審判於 2026 年 11 月 30 日開始，檢方第一批五名證人作證完畢後，於 12 月 10 日休庭至 2027 年 1 月 12 日（見本站前則）。\n據 Inquirer 報導，第一階段每週開庭五天，每天四節、每節一小時。",
+   "facts": [
+    "辯方於 2026 年 12 月 10 日聲請重新考量庭期，主張應顧及被告健康惡化；聲請內容未公開。",
+    "據報導，辯方希望星期三固定不開庭，讓被告休息、與家人通話並與律師會面；另請求連續開庭三週後休息一週。",
+    "檢方反對 3 月 22 日至 24 日停庭，表示不知悉被告病況有變，並主張應以羈押中心醫務官的資訊為準，而非辯方說法。",
+    "被害人共同法律代理人請求駁回，指辯方未提出醫學證據，並提議星期三照常開庭、被告可不到庭。",
+    "書記處轉交醫務官意見：醫療人員持續觀察被告，並重申協助其出庭的建議方式，具體內容遭遮蔽。"
+   ],
+   "issues": [
+    "沒有新的醫療證據時，分庭能否為確保被告持續出庭而調整庭期",
+    "被告健康、出庭權益與審判效率、被害人利益之間如何衡量"
+   ],
+   "holding": "・庭期：自 1 月 12 日起原則上每週四天，星期三不開庭，分庭得另作決定；每天上午 11 時至 12 時 30 分、下午 2 時至 3 時 30 分（海牙時間）。\n・理由：分庭認為沒有足以變更庭期的新醫療證據，但修正每日時程屬審慎之舉，有助被告持續參與。\n・維持期間：1 月 12 日至 2 月 19 日、3 月 1 日至 24 日、4 月 5 日至 30 日三個證據調查期間不變，醫務官並未建議調整；其後期間另定。\n・對當事人的要求：新時程減少了可用的舉證時間，分庭強烈促請各方聚焦真正爭點。檢方應於 12 月 18 日前提出 1 月證人的更新時程；各方並應重新檢視哪些證人可改依規則第 68 條提出先前證詞，並就無爭執事實達成合意。\n・據 GMA 列出的 1 月庭期：12 日至 15 日、18 日、20 日至 22 日、25 日至 29 日（27 日除外）。",
+   "significance": "審判將於 2027 年 1 月 12 日續行。分庭同時要求增加使用先前錄製證詞與合意事實，以彌補減少的庭期。",
+   "editorNote": "本網頁助理 註：本則依 GMA News 與 Inquirer 報導撰寫，未能取得決定原文，報導亦未附文件編號。兩家報導有出入：一、GMA 稱決定日期為 12 月 17 日、18 日公開遮蔽版，Inquirer 僅稱 12 月 18 日發布；二、GMA 稱休息一週的請求遭駁回，Inquirer 則稱獲准。GMA 引述分庭維持原證據調查期間的文字，且兩家所列期間相同，本則依 GMA 敘述，仍待原文確認。GMA 所列 1 月 13 日及 20 日均為星期三，因該兩週另有一日不開庭。\n以下為本網頁助理補充，非來源內容：依報導數字計算，每週開庭時間約由 20 小時減為 12 小時。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "掃毒戰爭",
+    "審判程序",
+    "規則第68條",
+    "被告健康"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "GMA News 報導：庭期修正",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/",
+     "official": false
+    },
+    {
+     "label": "Inquirer 報導：縮減開庭日數與節數",
+     "url": "https://globalnation.inquirer.net/353161/icc-reduces-rodrigo-duterte-trial-days-sessions",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-10-icc-duterte-go-recess",
+    "2026-12-15-icc-duterte-p0019-p0025-admitted"
+   ],
+   "addedAt": "2026-12-19T07:01:53+08:00"
+  },
+  {
+   "id": "2026-12-15-ecthr-georgia-2008-war-individual-cases",
+   "court": "ECtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 3,
+   "title": "歐洲人權法院就 2008 年俄喬戰爭及占領地區作成多件個人申訴判決，命俄羅斯賠償 510 名被害人約 650 萬歐元；另認定喬治亞就阿布哈茲財產案未違約",
+   "shortTitle": "2008 年戰爭被害人訴俄羅斯案勝訴",
+   "point": "四件判決涵蓋 87 件申請、510 人，共判賠約 650 萬歐元；俄羅斯對南奧塞提有有效控制",
+   "titleOriginal": "Bugianishvili and Others v. Russia; Chovelidze and Others v. Russia; Bortsvadze and Others v. Russia; Mekarishvili and Others v. Russia; Kikabidze and Others v. Georgia and Russia",
+   "caseRef": "",
+   "tldr": "2008 年俄羅斯與喬治亞開戰後，許多喬治亞人回不了家、被關押，或農地被鐵絲網隔開。歐洲人權法院判決俄羅斯要負責，賠償 510 人共約 650 萬歐元。另一件阿布哈茲居民失去房產的案件，也判俄羅斯違約，喬治亞則沒有責任。不過俄羅斯已退出公約體系，實際拿到錢的機會不高。",
+   "memo": "歐洲人權法院於 2026 年 12 月 15 日就 Bugianishvili 等人、Chovelidze 等人、Bortsvadze 等人及 Mekarishvili 等人訴俄羅斯四案作成判決，認定俄羅斯於 2008 年敵對行動結束後對南奧塞提具有有效控制，應就流離失所者不得返家、平民遭任意拘禁及不人道待遇、未有效調查死傷，以及設置圍籬阻隔農地等情事負責，合計命其賠償 510 名被害人約 650 萬歐元。法院同日另於 Kikabidze 等人訴喬治亞及俄羅斯案認定俄羅斯侵害阿布哈茲流離失所者之財產權及住居受尊重權，喬治亞則未違反公約。",
+   "context": "歐洲人權法院先前已在國家間案件喬治亞訴俄羅斯（二）處理 2008 年戰爭，在喬治亞訴俄羅斯（四）處理其後的持續占領與邊界化措施。本次為同一背景下的個人申訴；據報導，賠償僅涵蓋先前國家間案件尚未填補的損害。\n俄羅斯於 2022 年 9 月 16 日起不再是歐洲人權公約締約國，但法院對此前發生的違反行為仍有管轄權。",
+   "facts": [
+    "Bugianishvili 案：喬治亞族居民遭俄羅斯與南奧塞提事實上當局阻止返回村莊，無法使用住家與財產；許多原申請人已過世，由繼承人承受。",
+    "Bortsvadze 案：平民在茨欣瓦利遭任意拘禁，並受不人道及有辱人格的待遇。",
+    "Chovelidze 案：俄羅斯未適當調查軍事行動造成的死傷。",
+    "Mekarishvili 案：Dvani 與 Atotsi 兩村農民，因占領線架設鐵絲網而失去農地。",
+    "Kikabidze 案：三名 1992 年阿布哈茲戰爭後流離失所者，分別失去在加格拉的房屋（2004 年遭強制驅離並拆除）及在蘇呼米的兩間公寓。"
+   ],
+   "issues": [
+    "俄羅斯對南奧塞提與阿布哈茲是否具有有效控制，因而負公約責任",
+    "不得返家、農地遭阻隔，是否侵害財產權（第一議定書第 1 條）、住居受尊重權（第 8 條）及遷徙自由",
+    "戰時拘禁與未調查死傷的責任",
+    "喬治亞對其無法控制的領土，是否已履行積極義務"
+   ],
+   "holding": "・有效控制：法院重申先前見解，認定 2008 年 8 月敵對行動結束後，俄羅斯對南奧塞提具有有效控制。\n・Bugianishvili 案：侵害財產、住居受尊重及遷徙自由；每名申請人或每戶 10,000 歐元。\n・Bortsvadze 案：不人道及有辱人格待遇、任意拘禁；每人 16,500 歐元。\n・Chovelidze 案：未適當調查死傷；每人 20,000 歐元。\n・Mekarishvili 案：侵害財產權，Dvani 居民另侵害遷徙自由；每人 7,450 至 10,000 歐元。\n・四案合計 87 件申請、510 名被害人，共 6,500,650 歐元。\n・Kikabidze 案：法院認為武裝衝突與逃難情形下，不能要求提出完整產權檔案。俄羅斯違反第一議定書第 1 條與第 8 條，判賠含費用共約 10.3 萬歐元；喬治亞因無法實際控制該地，且已採取合理措施，未違反公約。",
+   "significance": "判決把國家間案件已建立的有效控制認定，落實為個別被害人的具體賠償。據代理 270 人的喬治亞青年律師協會表示，截至 2026 年 11 月 1 日，俄羅斯積欠歐洲人權法院判決的賠償已逾 35 億歐元；該會主張設立特別補償基金，並由俄羅斯資產支應。報導指俄方先前已表示不會履行，執行前景不明。",
+   "editorNote": "本網頁助理 註：本則依 JAMnews、DFWatch、Caucasian Knot 及 EADaily 報導撰寫，未能讀取判決原文與法院新聞稿；申請案號、表決票數及四案所涉條號均未見報導，「任意拘禁」等用語係依報導所述權利名稱。EADaily 為俄羅斯媒體，本則僅採其與他家一致的數字。Kikabidze 案案名，JAMnews 作「訴喬治亞及俄羅斯」，Caucasian Knot 作「訴俄羅斯及喬治亞」。\n以下為本網頁助理補充，非來源內容：「影響」首句為本網頁助理的歸納。",
+   "tags": [
+    "歐洲人權法院",
+    "俄羅斯",
+    "喬治亞",
+    "南奧塞提",
+    "阿布哈茲",
+    "有效控制",
+    "域外管轄",
+    "財產權",
+    "第8條",
+    "賠償",
+    "流離失所者",
+    "2008年俄喬戰爭"
+   ],
+   "sources": [
+    {
+     "label": "JAMnews 報導：四組案件與 Kikabidze 案",
+     "url": "https://jam-news.net/european-court-holds-russia-responsible-in-cases-concerning-2008-war-and-occupation-of-georgian-territories/",
+     "official": false
+    },
+    {
+     "label": "DFWatch 報導：判賠 650 萬歐元",
+     "url": "https://dfwatch.net/european-human-rights-court-orders-russia-to-pay-e6-5-million-to-victims-of-georgia-conflict-68102/",
+     "official": false
+    },
+    {
+     "label": "Caucasian Knot 報導：阿布哈茲財產案",
+     "url": "https://www.eng.kavkaz-uzel.eu/articles/81007",
+     "official": false
+    },
+    {
+     "label": "Civil.ge 報導（未能讀取）",
+     "url": "https://civil.ge/archives/764227",
+     "official": false
+    },
+    {
+     "label": "EADaily 報導（俄文）",
+     "url": "https://eadaily.com/ru/news/2026/12/17/espch-prisudil-rossii-6-5-mln-evro-po-delam-o-voyne-2008-goda",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:01:53+08:00"
+  },
+  {
+   "id": "2026-12-15-ecthr-aliyev-azerbaijan-article-18",
+   "court": "ECtHR",
+   "kind": "判決",
+   "caseId": "",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "title": "歐洲人權法院判決亞塞拜然對人權律師 Intigam Aliyev 的刑事追訴欠缺公平審判，真正目的是讓其噤聲，違反公約第 6 條及第 18 條",
+   "shortTitle": "亞塞拜然追訴人權律師遭判違約",
+   "point": "定罪依據極可疑的證據，追訴真意在報復其人權工作；應付約 2.7 萬歐元",
+   "titleOriginal": "Aliyev v. Azerbaijan",
+   "caseRef": "",
+   "tldr": "亞塞拜然人權律師 Aliyev 因非政府組織財務問題被判刑七年半，後來改為緩刑。歐洲人權法院認為，當地法院靠很可疑的證據定罪，又沒好好回應辯方主張；整件追訴其實是為了懲罰他、讓他閉嘴。亞塞拜然應付給他約 2.7 萬歐元。",
+   "memo": "歐洲人權法院於 2026 年 12 月 15 日就人權律師 Intigam Aliyev 訴亞塞拜然案作成判決，認定國內法院依據極為可疑且未經適當查驗之證據定罪，並一再未附充分理由即排斥辯方主張及證據，違反歐洲人權公約第 6 條第 1 項；另認定追訴之真正目的在於使申訴人噤聲並懲罰其人權工作，違反第 18 條。法院命亞塞拜然給付非財產上損害 12,000 歐元及費用 14,842 歐元。",
+   "context": "Aliyev 主持一個法律推廣團體，長期代理案件至歐洲人權法院。法院曾於 2018 年 9 月 20 日就其審前羈押、住所與辦公室搜索及財物扣押作成判決，判賠 20,000 歐元。本次處理的是其後的刑事審判與定罪。\n公約第 18 條禁止締約國為公約所定以外的目的限制權利。",
+   "facts": [
+    "2014 年 5 月，亞塞拜然檢察機關就非政府組織財務展開刑事調查。",
+    "2014 年 8 月，Aliyev 被控非法營業、逃稅及濫用職權，其後追加侵占與偽造文書等罪名。",
+    "2015 年 4 月 22 日，巴庫重罪法院就全部罪名定罪，處有期徒刑七年六月。",
+    "辯方主張該組織非營利、補助契約已登記或送請司法部登記，國內法院駁回其多數聲請，包括筆跡鑑定。",
+    "2016 年 3 月 28 日，最高法院改為緩刑，Aliyev 獲釋，始終未認罪。"
+   ],
+   "issues": [
+    "國內法院採證與說理是否符合公平審判（第 6 條第 1 項）",
+    "刑事追訴是否出於公約未容許的隱藏目的（第 18 條）"
+   ],
+   "holding": "・第 6 條第 1 項：定罪建立在極可疑且未妥善查驗的證據上，辯方主張與資料一再遭無充分理由排斥，審判不公平。\n・第 18 條：追訴與限制的真正目的，在於使申訴人噤聲、懲罰其人權工作並使其停止活動。\n・賠償：非財產上損害 12,000 歐元、費用 14,842 歐元，合計約 2.7 萬歐元。",
+   "significance": "據 Caucasian Knot 引述一名不具名的巴庫律師，判決形同為 Aliyev 平反，亞塞拜然法院應撤銷定罪；但該國履行歐洲人權法院判決的情況不佳，能否執行仍有疑問。",
+   "editorNote": "本網頁助理 註：本則主要依 Caucasian Knot 報導（機器翻譯之英文版）撰寫；EU Law Live 的標題亦指法院認定審判不公及報復目的，但內文未能讀取。未能取得判決原文，申請案號、表決票數及是否另有其他申訴事項均無法確認。\n以下為本網頁助理補充，非來源內容：「背景」中 Aliyev 長期代理案件至歐洲人權法院，以及公約第 18 條的說明，為一般背景知識。",
+   "tags": [
+    "歐洲人權法院",
+    "亞塞拜然",
+    "第6條",
+    "第18條",
+    "公平審判",
+    "人權捍衛者",
+    "律師"
+   ],
+   "sources": [
+    {
+     "label": "Caucasian Knot 報導",
+     "url": "https://www.eng.kavkaz-uzel.eu/articles/81013",
+     "official": false
+    },
+    {
+     "label": "EU Law Live 報導（內文未能讀取）",
+     "url": "https://eulawlive.com/aliyev-v-azerbaijan-ecthr-finds-unfair-trial-and-retaliatory-purpose-in-prosecution-of-azerbaijani-human-rights-lawyer/",
+     "official": false
+    },
+    {
+     "label": "歐洲人權法院新聞稿：2018 年 Aliyev 案羈押判決（PDF）",
+     "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?filename=Judgment+Aliyev+v.+Azerbaijan+-+detention+of+human+rights+lawyer.pdf&id=003-6195071-8038631&library=ECHR",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-19T07:01:53+08:00"
+  },
+  {
+   "id": "2026-12-13-icj-guyana-venezuela-ruling-expected",
+   "court": "ICJ",
+   "kind": "程序進展",
+   "caseId": "guyana-v-venezuela",
+   "date": "2026-12-13",
+   "eventDate": "",
+   "importance": 2,
+   "title": "圭亞那總統表示預期國際法院於 2027 年初就與委內瑞拉的埃塞奎博領土案宣判，法院尚未公布日期",
+   "shortTitle": "圭亞那預期明年初宣判埃塞奎博案",
+   "point": "實體言詞辯論 5 月已終結；委內瑞拉仍不承認法院管轄，主張應直接談判",
+   "titleOriginal": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
+   "caseRef": "General List No. 171",
+   "tldr": "圭亞那和委內瑞拉爭執埃塞奎博地區，面積約占圭亞那國土三分之二。圭亞那總統說，國際法院可能在明年初判決，希望兩國都尊重結果。委內瑞拉則仍不承認法院有權審理。法院自己還沒有公布宣判日。",
+   "memo": "據 2026 年 12 月 13 日報導，圭亞那總統 Irfaan Ali 於記者會表示，預期國際法院將於 2027 年初就 1899 年 10 月 3 日仲裁判斷（圭亞那訴委內瑞拉）案作成實體判決，惟尚未獲告知確切日期，並呼籲兩造尊重判決結果。該案實體言詞辯論已於 2026 年 5 月 4 日至 11 日舉行完畢，現由法院評議中。委內瑞拉仍否認法院管轄，主張依 1966 年日內瓦協定應由兩國直接談判解決。",
+   "context": "埃塞奎博地區約 61,600 平方英里，約占圭亞那領土三分之二。1899 年仲裁判斷劃定兩地疆界，委內瑞拉於 1962 年主張該判斷無效。爭端其後依 1966 年日內瓦協定處理，並由聯合國秘書長選擇交由國際法院解決。\n圭亞那於 2018 年 3 月 29 日起訴，請求確認仲裁判斷有效。法院於 2020 年 12 月 18 日就管轄權作成判決，2023 年 4 月 6 日就委內瑞拉的先決性抗辯作成判決，同年 12 月 1 日規定臨時措施，並於 2025 年 5 月 1 日就圭亞那變更臨時措施的請求作成命令。",
+   "facts": [
+    "兩造書狀：圭亞那於 2022 年 3 月提出訴狀、2024 年 12 月提出答辯書；委內瑞拉於 2024 年 4 月提出辯訴狀、2025 年 8 月提出再答辯書。",
+    "實體言詞辯論於 2026 年 5 月 4 日至 11 日在和平宮舉行。",
+    "Ali 總統表示未獲告知確切時間，但預期新年初即有判決；無論結果如何，雙方都應尊重。",
+    "委內瑞拉代理總統 Delcy Rodríguez 主張，日內瓦協定要求直接談判，而非司法解決。"
+   ],
+   "issues": [
+    "1899 年 10 月 3 日仲裁判斷是否有效",
+    "圭亞那與委內瑞拉之間陸地疆界的確定"
+   ],
+   "holding": "本則為當事國對宣判時程的表態，法院尚未作成判決，也未公布宣判日期。國際法院網站的待決案件頁面將本案列為審理或評議中。\nAli 總統並指出，海域邊界屬另一問題，有待處理；圭亞那的主權不容談判，但願就共同利益持續往來。",
+   "significance": "判決將決定圭亞那約三分之二領土的歸屬爭議；委內瑞拉不承認管轄，判決後的履行將是下一個焦點。",
+   "editorNote": "本網頁助理 註：「2027 年初」為圭亞那總統的預期，非法院公告；報導未載明記者會日期。本案發生於本站涵蓋期間之前，因預期近期宣判而開始追蹤，程序經過依國際法院案件頁面整理。\n以下為本網頁助理補充，非來源內容：「影響」一段為本網頁助理的說明。",
+   "tags": [
+    "國際法院",
+    "圭亞那",
+    "委內瑞拉",
+    "領土主權",
+    "仲裁判斷效力",
+    "埃塞奎博",
+    "日內瓦協定",
+    "判決履行"
+   ],
+   "sources": [
+    {
+     "label": "國際法院本案案件頁面",
+     "url": "https://www.icj-cij.org/case/171",
+     "official": true
+    },
+    {
+     "label": "國際法院新聞稿：實體言詞辯論終結（2026-05-11，PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/171/171-20260511-pre-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "國際法院待決案件清單",
+     "url": "https://www.icj-cij.org/pending-cases",
+     "official": true
+    },
+    {
+     "label": "Caribbean National Weekly 報導",
+     "url": "https://caribbeannationalweekly.com/posts/guyana-expects-early-2027-icj-ruling-on-essequibo-border-dispute",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:01:53+08:00"
+  },
+  {
+   "id": "2026-12-18-icc-japan-asp-proposals-hrw",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "icc-governance",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "title": "人權觀察批評日本在締約國大會提議檢討檢察官辦公室權限並釐清元首追訴規定，恐削弱國際刑事法院獨立性",
+   "shortTitle": "人權觀察批評日本對 ICC 的改革提議",
+   "point": "日本主張檢討檢察官辦公室架構與權限，並釐清元首追訴與締約國逮捕義務",
+   "titleOriginal": "Japan Should Uphold, Not Undermine, ICC’s Independence",
+   "caseRef": "",
+   "tldr": "日本一向支持國際刑事法院，也提前繳納年費，現任院長還是日本人。但人權觀察指出，日本在 12 月初的締約國大會上，要求檢討檢察官辦公室的權限，也想釐清追訴國家元首的規則。該組織擔心，在美國施壓的此刻，重談這些問題會傷害法院獨立。",
+   "memo": "人權觀察於 2026 年 12 月 18 日發文，批評日本於國際刑事法院締約國大會第 25 屆會議提出之主張。據該組織所述，日本要求檢討檢察官辦公室之架構與權限及情勢之優先順序，並認有必要釐清羅馬規約關於追訴具官方身分者（尤其國家元首）及締約國逮捕義務之規定，且主張規約與其他國際法淵源之關係應審慎處理。人權觀察認為上開問題已由法院判例或 2020 年獨立專家檢討處理，重啟討論恐損及法院獨立。",
+   "context": "締約國大會第 25 屆會議於 2026 年 11 月 30 日至 12 月 7 日在海牙舉行，締約國重申支持法院並譴責美國制裁；受制裁者包括日本籍院長赤根智子。大會決議設立聯絡小組，與非締約國對話（見本站前則）。",
+   "facts": [
+    "日本表示堅定支持法院，並提前繳納年度分攤款。",
+    "日本提議檢討檢察官辦公室的架構與權限，並排定處理情勢的優先順序。",
+    "日本認為，追訴具官方身分者（尤其國家元首）的規定及締約國的逮捕義務需要釐清。",
+    "日本表示，就締約國與非締約國而言，羅馬規約與其他國際法淵源的關係應審慎處理。",
+    "8 月以來，日本逾 17.6 萬人連署，要求政府反對美國制裁赤根院長。"
+   ],
+   "issues": [
+    "締約國檢討檢察官辦公室權限與情勢優先順序，是否影響檢察官獨立",
+    "國家元首等官方身分者的追訴，以及締約國的逮捕義務",
+    "法院對非締約國國民在締約國領域內犯罪的管轄權"
+   ],
+   "holding": "人權觀察的主張：\n・檢察官辦公室的架構與優先順序，已由獨立專家於 2020 年檢討並經締約國討論，重提恐干預檢察官獨立。\n・官方身分與逮捕義務問題，法院判例已有定論，重啟討論可能掏空法院職權。\n・法院可追訴非締約國國民在締約國領域內的犯罪，這一點明確，不應成為談判標的。\n・在美國施壓之際，日本應捍衛法院，避免削弱其獨立性。",
+   "significance": "日本的發言顯示，部分支持法院的締約國也希望重新討論檢察官權限、元首豁免及非締約國國民管轄等問題；後續可觀察聯絡小組的對話是否觸及這些議題。",
+   "editorNote": "本網頁助理 註：日本的主張均依人權觀察轉述，本網頁助理未能開啟日本在大會一般辯論的發言原文核對，確切措辭以原文為準；從發言檔名推測，發言日為 12 月 2 日。人權觀察為倡議組織，其評論代表該組織立場。\n以下為本網頁助理補充，非來源內容：「影響」一段為本網頁助理的推論。",
+   "tags": [
+    "國際刑事法院",
+    "締約國大會",
+    "日本",
+    "檢察官",
+    "司法獨立",
+    "官方身分豁免",
+    "非締約國",
+    "美國制裁",
+    "國際合作"
+   ],
+   "sources": [
+    {
+     "label": "日本於締約國大會一般辯論之發言（PDF，未能讀取）",
+     "url": "https://asp.icc-cpi.int/sites/default/files/asp_docs/ASP25-GD-JPN-2-12-ENG.pdf",
+     "official": true
+    },
+    {
+     "label": "人權觀察評論",
+     "url": "https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-12-04-icc-asp25-general-debate-sanctions",
+    "2026-12-07-icc-asp25-concludes-contact-group"
+   ],
+   "addedAt": "2026-12-19T07:01:53+08:00"
+  },
+  {
+   "id": "2026-12-18-ejil-gambia-myanmar-nationality-law",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Fernando López Rangel（里約熱內盧州立大學博士生、律師暨研究者）",
+   "title": "作者認為：緬甸案判決首度認定一國國籍制度具歧視性並據以推論種族滅絕意圖，卻未指明緬甸應如何修改國籍法",
+   "shortTitle": "緬甸案判決對歧視性國籍法的認定",
+   "point": "作者認為法院把國籍歧視連結到種族滅絕意圖，救濟卻留待緬甸自行選擇方式",
+   "titleOriginal": "The Gambia v. Myanmar: the ICJ’s Finding on Discriminatory Nationality Law",
+   "caseRef": "General List No. 178",
+   "tldr": "各國通常可以自己決定誰是國民。作者指出，國際法院在緬甸案中認定，緬甸的國籍制度從設計到執行都歧視羅興亞人，也是判斷種族滅絕意圖的重要依據。但法院沒有要求緬甸給予完整公民身分，只要求不得歧視，具體怎麼改仍由緬甸決定。",
+   "memo": "Fernando López Rangel 於 EJIL:Talk! 撰文指出，國際法院甘比亞訴緬甸案實體判決認定緬甸國籍制度於設計及執行上均具歧視性，並將否定公民身分視為歧視與脆弱處境整體模式之核心，據以作為認定種族滅絕意圖之相關因素，為法院首度為此類認定。惟法院認命給予完整平等公民身分已逾適當之不重犯保證，將具體方式留由緬甸選擇；作者認為判決就國籍法應如何修正及第三國責任均未交代，Brant 法官與 Pillay 專案法官之共同聲明僅填補部分缺口。",
+   "context": "緬甸 1982 年國籍法區分完整、準及歸化三種公民，完整公民身分以政府認定的原住族群為準。作者指出，語言與查驗要求使羅興亞人即使能證明資格，仍被排除在外，近 200 萬人因此沒有國籍。\n緬甸在先決性抗辯階段曾主張孟加拉才是受害國，甘比亞沒有原告地位；法院於 2022 年以種族滅絕公約的對世性義務（對所有締約國）駁回。本站 12 月 4 日已收錄 Opinio Juris 就同一問題的評論。",
+   "facts": [
+    "羅興亞人被排除於 2014 年與 2024 年人口普查及 2015 年選舉之外。",
+    "聯合國人權委員會自 1993 年起即有決議關切；聯合國大會 2024 年決議要求檢討 1982 年國籍法。",
+    "甘比亞請求命緬甸給予羅興亞人完整且平等的公民身分，法院未准。"
+   ],
+   "issues": [
+    "國籍賦予屬國家權限，國際法（包括禁止種族歧視）能設下何種限制",
+    "歧視性國籍制度能否作為推論種族滅絕特定意圖的依據",
+    "不重犯保證能否包括修改國籍法或給予公民身分"
+   ],
+   "holding": "・原告地位：請求權基礎是對所有締約國的義務，不是外交保護，因此被害人具有被告國國籍或無國籍，都不妨礙起訴。\n・歧視認定：作者引判決第 137 至 142 段及第 400 段，認為法院認定公民身分的取得方式具種族歧視，侵蝕羅興亞人的政治與公民權利。\n・與種族滅絕的關係：第 603 段將否定公民身分視為歧視整體模式的核心，並與種族滅絕意圖相關；第 353 段則提到國籍限制妨礙其謀生。\n・救濟：法院認為命給予完整公民身分超出適當的不重犯保證，其他方式應由緬甸選擇（第 603、604 段）；但在恢復原狀與不重犯保證中，納入取得國籍不受歧視（第 615、616、646 段）。\n・共同聲明：Brant 法官與 Pillay 專案法官認為，平等取得國籍是享有公約保護的基石，應列為首要的不重犯保證，多數意見未寫入主文是一項缺漏。\n・作者批評：法院已指出剝奪國籍是種族滅絕的背景，卻未命具體措施，也未說明對羅興亞人國籍狀態及第三國責任的影響。",
+   "significance": "作者認為判決是國籍法的實質發展，並提出五項待解問題：國籍事項上的不重犯保證、認定國籍制度具歧視性的標準、「完整且平等取得公民身分」的內涵、第三國義務，以及諾特鮑姆案「真實聯繫」標準與本案的關係。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：判決與共同聲明的段次均依作者引述，未逐一核對原文。Opinio Juris 12 月 4 日的評論對同一判決有不同側重，強調法院未將剝奪國籍認定為公約第 2 條 c 款的獨立行為，可一併參閱。",
+   "tags": [
+    "國籍",
+    "無國籍",
+    "種族滅絕公約",
+    "種族滅絕意圖",
+    "種族歧視",
+    "不重犯保證",
+    "對世義務",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-the-icjs-finding-on-discriminatory-nationality-law/",
+     "official": false
+    },
+    {
+     "label": "Brant、Pillay 法官共同聲明（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-10-en.pdf",
+     "official": true
+    },
+    {
+     "label": "聯合國大會第 79/182 號決議",
+     "url": "https://docs.un.org/en/A/RES/79/182",
+     "official": true
+    }
+   ],
+   "related": [
+    "2026-12-04-oj-gambia-myanmar-citizenship",
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-15-ejil-gambia-myanmar-nvc-restitution"
+   ],
+   "addedAt": "2026-12-19T07:01:53+08:00"
   }
  ],
  "agenda": [
@@ -15741,9 +16141,9 @@
    "date": "2027-01-12",
    "court": "ICC",
    "title": "杜特蒂案審判休庭後續行",
-   "note": "海牙國際刑事法院第三審判分庭；檢方下一批證人。",
+   "note": "海牙國際刑事法院第三審判分庭；當地時間 11:00–12:30、14:00–15:30。本期至 2 月 19 日，原則上每週四天；檢方下一批證人。",
    "url": "https://www.icc-cpi.int/philippines/duterte",
-   "relatedId": "2026-12-10-icc-duterte-go-recess",
+   "relatedId": "2026-12-18-icc-duterte-sitting-schedule",
    "caseId": "icc-duterte"
   },
   {
@@ -15895,6 +16295,26 @@
    "url": "https://www.icc-cpi.int/news/said-case-trial-chamber-vi-deliver-sentence-20-january-2027",
    "relatedId": "2026-12-18-icc-said-sentence-date",
    "caseId": "icc-said"
+  },
+  {
+   "id": "tbd-icj-guyana-venezuela-judgment",
+   "date": "",
+   "court": "ICJ",
+   "title": "圭亞那訴委內瑞拉（1899 年仲裁判斷案）：實體判決",
+   "note": "宣判日期尚未公布；圭亞那總統預期於 2027 年初。",
+   "url": "https://www.icj-cij.org/case/171",
+   "relatedId": "2026-12-13-icj-guyana-venezuela-ruling-expected",
+   "caseId": "guyana-v-venezuela"
+  },
+  {
+   "id": "2027-03-01-icc-duterte-second-block",
+   "date": "2027-03-01",
+   "court": "ICC",
+   "title": "杜特蒂案：3 月證據調查期間開始（至 3 月 24 日）",
+   "note": "第三審判分庭；其後期間為 4 月 5 日至 30 日。依媒體報導。",
+   "url": "https://www.icc-cpi.int/philippines/duterte",
+   "relatedId": "2026-12-18-icc-duterte-sitting-schedule",
+   "caseId": "icc-duterte"
   }
  ],
  "archives": [],
@@ -15985,7 +16405,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "檢方第一批五名證人已作證完畢；審判分庭於 2026 年 12 月 14 日駁回檢方逾期追加 10 項證據，並初步准用兩名證人先前證詞，審判將於 2027 年 1 月 12 日續行。"
+   "status": "檢方第一批五名證人已作證完畢；審判分庭於 2026 年 12 月 17 日決定自 2027 年 1 月 12 日續行審判起，原則上每週開庭四天、每天兩節。"
   },
   {
    "id": "icc-afghanistan",
@@ -16239,6 +16659,17 @@
    "caseRef": "ICC-01/14-01/21",
    "summary": "國際刑事法院審理前塞雷卡指揮官賽義德 2013 年在班基 OCRB 拘留所對平民所犯危害人類罪的案件。",
    "status": "第六審判分庭已於 2026 年 9 月 23 日認定四項危害人類罪成立，將於 2027 年 1 月 20 日宣告刑度。"
+  },
+  {
+   "id": "guyana-v-venezuela",
+   "type": "案件",
+   "court": "ICJ",
+   "forum": "國際法院",
+   "name": "圭亞那訴委內瑞拉（1899 年仲裁判斷案）",
+   "nameOriginal": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
+   "caseRef": "General List No. 171",
+   "summary": "圭亞那請求國際法院確認 1899 年劃定其與委內瑞拉疆界之仲裁判斷有效；委內瑞拉主張該判斷無效，爭議涉及埃塞奎博地區主權。",
+   "status": "實體言詞辯論已於 2026 年 5 月 11 日終結，法院評議中；圭亞那預期 2027 年初宣判，法院尚未公布日期。"
   }
  ]
 }
