@@ -1,13 +1,425 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T23:03:42+08:00",
-  "lastRunLocal": "2026-12-18 23:03",
+  "lastRun": "2026-12-19T07:04:03+08:00",
+  "lastRunLocal": "2026-12-19 07:04",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 6 則：商務仲裁 2（法院裁判 1、機構 1）、投資仲裁 4（仲裁判斷 2、案件動態 2）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 7 則：商務仲裁 1（評論 1）、投資仲裁 6（程序決定 1、案件動態 1、條約動態 1、評論 3）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
+  {
+   "id": "2026-12-18-arb-kab-downer-hybrid-clause",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "澳洲",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Michael Neumeier、Dominic Carlsen（為 ACICA 45 撰文）",
+   "title": "由甲機構管理、適用乙機構規則的混合仲裁條款有效嗎？作者評析澳洲維多利亞最高法院 Downer 案",
+   "shortTitle": "混合仲裁條款有效嗎？澳洲法院說可以",
+   "point": "作者指出法院尊重當事人選擇，但 ICC 仲裁院專屬職能形成的缺口仍須自行補足",
+   "titleOriginal": "Walking and Chewing Gum: The Downer Approach to Hybrid Arbitration Agreements（評 Downer Utilities Australia Pty Ltd v Murra Warra Asset Co Pty Ltd [2026] VSC 48）",
+   "caseRef": "[2026] VSC 48",
+   "tldr": "一份風場工程契約約定，仲裁由澳洲的 Resolution Institute 辦理，但適用 ICC 仲裁規則。雙方一天之內各自向不同機構提起仲裁。法院認為這種「混合」約定有效，向 Resolution Institute 提起的仲裁算數。作者提醒，有效不代表好用，擬約時最好讓機構與規則一致。",
+   "memo": "Michael Neumeier 與 Dominic Carlsen 於 Kluwer Arbitration Blog 撰文，評析澳洲維多利亞最高法院 2026 年 2 月 Downer Utilities Australia Pty Ltd v Murra Warra Asset Co Pty Ltd 案（[2026] VSC 48）。法院認定約定由 Resolution Institute 依 ICC 仲裁規則進行仲裁之條款，係當事人有意採行之混合約定，ICC 仲裁規則第 1 條第 2 項不妨礙其效力，並宣告向 Resolution Institute 提起之仲裁已合法開始。作者認為該判決肯定當事人自主，惟不宜解為鼓勵採用混合條款；擬約時應使規則與管理機構一致，或明定程序缺口之填補方式。",
+   "context": "爭議源自 2018 年 Murra Warra 風場第一期的設計、採購與施工（EPC）契約。業主為 Murra Warra Asset Co（文中稱 Squadron），承攬人為 Downer 與 Senvion（後者已進入破產管理程序，並表示不再履約），工程於 2020 年年中完成。\n仲裁條款約定仲裁由 Resolution Institute 依 ICC 仲裁規則進行。ICC 仲裁規則第 1 條第 2 項則規定，ICC 仲裁院是唯一有權管理依該規則所進行仲裁的機構。",
+   "facts": [
+    "雙方在 24 小時內先後提起仲裁：業主向 Resolution Institute 提出，Downer 向 ICC 提出。",
+    "Downer 主張業主的仲裁未合法開始，因為聲請書沒有送交 ICC 秘書處；並主張條款中的 Resolution Institute 只負責選任仲裁人，否則該部分應予分離。",
+    "維多利亞最高法院 Croft 法官於 2026 年 2 月作成判決。作者表示，據其所知，這是澳洲法院首件處理混合仲裁條款的裁判。"
+   ],
+   "issues": [
+    "約定由甲機構管理、適用乙機構規則的仲裁條款應如何解釋，是否有效。",
+    "ICC 仲裁規則第 1 條第 2 項是否禁止當事人採用混合程序。"
+   ],
+   "holding": "・法院先以一般契約解釋方法探求當事人客觀表現的意思，認為條文文義清楚：由 Resolution Institute 管理，並採用 ICC 規則中無須 ICC 介入也能運作的部分。\n・當事人都是有專業顧問的商業主體，應知道 Resolution Institute 無法提供 ICC 的全部職能。若解為僅負責選任，等於改寫契約。\n・仲裁規則與機構管理可以分開。第 1 條第 2 項不妨礙當事人另行約定混合程序。\n・作者指出，實際運作會留下缺口：合併仲裁、對管轄異議的初步審查、緊急仲裁人、仲裁人迴避、預付費用、費用核定、審理範圍書與判斷核閱，原本都由 ICC 仲裁院或其規則機制處理。仲裁庭或可運用程序管理權補足，但受仲裁地法限制。",
+   "significance": "作者結論是，Downer 案強烈肯定當事人自主與使條款可行的解釋，但不是對混合條款的推薦。擬約者應讓規則與管理機構一致；若確有理由採混合條款，應寫明哪些機構職能由誰承擔。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依部落格文章撰寫，尚未取得判決原文；文章稱爭議細節在判決中已遮蔽，並未說明作者所屬事務所。本案判決於 2026 年 2 月作成，早於本站收錄期間，本則係以評論文章收錄；當事人及工程均在澳洲境內，涉及的混合條款問題於國際仲裁同樣會發生。",
+   "tags": [
+    "仲裁協議",
+    "混合仲裁條款",
+    "ICC",
+    "ICC仲裁規則",
+    "Resolution Institute",
+    "澳洲",
+    "契約解釋"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 原文",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/walking-and-chewing-gum-the-downer-approach-to-hybrid-arbitration-agreements/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-almaden-v-mexico-amicus-rejected",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "caseId": "almaden-v-mexico",
+   "jurisdiction": "",
+   "outlet": "ICSID",
+   "outletCode": "ICSID",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-01",
+   "importance": 1,
+   "author": "",
+   "title": "Almaden 訴墨西哥案：ICSID 仲裁庭多數意見以無法確認聲請人身分為由，拒絕當地社群團體提出法庭之友意見",
+   "shortTitle": "Almaden 訴墨西哥案，社群團體參加遭拒",
+   "point": "多數意見認為聲請人身分的證據不足，仲裁人 Viñuales 另提個別意見",
+   "titleOriginal": "Almaden Minerals Ltd. and Almadex Minerals Ltd. v. United Mexican States (ICSID Case No. ARB/24/23), Procedural Order No. 9, 1 December 2026",
+   "caseRef": "ICSID Case No. ARB/24/23",
+   "tldr": "加拿大礦業公司 Almaden 就採礦特許權告墨西哥。一個當地農村社群團體想以「法庭之友」身分表示意見，但仲裁庭多數認為沒有足夠證據確認這個團體的身分，因此拒絕。一名仲裁人另外寫了個別意見。",
+   "memo": "ICSID 仲裁庭於 2026 年 12 月 1 日就 Almaden Minerals Ltd. 及 Almadex Minerals Ltd. 訴墨西哥案（ICSID Case No. ARB/24/23）作成第 9 號程序命令，處理 Unión de Ejidos y Comunidades en Defensa de la Tierra, el Agua y la Vida Atcolhua 所提法庭之友參加聲請。依報導，多數意見以聲請人身分之證據不足為由駁回聲請，仲裁人 Jorge Viñuales 提出個別意見。本案係依《跨太平洋夥伴全面進步協定》（CPTPP）就採礦特許權提起，尚在審理中。",
+   "context": "Almaden 與 Almadex 均為加拿大公司，依 CPTPP 就採礦特許權爭議對墨西哥提起 ICSID 仲裁，2024 年 6 月 27 日登記。\n仲裁庭於 2024 年 10 月 3 日組成，由 Luca Radicati di Brozolo 擔任主任仲裁人，另兩名成員為 Oscar Garibaldi 與 Jorge Viñuales。",
+   "facts": [
+    "墨西哥於 2026 年 9 月初提出實體再答辯書。",
+    "加拿大、美國與日本於 2026 年 9 月 18 日依 CPTPP 第 9.23 條第 2 項提出非爭端締約方意見；案件文件中另有新加坡同日提出的意見。",
+    "上述社群團體於 2026 年 9 月提出法庭之友書狀（ICSID 案件頁記為 9 月 21 日，italaw 所載文件日期為 9 月 18 日）。",
+    "雙方於 2026 年 10 月 2 日分別對非爭端締約方意見及法庭之友聲請表示意見。",
+    "仲裁庭於 2026 年 12 月 1 日作成第 9 號程序命令，附 Viñuales 的個別意見。"
+   ],
+   "issues": [
+    "非爭端當事人聲請提出法庭之友意見時，應如何證明其身分。"
+   ],
+   "holding": "依 IAReporter 標題，仲裁庭多數意見以缺乏聲請人身分之證據為由，駁回法庭之友聲請。\nICSID 案件頁記載第 9 號程序命令附有 Viñuales 的個別意見。多數意見的完整理由與個別意見的內容，公開來源尚未揭露。",
+   "significance": "該社群團體將無法以法庭之友身分在本案提出意見。仲裁仍在進行，後續為實體爭點的審理與判斷。",
+   "editorNote": "本網頁助理 註：本則依 ICSID 案件頁的程序紀錄及 IAReporter 標題撰寫，IAReporter 內文須訂閱，尚未取得第 9 號程序命令原文。「依身分證據不足駁回」僅見於報導標題；個別意見是否為不同意見，來源未說明。本命令屬程序決定，並非終局判斷。",
+   "tags": [
+    "ICSID",
+    "墨西哥",
+    "加拿大",
+    "CPTPP",
+    "法庭之友",
+    "礦業",
+    "程序命令"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "ICSID 案件頁（程序紀錄）",
+     "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/24/23",
+     "official": true
+    },
+    {
+     "label": "IAReporter 報導（須訂閱）",
+     "url": "https://www.iareporter.com/articles/icsid-tribunal-majority-in-almaden-v-mexico-rejects-amicus-application-citing-lack-of-evidence-on-applicants-identity/",
+     "official": false
+    },
+    {
+     "label": "italaw 案件頁（歷次書狀）",
+     "url": "https://www.italaw.com/cases/12208",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-sacyr-panama-contract-claims",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Vismaya Hari（印度律師，NUS-MIDS 國際仲裁雙碩士）",
+   "title": "投資條約不是承包商的第二次上訴機會：作者評析 Sacyr 巴拿馬運河擴建案遭全數駁回",
+   "shortTitle": "Sacyr 運河案：契約爭議不能變條約請求",
+   "point": "作者指出仲裁庭認定運河管理局只是行使一般業主權利，逾 26 億美元請求全數駁回",
+   "titleOriginal": "No Second Bite at the Apple: ICSID tribunal dismisses Sacyr’s Panama Canal claims as contractual, not treaty, grievances（評 Sacyr S.A. v. Republic of Panama, ICSID Case No. UNCT/18/6, Award of 31 October 2025）",
+   "caseRef": "ICSID Case No. UNCT/18/6",
+   "tldr": "西班牙營造商 Sacyr 參與巴拿馬運河擴建，事後主張業主隱瞞地質資料，依投資條約向巴拿馬求償超過 26 億美元。仲裁庭認為這本質上是工程契約糾紛，而且已經在 ICC 仲裁中爭執過，因此全部駁回。作者認為，投資條約不應成為承包商契約敗訴後的第二次機會。",
+   "memo": "Vismaya Hari 於 IISD Investment Treaty News 撰文，評析 Sacyr S.A. 訴巴拿馬案（ICSID Case No. UNCT/18/6）2025 年 10 月 31 日仲裁判斷。仲裁庭認巴拿馬運河管理局為國家機關，其行為可歸責於巴拿馬，惟該局於運河第三套船閘工程所為係行使一般商業業主之權利，並非主權行為，且請求之本質基礎為契約違反，相關事實復經 ICC 仲裁認定，遂駁回逾 26 億美元之全部請求，命 Sacyr 負擔巴拿馬約 639 萬美元費用。作者認為投資條約非契約爭議之變相上訴途徑，並預期大型工程案件將更常以此理由遭駁回。",
+   "context": "巴拿馬運河管理局於 2009 年 8 月將第三套船閘工程以總價承攬方式，交由 Sacyr、Webuild（Impregilo）、Jan De Nul 與 Constructora Urbana 組成的聯合體 GUPC 承作，契約金額約 33.5 億美元。\nSacyr 依 1997 年西班牙—巴拿馬投資協定，按 UNCITRAL 仲裁規則提起仲裁，由 ICSID 管理。GUPC 的契約爭議則另以 ICC 仲裁平行進行。\n仲裁庭由 John Beechey（主任仲裁人）、Horacio Grigera Naón 與 Zachary Douglas 組成。",
+   "facts": [
+    "Sacyr 主張業主未揭露玄武岩品質、地震與閘門相關資訊，違反公平公正待遇、充分保護與安全，並構成恣意及歧視性措施。",
+    "巴拿馬抗辯請求純屬契約性質，並提出既判力、爭點效與訴訟繫屬等主張。"
+   ],
+   "issues": [
+    "國家機關的契約行為，在何種情形下可能違反投資條約（主權行為與商業行為之分）。",
+    "請求的本質基礎是契約違反時，條約仲裁庭應否審理。",
+    "行為可歸責於國家，是否即等於違反條約。"
+   ],
+   "holding": "・歸責不等於違法：運河管理局雖為國家機關，若因此即認定違反條約，等於讓國家對商業往來負無過失責任。\n・仲裁庭以主權行為與商業行為之分檢視，認為運河管理局行使的都是一般商業業主也有的權利，Sacyr 未能證明有主權行為介入。\n・仲裁庭參照 Compañía de Aguas del Aconquija 案撤銷決定，認為本質基礎為契約違反的請求，條約仲裁庭應不予受理。\n・事實核心已在紀錄更完整的 ICC 仲裁中認定，重新認定違約將與 ICC 判斷牴觸。\n・結果為一致決，但 Grigera Naón 另提個別意見，認為主權／商業行為之分是國內法院豁免與管轄的標準，不應用來判斷行為是否違反公平公正待遇。",
+   "significance": "作者預期，大型工程案件中本質屬契約爭議的請求，將更有系統地遭到駁回，除非後續仲裁庭採納個別意見中較細緻的作法。Webuild 依義大利—巴拿馬投資協定提起、事實重疊的 ICSID 案件（ARB/20/10）仍在進行，可觀察是否採相同立場。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依 ITN 文章撰寫，未另行核對仲裁判斷原文。所評判斷於 2025 年 10 月作成，早於本站收錄期間，本則係以評論文章收錄。文章未說明仲裁庭對既判力、爭點效與訴訟繫屬抗辯的認定。",
+   "tags": [
+    "ICSID",
+    "巴拿馬",
+    "西班牙",
+    "UNCITRAL 仲裁規則",
+    "公平公正待遇",
+    "歸責",
+    "國家契約",
+    "營建工程",
+    "平行程序"
+   ],
+   "related": [
+    "2026-12-18-arb-itn-riverside-nicaragua-security-exception"
+   ],
+   "sources": [
+    {
+     "label": "ITN 評析原文",
+     "url": "https://www.iisd.org/itn/2026/12/18/no-second-bite-at-the-apple-icsid-tribunal-dismisses-sacyrs-panama-canal-claims-as-contractual-not-treaty-grievances-vismaya-hari/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-riverside-nicaragua-security-exception",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Deepti Panda（加拿大女王大學博士候選人、印度孟買執業律師）",
+   "title": "「國家說了算」的安全例外仍要受善意審查：作者評析 Riverside 訴尼加拉瓜案",
+   "shortTitle": "自行判斷的安全例外，仍受善意審查",
+   "point": "作者指出仲裁庭要求及時援引並與安全利益有合理關聯，7 月底後的措施不適用",
+   "titleOriginal": "Self-Judging Security Interest Exceptions and the Limits of the State’s Responsibility（評 Riverside Coffee LLC v. Republic of Nicaragua, ICSID Case No. ARB/21/16, Award of 17 October 2025）",
+   "caseRef": "ICSID Case No. ARB/21/16",
+   "tldr": "美國投資人的農場在 2018 年尼加拉瓜動亂期間遭人侵占，因此向尼加拉瓜求償超過 6.4 億美元，結果敗訴。作者關注的是條約中由國家自行判斷的「安全例外」：仲裁庭認為國家雖可自己認定必要性，仍須出於善意，不能事後隨意援引。",
+   "memo": "Deepti Panda 於 IISD Investment Treaty News 撰文，評析 Riverside Coffee LLC 訴尼加拉瓜案（ICSID Case No. ARB/21/16）2025 年 10 月 17 日仲裁判斷。仲裁庭認《美國—中美洲—多明尼加自由貿易協定》第 21.2 條第(b)款之重大安全例外雖由國家自行判斷，仍受善意審查，須及時援引且與重大安全利益具合理關聯；2018 年 5 月之命令符合要件，同年 7 月底後之措施則否。仲裁庭嗣依實體理由駁回逾 6.4 億美元請求，命申請人給付約 824 萬美元法律費用。作者認該庭之善意審查較先前案件嚴格，後續仲裁庭是否跟進尚待觀察。",
+   "context": "Riverside 透過尼加拉瓜子公司 Inagrosa 持有 Hacienda Santa Fé 農場。2018 年 6 月至 7 月全國動亂期間，農場遭人侵入並占據。\nRiverside 依 DR-CAFTA 提起 ICSID 仲裁，求償逾 6.4 億美元及 4,500 萬美元精神損害賠償。\n仲裁庭由 Veijo Heiskanen（主任仲裁人）、Philippe Couvreur 與 Lucy Greenwood 組成。",
+   "facts": [
+    "尼加拉瓜主張占據者行為不可歸責於國家，並援引第 21.2 條第(b)款重大安全例外及第 10.6 條第 1 項內亂條款。",
+    "占據者經協商後於 2021 年 8 月離開；2018 年 8 月至 2020 年 8 月間，投資人未提出返還請求。"
+   ],
+   "issues": [
+    "自行判斷型安全例外可受何種程度的審查（DR-CAFTA 第 21.2 條第(b)款；維也納條約法公約第 26 條）。",
+    "最惠國待遇條款能否排除安全例外。",
+    "占據農場的行為可否歸責於國家（國家責任條款第 4、8、11 條）。"
+   ],
+   "holding": "・第 21.2 條第(b)款是條約的適用範圍排除，不同於國家責任條款第 25 條的危急情況抗辯；最惠國待遇條款不能推翻它。\n・必要性由國家判斷，但仲裁庭可審查是否善意，標準是及時援引，且與重大安全利益有合理或可信的關聯。\n・2018 年 5 月的命令符合標準；7 月底之後的措施不符合。\n・內亂條款屬不歧視標準，當事人未主張歧視，該抗辯因此不成立。\n・占據行為不可歸責於國家；充分保護與安全、公平公正待遇與徵收請求亦因未證明違反而駁回。\n・程序費用由雙方平分，Riverside 另須給付尼加拉瓜 8,240,445.86 美元法律費用。",
+   "significance": "作者建議，條約例外條款應考量氣候、經濟、內部衝突與人權等不同緊急情形。她並提醒，援引最惠國待遇時，須實際證明處於類似情況的第三國投資人獲得較佳待遇。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依 ITN 文章撰寫，未另行核對仲裁判斷原文。所評判斷於 2025 年 10 月作成，早於本站收錄期間，本則係以評論文章收錄。",
+   "tags": [
+    "ICSID",
+    "尼加拉瓜",
+    "美國",
+    "CAFTA-DR",
+    "安全例外",
+    "國家安全",
+    "最惠國待遇",
+    "充分保護與安全",
+    "歸責"
+   ],
+   "related": [
+    "2026-12-18-arb-itn-sacyr-panama-contract-claims"
+   ],
+   "sources": [
+    {
+     "label": "ITN 評析原文",
+     "url": "https://www.iisd.org/itn/2026/12/18/self-judging-security-interest-exceptions-and-the-limits-of-the-states-responsibility-deepti-panda/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-25-years-isds-exit",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "學術評論",
+   "caseId": "isds-reform-wg3",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Gus Van Harten（加拿大約克大學 Osgoode Hall 法學院教授）；Martin Dietrich Brauch（哥倫比亞永續投資中心首席研究員）",
+   "title": "投資條約該改革還是退出？Investment Treaty News 創刊 25 年，兩位作者都主張各國退出現行投資條約",
+   "shortTitle": "ISDS 該改革還是退出？學者主張退出",
+   "point": "作者主張先終止條約並處理存續條款，再談新制；多邊投資法院構想已停滯",
+   "titleOriginal": "ISDS Over the Last 25 Years: From judicial hopes to oligarch casino；International Law on Investment for Sustainable Development: Are we there yet?",
+   "caseRef": "",
+   "tldr": "一份投資法刊物創刊 25 年，邀請作者回顧。兩位作者都對投資仲裁很悲觀：一位認為設立國際投資法院的希望已經落空，另一位認為新一代條約寫得再好，仲裁結果也沒變。兩人都主張各國退出現有條約。",
+   "memo": "Gus Van Harten 與 Martin Dietrich Brauch 分別於 IISD Investment Treaty News 創刊 25 週年專題撰文。Van Harten 主張以國際投資法院取代個案仲裁之構想已於 UNCITRAL 停滯，賠償利益集中於大型跨國企業及富有投資人，各國宜退出條約。Brauch 主張改革型條約仍產生與舊約相同之結果，應先以合意方式終止條約並使存續條款失效，必要時單方終止，再建構不賦予投資人無條件特權、以永續發展為目標之國際投資法制。",
+   "context": "Investment Treaty News 由國際永續發展研究所（IISD）發行，2001 年以電子郵件通訊形式創立，2026 年 12 月 18 日推出 25 週年專題。\nUNCITRAL 第三工作組自 2017 年起研議 ISDS 改革，已有成果包括 2023 年行為守則及投資爭端諮詢中心規約。",
+   "facts": [
+    "Brauch 引用的數據：全球仍有逾 2,600 件投資條約生效；《模里西斯透明度公約》僅有 10 個締約方。",
+    "Brauch 列舉已終止投資條約的國家，包括玻利維亞、厄瓜多、印度、印尼、巴基斯坦與南非；歐盟並終止會員國間投資條約、退出能源憲章條約。"
+   ],
+   "issues": [
+    "現行 ISDS 應循改革或退出的途徑處理。",
+    "終止條約時，存續條款如何處理。"
+   ],
+   "holding": "・Gus Van Harten（2026-12-18）：2000 年代初期，國際投資法院看似可順利取代個案仲裁，並帶來獨立性、非當事人利益的代表與用盡當地救濟等好處。但仲裁庭陸續擴張解釋，例如容許信箱公司與少數股東求償、把公平公正待遇解為凍結法規；歐盟推動的多邊投資法院又在 UNCITRAL 停滯。他主張各國退出條約，並懷疑 ISDS 能否撐過下一次金融危機，屆時各國可能拒付判斷。\n・Martin Dietrich Brauch（2026-12-18）：現行制度給投資人特權，卻沒有可執行的義務；新式條約仍被仲裁庭照舊約解釋。路徑依賴與對資本外逃的恐懼限制各國選擇。他主張分階段進行：先終止條約、退出 ISDS，優先以合意方式並排除存續條款，再建立對受影響社群負責的新制度。",
+   "significance": "兩文都把退出置於改革之前，與第三工作組改良現制的路線不同。第三工作組第 56 屆會議訂於 2027 年 1 月舉行。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則合併 ITN 25 週年專題中的兩篇文章撰寫。同一專題另有 Taylor St John 談投資法五個盲點、Kyla Tienhaara 談協助各國退出 ISDS 的國際程序，本次僅讀得摘要，未予整理，連結列於來源供參；編輯序言與訪談未收錄。Brauch 文中稱諮詢中心規約尚待聯合國大會通過，惟聯合國大會已通過該規約，參見本站相關條目。兩文立場均對 ISDS 持批判態度。\n以下為本網頁助理補充，非來源內容：「重要性」一欄關於與第三工作組路線不同及會議時間的說明，為本網頁助理整理。",
+   "tags": [
+    "ISDS改革",
+    "UNCITRAL",
+    "條約終止",
+    "存續條款",
+    "多邊投資法院",
+    "永續發展",
+    "能源憲章條約"
+   ],
+   "related": [
+    "2026-11-20-arb-unga-advisory-centre-statute"
+   ],
+   "sources": [
+    {
+     "label": "ITN：Van Harten 專文",
+     "url": "https://www.iisd.org/itn/2026/12/18/isds-over-the-last-25-years-from-judicial-hopes-to-oligarch-casino-gus-van-harten/",
+     "official": false
+    },
+    {
+     "label": "ITN：Brauch 專文",
+     "url": "https://www.iisd.org/itn/2026/12/18/international-law-on-investment-for-sustainable-development-are-we-there-yet-martin-dietrich-brauch/",
+     "official": false
+    },
+    {
+     "label": "ITN：Taylor St John 專文（未整理）",
+     "url": "https://www.iisd.org/itn/2026/12/18/five-blind-spots-in-investment-law-taylor-st-john/",
+     "official": false
+    },
+    {
+     "label": "ITN：Kyla Tienhaara 專文（未整理）",
+     "url": "https://www.iisd.org/itn/2026/12/18/a-new-international-process-can-help-states-transition-away-from-isds-kyla-tienhaara/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-korea-china-fta-isds",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "中韓自由貿易協定服務與投資後續談判結束，投資保護納入 ISDS 並擴及設立前階段",
+   "shortTitle": "中韓自貿協定談定投資章，納入 ISDS",
+   "point": "談判逾八年，保護擴及投資設立前階段；協定文本與簽署日期尚未公布",
+   "titleOriginal": "South Korea–China FTA deal",
+   "caseRef": "",
+   "tldr": "南韓與中國大陸談了八年多，終於就自由貿易協定的服務與投資部分達成共識。投資人日後可依協定對地主國提起仲裁，而且保護從「還沒正式投資」的階段就開始。不過條文還沒公布，也還沒生效。",
+   "memo": "依 IISD Investment Treaty News 2026 年 12 月 18 日報導，南韓與中國大陸歷經逾八年協商，就雙邊自由貿易協定之服務與投資後續談判達成結論。投資保護部分納入投資人與地主國間爭端解決機制（ISDS），適用範圍並及於投資設立前階段；另據報，中國大陸承諾就電影、遊戲等給予最惠國待遇，並於審查程序給予不歧視待遇。協定文本、簽署及生效日期均未載明於該報導，官方公告則稱談判為「實質結束」。",
+   "context": "中韓自由貿易協定的第二階段談判以服務貿易與投資為主。中國大陸商務部與南韓媒體於 2026 年 11 月中旬宣布談判實質結束，ITN 於 12 月號報導其投資保護內容。",
+   "facts": [
+    "南韓影視、遊戲等文化內容產業及旅行業者，將擴大進入中國大陸市場。",
+    "營建與流通業據報也新增開放。",
+    "投資保護包含 ISDS，並涵蓋投資設立前階段。"
+   ],
+   "issues": [
+    "設立前階段納入保護後，市場准入決定是否可成為 ISDS 請求的對象（尚待文本確認）。"
+   ],
+   "holding": "・投資保護設有 ISDS。\n・協定涵蓋投資設立前階段。\n・中國大陸據報承諾對電影與遊戲給予最惠國待遇，審查時不予歧視。\n・ITN 並評論，此協定有助中國大陸擴展其全球投資與發展政策布局，也可能被用於協定表面目的以外的用途。",
+   "significance": "協定仍待完成文本、簽署與各自的國內程序。實際保護範圍、例外條款與仲裁規則，須待文本公布後才能確認。",
+   "editorNote": "本網頁助理 註：本則主要依 ITN 報導撰寫，尚未取得協定文本。中國政府網公告與南韓媒體僅由搜尋結果確認標題，未讀取內文；其標題稱談判「實質結束」（substantially conclude），與 ITN 所稱「談判結束」用語略有不同。公告日期在 2026 年 11 月 18 日至 19 日間，來源不一，故未填事件日期。\n以下為本網頁助理補充，非來源內容：「法律爭點」一欄及「重要性」一欄為本網頁助理整理。",
+   "tags": [
+    "自由貿易協定",
+    "南韓",
+    "中國大陸",
+    "ISDS",
+    "最惠國待遇",
+    "設立前保護",
+    "投資章節"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "中國政府網公告（英文）",
+     "url": "https://english.www.gov.cn/news/202611/19/content_WS6afe5e12c6d00ca5f9a0e705.html",
+     "official": true
+    },
+    {
+     "label": "ITN 報導",
+     "url": "https://www.iisd.org/itn/2026/12/18/south-korea-china-fta-deal/",
+     "official": false
+    },
+    {
+     "label": "Asia Economy 報導（韓文）",
+     "url": "https://view.asiae.co.kr/article/2026111819371522885",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-obuz-v-uzbekistan-rectification",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "obuz-v-uzbekistan",
+   "jurisdiction": "",
+   "outlet": "ICSID",
+   "outletCode": "ICSID",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 1,
+   "author": "",
+   "title": "敗訴的土耳其投資人聲請更正烏茲別克案仲裁判斷，ICSID 已登記",
+   "shortTitle": "Obuz 聲請更正烏茲別克案判斷",
+   "point": "ICSID 於 12 月 16 日登記；判斷仍未公開，仲裁人 Schwartz 附有個別意見",
+   "titleOriginal": "Mehmet Zeki Obuz and others v. Republic of Uzbekistan (ICSID Case No. ARB/21/32), Request for rectification of the Award, registered 16 December 2026",
+   "caseRef": "ICSID Case No. ARB/21/32",
+   "tldr": "10 月敗訴的土耳其投資人沒有就此罷手，向 ICSID 聲請更正判斷。更正通常只處理筆誤、計算等錯誤，不是重新審理。目前還不知道投資人認為哪裡有錯。",
+   "memo": "ICSID 秘書長於 2026 年 12 月 16 日就 Obuz 等訴烏茲別克案（ICSID Case No. ARB/21/32）登記申請人所提仲裁判斷更正之聲請，更正程序尚待決定。原判斷於 2026 年 10 月 26 日作成，據烏茲別克司法部公告駁回申請人依 1992 年土耳其—烏茲別克雙邊投資條約所提全部請求，並附仲裁人 Eric Schwartz 之個別意見；判斷全文及聲請更正之事項均未公開。",
+   "context": "申請人為土耳其國民及一家土耳其食品公司，就其在烏茲別克的食品事業，依 1992 年土耳其—烏茲別克雙邊投資條約提起仲裁，2021 年 6 月 4 日登記。\n仲裁庭由 Lawrence Boo（主任仲裁人）、Eric Schwartz 與 Makhdoom Ali Khan 組成，於 2026 年 10 月 26 日作成判斷。",
+   "facts": [
+    "烏茲別克司法部於 2026 年 11 月宣布，仲裁庭駁回投資人全部請求。",
+    "ICSID 案件頁記載，判斷附有 Eric Schwartz 的個別意見。",
+    "更正聲請於 2026 年 12 月 16 日登記，程序進行中。"
+   ],
+   "issues": [
+    "判斷中是否有應更正的誤寫、誤算或類似錯誤（ICSID 公約第 49 條第 2 項）。"
+   ],
+   "holding": "目前僅登記聲請，尚無決定。公開來源未說明聲請更正的內容。",
+   "significance": "更正程序將由仲裁庭決定。更正結果作成後，投資人是否另行聲請撤銷判斷，值得留意。",
+   "editorNote": "本網頁助理 註：本則依 ICSID 案件頁紀錄撰寫。IAReporter 於 2026 年 12 月 17 日報導土耳其申請人就一件未公開判斷聲請更正，公開標題未指明案名，本網頁助理依時間與當事人國籍判斷應為本案。\n以下為本網頁助理補充，非來源內容：依 ICSID 公約第 49 條第 2 項，更正聲請應於判斷作成後 45 日內提出；第 52 條第 2 項聲請撤銷的 120 日期間，改自更正決定作成之日起算。",
+   "tags": [
+    "ICSID",
+    "烏茲別克",
+    "土耳其",
+    "更正仲裁判斷",
+    "雙邊投資條約"
+   ],
+   "related": [
+    "2026-11-13-arb-obuz-v-uzbekistan-award"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 案件頁（程序紀錄）",
+     "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB%2F21%2F32",
+     "official": true
+    },
+    {
+     "label": "IAReporter 報導（須訂閱）",
+     "url": "https://www.iareporter.com/articles/turkish-claimant-files-for-rectification-of-still-confidential-award/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:04:03+08:00"
+  },
   {
    "id": "2026-12-17-arb-csn-mineracao-gulf-suspension",
    "court": "NEWS",
@@ -218,7 +630,8 @@
    ],
    "related": [
     "2026-10-16-arb-uncitral-wg3-55th-session",
-    "2026-12-14-arb-dj-icc-france-uncitral-60"
+    "2026-12-14-arb-dj-icc-france-uncitral-60",
+    "2026-12-18-arb-itn-25-years-isds-exit"
    ],
    "sources": [
     {
@@ -10531,7 +10944,7 @@
    "court": "AWARD",
    "kind": "仲裁判斷",
    "field": "investment",
-   "caseId": "",
+   "caseId": "obuz-v-uzbekistan",
    "jurisdiction": "烏茲別克",
    "outlet": "ICSID 案件（依新聞報導）",
    "outletCode": "ICSID",
@@ -10568,7 +10981,9 @@
     "雙邊投資條約",
     "駁回請求"
    ],
-   "related": [],
+   "related": [
+    "2026-12-16-arb-obuz-v-uzbekistan-rectification"
+   ],
    "sources": [
     {
      "label": "Spot.uz 報導（司法部公告）",
@@ -16102,6 +16517,30 @@
    "caseRef": "ICSID Case No. ARB/18/35",
    "summary": "德國工程公司 Unionmatex 之破產管理人就土庫曼建設計畫爭議求償，2023 年判斷僅准 250 萬歐元。",
    "status": "申請人聲請修正判斷，原仲裁庭於 2026 年 11 月 23 日重新組成，尚待決定。"
+  },
+  {
+   "id": "obuz-v-uzbekistan",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Obuz 訴烏茲別克（食品業投資）",
+   "nameOriginal": "Mehmet Zeki Obuz and others v. Republic of Uzbekistan",
+   "caseRef": "ICSID Case No. ARB/21/32",
+   "summary": "土耳其投資人就其在烏茲別克的食品事業，依 1992 年雙邊投資條約提起仲裁。",
+   "status": "仲裁庭於 2026 年 10 月 26 日駁回全部請求；申請人聲請更正判斷，ICSID 於 12 月 16 日登記，尚待決定。"
+  },
+  {
+   "id": "almaden-v-mexico",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Almaden 訴墨西哥（採礦特許權）",
+   "nameOriginal": "Almaden Minerals Ltd. and Almadex Minerals Ltd. v. United Mexican States",
+   "caseRef": "ICSID Case No. ARB/24/23",
+   "summary": "兩家加拿大礦業公司依 CPTPP 就採礦特許權爭議對墨西哥提起仲裁。",
+   "status": "仲裁庭於 2026 年 12 月 1 日以第 9 號程序命令處理社群團體的法庭之友聲請，據報多數意見予以駁回；實體爭點尚待審理。"
   }
  ]
 }
