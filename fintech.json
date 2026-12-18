@@ -1,13 +1,355 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T23:31:46+08:00",
-  "lastRunLocal": "2026-12-18 23:31",
+  "lastRun": "2026-12-19T07:31:19+08:00",
+  "lastRunLocal": "2026-12-19 07:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（司法案件 2）、日本 1（政策動態 1）；部分官方新聞頁面本次無法開啟"
+  "lastRunNote": "新增 5 則：美國 5（司法案件 1、監理指引 1、政策動態 2、實務評論 1）；部分官方新聞頁面本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-18-fin-van-dyke-polymarket-verdict",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-v-van-dyke",
+   "jurisdiction": "美國",
+   "outlet": "美聯社（News4JAX 刊載）",
+   "outletCode": "AP",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 3,
+   "author": "",
+   "title": "紐約聯邦法院陪審團就美軍士兵以機密資訊於 Polymarket 下注馬杜洛遭捕案，認定電匯詐欺罪成立，其餘四項罪名無罪",
+   "shortTitle": "美軍士兵押注馬杜洛案遭判電匯詐欺",
+   "point": "其餘四罪無罪，依報導三項涉及下注合約是否屬商品法之「交換」",
+   "titleOriginal": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela",
+   "caseRef": "United States v. Van Dyke, No. 1:26-cr-00156（S.D.N.Y.）；相關民事案 CFTC v. Van Dyke, No. 26-cv-3369",
+   "tldr": "一名美國特種部隊士兵參與逮捕委內瑞拉總統馬杜洛的行動，檢方指他事前用機密資訊在預測市場 Polymarket 下注，賺了約 40 萬美元。陪審團 12 月 18 日認定他犯了電匯詐欺罪，但其他四項罪名都不成立，包括利用機密資訊牟取私利。",
+   "memo": "依美聯社及 EconoTimes 2026 年 12 月 18 日報導，紐約曼哈頓聯邦法院陪審團於同日就美國陸軍士兵 Gannon Ken Van Dyke 被訴利用機密資訊於 Polymarket 下注一案（No. 1:26-cr-00156），認定電匯詐欺罪成立，其餘四項罪名無罪，其中三項依報導涉及所下注合約是否屬聯邦商品法制上之「交換」。檢方指其於逮捕馬杜洛行動前下注約 13 筆，獲利約 40 萬美元。電匯詐欺罪最高得處 20 年有期徒刑，尚待量刑。CFTC 就同一事實提起之民事訴訟，依報導自 8 月 7 日起停止進行。",
+   "context": "司法部紐約南區聯邦檢察官辦公室於 2026 年 4 月 23 日公布起訴書，指控被告涉及五項罪名。CFTC 同日提起民事訴訟；依 Prediction Express 報導，CFTC 稱該案為其首件涉及預測市場合約之內線交易執法案件。\n依 Cult of Mac 10 月 28 日引述 Courthouse News 之報導，承審法官 Margaret Garnett 駁回被告之撤銷起訴聲請，認為 Polymarket 合約是否屬《商品交易法》之「交換」無法於該階段認定，並稱含糊不明之抗辯尚屬過早。\n預測市場內線交易同時是國會與 CFTC 近期立法及規則制定的焦點（見本站相關條目）。",
+   "facts": [
+    "裁決日：2026 年 12 月 18 日；法院：紐約曼哈頓聯邦法院（承審法官 Margaret Garnett）。",
+    "有罪：電匯詐欺。無罪：其餘四項罪名，包括被指以軍事機密謀取個人利益。",
+    "依司法部新聞稿，被告涉嫌參與行動之規劃與執行，期間自 2025 年 12 月 8 日前後起；12 月 26 日前後開立 Polymarket 帳戶，12 月 27 日至 2026 年 1 月 2 日間下注約 13 筆，合計約 3.3 萬美元，獲利約 409,881 美元。",
+    "依美聯社報導，本案起於 Polymarket 通報可疑活動；被告交保在外，仍在陸軍服役，並曾於審判中作證兩日。",
+    "辯方主張，被告下注前陸軍並無禁止於 Polymarket 下注之規定（依 The National 報導）。",
+    "各報導均未載明量刑日期。"
+   ],
+   "issues": [
+    "預測市場之地緣政治事件合約是否屬《商品交易法》之「交換」，從而適用該法之反詐欺及政府資訊禁止規定？",
+    "政府機密資訊能否構成電匯詐欺罪所保護之財產？",
+    "相關罪名獲判無罪後，CFTC 以相同理論提起之民事訴訟將受何影響？"
+   ],
+   "holding": "・有罪部分：陪審團認定電匯詐欺罪成立。\n・無罪部分：其餘四項罪名不成立；依 EconoTimes 報導，其中三項繫於所下注之合約是否為聯邦商品法制上之「交換」。\n・檢方主張：被告以因職務取得之機密行動時點資訊下注，依司法部所述，獲利後並將款項轉往境外加密金庫及新設證券帳戶。\n・辯方主張：被告服從命令行事，且當時陸軍無禁止下注之規定；先前並主張該等合約非「交換」、軍事計畫並非電匯詐欺法制上之政府財產。\n・刑度：依司法部起訴時新聞稿，電匯詐欺罪最高得處 20 年有期徒刑；實際刑度由法官裁量，尚未宣告。",
+   "significance": "本案依 Cult of Mac 報導為首件進入審判之預測市場內線交易刑事案件。後續應留意量刑期日、被告是否聲請推翻裁決或上訴，以及 CFTC 民事案件是否恢復進行；後者得以較低之證明標準主張合約屬「交換」。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：起訴書五項罪名為三項違反《商品交易法》、一項電匯詐欺及一項不法金錢交易；對照報導所稱「三項無罪罪名涉及交換」，第四項無罪罪名應為不法金錢交易，惟報導未明載。陪審團裁決不附理由，無罪不當然表示陪審團認定合約非「交換」；民事訴訟證明標準較低之說明，亦為本網頁助理之分析。本網頁助理 註：未能取得法院裁決文件或司法部就裁決發布之新聞稿；各來源所載下注金額略有出入（約 3.2 萬至 3.4 萬美元），本則採司法部起訴時之數字。",
+   "tags": [
+    "預測市場",
+    "內線交易",
+    "電匯詐欺",
+    "Polymarket",
+    "商品交易法",
+    "交換",
+    "CFTC",
+    "司法部",
+    "美國"
+   ],
+   "related": [
+    "2026-12-09-fin-ndaa-prediction-markets-insider-ban",
+    "2026-12-01-fin-house-dems-protect-democracy-prediction-markets",
+    "2026-10-09-fin-cftc-event-contracts-swap-definition"
+   ],
+   "sources": [
+    {
+     "label": "司法部紐約南區聯邦檢察官辦公室起訴新聞稿（2026 年 4 月 23 日）",
+     "url": "https://www.justice.gov/usao-sdny/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+     "official": true
+    },
+    {
+     "label": "美聯社報導（News4JAX 刊載）",
+     "url": "https://www.news4jax.com/news/2026/12/18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela/",
+     "official": false
+    },
+    {
+     "label": "EconoTimes 報導",
+     "url": "https://econotimes.com/Gannon-Ken-Van-Dyke-Convicted-of-Wire-Fraud-in-Polymarket-Case-1788070",
+     "official": false
+    },
+    {
+     "label": "The National 報導",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/18/us-soldier-convicted-of-wire-fraud-after-polymarket-bet-on-maduro-raid/",
+     "official": false
+    },
+    {
+     "label": "Cult of Mac 報導：法官駁回撤銷起訴聲請（Yahoo 刊載）",
+     "url": "https://www.yahoo.com/news/us/articles/judge-keeps-polymarket-insider-trading-190900544.html",
+     "official": false
+    },
+    {
+     "label": "Prediction Express 報導：CFTC 民事案停止進行",
+     "url": "https://prediction.express/judge-stays-cftc-case-against-army-sergeant-charged-over-polymarket-maduro-bets/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:31:19+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-sec-equiniti-bullish-no-action",
+   "court": "SEC",
+   "kind": "監理指引",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "Cointelegraph",
+   "outletCode": "CT",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 公司財務部就 Equiniti 與 Bullish 股票代幣化計畫發不行動函，傳統股份與代幣化股份互換得不辦理證券註冊",
+   "shortTitle": "SEC 對股票代幣互換計畫發不行動函",
+   "point": "Equiniti 與 Bullish 計畫毋庸辦理註冊，前提為代幣與原股份屬同一證券",
+   "titleOriginal": "SEC Relief Advances Bullish's Stock Tokenization Plans",
+   "caseRef": "公司財務部不行動函（Equiniti Tokenization Program，2026 年 12 月 18 日）",
+   "tldr": "股務代理公司 Equiniti 和加密平台 Bullish 想讓股東把手上的股票換成區塊鏈代幣，也能再換回來。SEC 公司財務部 12 月 18 日回函說，只要代幣和原本的股票是同一個證券、股東權利不變，公司沒有為這個轉換辦理註冊，也不會建議對它執法。這是幕僚立場，不是正式規則。",
+   "memo": "依 Cointelegraph 及 The Block 2026 年 12 月 18 日報導，美國證券交易委員會（SEC）公司財務部於同日就 Equiniti 與 Bullish 之股票代幣化計畫發布不行動函，表示參與計畫之發行人將合格證券於傳統形式與代幣化形式間相互轉換，而未依《證券法》辦理註冊者，不建議採取執法行動。該立場以申請人之陳述及其律師所提毋庸註冊之法律意見為基礎，包括轉換不改變股東權利或所有權、代幣化股份與原股份為同一證券，且不增加流通在外股數。該函不構成規則、規章或 SEC 之正式政策聲明。",
+   "context": "SEC 職員於 2026 年 1 月 28 日發布代幣化證券聲明；同年 9 月 SEC 以創新豁免令附條件允許代幣化證券交易場所營運。12 月 15 日，投資管理部另就 WisdomTree 代幣化 ETF 發布不行動函（見本站條目）。\n依 Cointelegraph 報導，本計畫名為「Digital Share Bridge」，由 Bullish 與股務代理機構 Equiniti 開發；Bullish 以約 42 億美元收購 Equiniti 之交易，預計 2027 年 1 月 6 日完成。",
+   "facts": [
+    "申請函日期為 2026 年 12 月 15 日，不行動函於 12 月 18 日發布（依 The Block 報導）。",
+    "運作方式（依 TokenPost 報導）：持有人將合格證券存入發行人帳戶辦理格式轉換，Equiniti 近乎即時接獲通知，並將代幣化證券交付至持有人鏈上錢包；亦得反向轉換。",
+    "申請人主張轉換不涉及新證券或另一證券之要約或銷售，實質上仍為同一證券。",
+    "平台預計 2027 年初開始運作。",
+    "報導未指明所使用之區塊鏈，亦未說明合格證券之具體範圍。"
+   ],
+   "issues": [
+    "傳統股份與代幣化股份之轉換，是否構成《證券法》上之「要約」或「銷售」？",
+    "由發行人及股務代理參與之代幣化，與未經發行人同意之第三方代幣化，監理上應否區別？",
+    "鏈上移轉後，股東名簿及股東權行使如何維持一致？"
+   ],
+   "holding": "・結論：依申請人律師毋庸註冊之法律意見，公司財務部不建議就計畫內之轉換採取執法行動。\n・適用對象：參與計畫之發行人，就合格證券於傳統與代幣化形式間之雙向轉換。\n・基礎陳述：轉換不改變股東權利或所有權；代幣化股份與傳統股份為同一證券；不增加流通在外股數。\n・效力限制：非規則、規章或 SEC 正式政策聲明。",
+   "significance": "本函處理發行人端之註冊問題，與先前針對 ETF 及交易場所之措施互補，使由股務代理主導之股票代幣化取得較明確之作業基礎。後續應留意平台上線時程、首批參與發行人，以及 SEC 研議中之代幣化證券規則是否納入相同立場。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理；SEC 不行動函頁面網址係由 Cointelegraph 報導所附，本次未能開啟，函文之條文依據、完整條件及署名均未核對，引用前應查閱原函。",
+   "tags": [
+    "代幣化",
+    "代幣化股票",
+    "代幣化證券",
+    "不行動函",
+    "證券註冊",
+    "股務代理",
+    "Bullish",
+    "Equiniti",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
+    "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
+    "2026-10-28-fin-dtc-tokenization-service-live"
+   ],
+   "sources": [
+    {
+     "label": "SEC 公司財務部不行動函全文",
+     "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+     "official": true
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/78567",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:31:19+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-kalshi-tribal-consortium",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 1,
+   "author": "",
+   "title": "Kalshi 與五個聯邦承認之原住民族部落成立預測市場聯盟，由部落經營面向客戶之業務、Kalshi 負責交易所層",
+   "shortTitle": "Kalshi 與五部落合組預測市場聯盟",
+   "point": "部落掌理品牌與客戶，Kalshi 負責結算、保管及市場監視；部落界立場分歧",
+   "titleOriginal": "Kalshi and five Native American tribes launch prediction-markets consortium",
+   "caseRef": "",
+   "tldr": "預測市場業者 Kalshi 一邊被部落控告，一邊和五個部落合作開預測市場。部落負責品牌、App 和客戶，Kalshi 負責背後的交易所。在許多部落認為預測市場侵害其博弈權利之際，這顯示部落之間的立場並不一致。",
+   "memo": "依 The Block 2026 年 12 月 18 日報導，預測市場業者 Kalshi 於同日宣布與五個聯邦承認之原住民族部落成立預測市場聯盟，由成員部落共同擁有並經營面向客戶之業務，Kalshi 持有部分權益，並負責結算、保管及市場監視。部分部落則主張預測市場規避《印第安博弈管理法》（IGRA）並侵害部落主權。報導未說明該聯盟是否以 IGRA 為架構，或是否向 CFTC 辦理註冊。",
+   "context": "《印第安博弈管理法》（IGRA）規範於部落土地上經營之博弈。多個部落主張 Kalshi 之運動事件合約規避該法並已提起訴訟；2026 年 11 月，加州及新墨西哥州之聯邦地院先後就部落土地上之運動合約作成不利 Kalshi 之禁制命令（見本站條目）。\n依 SBC Americas 12 月 18 日報導，路易斯安那州 Tunica-Biloxi 部落同週另推出自有預測市場平台 SaltTrade，亦由 Kalshi 提供交易所，號稱首個由原住民族經營之預測市場平台。",
+   "facts": [
+    "2026 年 12 月 18 日宣布；成員為五個聯邦承認之部落，並開放其他部落加入。",
+    "成員部落共同擁有、控制並管理面向客戶之業務，包括品牌、行銷、應用程式及用戶關係。",
+    "Kalshi 持有聯盟部分權益，並提供結算、保管與市場監視。",
+    "依報導，收益將用於成員部落之住房、教育及基礎建設。",
+    "SaltTrade 由 Tunica-Biloxi 部落擁有，類別包括運動、政治及加密資產（依 SBC Americas 報導）。"
+   ],
+   "issues": [
+    "部落經營之預測市場應適用《商品交易法》、IGRA，或兩者併用？",
+    "此一合作對部落訴 Kalshi 各案中關於 IGRA 及部落主權之主張有何影響？",
+    "負責招攬客戶之聯盟是否須向 CFTC 註冊為中介機構？"
+   ],
+   "holding": "・分工：部落經營客戶端業務，Kalshi 經營交易所層。\n・所有權：Kalshi 部分持有；成員部落共同擁有並控制客戶端業務。\n・支持意見：成員部落代表強調部落主權屬固有權利，期待其他部落予以支持。\n・反對意見：部分部落認為 Kalshi 等平台規避 IGRA，威脅部落主權及博弈權利。",
+   "significance": "部落由訴訟對造轉為合作夥伴，使「預測市場侵害部落博弈權」之爭議更為複雜。後續應留意新墨西哥州案 2027 年 1 月 20 日庭期、聯盟之 CFTC 註冊狀態，以及聯邦最高法院是否受理優先適用爭議。",
+   "editorNote": "本則依媒體報導整理，屬業者公告，並非監理機關核准。本網頁助理 註：未能開啟 Tunica-Biloxi 部落聲明，SaltTrade 部分僅依 SBC Americas 報導，「首個」係其自稱。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "原住民族",
+    "IGRA",
+    "Kalshi",
+    "博弈",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-24-fin-dnm-tribes-kalshi-injunction",
+    "2026-11-06-fin-blue-lake-rancheria-kalshi-injunction"
+   ],
+   "sources": [
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+     "official": false
+    },
+    {
+     "label": "SBC Americas 一週彙整報導",
+     "url": "https://sbcamericas.com/2026/12/18/prediction-markets-weekly-december-18/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:31:19+08:00"
+  },
+  {
+   "id": "2026-12-17-fin-cftc-rsbix-matchbook-dcm",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "美國商品期貨交易委員會（CFTC）",
+   "outletCode": "CFTC",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-17",
+   "importance": 1,
+   "author": "",
+   "title": "CFTC 指定 RSBIX, LLC（Matchbook US）為指定契約市場，英國博弈交易所 Matchbook 取得進入美國預測市場之資格",
+   "shortTitle": "CFTC 核准 Matchbook US 為契約市場",
+   "point": "12 月 17 日指定，依報導申請歷時約 15 個月；上線日期未定",
+   "titleOriginal": "Industry Filings: Designated Contract Markets (DCM) — RSBIX, LLC (d/b/a Matchbook US)",
+   "caseRef": "",
+   "tldr": "要在美國合法經營預測市場交易所，得先取得 CFTC 的「指定契約市場」資格。RSBIX 這家公司 12 月 17 日拿到資格，將以 Matchbook US 名義經營。不過依報導，它還得把上架、結算和法遵系統建好才能接單。",
+   "memo": "依美國商品期貨交易委員會（CFTC）指定契約市場名冊，RSBIX, LLC（以 Matchbook US 名義營業）之狀態為「已指定」，日期為 2026 年 12 月 17 日。依 SBC Americas 報導，該公司於 2025 年 9 月提出申請，歷時約 15 個月；其平台將採用國際博弈交易所 Matchbook 之技術，尚未公布上線日期。另依 Prediction News 報導，該公司須先建置商品上市、結算及法令遵循作業，始得受理交易。",
+   "context": "依《商品交易法》，對美國投資人提供事件合約之交易所，應經 CFTC 指定為契約市場（DCM）。CFTC 12 月 4 日通過事件合約公共利益認定最終規則，預定 2027 年 2 月 8 日生效；多州就該規則及運動事件合約之合法性進行訴訟（見本站條目）。\n依 Prediction News 報導，RSBIX 由博弈律師 Jeff Ifrah 創立，約六年前曾嘗試推出 NFL 相關期貨合約而未成功。",
+   "facts": [
+    "CFTC 名冊：RSBIX, LLC，狀態「Designated」，日期 2026 年 12 月 17 日，備註以 Matchbook US 名義營業。",
+    "申請時間：2025 年 9 月（依 SBC Americas 報導）。",
+    "報導未提及指定之特別條件。"
+   ],
+   "issues": [
+    "境外博弈交易所技術轉用於受 CFTC 監理之市場，如何符合交易所核心原則？",
+    "取得聯邦指定後，其運動事件合約於各州是否仍受州博弈法限制？"
+   ],
+   "holding": "・決定：CFTC 將 RSBIX, LLC 列為指定契約市場。\n・效果：取得經營受聯邦監理之事件合約交易所之資格。\n・後續要件：依報導，仍須完成上市、結算及法遵作業建置。",
+   "significance": "顯示 CFTC 於州與聯邦管轄爭議未決之際，仍持續核准新預測市場業者。後續應留意其首批合約類型、結算安排及各州反應。",
+   "editorNote": "本網頁助理 註：CFTC 名冊欄位僅標示「日期」，本則依其對應之「Designated」狀態認定為指定日；未查得 CFTC 指定命令全文，是否附有條件無法確認。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "指定契約市場",
+    "Matchbook",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "CFTC 指定契約市場名冊",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations",
+     "official": true
+    },
+    {
+     "label": "SBC Americas 一週彙整報導",
+     "url": "https://sbcamericas.com/2026/12/18/prediction-markets-weekly-december-18/",
+     "official": false
+    },
+    {
+     "label": "Prediction News 報導",
+     "url": "https://predictionnews.com/story/prophetx-legal-states-guide-cites-cftc-dcm-registration",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:31:19+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-dla-piper-crypto-after-midterms",
+   "court": "US",
+   "kind": "實務評論",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "DLA Piper",
+   "outletCode": "DLA",
+   "date": "2026-12-08",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Vincent Sarubbi（DLA Piper）",
+   "title": "DLA Piper 評析期中選舉後兩年美國加密立法走向：市場結構法案須重新提出，2027 年上半年以監督調查為主",
+   "shortTitle": "評析期中選舉後美國加密立法走向",
+   "point": "CLARITY Act 隨本屆國會失效，稅務立法被視為較可能先行之跨黨派法案",
+   "titleOriginal": "Crypto after the midterms: A two-year outlook for market structure and digital asset legislation",
+   "caseRef": "",
+   "tldr": "DLA Piper 的文章認為，民主黨拿下參眾兩院後，加密市場結構法案 CLARITY Act 會隨這屆國會結束而失效，必須重提。接下來半年重點會是調查與監督，真正有機會先過的可能是加密稅務法案。",
+   "memo": "DLA Piper 於 2026 年 12 月 8 日發布評析，認為期中選舉後民主黨掌握參眾兩院，CLARITY Act 因參議院 9 月 15 日終結辯論表決以 49 票對 50 票未獲通過，將於第 119 屆國會結束時失效，市場結構法案須於次屆重新提出，內容並可能不同。該文指出，公職人員利益衝突規範為主要障礙，穩定幣獎勵為次要爭點；並預期 2027 年上半年以國會監督調查為主，加密資產稅務立法較可能取得跨黨派支持，主管機關依 GENIUS Act 及市場結構倡議之規則制定則將持續。",
+   "context": "眾議院 2025 年 7 月以 294 票對 134 票通過 CLARITY Act；參議院銀行委員會 2026 年 5 月以 15 票對 9 票通過其版本，惟 9 月 15 日於院會未能終結辯論。\n本站另收錄 Warren 預定接任參議院銀行委員會主席，以及 SEC、CFTC 以規則制定推進市場結構監理之相關條目。",
+   "facts": [
+    "委員會人事（該文稱均未確定）：參院銀行委員會預期由 Warren 擔任主席；眾院金融服務委員會由 Waters 爭取主席，Casten 參與競爭。",
+    "參與草擬市場結構文本之參議員 Lummis 與 Tillis 將於 2027 年 1 月卸任。",
+    "眾院歲計委員會 2026 年 9 月通過《Digital Asset Tax Certainty Act》（H.R. 10357）。",
+    "依該文引述 OpenSecrets 資料，加密產業相關團體本屆選舉外部支出逾 1.69 億美元。"
+   ],
+   "issues": [
+    "利益衝突條款應涵蓋哪些公職人員，並由何機關執行？",
+    "國會未立法時，SEC 與 CFTC 以規則及豁免推進市場結構之範圍為何？",
+    "次屆國會是否以《國會審查法》或撥款附加條款限制主管機關規則？"
+   ],
+   "holding": "・市場結構：CLARITY Act 須重新提出，利益衝突規範為核心障礙，穩定幣獎勵為銀行與加密業者間之次要摩擦。\n・監督：國會調查、文件調取及傳票風險上升，與政府官員有商業往來之業者尤應注意。\n・可行立法：加密資產稅務確定性被視為較近期之跨黨派標的。\n・行政規則：GENIUS Act 施行及 SEC、CFTC 市場結構倡議預期持續，惟可能面臨國會審查決議或撥款附加條款。\n・對業者建議：以消費者保護、防詐及透明度為訴求，採漸進式立法策略，及早接觸新任委員會領導層並建立文件保存機制。",
+   "significance": "可作為規劃 2027 至 2028 年美國業務時評估立法時程之參考。後續應留意 2027 年 1 月新國會委員會人事，以及市場結構與稅務法案之重新提出。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。本網頁助理 註：文章發布於 12 月 8 日，本次始收錄；參議院確認 SEC、CFTC 委員人事等相關進展，請參見本站其他條目。",
+   "tags": [
+    "加密資產",
+    "市場結構",
+    "CLARITY Act",
+    "國會",
+    "稅制",
+    "利益衝突",
+    "美國"
+   ],
+   "related": [
+    "2026-11-09-fin-warren-senate-banking-crypto-agenda"
+   ],
+   "sources": [
+    {
+     "label": "DLA Piper 分析",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/12/crypto-after-the-midterms",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:31:19+08:00"
+  },
   {
    "id": "2026-12-18-fin-japan-tax-outline-trust-stablecoin",
    "court": "JP",
@@ -1573,7 +1915,8 @@
    "related": [
     "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
     "2026-11-23-fin-okxice-tsv-launches",
-    "2026-12-09-fin-sec-selway-trading-markets-agenda"
+    "2026-12-09-fin-sec-selway-trading-markets-agenda",
+    "2026-12-18-fin-sec-equiniti-bullish-no-action"
    ],
    "sources": [
     {
@@ -4029,7 +4372,8 @@
    ],
    "related": [
     "2026-10-27-fin-cftc-sues-utah-prediction-markets",
-    "2026-11-30-fin-states-amicus-ct-kalshi-coinbase-cftc-swap-letters"
+    "2026-11-30-fin-states-amicus-ct-kalshi-coinbase-cftc-swap-letters",
+    "2026-12-18-fin-van-dyke-polymarket-verdict"
    ],
    "sources": [
     {
@@ -5240,7 +5584,9 @@
     "DTCC",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-fin-sec-equiniti-bullish-no-action"
+   ],
    "sources": [
     {
      "label": "DTCC 2025 年 12 月無異議函說明",
@@ -9044,7 +9390,8 @@
    ],
    "related": [
     "2026-11-05-fin-cftc-impartial-access-geofencing",
-    "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing"
+    "2026-11-04-fin-ninth-circuit-denies-kalshi-rehearing",
+    "2026-12-18-fin-kalshi-tribal-consortium"
    ],
    "sources": [
     {
@@ -9488,7 +9835,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-04-fin-us-midterms-democratic-sweep-crypto"
+    "2026-11-04-fin-us-midterms-democratic-sweep-crypto",
+    "2026-12-08-fin-dla-piper-crypto-after-midterms"
    ],
    "sources": [
     {
@@ -14648,7 +14996,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-24-fin-kalshi-pauses-utah"
+    "2026-11-24-fin-kalshi-pauses-utah",
+    "2026-12-18-fin-kalshi-tribal-consortium"
    ],
    "sources": [
     {
@@ -16692,7 +17041,8 @@
    ],
    "related": [
     "2026-11-13-fin-house-oversight-prediction-markets-insider-memo",
-    "2026-12-09-fin-ndaa-prediction-markets-insider-ban"
+    "2026-12-09-fin-ndaa-prediction-markets-insider-ban",
+    "2026-12-18-fin-van-dyke-polymarket-verdict"
    ],
    "sources": [
     {
@@ -18225,7 +18575,8 @@
     "2026-11-23-fin-okxice-tsv-launches",
     "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
     "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
-    "2026-12-15-fin-finra-nantx-onchain-nms-ats"
+    "2026-12-15-fin-finra-nantx-onchain-nms-ats",
+    "2026-12-18-fin-sec-equiniti-bullish-no-action"
    ],
    "sources": [
     {
@@ -18415,7 +18766,8 @@
     "2026-12-04-fin-spain-dgoj-kalshi-fine-ban",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
-    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
+    "2026-12-17-fin-cftc-rsbix-matchbook-dcm"
    ],
    "sources": [
     {
@@ -20017,7 +20369,8 @@
    "related": [
     "2026-12-01-fin-house-dems-protect-democracy-prediction-markets",
     "2026-11-20-fin-house-prediction-markets-whistleblower-bill",
-    "2026-12-09-fin-ndaa-cbdc-ban-extension-2031"
+    "2026-12-09-fin-ndaa-cbdc-ban-extension-2031",
+    "2026-12-18-fin-van-dyke-polymarket-verdict"
    ],
    "sources": [
     {
@@ -22957,7 +23310,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。 SEC 公司財務部依報導於 12 月 18 日就 Equiniti 與 Bullish 股票代幣化計畫發布不行動函。"
   },
   {
    "id": "icba-v-occ-trust-charters",
@@ -23078,7 +23431,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。依報導，Kalshi 12 月 18 日宣布與五個原住民族部落合組預測市場聯盟。"
   },
   {
    "id": "kr-tokenised-securities",
@@ -23233,6 +23586,17 @@
    "caseRef": "",
    "summary": "日本依《資金決済法》以「電子決済手段」規範穩定幣，金融廳檢討準備資產、移轉上限及銀行發行等規定，三大銀行並規劃共同發行信託型穩定幣。",
    "status": "依報導，金融廳傾向准許三大銀行登記為電子支付手段等交易業者；執政黨 2026 年 12 月 18 日決定之稅制改正大綱擬免除信託型穩定幣受益人別報表申報，待 2027 年通常國會立法。"
+  },
+  {
+   "id": "us-v-van-dyke",
+   "type": "案件",
+   "court": "US",
+   "forum": "美國紐約南區聯邦地方法院",
+   "name": "美國訴 Van Dyke（Polymarket 內線交易案）",
+   "nameOriginal": "United States v. Van Dyke",
+   "caseRef": "No. 1:26-cr-00156（S.D.N.Y.）",
+   "summary": "美國陸軍士兵被訴利用逮捕馬杜洛行動之機密資訊於 Polymarket 下注獲利；CFTC 另就同一事實提起民事訴訟（No. 26-cv-3369）。",
+   "status": "陪審團 2026 年 12 月 18 日認定電匯詐欺罪成立、其餘四項罪名無罪，尚待量刑；CFTC 民事案依報導自 8 月 7 日起停止進行。"
   }
  ],
  "archives": []
