@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T07:11:29+08:00",
-  "lastRunLocal": "2026-12-18 07:11",
+  "lastRun": "2026-12-18T23:03:42+08:00",
+  "lastRunLocal": "2026-12-18 23:03",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 8 則：商務仲裁 1（案件動態 1）、投資仲裁 7（立法動態 1、程序決定 1、案件動態 1、機構 1、評論 3）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 6 則：商務仲裁 2（法院裁判 1、機構 1）、投資仲裁 4（仲裁判斷 2、案件動態 2）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -138,7 +138,9 @@
     "租稅措施",
     "暫時性措施"
    ],
-   "related": [],
+   "related": [
+    "2026-12-17-arb-exxonmobil-v-netherlands-po7-bifurcation"
+   ],
    "sources": [
     {
      "label": "Webdo 報導（法文）",
@@ -1358,7 +1360,9 @@
    "eventDate": "2026-12-09",
    "author": "",
    "caseRef": "",
-   "related": [],
+   "related": [
+    "2026-12-15-arb-icc-dispute-resolution-2026-review"
+   ],
    "editorNote": "本網頁助理 註：通過日期、架構及後續時程依 ICC 與 UNIDROIT 公告。「主要內容」依 UNIDROIT 理事會文件 C.D. (109) 4 所載草案撰寫，其中穩定條款與爭端解決部分僅依該文件之摘要整理，未逐條核對附件全文；最終文字可能不同，應以正式版為準。",
    "importance": 3,
    "id": "2026-12-14-arb-unidroit-icc-investment-contract-principles",
@@ -1665,7 +1669,8 @@
    "author": "Craig Tevendale、Elizabeth Kantor、Alessandra Yolland（HSF Kramer）",
    "caseRef": "[2026] EWCA Civ 1486",
    "related": [
-    "2026-12-01-arb-ewca-ms-v1-v-sy-s67-tort-claims"
+    "2026-12-01-arb-ewca-ms-v1-v-sy-s67-tort-claims",
+    "2026-12-18-arb-ewhc-mia-v-pvg-lmaa-sole-arbitrator"
    ],
    "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依該評析撰寫，尚未取得判決原文。判決經過另見本站 2026 年 12 月 1 日條目；該條目當時未能說明的仲裁規則、第一審經過及不同意見，可由本則補充。",
    "importance": 1,
@@ -3720,7 +3725,8 @@
     "國營事業"
    ],
    "related": [
-    "2026-10-23-arb-aquilon-south-sudan-mauritius-interim"
+    "2026-10-23-arb-aquilon-south-sudan-mauritius-interim",
+    "2026-12-16-arb-sopam-v-mali-sirakoro"
    ],
    "sources": [
     {
@@ -9328,7 +9334,9 @@
     "案件管理辦公室",
     "仲裁法修正"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-arb-icc-dispute-resolution-2026-review"
+   ],
    "sources": [
     {
      "label": "ICC 新聞稿",
@@ -13699,7 +13707,9 @@
     "仲裁費用",
     "2022年ICSID仲裁規則"
    ],
-   "related": [],
+   "related": [
+    "2026-11-23-arb-unionmatex-v-turkmenistan-revision"
+   ],
    "sources": [
     {
      "label": "ICSID 費用擔保規則說明",
@@ -14336,6 +14346,442 @@
     }
    ],
    "addedAt": "2026-12-16T23:04:19+08:00"
+  },
+  {
+   "id": "2026-12-17-arb-zurich-v-bolivia-pension-award",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "PCA 案件（依新聞報導）",
+   "outletCode": "PCA",
+   "date": "2026-12-17",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "蘇黎世保險就退休基金管理公司收歸公營對玻利維亞提起的平行仲裁終結，獲賠約 4,800 萬美元",
+   "shortTitle": "蘇黎世保險告玻利維亞，獲賠約 4,800 萬美元",
+   "point": "原求償約 1.291 億美元，另可得利息與費用；兩件平行仲裁均已終結",
+   "titleOriginal": "Zurich Insurance Company Ltd and Zurich South America Invest AB v. Plurinational State of Bolivia (PCA Case No. 2021-05)",
+   "caseRef": "PCA Case No. 2021-05",
+   "tldr": "玻利維亞把民營退休基金管理業務改由公營機構接手，蘇黎世保險集團因此提起仲裁。據報導，對玻利維亞和對其退休金主管機關的兩件仲裁都已結束，蘇黎世獲賠約 4,800 萬美元，另加利息和費用。",
+   "memo": "據 Investment Arbitration Reporter 於 2026 年 12 月 17 日報導，蘇黎世保險集團分別對玻利維亞及其退休金主管機關進行之平行仲裁均已終結，該集團獲約 4,800 萬美元之損害賠償，另加計利息及費用。其對玻利維亞之投資仲裁（PCA Case No. 2021-05）由常設仲裁法院管理，適用 UNCITRAL 仲裁規則，爭議源於玻利維亞將退休基金管理業務移轉公營機構，影響申請人對 Futuro de Bolivia S.A. 之多數持股，公開之請求金額約 1.291 億美元。仲裁判斷日期、責任依據及利息計算方式均未公開。",
+   "context": "申請人為 Zurich Insurance Company Ltd 與 Zurich South America Invest AB，持有退休基金管理公司 Futuro de Bolivia S.A. 多數股權。玻利維亞 2010 年立法將退休金體系收歸公營，其後規劃由公營機構接手基金管理。\n玻利維亞媒體報導，申請人援引玻利維亞與瑞士、玻利維亞與瑞典的投資協定，於 2020 年 6 月提起仲裁，實體審理於 2023 年進行。UNCTAD 資料庫列出的仲裁人為 H. Perezcano Díaz、D. J. A. Cairns 與 M. Sornarajah。\n另一家退休基金管理公司的股東 BBVA 也曾就同一改革提告，2022 年獲判約 9,480 萬美元加計利息。",
+   "facts": [
+    "玻利維亞立法將民營公司管理的退休基金業務移由公營機構承接。",
+    "蘇黎世集團公開的請求金額約為 1.291 億美元。",
+    "2026 年 9 月，玻利維亞國家總檢察長受訪時仍稱案件未結，請求金額保密。",
+    "IAReporter 於 12 月 17 日報導兩件平行仲裁終結，蘇黎世獲約 4,800 萬美元賠償，另加利息與費用。"
+   ],
+   "issues": [
+    "退休金體系收歸公營並移轉基金管理業務，是否違反投資協定的保障義務。",
+    "對國家的投資仲裁與對主管機關的平行仲裁，其賠償如何協調（公開資料未說明）。"
+   ],
+   "holding": "・損害賠償約 4,800 萬美元，約為公開請求金額的 37%，另加利息與費用。\n・仲裁庭認定玻利維亞違反哪些義務、如何估算損害，以及兩件仲裁各自的結果，公開資料均未揭露。",
+   "significance": "這是玻利維亞退休金改革引發的第二件獲賠投資案。賠償由何者負擔、玻利維亞是否已付款或協商付款，尚待公開。",
+   "editorNote": "本網頁助理 註：本則依 IAReporter 標題（內文須訂閱）、GAR 標題及 UNCTAD 案件頁等公開資料撰寫，尚未取得判斷原文；UNCTAD 頁面仍顯示案件審理中。請求金額另有 2024 年媒體摘要稱約 1.05 億美元，本則採 UNCTAD 所載之 1.291 億美元。平行仲裁之機構與契約依據未見公開資料。\n以下為本網頁助理補充，非來源內容：37% 為本網頁助理以 4,800 萬除以 1.291 億美元估算。",
+   "tags": [
+    "PCA",
+    "UNCITRAL",
+    "玻利維亞",
+    "瑞士",
+    "瑞典",
+    "雙邊投資協定",
+    "退休金",
+    "國有化",
+    "平行程序",
+    "損害賠償"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "IAReporter 報導（標題，內文須訂閱）",
+     "url": "https://www.iareporter.com/articles/parallel-arbitrations-pitting-zurich-insurance-against-bolivia-and-its-pension-authority-come-to-an-end-company-takes-home-around-48-million-usd-in-damages-plus-interest-and-costs/",
+     "official": false
+    },
+    {
+     "label": "GAR 報導（標題，內文無法開啟）",
+     "url": "https://globalarbitrationreview.com/article/swiss-insurer-wins-damages-in-bolivian-pension-dispute",
+     "official": false
+    },
+    {
+     "label": "UNCTAD 投資爭端資料庫案件頁",
+     "url": "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/1156/zurich-v-bolivia",
+     "official": false
+    },
+    {
+     "label": "El Deber 專訪玻利維亞國家總檢察長（西班牙文）",
+     "url": "https://eldeber.com.bo/pais/bbva-glencore-zurich-concentran-arbitrajes-clave-bolivia_1789952126",
+     "official": false
+    },
+    {
+     "label": "El País（玻利維亞）調查報導（西班牙文）",
+     "url": "https://elpais.bo/nacional/20260621_afp-prevision-vs-bolivia-el-costo-del-silencio-y-el-muro-de-la-procuraduria.html",
+     "official": false
+    },
+    {
+     "label": "Visión 360 報導：2020 年提起仲裁（西班牙文）",
+     "url": "https://www.vision360.bo/noticias/2024/06/20/6653-bolivia-aun-enfrenta-dos-arbitrajes-millonarios-interpuestos-por-shell-y-zurich",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:03:42+08:00"
+  },
+  {
+   "id": "2026-12-17-arb-exxonmobil-v-netherlands-po7-bifurcation",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "caseId": "exxonmobil-v-netherlands",
+   "jurisdiction": "",
+   "outlet": "ICSID",
+   "outletCode": "ICSID",
+   "date": "2026-12-17",
+   "eventDate": "2026-11-20",
+   "importance": 2,
+   "author": "",
+   "title": "ExxonMobil 訴荷蘭（格羅寧根天然氣田）：ICSID 仲裁庭拒絕先行審理管轄權異議，併入實體審理",
+   "shortTitle": "荷蘭聲請先審管轄權，遭 ICSID 仲裁庭駁回",
+   "point": "程序已先分責任與賠償兩階段，再分割無助於程序經濟",
+   "titleOriginal": "ExxonMobil Petroleum & Chemical BV v. Kingdom of the Netherlands (ICSID Case No. ARB/24/44), Procedural Order No. 7 (Decision on the Respondent’s Request for Bifurcation) of 20 November 2026",
+   "caseRef": "ICSID Case No. ARB/24/44",
+   "tldr": "ExxonMobil 的比利時子公司因格羅寧根天然氣田相關措施，依能源憲章條約告荷蘭。荷蘭希望先單獨審理「仲裁庭有沒有權管」，仲裁庭不同意，決定和實體問題一起審。",
+   "memo": "ICSID 仲裁庭（主任仲裁人 Mohamed S. Abdel Wahab，仲裁人 Stanimir A. Alexandrov、Jorge E. Viñuales）於 2026 年 11 月 20 日就 ExxonMobil Petroleum & Chemical BV 訴荷蘭案（ICSID Case No. ARB/24/44）作成第七號程序命令，駁回荷蘭依 ICSID 公約第 41 條第 2 項及仲裁規則第 44 條所提、將管轄權異議列為先決問題審理之聲請，並將該等異議併入實體審理。據報導，仲裁庭認為本案已區分責任與損害賠償兩階段，再行分割無助於程序經濟。該命令未就管轄權之有無作成認定。",
+   "context": "申請人是 ExxonMobil 的比利時子公司，依能源憲章條約（ECT）提起仲裁，案件於 2024 年 10 月 21 日登記，仲裁庭於 2025 年 7 月 15 日組成。爭議與格羅寧根天然氣開採及荷蘭依《格羅寧根臨時法》課徵的地震損害費用有關。\n荷蘭曾在比利時法院以歐盟法院 Komstroy 判決所揭示的歐盟內部投資仲裁問題，爭執仲裁協議的效力。依 IISD 分析，仲裁庭 2025 年 10 月命荷蘭在仲裁庭就管轄權作成決定前暫停該訴訟，但駁回就後續費用課徵所聲請的暫時性措施。\n據 IAReporter 2026 年 2 月報導，仲裁庭已將責任與損害賠償分為兩階段。",
+   "facts": [
+    "2026 年 8 月 4 日：申請人提出實體書狀。",
+    "9 月 18 日：荷蘭聲請將管轄權異議列為先決問題。",
+    "11 月 2 日：申請人就該聲請提出意見。",
+    "11 月 20 日：仲裁庭作成第七號程序命令，將先決異議併入實體。"
+   ],
+   "issues": [
+    "管轄權異議應否依 ICSID 公約第 41 條第 2 項及仲裁規則第 44 條先行審理。",
+    "程序已區分責任與賠償時，再分割是否仍符合程序經濟。"
+   ],
+   "holding": "・仲裁庭駁回荷蘭的聲請，管轄權異議與實體爭議合併審理。\n・依 IAReporter 標題，理由是在已分階段的程序中再分割，不會促進程序經濟。\n・仲裁庭對各項異議的具體分析，因未能讀取命令全文，無法說明。",
+   "significance": "荷蘭無法在早期階段單獨爭取駁回，管轄權問題將與責任問題一併處理；即使日後認定有責任，賠償金額仍須在後續階段審理。",
+   "editorNote": "本網頁助理 註：本則依 ICSID 案件頁之程序紀錄、italaw 文件清單及 IAReporter 標題（內文須訂閱）撰寫；第七號程序命令已公開，但本網頁助理未能開啟全文，異議內容與逐項理由均未查得。來源發布日期採 IAReporter 分析刊出日；該媒體 12 月 11 日已先報導結果。\n以下為本網頁助理補充，非來源內容：荷蘭在比利時訴訟中提出歐盟內部仲裁的主張，不代表本案異議僅限於此。",
+   "tags": [
+    "ICSID",
+    "荷蘭",
+    "比利時",
+    "能源憲章條約",
+    "天然氣",
+    "分階段審理",
+    "管轄權",
+    "程序經濟"
+   ],
+   "related": [
+    "2026-12-16-arb-minerali-v-tunisia-bifurcation-denied"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 案件頁（程序紀錄）",
+     "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB%2F24%2F44",
+     "official": true
+    },
+    {
+     "label": "italaw 案件頁（含第七號程序命令 PDF）",
+     "url": "https://www.italaw.com/cases/13130",
+     "official": false
+    },
+    {
+     "label": "IAReporter 分析（標題，內文須訂閱）",
+     "url": "https://www.iareporter.com/articles/analysis-icsid-tribunal-finds-that-bifurcating-the-netherlands-preliminary-objections-in-already-bifurcated-dispute-with-exxonmobil-would-not-advance-procedural-economy/",
+     "official": false
+    },
+    {
+     "label": "IAReporter 案件頁（歷次報導標題）",
+     "url": "https://www.iareporter.com/arbitration-cases/exxonmobil-v-netherlands/",
+     "official": false
+    },
+    {
+     "label": "IISD 分析：格羅寧根相關仲裁",
+     "url": "https://www.iisd.org/itn/2026/01/19/aftershock-in-groningen-shell-exxonmobil-arbitration-cases-against-the-netherlands-bart-jaap-verbeek/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:03:42+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-sopam-v-mali-sirakoro",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "sopam-v-mali",
+   "jurisdiction": "",
+   "outlet": "Financial Afrik 等媒體報導",
+   "outletCode": "FA",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "布吉納法索 Sopam 集團就 Sirakoro 電廠遭接管在 ICSID 對馬利求償，馬利委任 Daniel Cohen 應訴",
+   "shortTitle": "Sopam 因電廠遭接管告馬利",
+   "point": "爭點是 60 MW 的 Sirakoro 電廠約十年前遭國營電力公司接管",
+   "titleOriginal": "Sopam Energie - SA v. Republic of Mali (ICSID Case No. ARB/26/39)",
+   "caseRef": "ICSID Case No. ARB/26/39",
+   "tldr": "布吉納法索企業集團在馬利首都附近蓋了一座火力發電廠，約十年前被馬利國營電力公司接管。集團今年向 ICSID 提起仲裁。媒體近日披露爭議內容，但求償金額仍未公開。",
+   "memo": "據 Financial Afrik 2026 年 12 月 16 日及 Billionaires.Africa 同年月 17 日報導，布吉納法索企業家 Mohamed Panguéba Sogli 所屬集團之 Sopam Energie SA 就馬利 Sirakoro 火力發電廠遭國營電力公司 Énergie du Mali（EDM-SA）接管一事，對馬利提起 ICSID 仲裁。該案（ICSID Case No. ARB/26/39）於 2026 年 10 月 6 日登記，馬利委任法國律師 Daniel Cohen 代理。報導稱請求屬契約性質；求償金額及仲裁同意之依據均未公開。",
+   "context": "Sopam 集團由 Sogli 於 1998 年在布吉納法索創立。Sirakoro 電廠位於巴馬科近郊，裝置容量 60 MW，由 Sopam 興建，2010 年啟用；馬利官員曾表示，2011 年底該廠供應全國聯網約四分之一電力。\nICSID 於 2026 年 10 月登記本案時，僅公開當事人與案號，爭議內容直到近日才由媒體披露。",
+   "facts": [
+    "馬利前總統 Ibrahim Boubacar Keïta 任內，EDM-SA 接管電廠。",
+    "報導指爭議持續約十年，並牽涉區域內多家金融機構。",
+    "Sopam Energie 於 2026 年提起仲裁，案件仍在進行。"
+   ],
+   "issues": [
+    "國營電力公司接管電廠的行為是否可歸責於馬利，以及是否違反契約或投資保障。",
+    "ICSID 管轄的同意依據為何（公開資料未載明）。"
+   ],
+   "holding": "・案件處於早期階段，尚無仲裁庭的公開決定。\n・報導將請求描述為契約性質，並以電廠投資人身分提出。",
+   "significance": "馬利近年面臨多件 ICSID 求償。本案後續應觀察同意依據、求償金額與仲裁庭組成。",
+   "editorNote": "本網頁助理 註：本則依新聞報導撰寫，Financial Afrik 內文須訂閱，僅讀得導言。報導未載案號；本網頁助理依申請人名稱 Sopam Energie、被申請國及提起年度，與 ICSID 2026 年 10 月 6 日登記之 ARB/26/39 案比對後認定為同一案件。Africtelegraph 對條約或契約依據僅屬推測，本則不採。",
+   "tags": [
+    "ICSID",
+    "馬利",
+    "布吉納法索",
+    "電力",
+    "國營事業",
+    "徵收"
+   ],
+   "related": [
+    "2026-10-16-arb-icsid-new-cases-mali-turkiye-south-sudan"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 近期案件清單",
+     "url": "https://icsid.worldbank.org/cases/recent",
+     "official": true
+    },
+    {
+     "label": "Financial Afrik 報導（法文，內文須訂閱）",
+     "url": "https://www.financialafrik.com/2026/12/16/mali-le-burkinabe-mohamed-sogli-regle-ses-comptes-avec-bamako-devant-le-cirdi/",
+     "official": false
+    },
+    {
+     "label": "Billionaires.Africa 報導",
+     "url": "https://www.billionaires.africa/2026/12/17/burkina-faso-tycoon-mohamed-sogli-takes-mali-to-arbitration-over-power-plant/",
+     "official": false
+    },
+    {
+     "label": "Africtelegraph 報導（法文）",
+     "url": "https://africtelegraph.com/blog/centrale-de-sirakoro-lindustriel-sogli-saisit-le-cirdi-contre-le-mali/",
+     "official": false
+    },
+    {
+     "label": "IAReporter 案件頁",
+     "url": "https://www.iareporter.com/arbitration-cases/sopam-energie-v-mali/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:03:42+08:00"
+  },
+  {
+   "id": "2026-11-23-arb-unionmatex-v-turkmenistan-revision",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "caseId": "unionmatex-v-turkmenistan",
+   "jurisdiction": "",
+   "outlet": "ICSID",
+   "outletCode": "ICSID",
+   "date": "2026-11-23",
+   "eventDate": "2026-11-11",
+   "importance": 2,
+   "author": "",
+   "title": "Unionmatex 破產管理人向 ICSID 聲請修正 2023 年對土庫曼的仲裁判斷，原仲裁庭重新組成",
+   "shortTitle": "德商破產管理人聲請修正對土庫曼判斷",
+   "point": "原判斷僅准 250 萬歐元，約為請求額的 5%",
+   "titleOriginal": "Dirk Herzig as Insolvency Administrator over the Assets of Unionmatex Industrieanlagen GmbH v. Turkmenistan (ICSID Case No. ARB/18/35), Revision Proceeding",
+   "caseRef": "ICSID Case No. ARB/18/35",
+   "tldr": "德國工程公司破產後，破產管理人對土庫曼提告，2023 年只拿到 250 萬歐元。管理人現在向 ICSID 聲請修正判斷，案件交回原來三位仲裁人處理。這種程序很少見。",
+   "memo": "ICSID 秘書長於 2026 年 11 月 11 日登記 Unionmatex Industrieanlagen GmbH 破產管理人 Dirk Herzig 就其訴土庫曼案（ICSID Case No. ARB/18/35）仲裁判斷所提之修正（revision）聲請；仲裁庭於同年 11 月 23 日重新組成，成員仍為 Lucy Reed（主任仲裁人）、Philippe Sands 及 Nathalie Voser。原判斷於 2023 年 11 月 30 日作成，依德國與土庫曼雙邊投資協定第 2 條第 2 項判給申請人 250 萬歐元，駁回其餘請求，雙方各自負擔費用。聲請修正之事由未見公開。",
+   "context": "Unionmatex 是德國工程公司，在土庫曼承作建設計畫，後來破產，由管理人 Dirk Herzig 依德國與土庫曼 1997 年雙邊投資協定於 2018 年提起 ICSID 仲裁，求償約 4,600 萬歐元。\n2020 年 1 月仲裁庭曾就訴訟費用擔保作成決定。",
+   "facts": [
+    "依雙方代理律師的新聞稿，原判斷認定土庫曼違反禁止恣意或歧視措施的義務，但不認為違反公平公正待遇、徵收或保護傘條款。",
+    "仲裁庭不認為土庫曼應就 Unionmatex 破產負賠償責任；申請人代理律師另稱，土庫曼的反請求也全數遭駁回。",
+    "修正聲請於 2026 年 11 月 11 日登記，原仲裁庭於 11 月 23 日重新組成。"
+   ],
+   "issues": [
+    "聲請是否符合 ICSID 公約第 51 條的修正要件。",
+    "新事實是否足以實質改變原判斷（具體事由未公開）。"
+   ],
+   "holding": "・ICSID 已登記聲請並重新組成原仲裁庭，尚無決定。",
+   "significance": "若修正獲准，原判斷的賠償範圍可能改變。公開資料未顯示聲請事由、程序時間表或是否聲請停止執行。",
+   "editorNote": "本網頁助理 註：本則依 ICSID 案件頁及雙方代理律師新聞稿撰寫；GAR 亦有報導，但內文無法開啟，發布日未能確認，因此以 ICSID 紀錄最近一筆事件（仲裁庭重新組成）之日期列入。本案登記於先前更新期間，當時未收錄，現予補登。\n以下為本網頁助理補充，非來源內容：依 ICSID 公約第 51 條，修正須以作成判斷時仲裁庭及聲請人均不知悉、且足以對判斷產生決定性影響的事實為依據，聲請人不知悉亦不得出於過失；並應於發現後 90 日內、判斷作成後三年內提出。原判斷的三年期限為 2026 年 11 月底。",
+   "tags": [
+    "ICSID",
+    "土庫曼",
+    "德國",
+    "雙邊投資協定",
+    "修正（revision）",
+    "破產",
+    "營建工程",
+    "損害賠償"
+   ],
+   "related": [
+    "2026-12-03-arb-dj-icsid-rule-53-security-funding"
+   ],
+   "sources": [
+    {
+     "label": "ICSID 案件頁（程序紀錄）",
+     "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB%2F18%2F35",
+     "official": true
+    },
+    {
+     "label": "GAR 報導（標題，內文無法開啟）",
+     "url": "https://globalarbitrationreview.com/article/insolvent-german-claimant-seeks-reopen-turkmenistan-award",
+     "official": false
+    },
+    {
+     "label": "Squire Patton Boggs 新聞稿（土庫曼代理律師）",
+     "url": "https://www.squirepattonboggs.com/news/squire-patton-boggs-idr-team-secures-significant-victory-for-turkmenistan/",
+     "official": false
+    },
+    {
+     "label": "Gleiss Lutz 新聞稿（申請人代理律師）",
+     "url": "https://www.gleisslutz.com/en/mandates-firm-news/gleiss-lutz-successful-icsid-arbitration-proceedings-against-turkmenistan",
+     "official": false
+    },
+    {
+     "label": "UNCTAD 投資爭端資料庫案件頁",
+     "url": "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/925/unionmatex-v-turkmenistan",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:03:42+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-ewhc-mia-v-pvg-lmaa-sole-arbitrator",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "英格蘭及威爾斯高等法院",
+   "outletCode": "EWHC",
+   "date": "2026-12-18",
+   "eventDate": "2026-11-16",
+   "importance": 2,
+   "author": "",
+   "title": "英國商事法院：仲裁通知未逐字載明 14 日選任期限仍屬有效，買方仲裁人得擔任獨任仲裁人，2,020 萬美元判斷維持",
+   "shortTitle": "英國法院維持油輪買賣案獨任仲裁人判斷",
+   "point": "通知引用 LMAA 條款第 10 條並附全文，已默示選任義務與逾期後果",
+   "titleOriginal": "MIA and another v PVG and another [2026] EWHC 2959 (Comm)",
+   "caseRef": "[2026] EWHC 2959 (Comm)",
+   "tldr": "油輪買方通知賣方要仲裁，並提名自己的仲裁人。賣方只說「準備好了」卻沒選人，買方仲裁人便一個人作成判斷。賣方主張通知沒寫清楚期限和後果，法院認為從通知整體看得出來，判斷有效。",
+   "memo": "英格蘭及威爾斯高等法院商事法庭（Stanley 法官）於 2026 年 11 月 16 日就 MIA and another v PVG and another 案（[2026] EWHC 2959 (Comm)）駁回油輪賣方依 1996 年仲裁法第 67 條及第 68 條所提之異議，維持約 2,020 萬美元之仲裁判斷。法院認為，買方之仲裁通知已指名仲裁人、引用 LMAA 條款第 10 條並檢附條款全文，雖未明載賣方應於 14 日內選任仲裁人及逾期之效果，整體解讀已足以默示傳達；賣方僅表示準備進行仲裁，不構成選任，買方仲裁人得擔任獨任仲裁人。仲裁人之國籍、未具英國法律資格及採書面審理等情，亦不足以構成偏頗外觀。",
+   "context": "雙方於 2024 年 7 月簽訂油輪買賣契約，以英國法為準據法，約定在倫敦由三名仲裁人依倫敦海事仲裁人協會（LMAA）規則仲裁，雙方同意即指 LMAA 條款。\nLMAA 條款第 10 條規定，提付仲裁的通知應要求對方在 14 日內選任仲裁人，並說明逾期未選任時，己方仲裁人將擔任獨任仲裁人。\n賣方另依第 69 條聲請許可就法律問題上訴，先前已遭駁回。",
+   "facts": [
+    "買方於 2025 年 1 月送達仲裁通知，引述仲裁條款、指名仲裁人、援引第 10 條並附上 LMAA 條款。",
+    "通知沒有寫出 14 日期限與逾期後果。",
+    "賣方回覆已準備好，但沒有選任仲裁人。",
+    "買方仲裁人擔任獨任仲裁人，以書面審理，2025 年 5 月認定賣方毀約，判賠約 2,020 萬美元。"
+   ],
+   "issues": [
+    "仲裁通知未明載第 10 條要求的內容，是否使獨任仲裁人無管轄權（1996 年仲裁法第 67 條）。",
+    "LMAA 條款的預設選任機制，應否比照第 17 條的通知要求嚴格解釋（第 4 條容許當事人另行約定）。",
+    "仲裁人的國籍、資格與程序處理是否構成偏頗外觀（第 68 條）。"
+   ],
+   "holding": "・法院參照 Dodika v United Luck Holdings，先確定通知應有什麼內容，再看本件通知是否符合。\n・LMAA 條款供國際航運界使用，使用者不限於律師，應務實解讀；可以明示的內容，也可以默示表達。法院採 The Smaro 的寬鬆見解，不採 Vosnoc v Transglobal Projects。\n・當事人既然約定採用 LMAA 條款，就不適用第 17 條的通知模式。\n・賣方表示準備好並不等於選任仲裁人。\n・法院適用 Halliburton v Chubb 的標準，認為仲裁人與一方同國籍、未具英國法律資格及賣方所指程序處理，不會讓公正且知情的觀察者認為真有偏頗可能。\n・賣方的異議全數駁回。",
+   "significance": "收到引用 LMAA 條款的仲裁通知後，應在期限內明確選任仲裁人，否則對方仲裁人可能獨任審理。通知方仍宜直接寫明期限與後果，以免日後爭執。",
+   "editorNote": "本網頁助理 註：本則依 Solicitors Journal、Hellenic Shipping News 及 Watson Farley & Williams 評析撰寫，尚未取得判決原文。判決公布於 11 月 16 日，本則依 Hellenic Shipping News 2026 年 12 月 18 日文章日期列入。WFW 評析稱提出異議者為買方，與其他兩份來源不符，且與判斷結果不合，本則採賣方。仲裁人為土耳其籍一節僅見於 Hellenic Shipping News。",
+   "tags": [
+    "英國",
+    "LMAA",
+    "海事仲裁",
+    "英國仲裁法第67條",
+    "英國仲裁法第68條",
+    "仲裁人選任",
+    "獨任仲裁人",
+    "仲裁通知",
+    "偏頗外觀"
+   ],
+   "related": [
+    "2026-12-09-arb-hsf-ms-v1-assignee-conditional-benefit"
+   ],
+   "sources": [
+    {
+     "label": "英格蘭及威爾斯高等法院判決（英國國家檔案館）",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2026/2959",
+     "official": true
+    },
+    {
+     "label": "Hellenic Shipping News 評析",
+     "url": "https://www.hellenicshippingnews.com/english-high-court-upholds-lmaa-arbitration-award-arbitration-notice-need-not-reproduce-every-procedural-requirement/",
+     "official": false
+    },
+    {
+     "label": "Solicitors Journal 案例評析",
+     "url": "https://www.solicitorsjournal.com/sjarticle/mia-v-pvg-commercial-court-upholds-lmaa-sole-arbitrator-appointment-made-by-implication",
+     "official": false
+    },
+    {
+     "label": "Watson Farley & Williams 商事爭議週報第 303 期",
+     "url": "https://www.wfw.com/articles/commercial-disputes-weekly-issue-303/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:03:42+08:00"
+  },
+  {
+   "id": "2026-12-15-arb-icc-dispute-resolution-2026-review",
+   "court": "INST",
+   "field": "commercial",
+   "kind": "機構動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "ICC 國際商會",
+   "outletCode": "ICC",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "ICC 回顧 2026 年爭議解決業務：新規則、貪腐爭議報告、加速程序檢討與敘利亞案件行政費減收",
+   "shortTitle": "ICC 盤點 2026 年仲裁規則與費用變動",
+   "point": "敘利亞相關案件行政費減收兩成，上海案件管理辦公室預定 2027 年啟用",
+   "titleOriginal": "ICC Dispute Resolution Services in 2026: a year in review",
+   "caseRef": "",
+   "tldr": "ICC 整理今年的重要變化：新仲裁規則上路、可選用三個月結案的極速程序、發布處理貪腐爭議的報告，並對符合條件的敘利亞相關案件減收兩成行政費。",
+   "memo": "國際商會（ICC）於 2026 年 12 月 15 日發布年度回顧，說明 2026 年仲裁規則已自同年 6 月 1 日施行，加速程序之預設適用門檻提高至 400 萬美元，並增設由當事人合意選用之高度加速仲裁條款，以首次案件管理會議後三個月內作成終局判斷為目標。ICC 仲裁與 ADR 委員會並發布處理國際仲裁貪腐爭議及加速程序施行八年之報告。符合條件之敘利亞相關仲裁案件，行政費用減收 20%；仲裁院秘書處上海案件管理辦公室預定於 2027 年啟用。",
+   "context": "ICC 2026 年仲裁規則以 2021 年版為基礎，調整緊急仲裁人、案件管理及仲裁人揭露義務等規定。\nICC 先前也曾對烏克蘭及黎巴嫩相關案件採取類似的減費措施。",
+   "facts": [
+    "加速程序自 2017 年施行以來累計近 800 件；檢討報告由 36 個法域的 50 位專家參與，並附工具包與統計資料。",
+    "上海辦公室將加入巴黎、阿布達比、香港、紐約、聖保羅與新加坡的秘書處據點。",
+    "ICC 開放對 ICANN 2026 年新通用頂級網域申請提出有限公共利益異議與社群異議，受理至 2027 年 3 月 16 日。",
+    "UNIDROIT-ICC 國際投資契約原則與示範條款預定 2027 年初發表。"
+   ],
+   "issues": [
+    "高度加速仲裁條款適合哪些爭議。",
+    "仲裁庭面對貪腐跡象時，應如何說明舉證標準與判斷依據。"
+   ],
+   "holding": "・高度加速仲裁條款不限爭議金額，但須雙方同意，定位在較單純的商業爭議。\n・加速程序的預設門檻為 400 萬美元，超過者仍可合意適用。\n・貪腐報告強調，仲裁庭應清楚說明所採舉證標準，以及如何評價貪腐警訊。\n・敘利亞相關案件符合條件者，行政費用減收 20%。",
+   "significance": "選用 ICC 仲裁的當事人在擬約時，可重新檢視是否排除或選用加速、高度加速程序；敘利亞相關案件則應先向 ICC 確認減費資格。",
+   "editorNote": "本網頁助理 註：本則僅整理回顧中與仲裁規則、費用及實務指引有關的內容；人事、教育訓練與活動未收錄。回顧未載明敘利亞減費措施及兩份報告的生效或發布日期。\n以下為本網頁助理補充，非來源內容：「重要性」一欄所列擬約建議為本網頁助理整理。",
+   "tags": [
+    "ICC",
+    "2026年ICC仲裁規則",
+    "加速程序",
+    "高度加速仲裁",
+    "貪腐",
+    "敘利亞",
+    "上海",
+    "仲裁機構",
+    "仲裁費用"
+   ],
+   "related": [
+    "2026-11-09-arb-icc-shanghai-case-management-office",
+    "2026-12-14-arb-unidroit-icc-investment-contract-principles"
+   ],
+   "sources": [
+    {
+     "label": "ICC 官方新聞：2026 年爭議解決業務回顧",
+     "url": "https://iccwbo.org/news-publications/news/icc-dispute-resolution-services-in-2026-a-year-in-review/",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-18T23:03:42+08:00"
   }
  ],
  "agenda": [
@@ -14526,6 +14972,16 @@
    "note": "國會兩院均已通過；適用於公布施行日繫屬中及其後提起的案件",
    "url": "https://www.govinfo.gov/app/details/BILLS-119s2934enr",
    "relatedId": "2026-12-14-arb-us-russian-litigation-act-passed",
+   "caseId": ""
+  },
+  {
+   "id": "2027-03-16-inst-icc-icann-objections",
+   "date": "2027-03-16",
+   "court": "INST",
+   "title": "ICC 受理 ICANN 新通用頂級網域有限公共利益異議與社群異議截止",
+   "note": "透過 ICC 網域爭議平台提出，適用 ICANN 2026 年新通用頂級網域申請。",
+   "url": "https://iccwbo.org/news-publications/news/icc-dispute-resolution-services-in-2026-a-year-in-review/",
+   "relatedId": "2026-12-15-arb-icc-dispute-resolution-2026-review",
    "caseId": ""
   }
  ],
@@ -15610,6 +16066,42 @@
    "caseRef": "ICSID Case No. ARB/22/30",
    "summary": "加拿大豐業銀行依加拿大與秘魯自由貿易協定，請求返還子行異議繳納的逾 1 億美元遲延利息。",
    "status": "徵收與公平公正待遇請求已於 2024 年駁回，國民待遇請求於 2026 年 12 月由 ICSID 公告開庭。"
+  },
+  {
+   "id": "exxonmobil-v-netherlands",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "ExxonMobil 訴荷蘭（格羅寧根天然氣田）",
+   "nameOriginal": "ExxonMobil Petroleum & Chemical BV v. Kingdom of the Netherlands",
+   "caseRef": "ICSID Case No. ARB/24/44",
+   "summary": "ExxonMobil 比利時子公司就格羅寧根天然氣開採相關措施，依能源憲章條約對荷蘭求償。",
+   "status": "仲裁庭於 2026 年 11 月 20 日駁回荷蘭先行審理管轄權異議之聲請，異議併入實體審理。"
+  },
+  {
+   "id": "sopam-v-mali",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Sopam Energie 訴馬利（Sirakoro 電廠案）",
+   "nameOriginal": "Sopam Energie - SA v. Republic of Mali",
+   "caseRef": "ICSID Case No. ARB/26/39",
+   "summary": "布吉納法索 Sopam 集團就其興建之 Sirakoro 火力發電廠遭馬利國營電力公司接管求償。",
+   "status": "ICSID 於 2026 年 10 月 6 日登記，仲裁進行中，求償金額未公開。"
+  },
+  {
+   "id": "unionmatex-v-turkmenistan",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Unionmatex 破產管理人訴土庫曼（判斷修正）",
+   "nameOriginal": "Dirk Herzig as Insolvency Administrator over the Assets of Unionmatex Industrieanlagen GmbH v. Turkmenistan",
+   "caseRef": "ICSID Case No. ARB/18/35",
+   "summary": "德國工程公司 Unionmatex 之破產管理人就土庫曼建設計畫爭議求償，2023 年判斷僅准 250 萬歐元。",
+   "status": "申請人聲請修正判斷，原仲裁庭於 2026 年 11 月 23 日重新組成，尚待決定。"
   }
  ]
 }
