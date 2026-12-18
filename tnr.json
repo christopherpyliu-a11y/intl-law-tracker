@@ -1,13 +1,172 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T23:15:13+08:00",
-  "lastRunLocal": "2026-12-18 23:15",
+  "lastRun": "2026-12-19T07:18:41+08:00",
+  "lastRunLocal": "2026-12-19 07:18",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：中國 2（司法案件 1、政府措施 1）、厄利垂亞 1（國際組織 1）"
+  "lastRunNote": "新增 2 則：中國 1（事件 1）、跨國綜合 1（倡議 1）"
  },
  "items": [
+  {
+   "id": "2026-12-18-tnr-iphr-draft-coe-tnr-convention",
+   "court": "MULTI",
+   "kind": "倡議",
+   "caseId": "council-of-europe-tnr-convention",
+   "jurisdiction": "",
+   "outlet": "國際人權夥伴組織（IPHR）",
+   "outletCode": "IPHR",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "",
+   "title": "IPHR 等人權團體向歐洲理事會成員國提出《防制跨國鎮壓及究責公約》草案，要求締約國將跨國鎮壓訂為獨立犯罪",
+   "shortTitle": "人權團體提歐洲跨國鎮壓公約草案",
+   "point": "草案要求增訂獨立罪名，並審查有鎮壓紀錄國家的引渡請求與紅色通緝；屬民間版本",
+   "titleOriginal": "Draft Council of Europe Convention on the Prevention of and Accountability for Transnational Repression",
+   "caseRef": "",
+   "tldr": "幾個人權團體自己寫了一份「防制跨國鎮壓」的歐洲公約草案，12 月 15 日向歐洲理事會成員國說明。草案要各國把跨國鎮壓訂成獨立的犯罪，遇到有鎮壓紀錄的國家要求引渡或發紅色通緝時，也要先審查。這還只是民間提案，沒有法律效力。",
+   "memo": "依國際人權夥伴組織（IPHR）2026 年 12 月 18 日發布之說明，該組織與 State Capture Accountability Project（SCAP）於同年 12 月 15 日向歐洲理事會成員國提出《防制跨國鎮壓及究責公約》草案。草案要求締約國增訂跨國鎮壓之獨立罪名，規範管轄權與法人責任，明定不遣返義務，並就有跨國鎮壓紀錄國家之引渡、遣返請求及國際刑警通報建立審查機制。該草案為民間團體所擬，尚未經歐洲理事會採納，不具法律效力。",
+   "context": "歐洲理事會議會大會（PACE）2026 年 6 月 25 日通過第 2309 號建議，請部長委員會優先考慮就預防與處罰跨國鎮壓制定國際法律文書，「可能包括公約」，並研究將其訂為獨立犯罪。\nIPHR 等 36 個團體曾於 2025 年 12 月 3 日聯合呼籲制定具拘束力的公約，認為不具拘束力的文件不足以因應。\n歐洲理事會是以人權保障為主的 46 國國際組織，與歐盟不同；《歐洲人權公約》即在其架構下締結。",
+   "facts": [
+    "草案於 2026 年 12 月 15 日提出，由 IPHR 與 SCAP 主講，Index on Censorship、歐洲憲法與人權中心（ECCHR）、義大利人權聯盟（FIDU）及 Law and Democracy Support Foundation（LDSF）代表參與。",
+    "IPHR 稱，相關團體經研究與監測已記錄逾 800 件案例，並發現各國因應有重大落差；說明頁未附該數字的資料集。",
+    "IPHR 稱這項工作源於因應俄羅斯對境外批評者的迫害；草案前言另點名俄羅斯、伊朗、土耳其、沙烏地阿拉伯、塔吉克、埃及與中國。",
+    "草案第 3 條所列行為態樣包括濫用國際刑警機制與引渡、違法遣返，以及以家屬為施壓對象。",
+    "說明頁未載成員國的反應，也未提出後續時程。"
+   ],
+   "issues": [
+    "跨國鎮壓應否訂為獨立犯罪，還是以現行傷害、恐嚇、間諜等罪名處理即可？",
+    "預防與保護義務採廣義定義、刑事責任採狹義要件的雙軌設計，能否兼顧保護被害人與罪刑明確性？",
+    "對有鎮壓紀錄國家的引渡請求推定存在風險，如何與既有的引渡及司法互助條約義務調和？"
+   ],
+   "holding": "・定義（第 3 條）：行為發生於締約國領域或對其產生影響，且直接或間接為外國國家所為、受其指示、默許或實質支持，目的在恐嚇、噤聲、脅迫、監控或傷害批評者、流亡者及其支持者；此廣義定義僅適用於預防、保護與政策義務。\n・獨立罪名（第 13 條）：須有與外國國家的連結、嚴重損害，以及與批評該國或僑民身分相關的意圖。\n・最嚴重態樣（第 14 條）：殺害、強迫失蹤、綁架、非常規移送與酷刑，刑度應反映其嚴重性。\n・管轄（第 16 條）：涵蓋在領域內實施或產生重大影響的犯罪，以及本國國民的犯罪；以被害人為連結的管轄，僅要求締約國考慮。\n・法人責任（第 17 條）：及於專業服務業者、數位服務與平台的協助行為。\n・合作限制（第 12 條）：禁止以遣返、引渡、司法互助或情報分享助成跨國鎮壓，並須審查有鎮壓紀錄國家的請求與國際刑警通報，推定有迫切風險而得舉反證推翻。",
+   "significance": "這份草案把議會大會的原則性建議化為具體條文，其定義、罪名要件與引渡審查設計，可供各國立法（包括台灣研議中的跨國鎮壓罪）比較參考。後續觀察部長委員會是否回應第 2309 號建議並啟動正式起草。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：與台灣修法的比較為本網頁助理的觀察。\n本網頁助理 註：本則條文內容依草案 PDF 第 1 條至第 25 條前段整理；第 26 條以後（含監督機制、生效與保留）未能逐條核對原文，故未摘述。公約中文名稱為本網頁助理暫譯。本次未查得部長委員會對第 2309 號建議的答覆。",
+   "tags": [
+    "跨國鎮壓",
+    "歐洲理事會",
+    "公約草案",
+    "俄羅斯",
+    "獨立罪名",
+    "引渡",
+    "紅色通緝",
+    "不遣返原則",
+    "法人責任",
+    "IPHR"
+   ],
+   "related": [
+    "2026-10-06-tnr-un-sr-russia-nowhere-is-safe"
+   ],
+   "sources": [
+    {
+     "label": "歐洲理事會議會大會第 2309（2026）號建議",
+     "url": "https://rm.coe.int/rec-2309/48802e97ac",
+     "official": true
+    },
+    {
+     "label": "IPHR 聲明原文",
+     "url": "https://iphronline.org/articles/draft-coe-convention-on-transnational-repression/",
+     "official": false
+    },
+    {
+     "label": "公約草案全文（PDF）",
+     "url": "https://iphronline.org/wp-content/uploads/2026/12/draft-council-of-europe-convention-on-the-prevention-of-and-accountability-for-transnational-repression.pdf",
+     "official": false
+    },
+    {
+     "label": "歐洲理事會新聞稿（議會大會譴責跨國鎮壓）",
+     "url": "https://www.coe.int/en/web/civil-society/-/pace-condemns-transnational-repression-and-urges-new-laws-to-stop-it",
+     "official": true
+    },
+    {
+     "label": "2025 年 12 月聯合呼籲（IPHR）",
+     "url": "https://iphronline.org/articles/appeal-for-a-coe-convention-on-tnr/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:18:41+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-miami-sonam-phuntsok-assault",
+   "court": "CN",
+   "kind": "事件",
+   "caseId": "miami-g20-protester-attacks",
+   "jurisdiction": "美國",
+   "outlet": "Phayul",
+   "outletCode": "",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "習近平離開邁阿密當日，藏人運動者 Sonam Phuntsok 據稱遭親中共人士以旗桿毆打；地方官員與人權團體促查是否受中共指使",
+   "shortTitle": "藏人運動者邁阿密抗議習近平遭毆",
+   "point": "據稱頭手受傷、手機被奪；邁阿密戴德郡官員促查中共是否協調，未見有人被捕的報導",
+   "titleOriginal": "Tibetan youth activists brutally assaulted by pro-CCP supporters during protest against Xi's visit to Miami",
+   "caseRef": "",
+   "tldr": "習近平 12 月 16 日離開邁阿密時，在車隊路線旁抗議的藏人青年 Sonam Phuntsok 據稱被一群揮舞中國和美國國旗的人圍毆，手臂流血、額頭腫起。當地一名民選官員要求調查這是不是中共安排的。目前沒有人被捕的報導，攻擊者和中國政府的關係也還沒被證實。",
+   "memo": "依 Phayul 2026 年 12 月 17 日報導及西藏自由學生運動（SFT）所述，藏人運動者 Sonam Phuntsok 於同年 12 月 16 日在美國邁阿密抗議中國國家主席習近平出席 G20 峰會時，遭多名親中共人士撕扯衣物並以旗桿毆打，手臂及額頭受傷，手機遭取走丟棄。邁阿密戴德郡稅務官 Dariel Fernandez 於 12 月 17 日發表聲明，要求地方、州及聯邦機關調查、確認中國共產黨是否協調該攻擊，並依法追訴。所查報導均未載有人被捕，攻擊者與中國政府之關聯尚未經證實。",
+   "context": "12 月 13 日習近平抵達邁阿密時，SFT 與維吾爾青年已指遭親中共人士辱罵、跟拍並以旗桿逼近（見本站相關則）。\n自由之家 12 月 10 日曾警告 G20 期間可能發生跨國鎮壓，並指習近平 9 月訪問華府時反習示威者遭毆、迄未見起訴。\n2023 年舊金山 APEC 期間亦有類似衝突。",
+   "facts": [
+    "Phayul 稱當日是 SFT 針對習近平此行的第七場抗議。",
+    "依 SFT，一名運動者於習近平車隊經過時在邁阿密國際機場附近被隔開毆打，受多處傷並由救護人員檢視，手機遭取走丟進垃圾桶；SFT 另稱親中共人士阻擋旁人與記者拍攝。",
+    "Sonam Phuntsok 稱遭數十人攻擊，並表示自己的遭遇不公。",
+    "依《西藏評論》，另有兩名女性 SFT 成員遭以旗幟覆蓋後毆打；該報引述德國之聲記者稱，附近警員未因被害人呼救而介入。",
+    "中國人權（HRIC）稱，照片顯示一名攻擊者與紐約一親北京僑團有關聯，並要求查明攻擊如何協調。",
+    "依《西藏評論》，SFT 指稱中方付費僱人到場；此說尚無其他來源證實。"
+   ],
+   "issues": [
+    "如何證明毆打抗議者的民眾是受外國政府指使或資助，而非自發行為？",
+    "美國現行法有無足以處罰跨國鎮壓的罪名，或僅能依一般傷害罪追訴？",
+    "警方在場而未介入的指控若屬實，地主國的保護義務應如何檢討？"
+   ],
+   "holding": "・被害方：SFT 與 Sonam Phuntsok 指攻擊者為親中共人士，並指其有組織地遮擋鏡頭。\n・地方官員：Fernandez 要求辨識行為人、查明中國共產黨是否協調，並在適用時依佛羅里達州 FIRE Act 追訴。\n・人權團體：HRIC 呼籲聯邦與地方當局查明行為人並提起追訴，釐清其與中國政府或代其行事團體的關係。\n・執法機關：所查報導均未載警方說明或逮捕。\n・中方：所查報導均未載中國政府或使領館對本事件的回應；Breitbart 指尚無報導確認攻擊者是否具中共官方身分。",
+   "significance": "本事件由 12 月 13 日的騷擾升高為肢體攻擊，且有影片流傳與地方官員公開要求偵辦，可檢驗美國能否對峰會期間的攻擊究責。後續觀察是否立案、逮捕，以及能否查明與中國官方的關聯。",
+   "editorNote": "本網頁助理 註：各來源有出入。HRIC 記載攻擊發生於 12 月 13 日，其餘來源均為 12 月 16 日（星期三），本則採後者；地點有邁阿密國際機場附近與多拉市（Doral）峰會場地附近兩說；姓名拼法另有 Phuntsog。Phayul 未明確說明機場附近被毆者是否即為 Sonam Phuntsok，Fernandez 的聲明則將兩者視為同一人。Fernandez 為郡稅務官，其聲明屬政治表態，並非執法機關的調查結論。傷勢與經過主要來自 SFT，未見警方證實。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "美國",
+    "西藏",
+    "維吾爾",
+    "G20",
+    "抗議者遭襲",
+    "統戰",
+    "西藏自由學生運動"
+   ],
+   "related": [
+    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
+    "2026-12-10-tnr-fh-g20-miami-tnr"
+   ],
+   "sources": [
+    {
+     "label": "邁阿密戴德郡稅務官聲明",
+     "url": "https://www.mdctaxcollector.gov/blog/tax-collector-dariel-fernandez-condemns-violent-attack-on-tibetan-activist-during-xi-jinpings-departure-from-miami",
+     "official": true
+    },
+    {
+     "label": "Phayul 報導原文",
+     "url": "https://phayul.com/2026/12/tibetan-youth-activists-brutally-assaulted-by-pro-ccp-supporters-during-protest-against-xis-visit-to-miami/",
+     "official": false
+    },
+    {
+     "label": "中國人權（HRIC）聲明",
+     "url": "https://news.hrichina.org/p/tibetan-activists-attacked-in-miami",
+     "official": false
+    },
+    {
+     "label": "西藏評論（Tibetan Review）報導",
+     "url": "https://www.tibetanreview.net/chinese-thugs-harass-beat-tibet-activists-protesting-xi-at-g20-summit-in-miami-florida/",
+     "official": false
+    },
+    {
+     "label": "Breitbart 報導",
+     "url": "https://www.breitbart.com/asia/2026/12/17/tibetan-and-uyghur-activists-chinese-regime-goons-attacked-them-in-florida-protest-near-xi-jinpings-motorcade/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T07:18:41+08:00"
+  },
   {
    "id": "2026-12-18-tnr-bajiong-surveillance-guilty-pleas",
    "court": "CN",
@@ -9328,7 +9487,8 @@
    ],
    "related": [
     "2026-10-23-tnr-russia-civil-death-registry",
-    "2026-10-26-tnr-un-sr-russia-unga-report"
+    "2026-10-26-tnr-un-sr-russia-unga-report",
+    "2026-12-18-tnr-iphr-draft-coe-tnr-convention"
    ],
    "sources": [
     {
@@ -11574,7 +11734,8 @@
     "民族團結進步促進法"
    ],
    "related": [
-    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed"
+    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
+    "2026-12-17-tnr-miami-sonam-phuntsok-assault"
    ],
    "sources": [
     {
@@ -12131,7 +12292,7 @@
    "id": "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
    "court": "CN",
    "kind": "事件",
-   "caseId": "",
+   "caseId": "miami-g20-protester-attacks",
    "jurisdiction": "美國",
    "outlet": "Phayul",
    "outletCode": "",
@@ -12173,7 +12334,8 @@
     "西藏自由學生運動"
    ],
    "related": [
-    "2026-12-10-tnr-fh-g20-miami-tnr"
+    "2026-12-10-tnr-fh-g20-miami-tnr",
+    "2026-12-17-tnr-miami-sonam-phuntsok-assault"
    ],
    "sources": [
     {
@@ -14424,6 +14586,28 @@
    "caseRef": "",
    "summary": "厄利垂亞基督徒難民 Filimon Ghirmay 於 2025 年 11 月遭美國移送至赤道幾內亞，國際特赦組織稱其面臨被遣返厄利垂亞的風險。",
    "status": "聯合國與區域人權專家 2026 年 12 月 18 日要求停止遣返；當事人仍被拘於馬拉博，遣返班機據稱訂於 12 月 20 日。"
+  },
+  {
+   "id": "miami-g20-protester-attacks",
+   "type": "案件",
+   "court": "CN",
+   "forum": "",
+   "name": "邁阿密 G20 反習抗議者遭襲案",
+   "nameOriginal": "Attacks on Tibetan and Uyghur protesters during the G20 Summit in Miami",
+   "caseRef": "",
+   "summary": "2026 年 12 月 13 日至 16 日習近平赴美國邁阿密出席 G20 峰會期間，西藏與維吾爾抗議者指稱遭親中共人士騷擾與毆打。",
+   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；迄未見警方說明或有人被捕的報導。"
+  },
+  {
+   "id": "council-of-europe-tnr-convention",
+   "type": "議題",
+   "court": "MULTI",
+   "forum": "歐洲理事會",
+   "name": "歐洲理事會跨國鎮壓公約倡議",
+   "nameOriginal": "Proposed Council of Europe Convention on Transnational Repression",
+   "caseRef": "",
+   "summary": "歐洲理事會議會大會 2026 年 6 月 25 日以第 2309 號建議請部長委員會優先考慮制定跨國鎮壓國際法律文書，民間團體並提出公約草案。",
+   "status": "IPHR 等團體 2026 年 12 月 15 日向成員國提出民間版草案；歐洲理事會尚未見啟動正式起草的公開消息。"
   }
  ]
 }
