@@ -1,13 +1,226 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-18T07:30:55+08:00",
-  "lastRunLocal": "2026-12-18 07:30",
+  "lastRun": "2026-12-18T23:31:46+08:00",
+  "lastRunLocal": "2026-12-18 23:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：美國 1（執法案件 1）、巴西 1（立法動態 1）、俄羅斯 1（立法動態 1）、越南 1（法規發布 1）；多數官方新聞頁面本次無法開啟"
+  "lastRunNote": "新增 3 則：美國 2（司法案件 2）、日本 1（政策動態 1）；部分官方新聞頁面本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-18-fin-japan-tax-outline-trust-stablecoin",
+   "court": "JP",
+   "kind": "政策動態",
+   "caseId": "jp-stablecoin-regime",
+   "jurisdiction": "日本",
+   "outlet": "CoinPost",
+   "outletCode": "CP-JP",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "日本執政黨決定 2027 年度稅制改正大綱，擬免除信託型穩定幣之受益人別報表申報義務，並將加密資產上市投資信託排除於 NISA 成長投資額度",
+   "shortTitle": "日本擬免信託型穩定幣逐人稅務申報",
+   "point": "適用 2027 年 1 月 1 日以後發生之申報事由，待國會修法；加密資產 ETF 擬排除於 NISA 之外",
+   "titleOriginal": "2027年度税制改正大綱を決定、信託型ステーブルコインの法定調書を提出不要に",
+   "caseRef": "令和9年度税制改正大綱",
+   "tldr": "日本有一種穩定幣是用「信託」架構發行的，原本持有人一換人，受託銀行就得向稅務機關逐一申報，幣很難在區塊鏈上自由轉手。執政黨 12 月 18 日決定取消這項申報。不過這還只是稅改大綱，要等國會修法通過才算數。",
+   "memo": "依 CoinPost、JinaCoin 及 The Block 2026 年 12 月 18 日報導，日本自由民主黨與日本維新會於同日決定 2027 年度（令和 9 年度）稅制改正大綱，就信託型穩定幣所採之「特定信託受益權」，免除受託人提出「信託相關受益人別（委託人別）調書」之義務，適用於 2027 年 1 月 1 日以後發生應提出事由者；「信託計算書」仍應提出，惟本金受益人與收益受益人不同時，得免記載本金受益人事項。大綱並擬將投資加密資產或其衍生性商品之上市投資信託等，排除於 NISA 成長投資額度之外。相關措施尚待內閣決議及 2027 年通常國會完成立法。",
+   "context": "日本 2023 年修正《資金決済法》，將穩定幣定位為「電子決済手段」，信託型穩定幣以「特定信託受益權」之形式發行。依 The Block 報導，現行制度下代幣持有人變動時，受託人原則上須向稅務機關提出受益人別報表；惟錢包間點對點移轉可能發生於受託人不知情之情形，致此類穩定幣難以於鏈上開放流通。\n金融廳已於 2026 年 8 月之稅制改正要望中請求放寬上述申報。依 The Block 報導，SBI 集團之 JPYSC 目前僅於封閉之帳戶體系內流通，無法轉出至外部，正等待稅制調整。\n另依 NADA NEWS 12 月 17 日報導，金融廳傾向准許三大銀行登記為電子支付手段等交易業者，其共同穩定幣亦採信託型架構（見本站條目）。",
+   "facts": [
+    "2026 年 12 月 18 日：自由民主黨與日本維新會決定 2027 年度稅制改正大綱。",
+    "免除申報者為「信託に関する受益者別（委託者別）調書」；依 JinaCoin 報導，該調書之依據為《相続税法》。",
+    "適用時點：2027 年 1 月 1 日以後發生應提出事由之調書。",
+    "「信託の計算書」（《所得税法》）並未免除，僅簡化部分記載事項。",
+    "NISA：擬自成長投資額度得納入之上市股票等範圍，排除投資加密資產或其衍生性商品之上市投資信託等；依報導，此類產品須先修正投資信託法施行令始得推出，目前日本尚無境內加密資產 ETF。",
+    "依 CoinPost 報導，政府預計於年內以內閣決議通過大綱，並於 2027 年通常國會提出相關法案。"
+   ],
+   "issues": [
+    "以受益人別逐筆申報為前提之信託稅制，如何適用於可自由移轉之鏈上代幣？",
+    "免除逐人申報後，稅務機關如何掌握持有人及移轉資訊？",
+    "加密資產投資商品是否適合納入以長期資產形成為目的之免稅帳戶？"
+   ],
+   "holding": "・申報免除：以特定信託受益權發行之信託型穩定幣，受託人毋庸提出受益人別（委託人別）調書。\n・計算書簡化：信託計算書仍須提出，本金受益人與收益受益人不同時，得免記載本金受益人事項。\n・適用日：申報免除適用於 2027 年 1 月 1 日以後發生之申報事由。\n・NISA 排除：投資加密資產或其衍生性商品之上市投資信託等，擬不得納入成長投資額度。\n・課徵金：依 JinaCoin 報導，修正後《金融商品取引法》對加密資產不公正交易所課之課徵金，擬不得列為稅務上損失。\n・衍生性商品：依 JinaCoin 報導，外國金融機構店頭衍生性商品保證金利息之免稅特例，擬擴及加密資產衍生性商品並延長三年。",
+   "significance": "若完成立法，受託人因不知悉鏈上持有人變動而無法申報之障礙可望消除，有助信託型穩定幣由封閉體系轉向開放流通。後續應留意內閣決議、2027 年通常國會法案文字，以及業者開放對外移轉是否另須主管機關確認。",
+   "editorNote": "本則依媒體報導整理；稅制改正大綱屬執政黨決定之政策文件，尚非法律。本網頁助理 註：本次未能開啟自由民主黨公布之大綱原文，條文用語、NISA 排除措施之施行日期均未能核對；三篇報導亦未載明後者之施行日。",
+   "tags": [
+    "穩定幣",
+    "信託型穩定幣",
+    "電子決済手段",
+    "稅制",
+    "加密資產",
+    "ETF",
+    "NISA",
+    "日本金融廳",
+    "日本"
+   ],
+   "related": [
+    "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration",
+    "2026-11-02-fin-japan-fsa-stablecoin-review"
+   ],
+   "sources": [
+    {
+     "label": "CoinPost 報導（日文）",
+     "url": "https://coinpost.jp/?p=752765",
+     "official": false
+    },
+    {
+     "label": "JinaCoin 報導（日文）",
+     "url": "https://jinacoin.ne.jp/crypto-tax-reform-20261218/",
+     "official": false
+    },
+    {
+     "label": "NADA NEWS 報導（日文）",
+     "url": "https://www.nadanews.com/397136/",
+     "official": false
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:31:46+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國紐澤西州",
+   "outlet": "Yogonet",
+   "outletCode": "YOGO",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-17",
+   "importance": 2,
+   "author": "",
+   "title": "紐澤西州向美國最高法院提出補充答辯，反對 Kalshi 延後審理之主張，請求立即受理州賭博法與聯邦預測市場管轄之爭",
+   "shortTitle": "紐澤西促最高法院立即受理 Kalshi 案",
+   "point": "主張 CFTC 新規則未解決聯邦優先適用爭點，亦無須徵詢聯邦政府訟務總長意見",
+   "titleOriginal": "New Jersey urges US Supreme Court to reject Kalshi's bid to delay sports event contracts review",
+   "caseRef": "Flaherty v. KalshiEX LLC, No. 26-299（U.S.）",
+   "tldr": "紐澤西州請美國最高法院現在就決定：州政府能不能用賭博法管 Kalshi 的運動預測市場。Kalshi 認為聯邦主管機關剛訂新規則，最高法院應該先等等；紐澤西州反駁說，新規則沒有回答真正的問題，各地法院又判得不一樣，不該再拖。",
+   "memo": "依 Yogonet 及 RG 2026 年 12 月 18 日報導，紐澤西州博弈執法處代理處長 Mary Jo Flaherty 及檢察總長 Jennifer Davenport 於同年 12 月 17 日就 Flaherty v. KalshiEX LLC（No. 26-299）向美國聯邦最高法院提出補充答辯書狀，請求立即准予調卷。該州主張，CFTC 近期三項規則制定並未解決《商品交易法》是否排除州賭博法適用之爭點，Kalshi 亦承認該爭點未直接受規則制定影響；各巡迴法院見解既已分歧，且 CFTC 立場已見於其訴訟及法庭之友書狀，無延後審理或徵詢聯邦訟務總長意見之必要。最高法院尚未決定是否受理。",
+   "context": "紐澤西州於 2026 年 9 月 2 日就第三巡迴上訴法院有利 Kalshi 之判決聲請調卷。Kalshi 於 12 月 7 日答辯，主張 CFTC 規則制定已改變法律情勢，最高法院現在介入為時過早，並於 12 月中旬另行聲請撤銷第六、第九巡迴之不利判決並發回（均見本站條目）。\nKalshi 所援引之三項規則為：12 月 9 日刊登、修正 17 C.F.R. § 40.11 之最終規則；10 月 19 日將「賭場式賭博」排除於交換契約之暫行最終規則；以及同日提出、擬將運動等事件合約納入交換契約定義之規則草案。",
+   "facts": [
+    "2026 年 12 月 17 日：紐澤西州提出補充答辯書狀；依 DeFi Rate 報導，書狀共 12 頁。",
+    "依報導，雙方均認本案問題「特別重要」，且巡迴法院見解分歧。",
+    "依 DeFi Rate 報導，該州稱已有 39 個法院就此表示意見，其中 33 個未採 Kalshi 主張。",
+    "依 RG 報導，該州稱 39 州、145 個部落、美式足球聯盟（NFL）及博弈業者均促請最高法院受理。",
+    "三篇報導均未載明最高法院之會議日期。"
+   ],
+   "issues": [
+    "《商品交易法》是否排除州賭博法對 CFTC 註冊市場運動事件合約之適用？",
+    "主管機關規則制定進行中，最高法院應否暫緩受理涉及同一法律之爭議？",
+    "CFTC 得否以規則界定國會所定「交換契約」之範圍？"
+   ],
+   "holding": "・規則不影響爭點：該州稱 CFTC 規則制定為「方便之訴訟立場」，未解決聯邦優先適用問題。\n・延後無實益：依 DeFi Rate 報導，該州主張規則日後若受行政程序法挑戰，仍將回到同一法律解釋問題。\n・主管機關權限：依 DeFi Rate 報導，該州援引 Loper Bright 案，主張 CFTC 不得改寫國會所定之定義。\n・無須徵詢訟務總長：CFTC 之立場已於其訴訟及法庭之友書狀中明確表達。\n・分歧已成熟：第四、第六、第九巡迴及麻薩諸塞州最高法院之結果，與第三巡迴有利 Kalshi 之判決不同。",
+   "significance": "調卷聲請之書狀往返至此大致完備，後續由最高法院決定受理、駁回、徵詢訟務總長意見，或與第六、第九巡迴之聲請一併處理。此一決定將影響各州執法及 CFTC 新規則之實際效果。",
+   "editorNote": "本網頁助理 註：本次未能開啟最高法院公布之書狀全文，內容取自三篇報導。DeFi Rate 稱書狀於週三（12 月 16 日）提出，Yogonet 稱週四（12 月 17 日），最高法院書狀檔名亦標示 20261217，本則從後者。所列法院數量及支持者數量為紐澤西州之主張。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "聯邦優先適用",
+    "聯邦最高法院",
+    "Kalshi",
+    "紐澤西州",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions",
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
+   ],
+   "sources": [
+    {
+     "label": "紐澤西州補充答辯書狀原文（最高法院，PDF）",
+     "url": "https://www.supremecourt.gov/DocketPDF/26/26-299/437942/20261217134536988_26-299ReplyBriefForPetitioners.pdf",
+     "official": true
+    },
+    {
+     "label": "Yogonet 報導",
+     "url": "https://www.yogonet.com/international/news/2026/12/18/127846-new-jersey-urges-us-supreme-court-to-reject-kalshi-39s-bid-to-delay-sports-event-contracts-review",
+     "official": false
+    },
+    {
+     "label": "RG 報導",
+     "url": "https://rg.org/news/prediction-markets/new-jersey-urges-supreme-court-reject-kalshi-delay-bid-flaherty",
+     "official": false
+    },
+    {
+     "label": "DeFi Rate 報導",
+     "url": "https://defirate.com/news/new-jersey-supreme-court-kalshis-delay/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:31:46+08:00"
+  },
+  {
+   "id": "2026-12-17-fin-kalshi-ca4-rehearing-petition",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國馬里蘭州",
+   "outlet": "Law360",
+   "outletCode": "L360",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-16",
+   "importance": 1,
+   "author": "",
+   "title": "Kalshi 聲請第四巡迴上訴法院重審馬里蘭州案，法院暫緩核發執行命令",
+   "shortTitle": "Kalshi 聲請第四巡迴全院重審",
+   "point": "12 月 16 日提出；法院暫緩核發執行命令，惟不妨礙馬里蘭州執行博弈法",
+   "titleOriginal": "Kalshi Asks For Full 4th Circ. Review Of Md. Gambling Ruling",
+   "caseRef": "KalshiEX LLC v. Martin, No. 25-1892（4th Cir.）",
+   "tldr": "Kalshi 11 月在第四巡迴上訴法院以 1 比 2 輸給馬里蘭州，現在請法院重新審理，最好由全體法官一起審。法院先暫停讓判決正式生效的程序，但馬里蘭州仍可照常執行賭博法。",
+   "memo": "依 Law360 2026 年 12 月 17 日報導及 DeFi Rate 訴訟追蹤整理，預測市場業者 Kalshi 於同年 12 月 16 日就 KalshiEX LLC v. Martin（No. 25-1892）向美國聯邦第四巡迴上訴法院聲請合議庭重審或全院重審，主張原合議庭意見立場不一，致判決內容不明。該院前以 2 比 1 維持駁回 Kalshi 對馬里蘭州博弈主管機關之初步禁制令聲請。法院並依聯邦上訴程序規則第 41(b) 條暫緩核發執行命令（mandate），惟此舉不表示准予重審，亦不妨礙馬里蘭州執行其博弈法。",
+   "context": "第四巡迴於 2026 年 11 月以分歧判決維持地院駁回初步禁制令之裁定（見本站條目）。依 DeFi Rate 整理，Gregory 及 Thacker 法官構成多數並各自提出協同意見，Benjamin 法官不同意；法院其後將聲請重審期限延至 12 月 16 日。\nKalshi 先前表示將以 CFTC 12 月 4 日通過之事件合約最終規則為據聲請重審。第六及第九巡迴先前均已駁回其重審聲請。",
+   "facts": [
+    "2026 年 12 月 16 日：Kalshi 提出合議庭重審及全院重審聲請（Doc. 139）。",
+    "法院暫緩核發執行命令（Doc. 140）；依 DeFi Rate 說明，此非准予重審。",
+    "依 Law360 報導，Kalshi 主張合議庭「提出不同立場」，致判決不明確。",
+    "截至資料來源更新時，法院尚未就聲請作成決定。"
+   ],
+   "issues": [
+    "多數法官理由不一致時，判決之先例效力範圍為何？",
+    "CFTC 新規則是否構成重審事由？",
+    "《商品交易法》是否排除州博弈法對運動事件合約之適用？"
+   ],
+   "holding": "・聲請內容：請求合議庭重審或全院重審。\n・主要理由：依 Law360 報導，合議庭成員立場不一，致判決不明確。\n・程序效果：依 DeFi Rate 整理，執行命令暫緩核發，但馬里蘭州仍得執行博弈法。\n・現況：聲請尚待裁定。",
+   "significance": "重審准否將影響第四巡迴是否繼續列於巡迴分歧之州政府一方，亦可能影響最高法院處理紐澤西州案之時程。後續應注意法院是否命馬里蘭州答辯。",
+   "editorNote": "本網頁助理 註：Law360 報導須付費閱讀，僅能讀取開頭部分；聲請日期、法院命令及表決情形取自 DeFi Rate 訴訟追蹤，未能核對法院卷證。該追蹤頁記載原判決日期為 11 月 18 日，與本站先前依 Bloomberg Law 所載之 11 月 17 日不同。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "聯邦優先適用",
+    "Kalshi",
+    "第四巡迴上訴法院",
+    "馬里蘭州",
+    "美國"
+   ],
+   "related": [
+    "2026-11-17-fin-ca4-kalshi-maryland-affirmed",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions",
+    "2026-12-09-fin-cftc-prediction-rule-federal-register",
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply"
+   ],
+   "sources": [
+    {
+     "label": "Law360 報導",
+     "url": "https://www.law360.com/articles/2568481/kalshi-asks-for-full-4th-circ-review-of-md-gambling-ruling",
+     "official": false
+    },
+    {
+     "label": "DeFi Rate 預測市場訴訟追蹤",
+     "url": "https://defirate.com/prediction-markets/legal/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-18T23:31:46+08:00"
+  },
   {
    "id": "2026-12-17-fin-block-doj-dpa-964m",
    "court": "US",
@@ -614,7 +827,7 @@
    "id": "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration",
    "court": "JP",
    "kind": "政策動態",
-   "caseId": "",
+   "caseId": "jp-stablecoin-regime",
    "jurisdiction": "日本",
    "outlet": "NADA NEWS",
    "outletCode": "NADA",
@@ -653,7 +866,8 @@
     "日本"
    ],
    "related": [
-    "2026-11-02-fin-japan-fsa-stablecoin-review"
+    "2026-11-02-fin-japan-fsa-stablecoin-review",
+    "2026-12-18-fin-japan-tax-outline-trust-stablecoin"
    ],
    "sources": [
     {
@@ -785,7 +999,9 @@
     "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
-    "2026-12-16-fin-nebraska-sues-og-underdog"
+    "2026-12-16-fin-nebraska-sues-og-underdog",
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
    ],
    "sources": [
     {
@@ -7516,7 +7732,7 @@
    "id": "2026-11-02-fin-japan-fsa-stablecoin-review",
    "court": "JP",
    "kind": "政策動態",
-   "caseId": "",
+   "caseId": "jp-stablecoin-regime",
    "jurisdiction": "日本",
    "outlet": "日本金融廳",
    "outletCode": "JFSA",
@@ -7555,7 +7771,8 @@
    ],
    "related": [
     "2026-11-26-fin-japan-fsa-defi-study-group-3",
-    "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration"
+    "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration",
+    "2026-12-18-fin-japan-tax-outline-trust-stablecoin"
    ],
    "sources": [
     {
@@ -11988,7 +12205,8 @@
     "2026-11-13-fin-cftc-doj-sue-louisiana",
     "2026-11-02-fin-illinois-prediction-markets-injunction-appeal",
     "2026-11-05-fin-cftc-impartial-access-geofencing",
-    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee"
+    "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
    ],
    "sources": [
     {
@@ -19171,7 +19389,8 @@
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
     "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
-    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions",
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply"
    ],
    "sources": [
     {
@@ -19865,7 +20084,8 @@
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-08-fin-polymarket-us-sues-utah-first-amendment",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
-    "2026-12-14-fin-24-states-sue-cftc-prediction-rule"
+    "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
    ],
    "sources": [
     {
@@ -21394,7 +21614,8 @@
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
-    "2026-12-15-fin-california-ag-kalshi-pi-motion"
+    "2026-12-15-fin-california-ag-kalshi-pi-motion",
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply"
    ],
    "sources": [
     {
@@ -22683,6 +22904,36 @@
    "url": "",
    "relatedId": "2026-12-17-fin-brazil-senate-asset-segregation-bill",
    "caseId": "br-vasp-authorisation"
+  },
+  {
+   "id": "2027-02-16-us-seventh-circuit-wisconsin-prediction-markets",
+   "date": "2027-02-16",
+   "court": "US",
+   "title": "第七巡迴上訴法院審理威斯康辛州預測市場上訴案言詞辯論",
+   "note": "第 26-2636、26-2675、26-2696 號；日期依 DeFi Rate 及 Ticker Tracker 訴訟追蹤，可能變動",
+   "url": "https://defirate.com/prediction-markets/legal/",
+   "relatedId": "",
+   "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "tbd-jp-fy2027-tax-bill",
+   "date": "",
+   "court": "JP",
+   "title": "日本 2027 年度稅制改正相關法案提交國會（含信託型穩定幣申報免除）",
+   "note": "依報導，內閣年內決議大綱，法案提交 2027 年通常國會；申報免除擬自 2027 年 1 月 1 日起適用",
+   "url": "",
+   "relatedId": "2026-12-18-fin-japan-tax-outline-trust-stablecoin",
+   "caseId": "jp-stablecoin-regime"
+  },
+  {
+   "id": "2027-02-08-cftc-customer-protection-comment-deadline",
+   "date": "2027-02-08",
+   "court": "CFTC",
+   "title": "CFTC 客戶保護與識別規則草案意見徵詢截止",
+   "note": "91 FR（2026 年 12 月 8 日刊登，文件編號 2026-24896）；美國時間",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24896/regulation-customer-protection-and-identification",
+   "relatedId": "2026-12-03-fin-cftc-dco-customer-protection-nprm",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -22827,7 +23078,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 稱將據以聲請第四巡迴重審；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。"
   },
   {
    "id": "kr-tokenised-securities",
@@ -22971,6 +23222,17 @@
    "caseRef": "",
    "summary": "越南依第 05/2025/NQ-CP 號決議試辦加密資產市場五年，由財政部及國家證券委員會監理。",
    "status": "第 165/2026/TT-BTC 號申報及揭露通知於 2026 年 12 月 18 日施行；依報導截至 12 月初尚未核發執照。"
+  },
+  {
+   "id": "jp-stablecoin-regime",
+   "type": "議題",
+   "court": "JP",
+   "forum": "金融廳、國會",
+   "name": "日本穩定幣制度修正與銀行參與",
+   "nameOriginal": "ステーブルコイン（電子決済手段）制度の見直し",
+   "caseRef": "",
+   "summary": "日本依《資金決済法》以「電子決済手段」規範穩定幣，金融廳檢討準備資產、移轉上限及銀行發行等規定，三大銀行並規劃共同發行信託型穩定幣。",
+   "status": "依報導，金融廳傾向准許三大銀行登記為電子支付手段等交易業者；執政黨 2026 年 12 月 18 日決定之稅制改正大綱擬免除信託型穩定幣受益人別報表申報，待 2027 年通常國會立法。"
   }
  ],
  "archives": []
