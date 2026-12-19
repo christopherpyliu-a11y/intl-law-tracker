@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T22:59:04+08:00",
-  "lastRunLocal": "2026-12-19 22:59",
+  "lastRun": "2026-12-20T07:00:01+08:00",
+  "lastRunLocal": "2026-12-20 07:00",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：ICC 1；本次部分官方網站與 EJIL:Talk! 列表未能讀取，歐洲人權法院 12 月 17 日對俄羅斯八件衝突相關裁判（97 件申請）、Çay 訴土耳其及 Cammarata 等訴義大利案仍待補查"
+  "lastRunNote": "新增 1 則：美洲人權法院 1；EJIL:Talk! 列表及部分官方網站未能讀取，歐洲人權法院 12 月 17 日對俄羅斯八件衝突相關裁判（97 件申請）、Çay 訴土耳其及 Cammarata 等訴義大利案仍待補查"
  },
  "items": [
   {
@@ -15928,19 +15928,69 @@
     "2026-11-21-icc-duterte-defence-oppose-p0002"
    ],
    "addedAt": "2026-12-19T22:59:04+08:00"
+  },
+  {
+   "id": "2026-12-19-iacthr-xakmok-kasek-paraguay-supervision",
+   "court": "IACtHR",
+   "kind": "裁定",
+   "caseId": "",
+   "date": "2026-12-19",
+   "eventDate": "2026-11-17",
+   "importance": 1,
+   "title": "美洲人權法院作成履行監督決定，認定巴拉圭仍未將 2,999 公頃土地交還 Xákmok Kásek 原住民社群，命其於 2027 年 2 月 26 日前提出報告",
+   "shortTitle": "巴拉圭仍未還清原住民社群土地",
+   "point": "應返還 10,700 公頃中尚欠 2,999 公頃，判決作成逾 16 年仍未履行完畢",
+   "titleOriginal": "Caso Comunidad Indígena Xákmok Kásek Vs. Paraguay. Supervisión de Cumplimiento de Sentencia",
+   "caseRef": "Serie C No. 214（2010 年判決）",
+   "tldr": "美洲人權法院 2010 年判決巴拉圭要把祖傳土地還給 Xákmok Kásek 原住民社群。十六年後法院再次檢查，發現還有 2,999 公頃沒有過戶交還，遲延的賠償也還沒付清。法院要求巴拉圭在 2027 年 2 月底前報告進度，土地全部歸還前也要持續供應社群的基本生活所需。",
+   "memo": "美洲人權法院於 2026 年 11 月 17 日就 Xákmok Kásek 原住民社群訴巴拉圭案作成判決履行監督決定，認定巴拉圭就返還 10,700 公頃土地之義務僅部分履行，尚有 2,999 公頃未完成登記及交付，逐月遲延賠償亦未履行；另認定判決之公布與廣播義務業已履行，並終結對第 11.804 號行政命令之監督。巴拉圭應於 2027 年 2 月 26 日前提出最新履行報告，其餘賠償措施繼續由法院監督。",
+   "context": "本案於 2009 年 7 月 3 日繫屬美洲人權法院，涉及巴拉圭未保障 Enxet-Lengua 族 Xákmok Kásek 社群的祖傳土地財產權，危及社群生存。法院於 2010 年 8 月 24 日作成實體、賠償及費用判決，據 ABC Color 報導共定有 18 項賠償措施。\n法院判決後仍持續監督履行情形，此前已於 2015、2016、2017、2019、2023、2024 及 2025 年多次作成監督決定。",
+   "facts": [
+    "2010 年 8 月 24 日，法院判決巴拉圭應負國際責任，並命其返還社群土地。",
+    "據報導，2015 年至 2025 年間的監督決定認定六項措施已完全履行、兩項部分履行、一項持續執行中，並終結一項措施的監督。",
+    "2026 年 11 月 17 日，法院作成本次監督決定。",
+    "2026 年 12 月 7 日，決定通知巴拉圭（巴拉圭資訊通訊科技部轉述外交部說法）。"
+   ],
+   "issues": [
+    "巴拉圭是否已履行返還 10,700 公頃土地及給付遲延賠償的義務（2010 年判決第 288 段）",
+    "判決公布、摘要公布及廣播義務（第 298 段）是否已履行",
+    "第 11.804 號行政命令是否仍妨礙土地返還",
+    "國家依《美洲人權公約》第 68 條第 1 項遵行法院判決的義務"
+   ],
+   "holding": "以下依報導整理：\n・土地返還：僅部分履行，尚有 2,999 公頃未登記及交付；按月計算的遲延賠償亦未履行。\n・判決公布與廣播：判決及摘要的公布，以及以 Sanapaná、Enxet 與瓜拉尼語播送摘要，均已完全履行。\n・第 11.804 號行政命令：已於 2013 年 1 月失效，不再妨礙返還，法院終結此項監督。\n・基本物資與服務：在 10,700 公頃全部返還前，國家應持續供應。\n・其他待履行事項：避免系爭土地受國家或第三人損害、公開承認國際責任的儀式、物資供應研究、「25 de Febrero」聚落的常設衛生站與通訊系統，以及建立有效的原住民土地請求制度。\n・程序：巴拉圭應於 2027 年 2 月 26 日前提出詳細報告；被害人代表與美洲人權委員會分別於收到後四週及六週內表示意見。",
+   "significance": "法院繼續監督尚未履行的措施。據巴拉圭資訊通訊科技部表示，判決主文中仍有九項在監督中；下一步是巴拉圭於 2027 年 2 月 26 日前提出的報告。",
+   "editorNote": "本網頁助理 註：本則依 ABC Color 報導及巴拉圭政府新聞稿撰寫，並參考法院圖書館的案件目錄；未能讀取監督決定原文，段號與數字均依報導所載。ABC Color 內文一方面稱公布義務已完全履行，另一方面又稱全國性報紙刊登摘要一事仍待辦理，前後不一；該報摘要稱賠償拖延「近 20 年」，內文則稱逾 16 年，本則採與 2010 年判決日期相符的後者。",
+   "tags": [
+    "巴拉圭",
+    "美洲人權法院",
+    "美洲人權公約",
+    "原住民族",
+    "集體財產",
+    "財產權",
+    "履行監督",
+    "賠償"
+   ],
+   "sources": [
+    {
+     "label": "美洲人權法院圖書館案件目錄（含 2010 年判決與歷次監督決定）",
+     "url": "https://biblioteca.corteidh.or.cr/documento/65738",
+     "official": true
+    },
+    {
+     "label": "ABC Color 報導（西班牙文）",
+     "url": "https://www.abc.com.py/politica/2026/12/19/corte-idh-vuelve-a-exigir-a-paraguay-devolver-tierras-a-la-comunidad-xakmok-kasek/",
+     "official": false
+    },
+    {
+     "label": "巴拉圭資訊通訊科技部新聞稿（西班牙文）",
+     "url": "https://mitic.gov.py/corte-idh-reconoce-cumplimiento-de-medidas-de-difusion-de-sentencia-sobre-la-comunidad-xakmok-kasek/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:00:01+08:00"
   }
  ],
  "agenda": [
-  {
-   "id": "2026-10-20-ecthr-advisory-opinion",
-   "date": "2026-10-20",
-   "court": "ECtHR",
-   "title": "第 16 號議定書諮詢意見宣示（盧森堡憲法法院請求）",
-   "note": "史特拉斯堡時間上午 10:30，YouTube 直播。一名盧森堡前律師未依法親自出席懲戒程序，遭缺席判決終身除名，且其律師不得代為出席。",
-   "url": "https://www.echr.coe.int/e/news-copy-/20132/11389974",
-   "relatedId": "2026-10-20-ecthr-p16-luxembourg-lawyers",
-   "caseId": "ecthr-p16-luxembourg"
-  },
   {
    "id": "2026-10-21-icj-icao-reply",
    "date": "2026-10-21",
@@ -16384,6 +16434,16 @@
    "url": "https://www.icc-cpi.int/philippines/duterte",
    "relatedId": "2026-12-18-icc-duterte-sitting-schedule",
    "caseId": "icc-duterte"
+  },
+  {
+   "id": "2027-02-26-iacthr-xakmok-kasek-report",
+   "date": "2027-02-26",
+   "court": "IACtHR",
+   "title": "Xákmok Kásek 案：巴拉圭提出履行報告期限",
+   "note": "美洲人權法院 2026 年 11 月 17 日監督決定所定期限（依報導）",
+   "url": "https://www.abc.com.py/politica/2026/12/19/corte-idh-vuelve-a-exigir-a-paraguay-devolver-tierras-a-la-comunidad-xakmok-kasek/",
+   "relatedId": "2026-12-19-iacthr-xakmok-kasek-paraguay-supervision",
+   "caseId": ""
   }
  ],
  "archives": [],
