@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T07:18:41+08:00",
-  "lastRunLocal": "2026-12-19 07:18",
+  "lastRun": "2026-12-19T23:17:42+08:00",
+  "lastRunLocal": "2026-12-19 23:17",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：中國 1（事件 1）、跨國綜合 1（倡議 1）"
+  "lastRunNote": "新增 5 則：中國 1（調查報導 1）、伊朗 1（政府措施 1）、俄羅斯 1（事件 1）、其他 2（巴林、亞塞拜然事件各 1）"
  },
  "items": [
   {
@@ -136,7 +136,8 @@
    ],
    "related": [
     "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
-    "2026-12-10-tnr-fh-g20-miami-tnr"
+    "2026-12-10-tnr-fh-g20-miami-tnr",
+    "2026-12-18-tnr-bureau-miami-attack-fujian-associations"
    ],
    "sources": [
     {
@@ -340,7 +341,7 @@
    ],
    "holding": "・要求赤道幾內亞暫停遣返。\n・要求避免對當事人報復。\n・要求協助其前往願意收容的第三國。\n・專家表示正與赤道幾內亞政府聯繫。",
    "significance": "聲明在預定遣返日前兩天發布，顯示本案已由非政府組織呼籲提升至聯合國人權機制的公開干預。後續觀察 12 月 20 日遣返是否執行。",
-   "editorNote": "以下為本網頁助理補充，非來源內容：來源未指稱厄利垂亞政府主動要求遣返；因屬將難民送回被指迫害國的情形而收錄，並歸於當事人母國厄利垂亞項下。\n本網頁助理 註：本次未能在聯合國人權辦公室網站查得原文，內容依轉載稿整理；轉載稿未列專家姓名與職務，也未說明非洲委員會的臨時措施是否直接涉及 Ghirmay。原稿發布日以轉載日期為準，故事件日期留空。",
+   "editorNote": "以下為本網頁助理補充，非來源內容：來源未指稱厄利垂亞政府主動要求遣返；因屬將難民送回被指迫害國的情形而收錄，並歸於當事人母國厄利垂亞項下。\n本網頁助理 註（2026 年 12 月 19 日更正）：已補上聯合國人權辦公室原文。具名者包括移民人權特別報告員 Gehad Madi、酷刑問題特別報告員 Pau Pérez Sales、宗教或信仰自由特別報告員 Nazila Ghanea 等人、任意拘留與強迫失蹤兩工作小組，以及非洲人權和人民權利委員會難民問題特別報告員 Selma Sassi。原文未說明非洲委員會的臨時措施是否直接涉及 Ghirmay；聲明作成日期未另載明，故事件日期留空。",
    "tags": [
     "跨國鎮壓",
     "厄利垂亞",
@@ -356,6 +357,11 @@
     "2026-12-15-tnr-amnesty-ghirmay-eritrea-return"
    ],
    "sources": [
+    {
+     "label": "聯合國人權辦公室新聞稿原文",
+     "url": "https://www.ohchr.org/en/press-releases/2026/12/human-rights-experts-urge-equatorial-guinea-halt-imminent-deportation",
+     "official": true
+    },
     {
      "label": "聯合國專家聲明（National Tribune 轉載）",
      "url": "https://www.nationaltribune.com.au/human-rights-experts-urge-equatorial-guinea-to-halt-imminent-deportation-of-eritrean-christian-refugee-at-risk-of-persecution",
@@ -11195,7 +11201,8 @@
    "related": [
     "2026-12-01-tnr-russia-civic-death-registry-46",
     "2026-12-07-tnr-russia-mongait-in-absentia",
-    "2026-12-11-tnr-russia-civic-death-registry-61"
+    "2026-12-11-tnr-russia-civic-death-registry-61",
+    "2026-12-17-tnr-russia-shedov-in-absentia"
    ],
    "sources": [
     {
@@ -12335,7 +12342,8 @@
    ],
    "related": [
     "2026-12-10-tnr-fh-g20-miami-tnr",
-    "2026-12-17-tnr-miami-sonam-phuntsok-assault"
+    "2026-12-17-tnr-miami-sonam-phuntsok-assault",
+    "2026-12-18-tnr-bureau-miami-attack-fujian-associations"
    ],
    "sources": [
     {
@@ -12514,7 +12522,8 @@
     "國際刑警組織"
    ],
    "related": [
-    "2026-12-16-tnr-interpol-denies-salman-red-notice"
+    "2026-12-16-tnr-interpol-denies-salman-red-notice",
+    "2026-12-18-tnr-lebanon-salman-extradition-move"
    ],
    "sources": [
     {
@@ -13083,7 +13092,9 @@
     "庇護",
     "證人"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-tnr-azerbaijan-ibrahimov-talysh-15-years"
+   ],
    "sources": [
     {
      "label": "Euronews 法文報導",
@@ -13292,7 +13303,8 @@
     "國際刑警組織"
    ],
    "related": [
-    "2026-12-15-tnr-bahrain-salman-lebanon-extradition"
+    "2026-12-15-tnr-bahrain-salman-lebanon-extradition",
+    "2026-12-18-tnr-lebanon-salman-extradition-move"
    ],
    "sources": [
     {
@@ -13672,7 +13684,8 @@
    ],
    "related": [
     "2026-12-07-tnr-russia-mongait-in-absentia",
-    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years"
+    "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years",
+    "2026-12-17-tnr-russia-shedov-in-absentia"
    ],
    "sources": [
     {
@@ -14017,6 +14030,348 @@
     }
    ],
    "addedAt": "2026-12-18T07:17:00+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-lebanon-salman-extradition-move",
+   "court": "OTHER",
+   "kind": "事件",
+   "caseId": "salman-lebanon-bahrain-extradition",
+   "jurisdiction": "黎巴嫩",
+   "outlet": "法新社（經 Arab News、The New Arab 刊載）；MTV Lebanon；海灣人權中心（GCHR）",
+   "outletCode": "AFP",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "司法官員稱黎巴嫩傾向將巴林異議人士 Salman 引渡，法官訊問後簽發逮捕令；20 個人權團體聯名要求拒絕",
+   "shortTitle": "黎巴嫩傾向引渡巴林異議者 Salman",
+   "point": "法官訊問後簽發逮捕令；當地媒體稱引渡尚須內閣頒布命令，而內閣目前無法開會",
+   "titleOriginal": "Lebanon moves toward extraditing dissident sought by Bahrain: judicial official",
+   "caseRef": "",
+   "tldr": "黎巴嫩法官訊問了被巴林通緝的異議人士 Salman，並對他簽發逮捕令。一名不具名的司法官員說，黎國正朝引渡的方向走。當地電視台說法官已決定交人，但還要內閣同意，而內閣現在開不了會。20 個人權團體要求黎國不要把他送回巴林，擔心他會遭酷刑。",
+   "memo": "依法新社 2026 年 12 月 18 日引述不具名黎巴嫩司法官員之說法，黎國法官於律師在場下訊問巴林異議人士 Jaafar Ahmed Abdullah Salman 後，以涉恐怖主義等罪嫌簽發逮捕令，並將審查巴林之移交請求，黎國「傾向引渡」。MTV Lebanon 引述消息人士則稱，法官 Ahmad Rami al-Hajj 已決定引渡，惟須經內閣頒布命令始得執行；巴林並致函承諾不判處死刑。海灣人權中心等 20 個團體同日致函黎國總統、總理及司法部長，援引《禁止酷刑公約》第 3 條及黎巴嫩刑法第 34 條，請求駁回引渡並准其返回伊拉克。",
+   "context": "Salman 於 12 月 12 日在貝魯特機場準備搭機前往伊拉克納傑夫時被捕。依人權團體所述，他曾協助組織 2011 年巴林民主抗爭，2013 年遭缺席判處終身監禁，2015 年被褫奪巴林國籍，現為伊拉克國民。\n黎國安全部門消息人士曾稱逮捕依據是國際刑警組織紅色通緝，但該組織已否認有此通緝（見本站相關則）。",
+   "facts": [
+    "司法官員向法新社表示，當事人以姓名 Salman Jassem al-Mohammed 的伊拉克護照入境黎巴嫩，訊問時有律師在場。",
+    "MTV Lebanon 稱，巴林致函黎國最高法院檢察長，承諾不判處死刑，並稱所涉罪名最重為終身監禁。",
+    "20 個團體的公開信稱，即使巴林提供死刑保證也應拒絕引渡，因外交保證不足以排除酷刑風險。",
+    "公開信稱，黎巴嫩國家人權委員會已公開呼籲駁回請求；另稱據報伊拉克曾出面爭取釋放當事人。",
+    "連署團體懷疑逮捕依據來自阿拉伯內政部長理事會的通緝機制，並指該機制欠缺獨立審查。"
+   ],
+   "issues": [
+    "請求國不判處死刑的承諾，能否排除《禁止酷刑公約》第 3 條所定的酷刑風險？",
+    "依黎巴嫩刑法第 34 條，本案是否屬不得引渡的政治性犯罪或基於政治目的的請求？",
+    "內閣無法開會期間，持續羈押當事人的法律依據與期限為何？"
+   ],
+   "holding": "・黎國司法官員（不具名）：已簽發逮捕令，將審查巴林請求，黎國傾向引渡。\n・MTV Lebanon 消息人士：法官已決定引渡，但須內閣頒布命令，內閣目前無法開會。\n・巴林：內政部稱當事人因五起涉恐案件被判終身監禁；據報另承諾不判處死刑。\n・人權團體：要求拒絕引渡、公開保證不移交，並協助其安全返回伊拉克。",
+   "significance": "本案由逮捕爭議進入實質引渡階段。後續觀察內閣何時開會並作成決定、伊拉克是否正式介入，以及黎國如何回應欠缺紅色通緝的質疑。",
+   "editorNote": "本網頁助理 註：來源對引渡進度說法不一。法新社引述的官員稱法官仍「將審查」請求，MTV Lebanon 則稱法官已決定引渡；兩者均引不具名消息人士，本次未見黎國官方公告。訊問日期係依各報導於 12 月 18 日（星期五）簽發逮捕令推定。",
+   "tags": [
+    "跨國鎮壓",
+    "巴林",
+    "黎巴嫩",
+    "伊拉克",
+    "異議人士",
+    "引渡",
+    "缺席審判",
+    "褫奪國籍",
+    "不遣返原則",
+    "紅色通緝"
+   ],
+   "related": [
+    "2026-12-15-tnr-bahrain-salman-lebanon-extradition",
+    "2026-12-16-tnr-interpol-denies-salman-red-notice"
+   ],
+   "sources": [
+    {
+     "label": "20 個人權團體聯名聲明（海灣人權中心）",
+     "url": "https://www.gc4hr.org/20-human-rights-organisations-urge-lebanese-government-to-halt-extradition-of-bahraini-dissident/",
+     "official": false
+    },
+    {
+     "label": "法新社報導（Arab News 刊載）",
+     "url": "https://www.arabnews.com/middle-east/lebanon-moves-toward-extraditing-dissident-sought-by-bahrain-judicial-official-3017022",
+     "official": false
+    },
+    {
+     "label": "The New Arab 報導",
+     "url": "https://www.newarab.com/news/lebanon-moves-toward-extraditing-dissident-sought-bahrain",
+     "official": false
+    },
+    {
+     "label": "MTV Lebanon 報導（法官決定）",
+     "url": "https://www.mtv.com.lb/en/news/1769337",
+     "official": false
+    },
+    {
+     "label": "MTV Lebanon 報導（巴林承諾函）",
+     "url": "https://www.mtv.com.lb/en/news/1769335",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:17:42+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-azerbaijan-ibrahimov-talysh-15-years",
+   "court": "OTHER",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "俄羅斯",
+   "outlet": "OC Media（經 The Armenian Mirror-Spectator 轉載）；Caucasian Knot",
+   "outletCode": "",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-17",
+   "importance": 2,
+   "author": "",
+   "title": "據報自俄羅斯遭擄回的塔利什族史學家 Ibrahimov，遭亞塞拜然法院以叛國等罪判處 15 年徒刑",
+   "shortTitle": "據報自俄遭擄史學家遭亞塞拜然判刑",
+   "point": "以叛國等罪判 15 年；友人稱遭擄走，亞塞拜然媒體則稱係應請求引渡",
+   "titleOriginal": "Talysh Historian Reportedly Kidnapped from Russia Sentenced to 15 Years in Prison in Azerbaijan",
+   "caseRef": "",
+   "tldr": "住在俄羅斯二十多年的塔利什族史學家 Zahiraddin Ibrahimov，2025 年 3 月在葉卡捷琳堡失蹤，後來被證實關在亞塞拜然。他現在被以叛國等罪判 15 年。友人說他是被擄走的，亞塞拜然媒體說是依法引渡，兩種說法對不上。",
+   "memo": "依 OC Media 及 Caucasian Knot 2026 年 12 月 18 日報導，亞塞拜然連科蘭（Lankaran）重罪法院於同年 12 月 17 日，以叛國（刑法第 274 條）、代表外國組織公開煽動危害國家（第 281.3 條）及煽動民族仇恨（第 283.1 條）等罪，判處塔利什族史學家 Zahiraddin Ibrahimov 有期徒刑 15 年。Ibrahimov 長居俄羅斯葉卡捷琳堡，2025 年 3 月 26 日失蹤後現身於亞塞拜然羈押中；友人指其遭擄走，亞塞拜然媒體引俄羅斯外交部說法，稱係應巴庫請求引渡。人權工作者主張叛國指控欠缺根據。",
+   "context": "塔利什人是分布於亞塞拜然南部與伊朗的少數民族。Ibrahimov 2002 年取得俄羅斯國籍，為塔利什文化中心（2012 年成立）共同創辦人，並製作塔利什語影音節目；2014 年曾在機場遭亞塞拜然拒絕入境。\n報導並提及其他案例：塔利什研究者 Igbal Abilov 2025 年 5 月以叛國等罪被判 18 年；Kamal Isayev 2026 年 9 月被判 8 年半。",
+   "facts": [
+    "依 OC Media 2025 年 4 月報導，Ibrahimov 於 2025 年 3 月 26 日在葉卡捷琳堡失蹤，其後親屬收到亞塞拜然國家安全局列載叛國等罪名的信函。",
+    "旅居瑞典的塔利什部落客 Ali Aghayev 當時指稱，此次拘捕事先與俄羅斯當局謀劃。",
+    "依 Caucasian Knot，俄羅斯外交部稱他已被註銷俄國國籍，並應亞塞拜然請求引渡。",
+    "依 Azat TV，國家安全局指他收取報酬、替亞美尼亞情報機關執行任務。",
+    "依 Azat TV，親友與聲援者稱案件起因於其塔利什文化研究，且審判不公開。",
+    "官方指派的律師 2025 年 4 月向 OC Media 表示，不清楚他是否遭人擄走，並稱他未受酷刑。"
+   ],
+   "issues": [
+    "如當事人係未經引渡程序即遭帶離俄羅斯，其後的審判權與程序是否因此有瑕疵？",
+    "俄羅斯註銷國籍後移交，是否規避本國國民不引渡的憲法保障，並違反不遣返原則？",
+    "以叛國罪追訴少數民族文化研究者，與言論及學術自由如何調和？"
+   ],
+   "holding": "・罪名：叛國、代表外國組織公開煽動危害國家、煽動民族仇恨，起訴書其後增列使用危害領土完整的標誌等罪。\n・判決：有期徒刑 15 年。\n・檢方與國家安全局：指其受亞美尼亞情報機關指使。\n・聲援者與人權工作者：稱指控荒謬、欠缺根據，屬對少數民族運動者的迫害。\n・當事人：所查報導未載其本人對判決的回應。",
+   "significance": "本案呈現流亡或僑居者自居住國被帶回後，再以叛國罪重判的模式。後續觀察是否上訴，以及俄羅斯是否說明移交經過。",
+   "editorNote": "本網頁助理 註：移送經過有「擄走」與「引渡」兩說，尚無獨立證實；俄羅斯外交部的說法係經媒體轉述，本次未見原始聲明。各來源姓名拼法不同（Zahiraddin／Zahireddin）。Azat TV 為亞美尼亞媒體，立場宜併予斟酌。報導未載是否上訴。\n以下為本網頁助理補充，非來源內容：爭點為本網頁助理整理。",
+   "tags": [
+    "跨國鎮壓",
+    "亞塞拜然",
+    "俄羅斯",
+    "塔利什",
+    "擄人",
+    "引渡",
+    "少數民族",
+    "叛國罪",
+    "學術自由",
+    "有罪判決"
+   ],
+   "related": [
+    "2026-12-11-tnr-france-deports-yaman-azerbaijan"
+   ],
+   "sources": [
+    {
+     "label": "OC Media 報導（The Armenian Mirror-Spectator 轉載）",
+     "url": "https://mirrorspectator.com/2026/12/19/talysh-historian-reportedly-kidnapped-from-russia-sentenced-to-15-years-in-prison-in-azerbaijan/",
+     "official": false
+    },
+    {
+     "label": "Caucasian Knot 報導",
+     "url": "https://www.eng.kavkaz-uzel.eu/articles/81081",
+     "official": false
+    },
+    {
+     "label": "Azat TV 報導",
+     "url": "https://azat.tv/en/talysh-historian-zahireddin-ibrahimov-sentenced-in-azerbaijan/",
+     "official": false
+    },
+    {
+     "label": "OC Media 2025 年 4 月失蹤報導",
+     "url": "https://oc-media.org/azerbaijan-state-security-service-kidnaps-russian-citizen-of-talysh-origin",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:17:42+08:00"
+  },
+  {
+   "id": "2026-12-17-tnr-russia-shedov-in-absentia",
+   "court": "RU",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "OVD-Info",
+   "outletCode": "",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-10",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯法院以違反「外國代理人」義務為由，缺席判處境外人權律師、OVD-Info 分析師 Shedov 400 小時強制勞動",
+   "shortTitle": "俄缺席判處人權律師 Shedov",
+   "point": "因未向司法部申報 2026 年上半年報告，判 400 小時強制勞動；當事人擬上訴",
+   "titleOriginal": "OVD-Info analyst Denis Shedov has been sentenced in absentia to 400 hours of compulsory labour.",
+   "caseRef": "",
+   "tldr": "人權組織 OVD-Info 的律師 Denis Shedov 人在國外，俄羅斯法院仍在他缺席的情況下判他 400 小時強制勞動。理由是他被列為「外國代理人」後，沒有按規定向司法部交報告。他說會上訴。",
+   "memo": "依 OVD-Info 2026 年 12 月 17 日報導，俄羅斯布良斯克州治安法官於同年 12 月 10 日，以違反「外國代理人」義務（俄羅斯刑法第 330.1 條第 2 項）為由，缺席判處該組織律師兼分析師 Denis Shedov 強制勞動 400 小時。法院認定其未向司法部提交 2026 年上半年報告。Shedov 於 2025 年 6 月遭列為外國代理人，2026 年 8 月遭通緝，現居境外；其稱判決為預料中之鎮壓步驟，並表示將提起上訴。",
+   "context": "OVD-Info 是記錄俄羅斯政治迫害並提供法律協助的人權組織。\n俄羅斯要求被列為「外國代理人」者加註標示並定期申報，違反者可處行政罰，再犯者可依刑法第 330.1 條追訴，近年多用於已出境的批評者。",
+   "facts": [
+    "判決由布良斯克地區法院新聞處在 Telegram 公布。",
+    "Shedov 先前三度遭罰款，其中一件於 2026 年 2 月經撤銷並結案。",
+    "俄羅斯內政部於 2026 年 8 月將其列入通緝名單。",
+    "Shedov 表示，在民主社會中不應有此類追訴，也不應有外國代理人法。"
+   ],
+   "issues": [
+    "以未申報為由對境外人權工作者缺席定罪，是否構成對結社與言論自由的不當限制？",
+    "此類定罪會否使當事人被列入俄羅斯「公民死亡」限制措施名單？"
+   ],
+   "holding": "・罪名：違反外國代理人義務（刑法第 330.1 條第 2 項）。\n・事實基礎：未提交 2026 年上半年報告。\n・結果：缺席判處 400 小時強制勞動。\n・當事人：稱判決在意料之中，將上訴。",
+   "significance": "本案追訴對象為記錄政治迫害的人權工作者，處罰基礎僅為未申報，而非發言內容。後續觀察上訴結果及其是否被列入限制措施名單。",
+   "editorNote": "本網頁助理 註：本則主要依 OVD-Info 自身報導（英文版標示為機器翻譯），該組織為當事人所屬單位；判決資訊則源自法院新聞處。報導未載 Shedov 現居國家。\n以下為本網頁助理補充，非來源內容：與「公民死亡」名單之關聯為本網頁助理提出的觀察點，報導未提及。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "外國代理人",
+    "缺席判決",
+    "人權捍衛者",
+    "通緝",
+    "OVD-Info"
+   ],
+   "related": [
+    "2026-12-05-tnr-russia-slepakov-interstate-wanted",
+    "2026-12-17-tnr-russia-yelovsky-in-absentia"
+   ],
+   "sources": [
+    {
+     "label": "OVD-Info 報導原文",
+     "url": "https://ovd.info/en/express-news/2026/12/17/ovd-info-analyst-denis-shedov-has-been-sentenced-absentia-400-hours",
+     "official": false
+    },
+    {
+     "label": "Mediazona 2026 年 8 月通緝報導",
+     "url": "https://zona.media/news/2026/08/12/shedov",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:17:42+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-australia-royal-commission-iran-arson",
+   "court": "IR",
+   "kind": "政府措施",
+   "caseId": "",
+   "jurisdiction": "澳洲",
+   "outlet": "耶路撒冷郵報；伊朗國際台",
+   "outletCode": "",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "澳洲皇家委員會終局報告認定，已故伊朗最高領袖哈米尼對 2024 年伊朗指使的反猶縱火案負最終責任",
+   "shortTitle": "澳洲調查認定哈米尼應為縱火案負責",
+   "point": "認定對象為 2024 年反猶縱火案，未認定伊朗直接涉入邦代海灘槍擊案",
+   "titleOriginal": "Australian inquiry says Khamenei bore ultimate responsibility for 2024 arson attacks",
+   "caseRef": "",
+   "tldr": "澳洲調查反猶主義的皇家委員會公布最終報告，認為 2024 年由伊朗指使、針對澳洲猶太社群的縱火案，最終責任在已故的伊朗最高領袖哈米尼。報告沒有認定伊朗直接參與 2025 年的邦代海灘攻擊。",
+   "memo": "依耶路撒冷郵報及伊朗國際台 2026 年 12 月 18 日報導，澳洲反猶主義與社會凝聚皇家委員會於同日公布終局報告，認定伊朗已故最高領袖哈米尼（Ali Khamenei）對 2024 年伊朗指使之反猶縱火攻擊負最終責任，惟未認定伊朗對 2025 年 12 月邦代海灘攻擊負直接責任。澳洲安全情報組織（ASIO）評估，伊朗係透過代理人指使 2024 年兩起攻擊，其局長並向委員會表示懷疑另有其他攻擊涉及伊朗，惟證據尚不足以歸責。所查報導未載伊朗之回應。",
+   "context": "依報導，2024 年墨爾本 Adass Israel 猶太會堂及雪梨邦代 Lewis' Continental Kitchen 先後遭縱火；ASIO 2025 年 8 月已公開指伊朗革命衛隊應負責。\n皇家委員會由前高等法院大法官 Virginia Bell 主持，因 2025 年 12 月 14 日邦代海灘攻擊而受關注，報告共提出 74 項建議。",
+   "facts": [
+    "耶路撒冷郵報稱，報告以伊朗涉入反猶攻擊的證據，作為須處理外國干預問題的理由之一。",
+    "同報稱，委員會對伊朗干預另有調查，其結果不予公開。",
+    "ASIO 局長 Mike Burgess 向委員會表示，相信還有更多攻擊與伊朗有關。",
+    "同報稱，Burgess 警告知名澳洲猶太人可能成為伊朗暗殺目標。",
+    "依猶太電訊社（JTA），總理艾班尼斯表示原則支持全部建議；建議不具法律拘束力。"
+   ],
+   "issues": [
+    "將外國政府指使的攻擊歸責於國家元首，所需的證據標準為何，又能產生何種法律效果？",
+    "外國政府透過當地代理人攻擊少數社群，應以恐怖主義、外國干預或跨國鎮壓何種架構處理？"
+   ],
+   "holding": "・認定：哈米尼對 2024 年伊朗指使的反猶攻擊負最終責任。\n・限度：未認定伊朗對邦代海灘攻擊負直接責任。\n・情報機關評估：2024 年兩起攻擊經代理人與中間人執行。\n・未公開部分：伊朗干預的進一步調查結果保密。",
+   "significance": "由獨立調查機關將境外攻擊歸責至伊朗最高層，可能影響澳洲後續外國干預與制裁政策，並與參議院進行中的跨國鎮壓調查相互參照。",
+   "editorNote": "本網頁助理 註：本次無法開啟皇家委員會網站上的報告原文，認定內容依媒體報導整理，伊朗國際台僅取得導言；ABC 與 SBS 的即時報導經查閱部分未見此項認定。\n以下為本網頁助理補充，非來源內容：受害者為澳洲猶太社群而非伊朗僑民，與典型跨國鎮壓不同；因屬外國政府跨境攻擊境外少數群體而收錄。與參議院調查的關聯為本網頁助理所加。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "澳洲",
+    "猶太社群",
+    "縱火",
+    "革命衛隊",
+    "外國干預",
+    "政府報告",
+    "犯罪代理人"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "耶路撒冷郵報報導",
+     "url": "https://www.jpost.com/diaspora/antisemitism/article-918668",
+     "official": false
+    },
+    {
+     "label": "伊朗國際台報導",
+     "url": "https://www.iranintl.com/en/202612185225",
+     "official": false
+    },
+    {
+     "label": "猶太電訊社（JTA）報導",
+     "url": "https://www.jta.org/2026/12/18/global/royal-commission-finds-australian-jews-remain-under-threat-a-year-after-bondi",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:17:42+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-bureau-miami-attack-fujian-associations",
+   "court": "CN",
+   "kind": "調查報導",
+   "caseId": "miami-g20-protester-attacks",
+   "jurisdiction": "美國",
+   "outlet": "The Bureau",
+   "outletCode": "",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Sam Cooper（The Bureau）",
+   "title": "The Bureau 比對照片，稱邁阿密毆打藏人抗議者的人群中有紐約福建僑團人士，並與「海外警站」案定罪者有往來",
+   "shortTitle": "媒體指邁阿密毆人者與福建僑團有關",
+   "point": "照片據稱顯示一人與「海外警站」案定罪者盧建旺同框；警方尚未證實",
+   "titleOriginal": "As Congress Documents Beijing's Reach Into America, a Tibetan Protester Is Beaten Along Xi's Miami Motorcade Route by a Crowd Traced to New York's Fujianese Associations",
+   "caseRef": "",
+   "tldr": "加拿大調查媒體 The Bureau 比對照片後說，在邁阿密圍毆藏人青年的人當中，有一人看來是紐約福建僑團的頭面人物，曾和因經營中國「海外警站」被定罪的盧建旺合照。這是媒體的判讀，警方還沒有證實，也不能據此認定是中國政府指使。",
+   "memo": "依 The Bureau 2026 年 12 月 18 日報導，該媒體檢視照片後稱，同年 12 月 16 日在邁阿密國際機場附近毆打藏人運動者 Sonam Phuntsok 之人群中，有一名疑似出拳者為紐約福建裔社團人士，並曾與盧建旺（Lu Jianwang）同框；中國人權（HRIC）則指該人與美國福建公所（Fukien American Association）有關聯。盧建旺於 2026 年 5 月經布魯克林聯邦陪審團認定充任中國非法代理人及妨害司法罪成立。前揭身分比對尚未經執法機關證實，報導亦未載中國政府之回應。",
+   "context": "習近平 12 月 16 日離開 G20 峰會時，藏人運動者 Sonam Phuntsok 在車隊路線旁遭人群毆打，地方官員與人權團體已要求調查是否受中方協調（見本站相關則）。\n盧建旺案涉及設在曼哈頓華埠、據檢方指控由中國公安部門指揮的「警務站」。",
+   "facts": [
+    "The Bureau 稱，其檢視的照片顯示一名男子「看似」出拳毆打 Phuntsok。",
+    "報導指該男子為來自紐約的福建裔社群領袖，並曾與盧建旺等人同框。",
+    "HRIC 將該男子連結至美國福建公所；報導稱盧建旺為該會共同主席。",
+    "報導另引德國之聲記者說法，稱附近警員未介入。"
+   ],
+   "issues": [
+    "僑團成員參與毆打，是否足以推論受外國政府指揮，抑或僅屬個人行為？",
+    "如查明受指使，能否依未登記外國代理人等罪名追訴？"
+   ],
+   "holding": "・媒體判讀：人群中至少一人與紐約福建僑團有關。\n・HRIC：指出該人與美國福建公所的關聯。\n・限度：報導未提出中國官方下令或出資的直接證據。\n・官方：未見警方證實身分或有人被捕；報導未載中方回應。",
+   "significance": "報導把事件與已定罪的「海外警站」人士網絡相連，提供執法機關可查核的線索。後續觀察警方是否確認身分並立案。",
+   "editorNote": "本網頁助理 註：身分比對出自媒體與人權團體，未經官方證實，本則因此不列該人姓名；與定罪者同框並不等於涉案。該文為付費內容，本次僅讀到公開部分。\n以下為本網頁助理補充，非來源內容：「美國福建公所」為 Fukien American Association 之暫譯。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "美國",
+    "西藏",
+    "G20",
+    "抗議者遭襲",
+    "僑團",
+    "海外警站",
+    "統戰"
+   ],
+   "related": [
+    "2026-12-17-tnr-miami-sonam-phuntsok-assault",
+    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed"
+   ],
+   "sources": [
+    {
+     "label": "The Bureau 報導原文",
+     "url": "https://www.thebureau.news/p/as-congress-documents-beijings-reach",
+     "official": false
+    },
+    {
+     "label": "中國人權（HRIC）聲明",
+     "url": "https://news.hrichina.org/p/tibetan-activists-attacked-in-miami",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:17:42+08:00"
   }
  ],
  "agenda": [
@@ -14508,7 +14863,7 @@
    "nameOriginal": "Jaafar Ahmed Salman (Bahrain/Lebanon)",
    "caseRef": "",
    "summary": "曾參與 2011 年巴林民主抗爭、遭缺席判處終身監禁並被褫奪國籍的 Jaafar Ahmed Salman，2026 年 12 月 12 日在貝魯特機場被捕；巴林稱係依紅色通緝並請求移交，國際刑警組織否認有此通緝。",
-   "status": "仍在黎巴嫩遭拘押；國際刑警組織確認並無紅色通緝，黎國司法部長 12 月 16 日稱尚未收到卷宗，人權觀察與其他團體要求拒絕引渡。"
+   "status": "仍在黎巴嫩遭拘押；法官 2026 年 12 月 18 日訊問後簽發逮捕令，司法官員稱黎國傾向引渡，當地媒體稱尚須內閣頒布命令；國際刑警組織否認有紅色通緝，20 個人權團體要求拒絕引渡。"
   },
   {
    "id": "belarus-ehu-students",
@@ -14596,7 +14951,7 @@
    "nameOriginal": "Attacks on Tibetan and Uyghur protesters during the G20 Summit in Miami",
    "caseRef": "",
    "summary": "2026 年 12 月 13 日至 16 日習近平赴美國邁阿密出席 G20 峰會期間，西藏與維吾爾抗議者指稱遭親中共人士騷擾與毆打。",
-   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；迄未見警方說明或有人被捕的報導。"
+   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；The Bureau 12 月 18 日稱比對照片後發現一人與紐約福建僑團有關，未經官方證實；迄未見有人被捕的報導。"
   },
   {
    "id": "council-of-europe-tnr-convention",
