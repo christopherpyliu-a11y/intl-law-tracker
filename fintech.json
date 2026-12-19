@@ -1,13 +1,392 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T07:31:19+08:00",
-  "lastRunLocal": "2026-12-19 07:31",
+  "lastRun": "2026-12-19T23:42:32+08:00",
+  "lastRunLocal": "2026-12-19 23:42",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：美國 5（司法案件 1、監理指引 1、政策動態 2、實務評論 1）；部分官方新聞頁面本次無法開啟"
+  "lastRunNote": "新增 6 則：國際 1（研究報告 1）、歐盟 1（草案諮詢 1）、英國 1（草案諮詢 1）、台灣 1（政策動態 1）、法國 1（立法動態 1）、荷蘭 1（立法動態 1）；部分官方頁面本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-18-fin-bis-cpmi-brief-14-tokenisation-survey",
+   "court": "BIS",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "國際清算銀行（BIS）",
+   "outletCode": "BIS",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "Anneke Kosse、Fanni Leppanen、Peter Wierts（國際清算銀行）",
+   "title": "國際清算銀行公布 2025 年央行調查：104 家央行中 79% 探索代幣化批發型央行貨幣或零售型 CBDC，重心逐漸移向批發端",
+   "shortTitle": "BIS 公布央行代幣化與 CBDC 調查",
+   "point": "104 家央行中 79% 投入探索，重心由零售型 CBDC 移向代幣化批發型央行貨幣",
+   "titleOriginal": "Setting the foundation – results of the 2025 BIS survey on tokenisation, retail central bank digital currencies and crypto",
+   "caseRef": "CPMI Briefs No 14",
+   "tldr": "國際清算銀行問了 104 家央行在做什麼數位貨幣，將近八成都在研究。變化在於：大家的力氣逐漸從「給一般民眾用的數位現金」，轉到「銀行之間結算用的代幣化央行貨幣」。穩定幣的規範越來越多，但真正拿來付款的情形仍然有限。",
+   "memo": "國際清算銀行（BIS）支付暨市場基礎設施委員會（CPMI）於 2026 年 12 月 18 日發布第 14 號簡報，公布 2025 年代幣化、零售型央行數位貨幣及加密資產調查結果。受訪之 104 家央行中，79%（82 家）正探索代幣化批發型央行貨幣、零售型央行數位貨幣或二者兼具，整體工作重心並逐漸由零售型移向代幣化批發型。報告指出，各國穩定幣監理框架持續擴張，商業銀行亦評估發行穩定幣或代幣化存款；代幣化資產交易目前主要以商業銀行存款及央行貨幣交割，穩定幣用於支付仍屬有限。報告聲明內容為作者見解，不必然代表 BIS 或 CPMI 官方立場。",
+   "context": "BIS 歷年就央行數位貨幣及加密資產對各國央行進行調查，前次（2024 年調查）結果以 BIS Papers No 159 發布。\n報告所稱零售型 CBDC，係供家戶及企業使用、為央行直接負債之數位形式現金；代幣化批發型央行貨幣則供銀行及其他金融機構間結算使用，並具可程式化及可組合等功能，部分法域稱為「批發型 CBDC」。",
+   "facts": [
+    "2026 年 12 月 18 日發布，列為 CPMI Briefs 第 14 號，全文 42 頁。",
+    "104 家央行參與調查。",
+    "79%（82 家）央行正探索代幣化批發型央行貨幣、零售型 CBDC 或二者兼具。",
+    "代幣化資產交易迄今主要以商業銀行存款及央行貨幣完成交割。",
+    "穩定幣於支付之使用仍屬有限，惟各國監理框架持續擴張。"
+   ],
+   "issues": [
+    "代幣化交易之結算資產應以央行貨幣、商業銀行存款或穩定幣為主？",
+    "代幣化對央行作為貨幣發行者、支付系統營運者及監督者之角色有何影響？",
+    "零售型 CBDC 之政策必要性是否因批發端發展而降低？"
+   ],
+   "holding": "・央行參與：2025 年央行對數位形式央行貨幣之投入維持穩健，整體重心由零售型移向代幣化批發型。\n・資產代幣化：與央行工作同步成長，已有廣泛探索及初步落地跡象。\n・民間貨幣：穩定幣監理框架持續擴張，商業銀行評估發行穩定幣及／或代幣化存款。\n・結算資產：代幣化資產交易以銀行存款及央行貨幣為主，穩定幣支付用途有限。\n・整體評價：公私部門正為更代幣化之支付與清算體系奠定基礎，惟仍處早期階段。",
+   "significance": "調查提供各國央行政策走向之跨國比較依據，可與歐元體系 Pontes、台灣央行規劃之跨行結算代幣等批發端計畫對照觀察。後續可留意各央行由探索轉為正式上線之進度。",
+   "editorNote": "本網頁助理 註：本則依 BIS 官方出版頁面之摘要與重點撰寫；42 頁 PDF 全文本次無法開啟，批發型與零售型之細部占比及與前次調查之比較未能核對。\n以下為本網頁助理補充，非來源內容：與 Pontes 及台灣央行計畫之對照為本網頁助理所加。",
+   "tags": [
+    "代幣化",
+    "CBDC",
+    "穩定幣",
+    "代幣化存款",
+    "中央銀行",
+    "BIS",
+    "國際"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "BIS 官方頁面：CPMI 第 14 號簡報報告",
+     "url": "https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital",
+     "official": true
+    },
+    {
+     "label": "BIS Papers No 159（2024 年調查）報告（PDF）",
+     "url": "https://www.bis.org/publications/paper-159-advancing-tandem-results-2024-bis-survey-central-bank-digital-currencies-and-crypto.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-19T23:42:32+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-amla-risk-factor-guidelines-consultation",
+   "court": "EU",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "outlet": "Global Regulation Tomorrow（Norton Rose Fulbright）",
+   "outletCode": "RT",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "歐盟洗錢防制局就洗錢風險因素指引草案徵求意見，涵蓋加密業者往來關係及自行保管錢包之驗證",
+   "shortTitle": "AMLA 就洗錢風險因素指引徵詢意見",
+   "point": "涵蓋加密業者往來關係與自託管錢包驗證，意見至 2027 年 3 月 19 日",
+   "titleOriginal": "AMLA consults on draft guidelines on risk factors",
+   "caseRef": "AMLR（Regulation (EU) 2024/1624）第 20(3)、32(1)、34(5)、37(3)、40(2)、42(2)、69(5) 條",
+   "tldr": "歐盟洗錢防制局把七項授權合併成一份「風險因素指引」草案，告訴銀行和加密業者怎麼判斷客戶洗錢風險高不高。跟加密業者最相關的是兩件事：和其他加密業者往來前要查什麼，以及客戶用自己保管的錢包轉帳時，怎麼確認錢包真的是他的。",
+   "memo": "歐盟洗錢防制局（AMLA）於 2026 年 12 月 18 日就風險因素指引草案公開徵求意見，將《反洗錢規則》（AMLR，Regulation (EU) 2024/1624）第 20(3)、32(1)、34(5)、37(3)、40(2)、42(2) 及 69(5) 條之授權整併於單一文件。其中第 37(3) 條部分規範加密資產服務提供者（CASP）往來關係中對受託機構控制措施之評估，以及受託機構未獲許可時之處置；第 40(2) 條部分規範自行保管錢包使用人之辨識與驗證。公聽會定於 2027 年 2 月 5 日舉行，意見徵詢至 2027 年 3 月 19 日止。",
+   "context": "AMLR 為歐盟 2024 年洗錢防制套案之一，將自 2027 年 7 月 10 日起一般性適用。AMLA 於 12 月 15 日甫發布加密資產業主題式風險報告，指出詐欺為最普遍威脅。\n依 RegReportingDesk 分析，在新指引取代前，歐洲銀行管理局之風險因素指引（EBA/GL/2021/02，其擴及 CASP 之修正自 2024 年 12 月 30 日起適用）仍繼續適用。",
+   "facts": [
+    "2026 年 12 月 18 日發布諮詢文件。",
+    "公聽會：2027 年 2 月 5 日 09:30 至 12:30（歐洲中部時間）。",
+    "意見截止：2027 年 3 月 19 日。",
+    "草案整併 AMLR 七項授權，並設非營利組織風險專章。",
+    "依 RegReportingDesk，AMLR 第 20(3) 條所定指引期限為 2026 年 7 月 10 日，已經屆至。",
+    "依 RegReportingDesk，自行保管錢包轉帳達 1,000 歐元者，CASP 應以至少一種所列方法驗證所有權。"
+   ],
+   "issues": [
+    "CASP 於往來關係中對他國業者之查核義務範圍與深度為何？",
+    "自行保管錢包所有權之驗證方法及金額門檻，如何與資金移轉規則（Regulation (EU) 2023/1113）之「超過」1,000 歐元要件銜接？",
+    "單一風險因素應否逕使客戶列為高風險？"
+   ],
+   "holding": "・一般風險因素（第 20(3) 條）：業務關係及偶發交易之風險變數與因素。依 RegReportingDesk 分析，草案未規定權重，單一高風險因素不當然使客戶成為高風險。\n・CASP 往來關係（第 37(3) 條）：評估受託機構之控制與風險抵減措施，以及對未獲許可之受託機構應採取之作為。\n・自行保管錢包（第 40(2) 條）：辨識及驗證使用人，並查明客戶是否擁有或控制該錢包。\n・可疑活動指標（第 69(5) 條）：列出可疑交易或行為之指標。\n・其他：歐盟以外高風險地理區域、重要政治性職務人士之風險層級，以及資產總額 5,000 萬歐元客戶之認定與估價。",
+   "significance": "指引定案後將成為歐盟加密業者設計客戶風險評級、同業往來審查及自行保管錢包驗證流程之主要依據。有意表達意見者應留意 3 月 19 日截止日；定案時間尚未公布，並應觀察是否趕在 2027 年 7 月 10 日 AMLR 適用前完成。",
+   "editorNote": "本網頁助理 註：本次無法開啟 AMLA 官方諮詢頁面，內容依 Global Regulation Tomorrow 及 RegReportingDesk 之說明撰寫。另一追蹤網站 AMLR Monitor 稱諮詢文件未載明截止日，本則截止日以上述二來源為準。",
+   "tags": [
+    "洗錢防制",
+    "加密資產",
+    "自行保管",
+    "AMLR",
+    "AMLA",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-15-fin-amla-crypto-thematic-risk-report"
+   ],
+   "sources": [
+    {
+     "label": "AMLA 官方諮詢頁面",
+     "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 分析",
+     "url": "https://www.regulationtomorrow.com/2026/12/amla-consults-on-draft-guidelines-on-risk-factors/",
+     "official": false
+    },
+    {
+     "label": "RegReportingDesk 分析",
+     "url": "https://regreportingdesk.com/amla-risk-factor-guidelines-consultation-obliged-entities/",
+     "official": false
+    },
+    {
+     "label": "AMLR Monitor 進度頁面",
+     "url": "https://www.amlr-monitor.com/instruments/gl-risk-factors",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:42:32+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-jmlsg-sector-22-crypto-edd-consultation",
+   "court": "OTHER",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "Global Regulation Tomorrow（Norton Rose Fulbright）",
+   "outletCode": "RT",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 1,
+   "author": "",
+   "title": "英國 JMLSG 就洗錢防制指引修正徵求意見，加密資產部門指引納入新增之加強客戶審查義務",
+   "shortTitle": "英國 JMLSG 擬修加密業洗錢防制指引",
+   "point": "第 22 部門增列加強客戶審查義務，意見至 2027 年 2 月 26 日",
+   "titleOriginal": "JMLSG issues consultation on guidance",
+   "caseRef": "JMLSG Guidance Part II Sector 22；SI 2026/621",
+   "tldr": "英國金融業共同使用的洗錢防制指引要更新了。加密貨幣交易所和錢包保管業者那一章，會加入新的加強審查義務；此外也會調整數位身分與冒名風險的說明。",
+   "memo": "英國聯合洗錢防制指導小組（Joint Money Laundering Steering Group，JMLSG）於 2026 年 12 月 18 日就其洗錢防制指引修正草案徵求意見，內容包括更新數位身分及冒名風險抵減之段落、調整第 8 部門以容納 Direct2Fund 模式，並於第 22 部門納入加密資產交易業者及保管錢包業者新增之加強客戶審查義務。意見徵詢至 2027 年 2 月 26 日止。另依 2026 年洗錢及資恐（修正）規則（SI 2026/621），加密業者與第三國同業往來關係之加強審查規定（增訂第 34A 條）自 2027 年 2 月 1 日起施行。",
+   "context": "JMLSG 由英國金融業公會組成，其指引係業者遵循《2017 年洗錢規則》之實務參考，並依例送請政府部長核可。\nSI 2026/621 於 2026 年 6 月 9 日制定，第 20 條增訂《2017 年洗錢規則》第 34A 條，規範加密資產交易業者及保管錢包業者與第三國同類業者之往來關係。",
+   "facts": [
+    "2026 年 12 月 18 日發布徵詢，2027 年 2 月 26 日截止。",
+    "修正範圍：數位身分與冒名風險、第 8 部門（Direct2Fund 模式）、第 22 部門（加密資產交易業者及保管錢包業者）。",
+    "SI 2026/621 增訂之第 34A 條自 2027 年 2 月 1 日起施行。",
+    "第 34A 條要求蒐集受託機構充分資訊、評估其聲譽、監理品質與洗錢防制控制、建立新關係前取得高階管理層核准，並以書面載明責任分工。"
+   ],
+   "issues": [
+    "加密業者對第三國同業應查核至何種程度始符合第 34A 條？",
+    "新義務於 2 月 1 日施行、指引徵詢至 2 月 26 日，期間業者應如何遵循？"
+   ],
+   "holding": "・第 22 部門：更新以納入加密資產交易業者及保管錢包業者新增之加強客戶審查義務。\n・數位身分：更新數位身分及冒名風險抵減之段落。\n・第 8 部門：釐清條文以容納 Direct2Fund 模式。",
+   "significance": "對在英國登記之加密業者而言，指引將提供第 34A 條之實務操作依據。業者應於 2027 年 2 月 1 日前先行檢視與境外同業之往來關係，並於 2 月 26 日前提出意見。",
+   "editorNote": "本網頁助理 註：本次無法開啟 JMLSG 官方諮詢頁面，徵詢內容依 Global Regulation Tomorrow 之說明撰寫；第 34A 條內容取自英國法規網站。\n以下為本網頁助理補充，非來源內容：第 22 部門所稱「新增之加強客戶審查義務」對應第 34A 條，係依兩份資料比對推論，尚未與諮詢文件原文核對；義務施行日早於徵詢截止日之銜接問題亦為本網頁助理之觀察。",
+   "tags": [
+    "洗錢防制",
+    "加密資產",
+    "虛擬資產保管",
+    "數位身分",
+    "JMLSG",
+    "英國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "JMLSG 諮詢頁面",
+     "url": "https://www.jmlsg.org.uk/consultations/jmlsg-consultation-december-2026/",
+     "official": false
+    },
+    {
+     "label": "英國法規原文：2026 年洗錢及資恐（修正）規則（SI 2026/621）",
+     "url": "https://www.legislation.gov.uk/uksi/2026/621/made",
+     "official": true
+    },
+    {
+     "label": "Global Regulation Tomorrow 分析",
+     "url": "https://www.regulationtomorrow.com/2026/12/jmlsg-issues-consultation-on-guidance/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:42:32+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-tw-cheng-vasp-act-q1-2027",
+   "court": "TW",
+   "kind": "政策動態",
+   "caseId": "taiwan-vasp-act",
+   "jurisdiction": "台灣",
+   "outlet": "中央社",
+   "outletCode": "CNA",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 1,
+   "author": "",
+   "title": "行政院副院長鄭麗君：《虛擬資產服務法》子法大致備妥，預計 2027 年第一季上路",
+   "shortTitle": "鄭麗君：虛擬資產服務法明年首季上路",
+   "point": "金管會稱子法大致準備完成，確切施行日尚未公布",
+   "titleOriginal": "",
+   "caseRef": "",
+   "tldr": "行政院副院長在台北金融科技展說，金管會主委告訴她，《虛擬資產服務法》的配套子法大致準備好了，預計明年第一季上路。時程和先前說法一致，但還沒有公布確切日期。",
+   "memo": "依中央社及經濟日報 2026 年 12 月 18 日報導，行政院副院長鄭麗君於同日出席 2026 台北金融科技展開幕典禮時表示，金融監督管理委員會主任委員彭金隆告知《虛擬資產服務法》相關子法已大致準備完成，預計 2027 年第一季正式上路。報導未載明確切施行日期及各子法發布時程。",
+   "context": "《虛擬資產服務法》於 2026 年 6 月 30 日三讀、7 月 22 日公布。金管會 11 月預告虛擬資產服務商子法及穩定幣發行許可管理辦法草案，12 月 3 日再預告將許可業者及穩定幣發行人納入《金融消費者保護法》。",
+   "facts": [
+    "鄭麗君於 2026 年 12 月 18 日台北金融科技展開幕典禮發言。",
+    "子法大致準備完成，預計 2027 年第一季上路。",
+    "鄭麗君並稱智慧金融為政府推動主權 AI 之重點領域；行政院 2026 年 7 月已成立專案小組因應先進 AI 資安風險。",
+    "本屆展覽有 11 國、180 家單位參展。"
+   ],
+   "issues": [
+    "子法草案預告期滿後，意見如何納入定稿？",
+    "專法施行日與各子法、穩定幣發行申請受理時程如何銜接？"
+   ],
+   "holding": "・時程：專法及子法預計 2027 年第一季上路。\n・子法：金管會表示已大致準備完成，未說明個別子法之發布時間。\n・AI：智慧金融列為主權 AI 推動重點，並以 AI 工具協助檢測關鍵基礎設施及金融業資安弱點。",
+   "significance": "此為虛擬資產服務商子法草案預告期屆滿後，行政院層級就施行時程之說明，與金管會先前所述一致。業者宜以 2027 年第一季施行為準備基準，並留意行政院公告之施行日。",
+   "editorNote": "本網頁助理 註：報導標題稱子法「已備妥」，內文則稱「大致」準備完成，本則採較保守之內文用語。",
+   "tags": [
+    "虛擬資產服務法",
+    "虛擬資產服務商",
+    "人工智慧",
+    "行政院",
+    "金管會",
+    "台灣"
+   ],
+   "related": [
+    "2026-10-20-fin-taiwan-fsc-vasp-subregulations-timeline",
+    "2026-12-03-fin-taiwan-fsc-vasp-financial-consumer-protection"
+   ],
+   "sources": [
+    {
+     "label": "中央社報導",
+     "url": "https://www.cna.com.tw/news/aipl/202612180087.aspx",
+     "official": false
+    },
+    {
+     "label": "經濟日報報導",
+     "url": "https://money.udn.com/money/story/7307/9948056",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:42:32+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-france-2027-budget-drops-stablecoin-tax",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "法國",
+   "outlet": "Cointelegraph",
+   "outletCode": "CT",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 1,
+   "author": "",
+   "title": "法國 2027 年預算通過，未納入穩定幣兌換課稅及自行保管錢包申報義務",
+   "shortTitle": "法國預算剔除穩定幣稅與錢包申報",
+   "point": "保留業者拒絕提供稅務資訊每次 1 萬歐元罰款；另案提案仍待委員會審查",
+   "titleOriginal": "La France adopte le budget 2027 sans taxe sur les conversions en stablecoins",
+   "caseRef": "",
+   "tldr": "法國明年預算過關，但先前吵得很兇的幾項加密貨幣條款都沒放進去：把加密貨幣換成穩定幣不會因此被課稅，自己保管的錢包也不用申報。不過有議員另外提了法案想把這些規定加回來。",
+   "memo": "依 Cointelegraph 2026 年 12 月 18 日報導，法國 2027 年預算法案經政府援引《憲法》第 49 條第 3 項，並於國民議會否決兩項不信任動議後視為通過。最終文本未納入加密資產兌換穩定幣利得課稅、自行保管錢包逾 10 萬歐元之申報義務，以及將離境稅擴及未實現加密資產利得等措施；惟保留對拒絕提供稅務機關所請求資訊之金融機構、加密資產服務提供者及平台業者，每次處以 1 萬歐元罰款。另有議員於 12 月 8 日提出單獨法案重提相關措施，現由國民議會財政委員會審查中。",
+   "context": "國民議會曾於 2026 年 11 月 3 日通過自行保管加密資產申報修正案，門檻為 10 萬歐元；惟預算法案收入部分隨後遭全院否決，政府原始文本移送參議院。\n《憲法》第 49 條第 3 項允許政府就特定法案以其信任為擔保，除不信任動議通過外，法案視為通過。",
+   "facts": [
+    "政府於 12 月 18 日該週之週三援引《憲法》第 49 條第 3 項，國民議會否決兩項不信任動議。",
+    "未納入措施：穩定幣兌換利得課稅、自行保管錢包逾 10 萬歐元申報、離境稅擴及未實現加密資產利得。",
+    "保留措施：拒絕提供資訊者每次罰款 1 萬歐元；參議院提高至 5 萬歐元之修正未納入最終文本。",
+    "議員 Nicolas Sansu 等 26 人 12 月 8 日提出之法案，擬對轉換為電子貨幣代幣之利得課稅，並要求申報年度內任一時點逾 5 萬歐元之自行保管錢包。",
+    "該提案並就涉及隱私強化加密資產之交易，定有最高 5 年有期徒刑及 37.5 萬歐元罰金。"
+   ],
+   "issues": [
+    "加密資產兌換穩定幣應否視為課稅實現事件？",
+    "自行保管錢包申報義務之資訊安全與比例原則爭議。"
+   ],
+   "holding": "・不課稅：將加密資產兌換為穩定幣之利得，未納入新增課稅規定。\n・無申報義務：自行保管錢包逾 10 萬歐元之申報義務未納入。\n・離境稅：未擴及未實現之加密資產利得。\n・業者義務：對拒絕配合稅務機關資訊請求者，維持每次 1 萬歐元罰款。",
+   "significance": "11 月國民議會通過之自行保管申報修正至此未能成為法律。後續應觀察 Sansu 等人提案於財政委員會之審查進度。",
+   "editorNote": "本網頁助理 註：本則依媒體報導撰寫，未能取得最終預算法文本或國民議會官方頁面核對；所讀報導自稱為機器翻譯版本。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "自行保管",
+    "稅務申報",
+    "稅制",
+    "法國國民議會",
+    "法國",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-05-fin-france-self-custody-reporting-amendment"
+   ],
+   "sources": [
+    {
+     "label": "Cointelegraph 法文版報導",
+     "url": "https://cointelegraph.fr/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
+     "official": false
+    },
+    {
+     "label": "Basis Desk 報導",
+     "url": "https://basisdesk.news/news/france-passes-budget-omits-stablecoin-tax-wallet-reporting",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:42:32+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-dutch-senate-box-3-crypto-accrual-tax",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "荷蘭",
+   "outlet": "荷蘭參議院（Eerste Kamer）",
+   "outletCode": "EK",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 1,
+   "author": "",
+   "title": "荷蘭參議院通過 Box 3 實際報酬課稅法案，直接持有之加密資產預計 2029 年起按年度增值課稅",
+   "shortTitle": "荷蘭參院通過投資所得實際報酬課稅",
+   "point": "預計 2029 年施行；直接持有加密資產按年度增值課稅，金融工具改採實現制",
+   "titleOriginal": "Senaat kiest voor vermogenswinstbelasting",
+   "caseRef": "法案 36.748；法案 37.053",
+   "tldr": "荷蘭改革投資所得稅，以後照「實際賺多少」課稅。股票、債券等賣掉才課稅，但自己直接持有的加密貨幣，在新制第一年即使沒賣，帳面漲價也要課稅。政府打算再提法案，讓加密貨幣之後也改成賣掉才課。",
+   "memo": "荷蘭參議院於 2026 年 12 月 15 日通過《Box 3 實際報酬課稅法》（法案 36.748）及擴大資本利得課稅範圍之補充法案（法案 37.053），以實際報酬取代現行擬制報酬課稅。補充法案將實現時課稅之範圍由不動產及新創公司股份擴及股票、債券及選擇權等全部金融工具。依 Basis Desk 及 Cryptoklaar 說明，新制預計自 2029 年 1 月 1 日施行，直接持有之加密資產不屬金融工具，屆時仍按年度價值變動課稅，政府擬另提法案使其於 2030 年改採實現時課稅。",
+   "context": "荷蘭所得稅 Box 3 就儲蓄及投資課稅，現行以擬制報酬率計算。依報導，荷蘭最高法院於 2021 年及 2024 年認定對擬制報酬課稅違反權利保障，促成本次改革。\n眾議院於 2026 年 2 月 12 日通過法案 36.748。",
+   "facts": [
+    "參議院於 12 月 14 日及 15 日辯論，15 日通過兩項法案。",
+    "延後表決之動議以 23 票贊成、52 票反對遭否決。",
+    "補充法案將資本利得課稅擴及股票、債券及選擇權等全部金融工具。",
+    "依參議院說明，約九成 Box 3 資產將轉為資本利得課稅，其餘一成於過渡年度維持增值課稅。",
+    "依 Basis Desk 報導，稅率為年度報酬 6 萬歐元以下 35.5%、超過部分 38.5%，首 1,800 歐元免稅。"
+   ],
+   "issues": [
+    "對未實現之加密資產增值課稅，於價格劇烈波動時是否造成流動性困難？",
+    "直接持有加密資產與透過基金或 ETF 持有之課稅差異是否合理？"
+   ],
+   "holding": "・基本原則：以實際報酬取代擬制報酬課稅。\n・金融工具：股票、債券、選擇權等採實現時課稅。\n・直接持有之加密資產：依前述報導及說明，2029 年按年度價值變動課稅，透過基金持有者則屬金融工具。\n・損失扣抵：政府承諾損失得無限期向後扣抵。\n・後續：政府擬另提法案，使直接持有之加密資產自 2030 年改採實現時課稅。",
+   "significance": "本案將影響荷蘭加密資產持有人之申報與估價方式，並顯示「加密資產是否為金融工具」之定性可直接產生稅負差異。後續應觀察施行命令及 2027 年之補充立法。",
+   "editorNote": "本網頁助理 註：法案通過及金融工具範圍依荷蘭參議院官方頁面；加密資產之處理、稅率及 2029 年 1 月 1 日施行日依 Basis Desk 及 Cryptoklaar，官方法案頁面僅載明施行日由命令定之，二者未能以法律全文核對。",
+   "tags": [
+    "加密資產",
+    "稅制",
+    "未實現利得",
+    "荷蘭",
+    "歐盟"
+   ],
+   "related": [
+    "2026-11-05-fin-greece-crypto-capital-gains-tax"
+   ],
+   "sources": [
+    {
+     "label": "荷蘭參議院新聞原文",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor",
+     "official": true
+    },
+    {
+     "label": "荷蘭參議院法案頁面（36.748）",
+     "url": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box",
+     "official": true
+    },
+    {
+     "label": "Basis Desk 報導",
+     "url": "https://basisdesk.news/news/dutch-senate-passes-crypto-unrealized-gains-tax-reform",
+     "official": false
+    },
+    {
+     "label": "Cryptoklaar 分析",
+     "url": "https://cryptoklaar.nl/kennisbank/belastingplan-2027-box-3-crypto",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:42:32+08:00"
+  },
   {
    "id": "2026-12-18-fin-van-dyke-polymarket-verdict",
    "court": "US",
@@ -1585,7 +1964,9 @@
     "AMLA",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-fin-amla-risk-factor-guidelines-consultation"
+   ],
    "sources": [
     {
      "label": "AMLA 官方頁面：加密資產業洗錢及資恐風險報告",
@@ -3841,7 +4222,8 @@
     "2026-10-31-fin-taiwan-fsc-cbc-binance-hack-custody",
     "2026-11-03-fin-taiwan-fsc-vasp-draft-subregulations",
     "2026-11-03-fin-taiwan-fsc-stablecoin-issuance-draft",
-    "2026-11-11-fin-taiwan-fsc-vasp-forum-four-stages"
+    "2026-11-11-fin-taiwan-fsc-vasp-forum-four-stages",
+    "2026-12-18-fin-tw-cheng-vasp-act-q1-2027"
    ],
    "sources": [
     {
@@ -8687,7 +9069,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-11-05-fin-greece-crypto-capital-gains-tax"
+    "2026-11-05-fin-greece-crypto-capital-gains-tax",
+    "2026-12-18-fin-france-2027-budget-drops-stablecoin-tax"
    ],
    "sources": [
     {
@@ -9127,7 +9510,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-11-05-fin-france-self-custody-reporting-amendment"
+    "2026-11-05-fin-france-self-custody-reporting-amendment",
+    "2026-12-15-fin-dutch-senate-box-3-crypto-accrual-tax"
    ],
    "sources": [
     {
@@ -18511,7 +18895,8 @@
     "台灣"
    ],
    "related": [
-    "2026-11-16-fin-taiwan-stablecoin-public-hearing"
+    "2026-11-16-fin-taiwan-stablecoin-public-hearing",
+    "2026-12-18-fin-tw-cheng-vasp-act-q1-2027"
    ],
    "sources": [
     {
@@ -23287,6 +23672,56 @@
    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24896/regulation-customer-protection-and-identification",
    "relatedId": "2026-12-03-fin-cftc-dco-customer-protection-nprm",
    "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "2027-02-05-eu-amla-risk-factors-hearing",
+   "date": "2027-02-05",
+   "court": "EU",
+   "title": "AMLA 風險因素指引草案公聽會",
+   "note": "歐洲中部時間 09:30 至 12:30",
+   "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en",
+   "relatedId": "2026-12-18-fin-amla-risk-factor-guidelines-consultation",
+   "caseId": ""
+  },
+  {
+   "id": "2027-03-19-eu-amla-risk-factors-deadline",
+   "date": "2027-03-19",
+   "court": "EU",
+   "title": "AMLA 風險因素指引草案意見徵詢截止",
+   "note": "依 Global Regulation Tomorrow 及 RegReportingDesk",
+   "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en",
+   "relatedId": "2026-12-18-fin-amla-risk-factor-guidelines-consultation",
+   "caseId": ""
+  },
+  {
+   "id": "2027-02-01-other-uk-mlr-34a-effective",
+   "date": "2027-02-01",
+   "court": "OTHER",
+   "title": "英國加密業者跨境往來關係加強審查規定（洗錢規則第 34A 條）施行",
+   "note": "SI 2026/621",
+   "url": "https://www.legislation.gov.uk/uksi/2026/621/made",
+   "relatedId": "2026-12-18-fin-jmlsg-sector-22-crypto-edd-consultation",
+   "caseId": ""
+  },
+  {
+   "id": "2027-02-26-other-uk-jmlsg-deadline",
+   "date": "2027-02-26",
+   "court": "OTHER",
+   "title": "英國 JMLSG 洗錢防制指引修正意見徵詢截止",
+   "note": "含第 22 部門（加密資產業者）",
+   "url": "https://www.jmlsg.org.uk/consultations/jmlsg-consultation-december-2026/",
+   "relatedId": "2026-12-18-fin-jmlsg-sector-22-crypto-edd-consultation",
+   "caseId": ""
+  },
+  {
+   "id": "2029-01-01-other-nl-box-3-effective",
+   "date": "2029-01-01",
+   "court": "OTHER",
+   "title": "荷蘭 Box 3 實際報酬課稅新制預計施行",
+   "note": "依報導；施行日由命令定之，可能變動",
+   "url": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box",
+   "relatedId": "2026-12-15-fin-dutch-senate-box-3-crypto-accrual-tax",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -23398,7 +23833,7 @@
    "nameOriginal": "Taiwan Virtual Asset Service Act and subsidiary regulations",
    "caseRef": "",
    "summary": "《虛擬資產服務法》2026 年 6 月 30 日三讀、7 月 22 日公布，金管會研訂九項子法，包括穩定幣發行許可與管理。",
-   "status": "金管會 11 月預告虛擬資產服務商子法及穩定幣發行許可管理辦法草案並於 11 月 24 日召開公聽會；12 月 3 日再預告將許可業者及穩定幣發行人納入《金融消費者保護法》，配合專法施行生效。"
+   "status": "金管會 11 月預告虛擬資產服務商子法及穩定幣發行許可管理辦法草案並於 11 月 24 日召開公聽會；12 月 3 日再預告將許可業者及穩定幣發行人納入《金融消費者保護法》，配合專法施行生效；行政院副院長 12 月 18 日表示子法大致備妥，預計 2027 年第一季上路，確切施行日待公告。"
   },
   {
    "id": "au-digital-assets-framework",
