@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T07:04:03+08:00",
-  "lastRunLocal": "2026-12-19 07:04",
+  "lastRun": "2026-12-19T23:02:38+08:00",
+  "lastRunLocal": "2026-12-19 23:02",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 7 則：商務仲裁 1（評論 1）、投資仲裁 6（程序決定 1、案件動態 1、條約動態 1、評論 3）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 8 則：商務仲裁 1（法院裁判 1）、投資仲裁 7（仲裁判斷 1、條約與立法動態 5、機構 1）；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -344,7 +344,9 @@
     "設立前保護",
     "投資章節"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-arb-itn-canada-indonesia-cepa-in-force"
+   ],
    "sources": [
     {
      "label": "中國政府網公告（英文）",
@@ -631,7 +633,8 @@
    "related": [
     "2026-10-16-arb-uncitral-wg3-55th-session",
     "2026-12-14-arb-dj-icc-france-uncitral-60",
-    "2026-12-18-arb-itn-25-years-isds-exit"
+    "2026-12-18-arb-itn-25-years-isds-exit",
+    "2026-12-18-arb-itn-wg3-55th-session-outcome"
    ],
    "sources": [
     {
@@ -882,7 +885,9 @@
     "巴拿馬",
     "案件統計"
    ],
-   "related": [],
+   "related": [
+    "2026-12-10-arb-unctad-iia-note-isds-2025"
+   ],
    "sources": [
     {
      "label": "K&L Gates 評析原文",
@@ -940,7 +945,8 @@
     "2026-12-07-arb-scotiabank-v-peru-hearing",
     "2026-10-21-arb-smm-cerro-verde-peru-award",
     "2026-11-18-arb-enagas-v-peru-tgp-dividends-award",
-    "2026-11-24-arb-kab-icsid-contract-based-data"
+    "2026-11-24-arb-kab-icsid-contract-based-data",
+    "2026-12-10-arb-unctad-iia-note-isds-2025"
    ],
    "sources": [
     {
@@ -4257,7 +4263,8 @@
    "related": [
     "2026-10-07-arb-ejil-runaway-interest-isds",
     "2026-12-12-arb-kab-nyaw-2026-damages-ai",
-    "2026-11-20-arb-unga-advisory-centre-statute"
+    "2026-11-20-arb-unga-advisory-centre-statute",
+    "2026-12-18-arb-itn-wg3-55th-session-outcome"
    ],
    "sources": [
     {
@@ -4478,7 +4485,9 @@
     "盧森堡",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-arb-itn-baltic-poland-russia-bits"
+   ],
    "sources": [
     {
      "label": "EJIL:Talk! 原文",
@@ -8125,7 +8134,9 @@
     "加拿大",
     "亞伯達"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-arb-apmc-v-usa-award-jurisdiction"
+   ],
    "sources": [
     {
      "label": "ICSID 公開言詞辯論通知（2025 年 8 月）",
@@ -10417,7 +10428,9 @@
     "荷蘭",
     "德國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-18-arb-itn-ect-withdrawals-sweden-latvia"
+   ],
    "sources": [
     {
      "label": "IAReporter 報導標題（全文須訂閱）",
@@ -15197,6 +15210,548 @@
     }
    ],
    "addedAt": "2026-12-18T23:03:42+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-apmc-v-usa-award-jurisdiction",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "caseId": "apmc-v-usa",
+   "jurisdiction": "美國",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-18",
+   "eventDate": "2026-10-30",
+   "importance": 2,
+   "author": "",
+   "title": "Keystone XL 案仲裁判斷公開：仲裁庭以條約保護已屆期為由，駁回亞伯達省石油行銷委員會對美國約 10 億美元請求",
+   "shortTitle": "美國勝訴，亞伯達 Keystone XL 求償遭駁回",
+   "point": "管線許可撤銷時，NAFTA 投資保護已經屆期，仲裁庭無管轄權",
+   "titleOriginal": "Alberta Petroleum Marketing Commission v. United States of America (ICSID Case No. UNCT/23/4), Award of 30 October 2026",
+   "caseRef": "ICSID Case No. UNCT/23/4",
+   "tldr": "美國 2021 年撤銷 Keystone XL 輸油管線許可，加拿大亞伯達省的省營機構因此求償約 10 億美元。判斷現已公開：仲裁庭認為，美國撤銷許可時，舊的北美自由貿易協定（NAFTA）投資保護已經到期，所以無權審理，直接駁回。",
+   "memo": "依 Law360 2026 年 12 月 18 日報導，亞伯達省石油行銷委員會（APMC）就美國撤銷 Keystone XL 管線許可所提之 NAFTA 遺留投資仲裁（ICSID Case No. UNCT/23/4），其仲裁判斷已於同年 12 月 17 日公開。仲裁庭認系爭措施發生於相關投資保護屆期之後，以無管轄權駁回約 10 億美元之請求。判斷日期依 Jus Mundi 所載為 2026 年 10 月 30 日；費用分擔及有無不同意見，尚待查閱判斷原文。",
+   "context": "Keystone XL 是自亞伯達省輸送原油至美國的管線計畫。美國於 2021 年 1 月撤銷跨境許可。亞伯達省以省營機構 APMC 投資該計畫，並於 2022 年 2 月 9 日提出仲裁意向通知。\nNAFTA 於 2020 年 7 月 1 日由《美墨加協定》（USMCA）取代。USMCA 附件 14-C 就「遺留投資」設有過渡安排，允許投資人在一定期間內繼續依 NAFTA 第 11 章提付仲裁。爭議在於：NAFTA 失效之後才發生的措施，是否仍受其實體義務拘束。\n管線開發商 TC Energy 就同一事件提起的 150 億美元仲裁，已於 2024 年遭另一仲裁庭以無管轄權駁回。",
+   "facts": [
+    "2021 年 1 月，美國撤銷 Keystone XL 管線的跨境許可。",
+    "2022 年 2 月 9 日，APMC 提出仲裁意向通知，載明求償不少於 13 億加幣；2024 年 4 月 16 日的訴狀改為不少於 15.537 億加幣。",
+    "APMC 主張美國違反 NAFTA 第 1102、1103、1105 及 1110 條。",
+    "仲裁庭將管轄權抗辯先行審理，並於 2025 年 9 月舉行言詞辯論。",
+    "判斷於 2026 年 12 月 17 日公開。"
+   ],
+   "issues": [
+    "USMCA 附件 14-C 第 1 項及第 3 項的「遺留投資請求」，是否涵蓋 NAFTA 終止後才發生的措施（時間管轄）。",
+    "APMC 於 2021 年 1 月股權買回後，是否仍有 NAFTA 第 1139 條所稱之投資（當事人書狀中的爭點；仲裁庭是否處理尚待確認）。"
+   ],
+   "holding": "・依 Law360 報導，仲裁庭認為管線計畫遭撤銷時，所依據的投資保護已經屆期。\n・仲裁庭因此以無管轄權駁回全部約 10 億美元的請求。\n・Mealey's 的標題將本案描述為因時間因素遭駁回，GAR 的標題則稱美國勝訴，三者結果一致。\n・仲裁庭的詳細推理、費用分擔及有無不同意見，未見於可閱讀的公開報導內容。",
+   "significance": "這是 Keystone XL 管線撤銷後，第二件因時間管轄而失敗的 NAFTA 遺留投資仲裁。後續可觀察亞伯達省是否聲請撤銷判斷，以及其他主張 NAFTA 終止後措施違約的遺留案件是否受影響。",
+   "editorNote": "本網頁助理 註：本則依 Law360 2026 年 12 月 18 日報導之可閱讀段落撰寫，並以 Mealey's 與 GAR 標題交叉確認，尚未取得仲裁判斷原文。判斷日期依 Jus Mundi 頁面標題。Mealey's 標題使用「time-barred」一詞，依 Law360 的說明，係指措施發生於保護屆期之後，而非單純的起訴逾期。請求金額各來源不一：Law360 稱 10 億美元，申請人書狀以加幣計算。背景及當事人主張依已公開書狀與本站前則整理。\n以下為本網頁助理補充，非來源內容：「重要性」一欄為本網頁助理整理；本案非 ICSID 公約仲裁，如聲請撤銷，應向仲裁地法院提出，而非 ICSID 撤銷委員會。",
+   "tags": [
+    "ICSID",
+    "UNCITRAL",
+    "NAFTA",
+    "USMCA",
+    "遺留投資請求",
+    "管轄權",
+    "Keystone XL",
+    "美國",
+    "加拿大",
+    "亞伯達"
+   ],
+   "related": [
+    "2026-11-02-arb-apmc-v-usa-keystone-award"
+   ],
+   "sources": [
+    {
+     "label": "申請人管轄權再答辯書（ICSID 公開版，2025 年 7 月，PDF）",
+     "url": "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11663/DS20818_En.pdf",
+     "official": true
+    },
+    {
+     "label": "Law360 報導（付費，僅得閱讀首段）",
+     "url": "https://www.law360.com/articles/2569159/tribunal-nixed-1b-alberta-keystone-claim-over-jurisdiction",
+     "official": false
+    },
+    {
+     "label": "Jus Mundi 仲裁判斷頁面（未能開啟）",
+     "url": "https://jusmundi.com/en/document/decision/en-alberta-petroleum-marketing-commission-v-united-states-of-america-award-friday-30th-october-2026",
+     "official": false
+    },
+    {
+     "label": "Mealey's 報導（付費，僅確認標題）",
+     "url": "https://www.mealeys.com/mealeys/mealeys-international-arbitration/articles/2569326",
+     "official": false
+    },
+    {
+     "label": "GAR 報導（付費，僅確認標題）",
+     "url": "https://globalarbitrationreview.com/article/us-defeats-albertas-billion-dollar-nafta-claim-over-keystone-pipeline",
+     "official": false
+    },
+    {
+     "label": "申請人訴狀公開版（2024 年 4 月，PDF）",
+     "url": "https://arbitration.org/sites/default/files/awards/arb9819.pdf",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-madras-hc-nlc-china-datang-appointment",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "nlc-v-china-datang",
+   "jurisdiction": "印度",
+   "outlet": "馬德拉斯高等法院（依 LiveLaw Business 報導）",
+   "outletCode": "MADHC",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "印度馬德拉斯高等法院：高院無權為國際商務仲裁選任仲裁人，但可記錄當事人合意的人選；廢棄撤銷判斷的裁定並發回",
+   "shortTitle": "高院不能選任，但可記錄合意的仲裁人",
+   "point": "印度法院認定雙方早已同意人選，NLC 與中國大唐的仲裁判斷不因此無效",
+   "titleOriginal": "NLC India Ltd v. China Datang Technologies & Engineering Co. Ltd, OSA(CAD) Nos. 108 and 103 of 2026 (Madras High Court)",
+   "caseRef": "OSA(CAD) Nos. 103, 108 of 2026；2026 LLBiz HC (MAD) 429",
+   "tldr": "在印度，國際商務仲裁的仲裁人只有最高法院能選任。一件印度國營電力公司與中國大陸廠商的仲裁，因為仲裁人是高等法院指定的，整份判斷去年被撤銷。現在上訴合議庭說：如果人選其實是雙方自己同意的，高等法院只是把它記下來，那就有效。案件發回，重新審查判斷本身有沒有問題。",
+   "memo": "印度馬德拉斯高等法院合議庭於 NLC India Ltd 與 China Datang Technologies & Engineering Co. Ltd 上訴案（2026 年 12 月 18 日經報導）認為，依 1996 年《仲裁及調解法》第 11 條第 6 項及第 9 項，高等法院無權自行為國際商務仲裁選任仲裁人，逕行選任者無效，且得於任何階段主張；惟高等法院得記錄當事人已合意之仲裁人。法院依嗣後書狀及當事人行為認定雙方均同意由 Banumathi 前大法官擔任獨任仲裁人，爰廢棄獨任法官 2025 年 11 月 28 日撤銷全部判斷之裁定，將兩造依第 34 條所提聲請發回，就實體另為審理。",
+   "context": "NLC India 就坦米爾納德邦 Neyveli 火力電廠的排煙脫硫系統，與中國大唐簽訂約 55.65 億盧比（556.5 crore）的契約。NLC 以遲延為由終止契約並兌領履約保證，中國大唐依《仲裁及調解法》第 9 條聲請暫時性措施。\n契約原本約定三人仲裁庭。高等法院獨任法官於 2020 年 10 月 12 日核准暫時性措施，同時指定前最高法院大法官 R. Banumathi 擔任獨任仲裁人。\n依第 11 條，當事人一方為外國人的國際商務仲裁，選任仲裁人的權限屬於最高法院，國內仲裁才由高等法院選任。",
+   "facts": [
+    "2020 年 9 月 7 日，NLC 終止契約並兌領履約保證。",
+    "2020 年 10 月 12 日，高等法院指定 Banumathi 前大法官為獨任仲裁人。",
+    "2022 年 11 月 9 日作成判斷：中國大唐請求的 14.621 億盧比（146.21 crore）僅准許 5,100 萬盧比（5.10 crore），認 NLC 有權兌領保證，並駁回 NLC 的反請求。",
+    "2025 年 11 月 28 日，高等法院獨任法官以選任無效為由撤銷全部判斷，未審查實體。",
+    "NLC 提起上訴；中國大唐的仲裁請求書曾自承雙方同意該仲裁人。"
+   ],
+   "issues": [
+    "高等法院得否依《仲裁及調解法》第 11 條第 6 項、第 9 項為國際商務仲裁選任仲裁人。",
+    "當事人就人選已有合意時，法院命令究屬「選任」或僅為「記錄合意」。",
+    "依第 34 條聲請撤銷時，得否於事後主張仲裁人選任無效。"
+   ],
+   "holding": "・法院同意獨任法官的前提：高等法院不得自行為國際商務仲裁選任仲裁人；這種選任無效，也可在任何階段爭執。\n・但當事人若已合意人選，高等法院可以將其記錄下來，在第 9 條程序之前或進行中皆可。\n・2020 年的命令字面上稱由法院決定人選，法院則從後續書狀與當事人行為認定，雙方確實同意由 Banumathi 前大法官擔任。\n・中國大唐自己的仲裁請求書承認此項合意，獨任法官並未審酌。\n・上訴准許，廢棄 2025 年 11 月 28 日裁定，兩件第 34 條聲請均發回獨任法官就實體審理。",
+   "significance": "本件區分「法院選任」與「法院記錄合意」，使部分由高等法院指名仲裁人的國際仲裁判斷不致當然無效。判斷能否維持，仍待獨任法官重新審理雙方的撤銷聲請。",
+   "editorNote": "本網頁助理 註：本則依 LiveLaw Business 2026 年 12 月 18 日及 LiveLaw 2025 年 12 月 11 日報導撰寫，尚未取得判決原文。報導未載明本次判決日期，故未填裁判日期。仲裁金額、判斷日期與獨任法官裁定內容，依 LiveLaw 2025 年報導；盧比金額由 crore 換算。\n以下為本網頁助理補充，非來源內容：對在印度進行仲裁的外國當事人，較穩妥的作法是以書面明確記載仲裁人合意，或直接向最高法院聲請選任；「重要性」一欄為本網頁助理整理。",
+   "tags": [
+    "印度",
+    "仲裁人選任",
+    "撤銷仲裁判斷",
+    "營建爭議",
+    "中國大陸",
+    "國營事業"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "LiveLaw Business 報導（2026 年 12 月 18 日）",
+     "url": "https://www.livelawbiz.com/arbitration/high-courts-can-record-mutually-agreed-arbitrators-name-in-international-arbitration-madras-high-court-563273",
+     "official": false
+    },
+    {
+     "label": "LiveLaw 報導：2025 年獨任法官撤銷判斷",
+     "url": "https://www.livelaw.in/high-court/madras-high-court/award-passed-by-an-arbitrator-appointed-by-high-court-in-an-international-commercial-arbitration-invalid-even-when-the-parties-consented-to-the-appointment-madras-hc-312928",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-ect-withdrawals-sweden-latvia",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "瑞典、摩爾多瓦、拉脫維亞相繼通知退出《能源憲章條約》，芬蘭政府提請國會同意退出",
+   "shortTitle": "瑞典、拉脫維亞等國退出能源憲章條約",
+   "point": "三個月內三國提出通知，2027 年秋季起陸續生效；既有投資仍受落日條款保護",
+   "titleOriginal": "New ECT withdrawal notifications",
+   "caseRef": "",
+   "tldr": "《能源憲章條約》讓外國能源投資人可以直接告國家，近年許多歐洲國家選擇退出。今年秋天，摩爾多瓦、瑞典、拉脫維亞先後送出退出通知，芬蘭政府也請國會同意退出。退出要一年後才生效，而且之前就存在的投資，之後 20 年內仍受保護。",
+   "memo": "依能源憲章條約秘書處公告及 IISD Investment Treaty News 2026 年 12 月 18 日報導，摩爾多瓦、瑞典及拉脫維亞分別於 2026 年 9 月 29 日、10 月 6 日及 11 月 26 日存放退出《能源憲章條約》（ECT）之書面通知，依第 47 條於保存機關收受通知滿一年後生效，據載生效日依序為 2027 年 9 月 30 日、10 月 7 日及 11 月 27 日。芬蘭政府另於 2026 年 11 月 5 日向國會提出 HE 327/2026 號議案，請求同意退出。依條約落日條款，退出生效前之既有投資於其後 20 年仍受保護。",
+   "context": "ECT 第 26 條允許投資人就能源投資爭端對締約國提付仲裁。歐盟本身的退出已於 2025 年 6 月 28 日生效，執委會並於 2026 年 1 月 30 日對仍為締約方的會員國發出正式通知函。\n歐盟及匈牙利以外的會員國於 2026 年 2 月 18 日簽署協定，確認第 26 條不適用於歐盟內部仲裁。條約現代化修正案雖於 2024 年 12 月 3 日通過，何時生效仍不確定。",
+   "facts": [
+    "依秘書處公告，2026 年提出退出通知者還包括冰島（3 月）、愛爾蘭（4 月）、羅馬尼亞（5 月）及保加利亞（8 月）。",
+    "瑞典的通知函日期為 2026 年 9 月 30 日，於 10 月 6 日存放；《能源效率議定書》對瑞典亦同時失效。",
+    "芬蘭律師事務所 Hannes Snellman 指出，締約方已由 50 餘個降至 41 個，議案提出時已有 7 個締約方遞交退出通知。",
+    "芬蘭政府認為，留在未現代化的條約中並非可行選項。"
+   ],
+   "issues": [
+    "ECT 第 47 條第 1 項、第 2 項：退出通知及一年後生效。",
+    "ECT 第 47 條第 3 項：退出生效後，既有投資繼續受保護 20 年（落日條款）。"
+   ],
+   "holding": "・三國退出後，生效日之後的新投資不再受 ECT 保護。\n・既有投資依落日條款仍可在 20 年內主張條約保護。\n・Hannes Snellman 認為，芬蘭與多數非歐盟締約方另有雙邊投資協定，退出的影響有限；僅阿富汗、列支敦斯登、日本、塞爾維亞、瑞士、塔吉克、土庫曼、葉門等八個締約方沒有替代協定。",
+   "significance": "ECT 在歐洲的適用範圍持續縮小。能源投資人若要維持條約保護，須留意投資時點、生效日，以及是否另有雙邊投資協定可用。芬蘭後續須待國會表決。",
+   "editorNote": "本網頁助理 註：本則依 ITN 報導撰寫，並以條約秘書處公告查證；因涉及多國，未填單一事件日期。拉脫維亞通知日期，ITN 記載為 2026 年 11 月 12 日，秘書處公告則稱 11 月 26 日存放，本則採秘書處日期。摩爾多瓦與拉脫維亞的生效日依 ITN；瑞典生效日依秘書處公告。\n以下為本網頁助理補充，非來源內容：落日條款的條號（第 47 條第 3 項）及「重要性」一欄為本網頁助理補充。",
+   "tags": [
+    "能源憲章條約",
+    "條約退出",
+    "落日條款",
+    "瑞典",
+    "拉脫維亞",
+    "摩爾多瓦",
+    "芬蘭",
+    "歐盟",
+    "ISDS"
+   ],
+   "related": [
+    "2026-11-12-arb-exxonmobil-v-eu-ect-ccs"
+   ],
+   "sources": [
+    {
+     "label": "能源憲章條約秘書處公告：瑞典退出通知",
+     "url": "https://www.energycharter.org/media/news/article/written-notification-of-withdrawal-from-the-energy-charter-treaty-13/",
+     "official": true
+    },
+    {
+     "label": "瑞典退出通知函（PDF）",
+     "url": "https://www.energycharter.org/fileadmin/user_upload/Notification_of_Withdrawal_from_the_Kingdom_of_Sweden.pdf",
+     "official": true
+    },
+    {
+     "label": "能源憲章條約秘書處新聞列表（含拉脫維亞、摩爾多瓦等國）",
+     "url": "https://www.energycharter.org/media/all-news/",
+     "official": true
+    },
+    {
+     "label": "ITN 報導",
+     "url": "https://www.iisd.org/itn/2026/12/18/new-ect-withdrawal-notifications/",
+     "official": false
+    },
+    {
+     "label": "Hannes Snellman 評析：芬蘭擬退出 ECT",
+     "url": "https://www.hannessnellman.com/news-and-views/blog/finland-proposes-withdrawal-from-the-energy-charter-treaty-expected-impact-on-investments-is-limited/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-wg3-55th-session-outcome",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "isds-reform-wg3",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "2026-10-16",
+   "importance": 2,
+   "author": "",
+   "title": "UNCITRAL 第三工作組第 55 屆會議成果：通過第三方資助與股東請求等條款，利息與現金流量折現法仍待協商",
+   "shortTitle": "UNCITRAL 通過部分 ISDS 程序條款",
+   "point": "限制第三方資助、排除股東反射性損失請求；利息與 DCF 估值仍無共識",
+   "titleOriginal": "UNCITRAL Working Group III creeps closer to finalizing cross-cutting and procedural issues on ISDS reform",
+   "caseRef": "",
+   "tldr": "聯合國負責改革投資仲裁的工作組，10 月開會後有了部分成果：外部資金若能控制案件，仲裁庭可以限制；股東不能再為公司的損失替自己求償，要告就得替公司告，賠償也歸公司。至於利息怎麼算、能不能用未來現金流估算損失，各國還沒談攏。",
+   "memo": "依 IISD Investment Treaty News 2026 年 12 月 18 日報導，UNCITRAL 第三工作組於 2026 年 10 月 12 日至 16 日在維也納舉行第 55 屆會議，通過部分程序及橫向議題條款草案：第 12 條之 2 授權仲裁庭依當事人聲請，於資助人得控制重要決策或得不經預告終止資助時限制第三方資助；第 18 條排除股東就反射性損失之請求，第 18 條之 2 規範股東代表企業請求，賠償歸屬企業；第 20 條就損害賠償之序文及事實上與法律上因果關係取得共識。利息及現金流量折現法仍待協商，將於第 57 屆會議續行討論。",
+   "context": "第三工作組自 2017 年起研議投資人與國家間爭端解決（ISDS）改革。諮詢中心規約已獲聯合國大會通過；程序規定、損害賠償與常設機制仍在協商。\n本站先前已收錄第 55 屆會議的議程，當時會議結果尚未公布。",
+   "facts": [
+    "會議於 2026 年 10 月 12 日至 16 日在維也納舉行。",
+    "第 12 條之 2 草案處理第三方資助；資助是否出於「其他不當理由」的判斷標準仍未確定。",
+    "第 18 條與第 18 條之 2 草案處理股東請求；現有條約未涵蓋此問題的國家須一併採納兩條。",
+    "第 20 條草案處理損害賠償；利息與現金流量折現法（DCF）尚無共識。"
+   ],
+   "issues": [
+    "仲裁庭得在何種條件下限制第三方資助。",
+    "股東得否就公司所受損害的反射性損失自行求償。",
+    "損害賠償的因果關係、估值方法與利息應如何規範。"
+   ],
+   "holding": "・第三方資助：資助人控制重要管理決策，或可不經預告終止資助時，仲裁庭得依聲請限制資助。\n・股東自行請求：僅得主張自身直接損失，不含反射性損失。\n・股東代表企業請求：賠償給付企業，企業債權人因此優先受償；費用由股東負擔。\n・損害賠償：各國同意序文，其中包括事實上與法律上的因果關係要件。\n・尚未解決：利息及現金流量折現法。",
+   "significance": "第 56 屆會議訂於 2027 年 1 月 11 日至 15 日在維也納舉行，討論常設法庭；程序與損害賠償條款則留待在紐約舉行的第 57 屆會議。若股東反射性損失規定納入條約，將影響以持股架構提起的投資仲裁。",
+   "editorNote": "本網頁助理 註：本則依 ITN 報導撰寫，尚未逐條核對 UNCITRAL 會議報告原文；事件日期填會議最後一日。條號「第 12 條之 2」「第 18 條之 2」為 DP 12 bis、DP 18 bis 的中譯。\n以下為本網頁助理補充，非來源內容：「重要性」一欄關於持股架構的影響，為本網頁助理的推論。",
+   "tags": [
+    "UNCITRAL",
+    "第三工作組",
+    "ISDS改革",
+    "第三方資助",
+    "反射性損失",
+    "股東請求",
+    "損害賠償",
+    "利息"
+   ],
+   "related": [
+    "2026-10-16-arb-uncitral-wg3-55th-session",
+    "2026-11-20-arb-unga-advisory-centre-statute"
+   ],
+   "sources": [
+    {
+     "label": "UNCITRAL 第三工作組（ISDS 改革）網頁",
+     "url": "https://uncitral.un.org/en/working_groups/3/investor-state",
+     "official": true
+    },
+    {
+     "label": "ITN 報導",
+     "url": "https://www.iisd.org/itn/2026/12/18/uncitral-working-group-iii-creeps-closer-to-finalizing-cross-cutting-and-procedural-issues-on-isds-reform/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-colombia-icsid-consent-bill",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "哥倫比亞",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "哥倫比亞國會審議投資穩定法案，擬以國內法同意 ICSID 仲裁，投資人無須援引投資條約",
+   "shortTitle": "哥倫比亞擬立法同意 ICSID 仲裁",
+   "point": "大型投資可享最長 30 年法規穩定，沒有投資條約也能提 ICSID 仲裁",
+   "titleOriginal": "Colombia's new investment framework under consideration",
+   "caseRef": "Proyecto de Ley 500 de 2026",
+   "tldr": "哥倫比亞國會正在審一項法案：外國人投資達到一定規模，政府承諾最長 30 年不變更關鍵規則，出了爭議可以直接到 ICSID 仲裁，不需要母國和哥倫比亞簽有投資條約。法案目前還沒通過。",
+   "memo": "哥倫比亞第 500 號法律草案（Proyecto de Ley 500 de 2026）於 2026 年 11 月 10 日提交國會，擬設立投資穩定及保護特別制度，就達一定金額之投資提供最長 30 年之法規穩定保障。草案第 17 條規定，哥倫比亞就該制度所生爭端，同意與其他《ICSID 公約》締約國國民提付 ICSID 仲裁，無須另有投資條約。依 IISD Investment Treaty News 2026 年 12 月 18 日報導，草案尚未完成立法。",
+   "context": "ICSID 公約第 25 條要求雙方以書面同意仲裁；地主國的同意可以載於契約、條約或國內投資法。哥倫比亞於 1997 年批准該公約，現有案件多以投資條約或自由貿易協定為依據。\nITN 指出，前任政府對 ISDS 持批評立場，此法案代表政策轉向。ITN 另提及同期審議的《經濟救援法》草案，也稱其含有 ICSID 同意條款。",
+   "facts": [
+    "法案由全國產業公會理事會與保守黨推動，於 2026 年 11 月 10 日提交。",
+    "適用門檻為 9,546,722 個稅務價值單位（UVT），《Asuntos Legales》作者估算約 5,000 億披索；《Infobae》依提案說明則報導約 5,250 億披索。",
+    "投資人原則上應於 8 年內完成投資，得延長最多 4 年。",
+    "勞動、環境、衛生及公共秩序規範不在特別穩定保障範圍內。",
+    "受保障的規則若變更，投資人得請求回復或賠償。"
+   ],
+   "issues": [
+    "國內法上的 ICSID 仲裁同意（公約第 25 條第 1 項）。",
+    "投資人得否在爭端發生前即接受仲裁要約，以及法律廢止後同意是否仍有效。",
+    "在哥倫比亞設立的外資子公司，是否視為外國國民（公約第 25 條第 2 項第 b 款）。"
+   ],
+   "holding": "・草案第 17 條明文規定哥倫比亞同意將該制度所生爭端提付 ICSID 仲裁。\n・投資人以書面通知貿易、工業及觀光部的方式表示接受。\n・Serrano Muñoz 律師於《Asuntos Legales》認為，該條比委內瑞拉投資法的文字清楚；Cemex 與 Mobil 兩案的仲裁庭，即曾認為委內瑞拉投資法不構成同意。\n・她建議明定可就未來爭端事先接受、法律廢止不影響既有同意，並補上將外資控制的當地公司視為外國國民的約定。\n・ITN 則認為，法案若通過，可能重新引入舊世代條約中有問題的保護條款。",
+   "significance": "若完成立法，投資人即使來自未與哥倫比亞締結投資條約的國家，只要該國為 ICSID 公約締約國，也可能直接提起 ICSID 仲裁。最終影響取決於國會審議後的條文。",
+   "editorNote": "本網頁助理 註：本則依 ITN、《Asuntos Legales》投書及《Infobae》報導撰寫，尚未取得法案原文，最新審議進度亦未能確認。《經濟救援法》草案的 ICSID 條款僅見於 ITN，本網頁助理未能另行查證。\n以下為本網頁助理補充，非來源內容：臺灣並非 ICSID 公約締約國，臺灣投資人如欲利用此機制，可能須評估透過締約國公司投資；「重要性」一欄為本網頁助理整理。",
+   "tags": [
+    "ICSID",
+    "哥倫比亞",
+    "投資法",
+    "仲裁同意",
+    "穩定條款",
+    "拉丁美洲",
+    "ISDS"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "ITN 報導",
+     "url": "https://www.iisd.org/itn/2026/12/18/colombias-new-investment-framework-under-consideration/",
+     "official": false
+    },
+    {
+     "label": "《Asuntos Legales》投書：以法律提供 ICSID 仲裁（西班牙文）",
+     "url": "https://www.asuntoslegales.com.co/analisis/angela-maria-serrano-munoz-4531343/colombia-ofreceria-arbitraje-ciadi-por-ley-oportunidades-y-desafios-del-proyecto-de-ley-500-de-2026-4531327",
+     "official": false
+    },
+    {
+     "label": "《Infobae》報導：30 年投資穩定法案（西班牙文）",
+     "url": "https://www.infobae.com/colombia/2026/11/12/grandes-inversiones-en-colombia-podrian-tener-nuevas-reglas-para-los-proximos-30-anos-esta-es-la-propuesta-del-partido-conservador-y-los-gremios/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-baltic-poland-russia-bits",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "2026-11-02",
+   "importance": 1,
+   "author": "",
+   "title": "波羅的海三國與波蘭聯名要求歐盟各國終止與俄羅斯的雙邊投資協定，以防受制裁者提起仲裁",
+   "shortTitle": "波海三國與波蘭促終止對俄投資協定",
+   "point": "17 個歐盟國家仍與俄羅斯有投資協定，受制裁者可據以對歐盟國家求償",
+   "titleOriginal": "Baltic states call for the termination of EU–Russia BITs",
+   "caseRef": "",
+   "tldr": "愛沙尼亞、拉脫維亞、立陶宛和波蘭要求其他歐盟國家，儘快終止和俄羅斯簽的投資保護協定。理由是受制裁的俄國富豪可以用這些協定告歐盟國家。不過協定就算終止，多半還有一段保護既有投資的過渡期。",
+   "memo": "依 IISD Investment Treaty News 2026 年 12 月 18 日報導，愛沙尼亞、拉脫維亞、立陶宛及波蘭於 2026 年 11 月 2 日向歐盟執委會提出聯合聲明，促請終止俄羅斯與歐盟會員國間仍有效之雙邊投資協定，理由為該等協定使受制裁者得對會員國提起投資仲裁，影響歐盟經濟安全；四國並期於 2027 年第一季前，與執委會及其他會員國形成共同計畫。據報尚有 17 個會員國與俄羅斯訂有有效協定。",
+   "context": "歐盟對俄制裁實施後，受制裁的投資人陸續援引投資協定對會員國提出請求或威脅提告，例如 Fridman 訴盧森堡案。《基輔獨立報》2026 年 9 月報導，比利時已面臨九件由受制裁俄國投資人提起的仲裁。\n17 個會員國中，比利時與盧森堡共用一份協定，因此共有 16 份協定。立陶宛已於 2025 年 10 月終止其協定。",
+   "facts": [
+    "聯合聲明由愛沙尼亞、拉脫維亞、立陶宛及波蘭提出，收件對象為歐盟執委會。",
+    "四國目前與俄羅斯均無有效的投資協定；立陶宛的舊協定仍受落日條款拘束。",
+    "愛沙尼亞外長 Tsahkna 表示，這些協定讓俄羅斯有後門影響會員國的政策與經濟。",
+    "依《基輔獨立報》，終止通常須於 12 個月前通知，落日條款多為 15 年。"
+   ],
+   "issues": [
+    "終止雙邊投資協定後，落日條款對既有投資的效力。",
+    "制裁措施是否構成投資協定的違反。"
+   ],
+   "holding": "・四國要求會員國協調一致，終止與俄羅斯的投資協定。\n・目標是在 2027 年第一季前與執委會及其他會員國訂出共同計畫。\n・受訪專家認為，因為有落日條款，單純終止的效果主要是象徵性的。",
+   "significance": "即使各國同意終止，既有投資仍可能在多年內受保護；受制裁者能否在過渡期內繼續求償，將取決於落日條款能否一併處理。",
+   "editorNote": "本網頁助理 註：本則依 ITN、Armenpress（引述愛沙尼亞外交部新聞稿）及《基輔獨立報》報導撰寫，未取得聯合聲明原文。受訪專家的看法引自《基輔獨立報》2026 年 9 月 1 日報導，發表於聯合聲明之前。\n以下為本網頁助理補充，非來源內容：「法律爭點」及「重要性」兩欄為本網頁助理整理。",
+   "tags": [
+    "雙邊投資協定",
+    "俄羅斯",
+    "制裁",
+    "落日條款",
+    "條約終止",
+    "歐盟",
+    "愛沙尼亞",
+    "拉脫維亞",
+    "立陶宛",
+    "波蘭",
+    "ISDS"
+   ],
+   "related": [
+    "2026-10-15-arb-ejil-fridman-luxembourg-chill"
+   ],
+   "sources": [
+    {
+     "label": "ITN 報導",
+     "url": "https://www.iisd.org/itn/2026/12/18/baltic-states-call-for-the-termination-of-eu-russia-bits/",
+     "official": false
+    },
+    {
+     "label": "Armenpress 報導（引述愛沙尼亞外交部）",
+     "url": "https://armenpress.am/en/article/1264618",
+     "official": false
+    },
+    {
+     "label": "《基輔獨立報》報導：歐洲擬清理對俄投資協定",
+     "url": "https://kyivindependent.com/europe-plans-to-clear-out-its-cobweb-of-outdated-russian-investment-treaties/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-itn-canada-indonesia-cepa-in-force",
+   "court": "LAW",
+   "field": "investment",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "IISD Investment Treaty News",
+   "outletCode": "ITN",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-01",
+   "importance": 1,
+   "author": "",
+   "title": "《加拿大—印尼全面經濟夥伴協定》生效，投資章納入現代化 ISDS 條款",
+   "shortTitle": "加拿大與印尼 CEPA 生效，含 ISDS",
+   "point": "投資章明定國家管制權，並就併案、透明度與濫訴設有規則",
+   "titleOriginal": "Canada–Indonesia CEPA enters into force",
+   "caseRef": "",
+   "tldr": "加拿大和印尼的經貿協定在 12 月 1 日生效。兩國投資人之後可以依協定對地主國提起仲裁，但協定也寫明政府有權為環境、原住民權利等公共目的立法管制。",
+   "memo": "《加拿大—印尼全面經濟夥伴協定》（CEPA）於 2025 年 9 月 24 日簽署，2026 年 12 月 1 日生效。依 IISD Investment Treaty News 報導，該協定第 13 章（投資）設有投資人與地主國間爭端解決條款，並就併案審理、程序透明、濫訴之限制及國家管制權設有明文，管制權之範圍包括環境及原住民族權利；第 17 章（貿易與永續發展）則另設爭端解決機制。",
+   "context": "談判於 2021 年 6 月 20 日啟動。加拿大政府稱，這是該國與東協成員國的第一個雙邊自由貿易協定；ITN 並指出，這也是印尼與北美國家的第一個雙邊貿易協定。",
+   "facts": [
+    "協定於 2025 年 9 月 24 日簽署，2026 年 12 月 1 日生效。",
+    "加拿大現有對印尼出口中，逾 97% 將獲關稅減免。",
+    "第 13 章規定投資保護與 ISDS。"
+   ],
+   "issues": [
+    "投資章的 ISDS 程序規則（併案、透明度、濫訴限制）。",
+    "國家為環境及原住民族權利等目的行使管制權，與投資保護之間的界線。"
+   ],
+   "holding": "・投資人得依投資章對地主國提付仲裁。\n・協定明文保障國家管制權。\n・ISDS 程序設有併案、透明度及排除濫訴的規則。\n・永續發展章的爭端另循專門程序處理，並納入氣候變遷相關的合作義務。",
+   "significance": "加拿大與印尼投資人自此取得新的條約仲裁途徑，也可觀察加拿大新一代投資條款在亞洲的適用。",
+   "editorNote": "本網頁助理 註：本則依 ITN 報導與加拿大政府新聞稿撰寫，未逐條核對協定文本；加拿大政府新聞稿未提及 ISDS，投資章內容依 ITN。\n以下為本網頁助理補充，非來源內容：「法律爭點」及「重要性」兩欄為本網頁助理整理。",
+   "tags": [
+    "自由貿易協定",
+    "加拿大",
+    "印尼",
+    "ISDS",
+    "投資章節",
+    "管制權"
+   ],
+   "related": [
+    "2026-12-18-arb-itn-korea-china-fta-isds"
+   ],
+   "sources": [
+    {
+     "label": "加拿大政府新聞稿",
+     "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-announces-entry-into-force-of-canada-indonesia-comprehensive-economic-partnership-agreement-creating-new-opportunities-for-canadian-.html",
+     "official": true
+    },
+    {
+     "label": "ITN 報導",
+     "url": "https://www.iisd.org/itn/2026/12/18/canada-indonesia-cepa-enters-into-force/",
+     "official": false
+    },
+    {
+     "label": "ITN 2026 年 1 月報導：CEPA 的 ISDS 條款",
+     "url": "https://www.iisd.org/itn/2026/01/19/canada-and-indonesia-conclude-cepa-with-modernized-investor-state-dispute-provisions/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
+  },
+  {
+   "id": "2026-12-10-arb-unctad-iia-note-isds-2025",
+   "court": "INST",
+   "field": "investment",
+   "kind": "機構動態",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "聯合國貿易和發展會議（UNCTAD）",
+   "outletCode": "UNCTAD",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "UNCTAD 發布投資協定與 ISDS 最新統計：2025 年新增 56 件已知條約仲裁，約八成以開發中國家為被告",
+   "shortTitle": "UNCTAD：2025 年新增 56 件投資仲裁",
+   "point": "累計 1,463 件；已結案件中 38% 國家勝訴，29% 投資人獲賠",
+   "titleOriginal": "International investment agreements and investor–State disputes: latest developments (IIA Issues Note, No. 2, 2026)",
+   "caseRef": "UNCTAD/DIAE/PCB/INF/2026/5",
+   "tldr": "聯合國貿發會議公布最新數字：2025 年投資人新提起 56 件對國家的條約仲裁，約八成告的是開發中國家，採礦與能源開採類約占三分之一。2025 年結束的案件裡，國家勝訴的比例高於投資人獲賠的比例。",
+   "memo": "聯合國貿易和發展會議（UNCTAD）於 2026 年 12 月發布第 2 號國際投資協定議題報告（UNCTAD/DIAE/PCB/INF/2026/5）指出，2025 年已知新提起之投資條約仲裁計 56 件，累計至年底達 1,463 件，約 80% 以開發中國家為被申請國。2025 年終結之 58 件程序中，38% 由國家勝訴，29% 由投資人勝訴並獲金錢賠償，17% 和解，13% 終止程序，3% 認定違約但未判賠。同年締結國際投資協定 44 件，全球協定總數為 3,369 件。",
+   "context": "UNCTAD 定期統計國際投資協定（IIA）的締結、終止與已知的條約仲裁。由於部分仲裁並不公開，統計僅涵蓋「已知」案件。\nUNCTAD 並於 2026 年 10 月 25 日至 27 日在杜哈舉行的世界投資論壇，發布《國際投資協定改革指導原則》。",
+   "facts": [
+    "2025 年締結 44 件協定，其中雙邊投資協定至少 24 件、含投資條款之條約 20 件；另有 34 件生效、9 件終止。",
+    "截至 2025 年底，有效協定為 2,661 件，其中 85% 簽署於 2010 年或之前。",
+    "拉丁美洲及加勒比地區有 25 件新案；墨西哥與烏克蘭各 5 件，哥倫比亞與巴拿馬各 4 件。",
+    "採掘業約占新案三分之一；其中 18 件採掘業案件有 11 件涉及關鍵礦物。",
+    "2021 年以後簽署的協定，約 62% 保留投資保護條款，77% 設有促進或合作條款。"
+   ],
+   "issues": [
+    "舊世代投資協定仍占多數，如何加速改革。",
+    "關鍵礦物與國家安全相關措施引發的投資爭端。"
+   ],
+   "holding": "・新協定偏重投資便捷化與合作，但逾六成仍保留保護條款。\n・歷來至少 153 件 ISDS 案件涉及關鍵礦物。\n・歷來至少 131 件條約案件與安全議題有關，其中至少 55 件源於經濟危機，且有 52 件以阿根廷為被告。\n・UNCTAD 將透過技術協助與能力建構，推動《國際投資協定改革指導原則》的落實。",
+   "significance": "這些數字可作為評估投資仲裁趨勢的基準資料，尤其是關鍵礦物案件的增加，以及拉丁美洲國家持續面臨較多新案。",
+   "editorNote": "本網頁助理 註：發布日期依 UNCTAD 網頁標示；報告本身僅載「2026 年 12 月」。安全議題與阿根廷案件的數字，依自動擷取的報告摘要整理，引用前請核對原文。",
+   "tags": [
+    "UNCTAD",
+    "案件統計",
+    "ISDS",
+    "投資條約仲裁",
+    "關鍵礦物",
+    "拉丁美洲",
+    "ISDS改革"
+   ],
+   "related": [
+    "2026-12-17-arb-gestion-peru-icsid-2026",
+    "2026-12-17-arb-klgates-asia-treaty-protection"
+   ],
+   "sources": [
+    {
+     "label": "UNCTAD 報告全文（PDF）",
+     "url": "https://unctad.org/system/files/official-document/diaepcbinf2026d5_en.pdf",
+     "official": true
+    },
+    {
+     "label": "UNCTAD 出版品頁面",
+     "url": "https://unctad.org/publication/international-investment-agreements-and-investor-state-disputes-latest-developments",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-19T23:02:38+08:00"
   }
  ],
  "agenda": [
@@ -15398,6 +15953,36 @@
    "url": "https://iccwbo.org/news-publications/news/icc-dispute-resolution-services-in-2026-a-year-in-review/",
    "relatedId": "2026-12-15-arb-icc-dispute-resolution-2026-review",
    "caseId": ""
+  },
+  {
+   "id": "2027-09-30-law-ect-moldova-withdrawal",
+   "date": "2027-09-30",
+   "court": "LAW",
+   "title": "摩爾多瓦退出《能源憲章條約》生效",
+   "note": "依 IISD 報導；既有投資仍受落日條款保護",
+   "url": "https://www.energycharter.org/media/all-news/",
+   "relatedId": "2026-12-18-arb-itn-ect-withdrawals-sweden-latvia",
+   "caseId": ""
+  },
+  {
+   "id": "2027-10-07-law-ect-sweden-withdrawal",
+   "date": "2027-10-07",
+   "court": "LAW",
+   "title": "瑞典退出《能源憲章條約》生效",
+   "note": "依條約秘書處公告；既有投資仍受落日條款保護",
+   "url": "https://www.energycharter.org/media/news/article/written-notification-of-withdrawal-from-the-energy-charter-treaty-13/",
+   "relatedId": "2026-12-18-arb-itn-ect-withdrawals-sweden-latvia",
+   "caseId": ""
+  },
+  {
+   "id": "2027-11-27-law-ect-latvia-withdrawal",
+   "date": "2027-11-27",
+   "court": "LAW",
+   "title": "拉脫維亞退出《能源憲章條約》生效",
+   "note": "依 IISD 報導；既有投資仍受落日條款保護",
+   "url": "https://www.energycharter.org/media/all-news/",
+   "relatedId": "2026-12-18-arb-itn-ect-withdrawals-sweden-latvia",
+   "caseId": ""
   }
  ],
  "archives": [],
@@ -15520,7 +16105,7 @@
    "nameOriginal": "UNCITRAL Working Group III — Investor-State Dispute Settlement Reform",
    "caseRef": "",
    "summary": "聯合國國際貿易法委員會研議投資人與國家間爭端解決的改革，包括諮詢中心、常設機制、程序條款與賠償計算。",
-   "status": "聯合國大會已通過諮詢中心規約，待各國簽署批准；第三工作組第 56 屆會議訂於 2027 年 1 月 11 日舉行，損害賠償草案據報未列入該會期議程。"
+   "status": "諮詢中心規約待各國簽署批准；第三工作組已通過部分程序條款，第 56 屆會議訂於 2027 年 1 月 11 日討論常設法庭，利息與估值條款留待第 57 屆會議。"
   },
   {
    "id": "doups-v-mexico",
@@ -15796,7 +16381,7 @@
    "nameOriginal": "Alberta Petroleum Marketing Commission v. United States of America",
    "caseRef": "ICSID Case No. UNCT/23/4",
    "summary": "亞伯達省營機構 APMC 就美國撤銷 Keystone XL 管線許可，依 NAFTA 遺留投資條款求償約 10 億美元。",
-   "status": "據 IAReporter 2026 年 11 月 2 日報導已作成終結程序之仲裁判斷，結果尚未公開。"
+   "status": "仲裁庭以無管轄權駁回請求，判斷於 2026 年 12 月 17 日公開；亞伯達省是否聲請撤銷尚未公開。"
   },
   {
    "id": "tpg-v-kakao",
@@ -16541,6 +17126,18 @@
    "caseRef": "ICSID Case No. ARB/24/23",
    "summary": "兩家加拿大礦業公司依 CPTPP 就採礦特許權爭議對墨西哥提起仲裁。",
    "status": "仲裁庭於 2026 年 12 月 1 日以第 9 號程序命令處理社群團體的法庭之友聲請，據報多數意見予以駁回；實體爭點尚待審理。"
+  },
+  {
+   "id": "nlc-v-china-datang",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "印度馬德拉斯高等法院",
+   "name": "NLC India 與中國大唐（電廠脫硫工程判斷撤銷）",
+   "nameOriginal": "NLC India Ltd v. China Datang Technologies & Engineering Co. Ltd",
+   "caseRef": "OSA(CAD) Nos. 103, 108 of 2026",
+   "summary": "印度國營電力公司與中國大陸廠商就 Neyveli 火力電廠排煙脫硫契約之終止及履約保證兌領涉訟，雙方均聲請撤銷 2022 年仲裁判斷。",
+   "status": "馬德拉斯高等法院合議庭廢棄撤銷判斷之裁定，兩件撤銷聲請發回獨任法官就實體審理（2026 年 12 月報導）。"
   }
  ]
 }
