@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T07:01:53+08:00",
-  "lastRunLocal": "2026-12-19 07:01",
+  "lastRun": "2026-12-19T22:59:04+08:00",
+  "lastRunLocal": "2026-12-19 22:59",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 6 則：ICJ 1、ICC 2、ECtHR 2、EJIL 評論 1；歐洲人權法院 12 月 17 日對俄羅斯八件衝突相關裁判（97 件申請）、Çay 訴土耳其及 Cammarata 等訴義大利案仍未能讀取，待下次補查"
+  "lastRunNote": "新增 1 則：ICC 1；本次部分官方網站與 EJIL:Talk! 列表未能讀取，歐洲人權法院 12 月 17 日對俄羅斯八件衝突相關裁判（97 件申請）、Çay 訴土耳其及 Cammarata 等訴義大利案仍待補查"
  },
  "items": [
   {
@@ -6340,7 +6340,8 @@
    "related": [
     "2026-11-05-icc-duterte-rule68-tenth-application",
     "2026-11-06-icc-duterte-55-witness-protection",
-    "2026-11-21-icc-duterte-defence-oppose-p0002"
+    "2026-11-21-icc-duterte-defence-oppose-p0002",
+    "2026-12-19-icc-duterte-p0002-prosecution-response"
    ]
   },
   {
@@ -9452,7 +9453,8 @@
    "addedAt": "2026-11-22T06:58:36+08:00",
    "related": [
     "2026-11-06-icc-duterte-p0002-preserved-testimony",
-    "2026-11-30-icc-duterte-trial-opens"
+    "2026-11-30-icc-duterte-trial-opens",
+    "2026-12-19-icc-duterte-p0002-prosecution-response"
    ]
   },
   {
@@ -15859,6 +15861,73 @@
     "2026-12-15-ejil-gambia-myanmar-nvc-restitution"
    ],
    "addedAt": "2026-12-19T07:01:53+08:00"
+  },
+  {
+   "id": "2026-12-19-icc-duterte-p0002-prosecution-response",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-19",
+   "eventDate": "2026-12-11",
+   "importance": 1,
+   "title": "杜特蒂案：檢方請求駁回辯方排除前達沃警員 P-0002 證據的聲請，稱辯方指控純屬臆測",
+   "shortTitle": "杜特蒂案：檢方請求保留 P-0002 證詞",
+   "point": "檢方稱宣誓書簽署前曾逐頁朗讀，並主張亦可依第 68 條第 2 項 c 款採用",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – Prosecution response to the Defence request to exclude the evidence of P-0002 (as reported)",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "一名前達沃市警員在 2022 年留下證詞，但檢方說他已無法出庭。杜特蒂的律師要求法官不要採用這份證詞和 16 項相關資料，檢方則回應說，律師的質疑只是猜測。目前還沒有看到法官作出決定的報導。",
+   "memo": "國際刑事法院檢察官於 2026 年 12 月 11 日在檢察官訴杜特蒂案提出書狀，請求第三審判分庭駁回辯方排除證人 P-0002 證據及 16 項相關資料之聲請，主張辯方所指證據瑕疵欠缺根據，且誤述宣誓書之製作經過；並稱該證據除依羅馬規約第 69 條第 4 項外，亦得依程序及證據規則第 68 條第 2 項 c 款採用。截至 12 月 19 日之報導，尚未見分庭就此作成裁定。",
+   "context": "P-0002 為前達沃市警員，書狀稱其為「達沃死亡小隊」成員。檢方於 2022 年 5 月中旬訪談並保全其證據，其後以其已無法到庭為由，聲請直接採用；辯方反對（見本站 11 月 6 日及 11 月 21 日各則）。\n檢方先前並曾主張，依程序及證據規則第 64 條第 1 項，可採性爭議應於證據提出時主張，辯方的請求超出分庭要求表示意見的範圍。\n審判已於 11 月 30 日開始，目前休庭，預定 2027 年 1 月 12 日續行。",
+   "facts": [
+    "據 GMA News 報導，檢方於 10 月 30 日首次就 P-0002 證據提出聲請，稱其已無法到庭，公開版本未說明原因。",
+    "11 月 12 日，被害人共同法律代理人表示支持檢方；同日辯護律師 Peter Haynes 請求排除該證據，稱其可靠性與證明力有嚴重缺陷，證人情緒不穩且對杜特蒂懷有敵意。",
+    "辯方並稱，在檢方揭露的約 62,000 項資料中，找不到可佐證某項遭刪節主張的內容。",
+    "12 月 11 日，代理檢察官 Mame Mandiaye Niang 簽署檢方最新書狀；報導稱這是 P-0002 爭議的第四份書狀。"
+   ],
+   "issues": [
+    "羅馬規約第 69 條第 4 項：證據的可靠性與證明力爭議，是否足以在採用階段即予排除",
+    "程序及證據規則第 68 條第 2 項 c 款：證人無法到庭時，得否採用其先前錄製的證詞"
+   ],
+   "holding": "・檢方稱辯方的指控是沒有根據的臆測，並誤述打字版宣誓書的製作情形；該宣誓書簽署前，曾有人逐頁朗讀。\n・檢方否認辯方關於某名未具名人士為遭刪節資訊「唯一來源」的說法，並認為此類指控應另以具備適當依據的書狀提出。\n・檢方主張，分庭亦可改依程序及證據規則第 68 條第 2 項 c 款採用該證據。\n・報導稱，尚不清楚分庭是否已就採用與否作成裁定。",
+   "significance": "P-0002 的證據能否採用仍待分庭決定。報導另指，分庭近日縮減 2027 年證據調查期間的開庭時間，並要求當事人精簡證據。",
+   "editorNote": "本網頁助理 註：本則主要依 GMA News 12 月 19 日報導撰寫，並參考 Inquirer 及 DZRH 11 月 22 日報導，未能取得書狀原文。各報導日期不一：檢方首次聲請，GMA 本次作 10 月 30 日，先前報導作 11 月 5 日；辯方書狀，GMA 本次與 Inquirer 作 11 月 12 日，DZRH 與 Philippine Star 作 11 月 18 日，可能是提出日與公開刪節版日期之別，尚無法確認。相關資料數量，本次報導稱辯方請求排除 16 項，先前報導稱檢方聲請採用 61 項，二者關係未見說明。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "掃毒戰爭",
+    "達沃死亡小隊",
+    "第68條",
+    "先前證詞",
+    "危害人類罪"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "GMA News 報導：檢方 12 月 11 日書狀",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1013162/icc-prosecutors-seek-to-retain-ex-davao-cop-s-testimony-in-rodrigo-duterte-case/story/",
+     "official": false
+    },
+    {
+     "label": "Inquirer 報導：檢方 11 月 13 日書狀",
+     "url": "https://globalnation.inquirer.net/349475/icc-prosecution-opposes-duterte-defense-bid-over-alleged-rule-violations",
+     "official": false
+    },
+    {
+     "label": "DZRH 報導：第 64 條第 1 項爭議",
+     "url": "https://www.dzrh.com.ph/post/icc-prosecution-asks-chamber-to-reject-duterte-defense-request-on-evidence",
+     "official": false
+    }
+   ],
+   "related": [
+    "2026-11-06-icc-duterte-p0002-preserved-testimony",
+    "2026-11-21-icc-duterte-defence-oppose-p0002"
+   ],
+   "addedAt": "2026-12-19T22:59:04+08:00"
   }
  ],
  "agenda": [
