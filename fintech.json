@@ -1,13 +1,370 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T23:42:32+08:00",
-  "lastRunLocal": "2026-12-19 23:42",
+  "lastRun": "2026-12-20T07:33:43+08:00",
+  "lastRunLocal": "2026-12-20 07:33",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 6 則：國際 1（研究報告 1）、歐盟 1（草案諮詢 1）、英國 1（草案諮詢 1）、台灣 1（政策動態 1）、法國 1（立法動態 1）、荷蘭 1（立法動態 1）；部分官方頁面本次無法開啟"
+  "lastRunNote": "新增 6 則：美國 5（司法案件 1、草案諮詢 1、實務評論 2、學術評論 1）、馬來西亞 1（草案諮詢 1）；部分官方頁面本次無法開啟"
  },
  "items": [
+  {
+   "id": "2026-12-17-fin-tether-colorado-freeze-vacated",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "parbas-v-huione",
+   "jurisdiction": "美國科羅拉多州",
+   "outlet": "crypto.news",
+   "outletCode": "CN",
+   "date": "2026-12-17",
+   "eventDate": "2026-11-18",
+   "importance": 2,
+   "author": "",
+   "title": "科羅拉多聯邦地院撤銷命 Tether 凍結逾 8.5 萬個 USDT 錢包之暫時限制令，裁定於 12 月公開",
+   "shortTitle": "美法院撤銷 Tether 凍結 USDT 命令",
+   "point": "逾 8.5 萬個錢包，依報導原告未證明法院對薩爾瓦多發行人有管轄權",
+   "titleOriginal": "Tether wins USDT freeze challenge in Huione trafficking lawsuit",
+   "caseRef": "No. 26-cv-05425（D. Colo.；案號依報導所附文件檔名）",
+   "tldr": "一群自稱被人口販運、被迫在詐騙園區工作的人，在美國告匯旺集團（Huione）等被告，法院先下令 Tether 凍結 8.5 萬多個錢包裡的 USDT。Tether 不是被告，抗議說自己是薩爾瓦多公司、法院管不到它，法官後來撤銷了對 Tether 的命令。幣安、OKX 等業者的限制則繼續到 12 月 17 日開庭，結果目前還沒看到報導。",
+   "memo": "依 crypto.news 2026 年 12 月 17 日報導，美國科羅拉多州聯邦地方法院法官 S. Kato Crews 於 2026 年 11 月 18 日准許非當事人 Tether 之聲請，撤銷 10 月 29 日暫時限制令中命其阻止特定地址移轉 USDT 之部分，相關文件於 12 月始公開。該案係主張遭人口販運及強迫從事網路詐騙之個人對 Huione Global 等提起，涉及逾 8.5 萬個錢包。另依 FinancialMarkets.com 報導，法院認原告未能證明對設立於薩爾瓦多之發行人具有管轄權。其餘暫時限制依法院 11 月 20 日命令延至 12 月 17 日，並於同日就初步禁制令開庭；開庭結果尚未見報導。",
+   "context": "匯旺集團（Huione）遭指為東南亞詐騙與洗錢網絡提供金流服務，美國財政部 FinCEN 已於 2025 年 10 月定案規則，切斷其與美國金融體系之往來（依 Coin Insider 報導）。\n本案原告為民事訴訟之個人，10 月 29 日取得暫時限制令，命 Tether 與 Circle 阻止指定地址移轉，並命幣安與 OKX 限制與指定入金地址相關之整個帳戶。\nTether 並非被告，於 11 月 3 日致函法院，並於 11 月 12 日聲請撤銷。",
+   "facts": [
+    "10 月 29 日：法院核發暫時限制令；Tether 稱翌日收受。",
+    "11 月 12 日 Tether 聲請撤銷，11 月 13 日原告提出反對意見，11 月 18 日法院准許撤銷。",
+    "11 月 20 日：法院將其餘暫時限制之屆滿日定為 12 月 17 日，並定同日就初步禁制令開庭。",
+    "依報導，原告估計相關錢包持有約 5.26 億美元；Circle、幣安及 OKX 依命令凍結約 2,300 萬美元。",
+    "Tether 稱原告追查之資產中約 2,500 萬美元已先行凍結，並爭執其餘追查結果。",
+    "幣安客戶 Guoqing Dai 於 12 月 10 日請求將其帳戶排除於任何初步禁制令之外。"
+   ],
+   "issues": [
+    "美國法院對在美國無營運之境外穩定幣發行人有無對人管轄權？",
+    "暫時限制令得否拘束非當事人之發行人，命其凍結第三人持有之代幣？",
+    "以地址追蹤分析為據之大規模凍結，如何保障善意持有人？"
+   ],
+   "holding": "・結果：准許 Tether 之聲請，撤銷暫時限制令對其之效力；命令原文未見公開連結。\n・理由（依 FinancialMarkets.com 報導）：原告未證明法院對設立於薩爾瓦多之發行人具有管轄權。\n・Tether 之主張（依 crypto.news 報導）：在科羅拉多州及美國均無營運；服務條款禁止美國人成為直接客戶；未必知悉平台外錢包之持有人；遵循命令須耗時數週，且可能波及無辜持有人。\n・未受影響部分：幣安、OKX 等之限制續行至 12 月 17 日。",
+   "significance": "穩定幣發行人具有技術上凍結代幣之能力，惟民事原告得否透過美國法院命境外發行人行使該能力，仍受管轄權限制。後續應留意 12 月 17 日初步禁制令聽證結果，以及交易所客戶之異議是否獲准。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理，未能取得撤銷命令原文。crypto.news 未載明法院理由，管轄權理由僅見於 FinancialMarkets.com；另有轉載報導稱原命令係執法機關請求，與前述兩則報導所稱私人原告不符，本則採後者。",
+   "tags": [
+    "穩定幣",
+    "USDT",
+    "資產凍結",
+    "管轄權",
+    "洗錢防制",
+    "Tether",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/tether-usdt-freeze-order-colorado-court/",
+     "official": false
+    },
+    {
+     "label": "FinancialMarkets.com 報導",
+     "url": "https://www.financialmarkets.com/article/bitcoin-funds-sold-a-sixth-day-one-ether-fund-took-48-5-million-the-freeze-tether-beat-micron-s-reco",
+     "official": false
+    },
+    {
+     "label": "BitcoinWorld 報導",
+     "url": "https://bitcoinworld.co.in/colorado-judge-vacates-order-to-freeze-85000-usdt-wallets/",
+     "official": false
+    },
+    {
+     "label": "Ad-hoc-news 報導（限制延長至 12 月 17 日）",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/colorado-court-extends-account-freeze-involving-27-304-addresses-tron-price-at-usd-0-31/70548489",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:33:43+08:00"
+  },
+  {
+   "id": "2026-12-01-fin-bnm-ringgit-stablecoin-discussion-paper",
+   "court": "OTHER",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "馬來西亞",
+   "outlet": "馬來西亞國家銀行（BNM）",
+   "outletCode": "BNM",
+   "date": "2026-12-01",
+   "eventDate": "2026-12-01",
+   "importance": 2,
+   "author": "",
+   "title": "馬來西亞國家銀行發布令吉穩定幣監理討論文件，擬以指定支付工具納管並先採白名單封閉模式",
+   "shortTitle": "馬來西亞就令吉穩定幣監理徵詢意見",
+   "point": "準備資產至少 100%、禁止付息、當日贖回，意見至 2027 年 3 月 14 日",
+   "titleOriginal": "Discussion Paper on Regulatory Approach to Malaysian Ringgit-denominated Stablecoins",
+   "caseRef": "",
+   "tldr": "馬來西亞央行想管「跟令吉掛鉤」的穩定幣：發行要先核准、手上要有足額準備、不能付利息，持有人要求贖回時當天就得給錢。一開始只先開放給企業大額支付使用，而且只有核准過的錢包能收付。這還只是討論文件，不是定案政策。",
+   "memo": "馬來西亞國家銀行（BNM）於 2026 年 12 月 1 日發布令吉計價穩定幣監理方式討論文件，研議依《2013 年金融服務法》及《2013 年伊斯蘭金融服務法》將其指定為支付工具，發行及贖回須經核准。擬議要求包括準備資產隨時不低於流通面額之 100%、以信託隔離於持牌銀行、持有人得依面額於同一工作日內贖回、禁止支付利息，非銀行發行人實收資本不低於 500 萬令吉或六個月預估營運費用之較高者。初期聚焦批發支付並採白名單封閉模式。意見徵詢至 2027 年 3 月 14 日；該文件屬探索性質，不代表最終政策立場。",
+   "context": "討論文件由 BNM 支付政策部門發布，範圍限於作為支付或清算工具之令吉計價、法幣準備型穩定幣；演算法型、無擔保或以加密資產擔保者不在其列，外幣穩定幣另章討論。\nBNM 於文件中表示，發布本文件不構成對任何人發行穩定幣之認可。",
+   "facts": [
+    "發布日 2026 年 12 月 1 日，意見截止 2027 年 3 月 14 日。",
+    "準備資產中核心資產至少 60%，非核心資產不逾 40%，剩餘到期日最長一年。",
+    "至少 20% 準備資產須於一個營業日內變現，至少 70% 於五個營業日內變現，加權平均到期日最長三個月。",
+    "每日對帳、每月確信，並經年度外部查核。",
+    "非銀行發行人另須持有不低於年度營運費用 50% 之流動資產，且與準備資產分離。"
+   ],
+   "issues": [
+    "令吉穩定幣是否適合指定為支付工具及伊斯蘭支付工具？",
+    "初期限於批發用途與白名單錢包，是否足以控制洗錢與貨幣替代風險？",
+    "外幣穩定幣應如何與令吉穩定幣區隔監理？"
+   ],
+   "holding": "・發行資格：銀行及非銀行均得申請核准，採單一層級架構。\n・準備資產：令吉現金、持牌銀行存款、存放 BNM 款項、特定有價證券及超額擔保之附賣回債權，每日按市價評價。\n・資產隔離：存放於持牌銀行之隔離帳戶並成立信託，受託及保管職能由馬來西亞持牌銀行擔任。\n・贖回：持有人對發行人享有依面額贖回之直接法律權利，有效請求於同一工作日內完成。\n・禁止付息：發行人不得支付或容許支付直接歸因於持有或餘額之利息、報酬或其他利益。\n・業務限制：非銀行發行人限於發行贖回、準備管理及附屬業務。\n・洗錢防制：全面適用客戶審查、監控及可疑交易申報；初期僅限經核准之參與者與白名單錢包。",
+   "significance": "此為馬來西亞央行就本國貨幣穩定幣之監理方式公開徵詢意見，其準備、贖回與禁止付息要求與其他主要法域方向相近，惟初期限於白名單封閉環境。後續應留意 2027 年 3 月意見截止後 BNM 是否提出正式規範草案。",
+   "editorNote": "本網頁助理 註：本則發布於前次更新之前，本次補錄。討論文件前半（至第 6.3 段）經閱讀原文，其後關於外幣穩定幣及後續步驟部分僅依摘要整理。\n以下為本網頁助理補充，非來源內容：與其他法域之比較係本網頁助理之整理。",
+   "tags": [
+    "穩定幣",
+    "支付服務",
+    "準備資產",
+    "洗錢防制",
+    "馬來西亞國家銀行",
+    "馬來西亞"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "馬來西亞國家銀行公告頁面",
+     "url": "https://www.bnm.gov.my/news/discussion-paper-on-regulatory-approach-to-malaysian-ringgit-denominated-stablecoins/",
+     "official": true
+    },
+    {
+     "label": "討論文件全文（PDF）",
+     "url": "https://www.bnm.gov.my/media/lrpdzb52/dp-on-regulatory-approach-to-myr-stablecoins-f.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-20T07:33:43+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-fdic-genius-reporting-forms",
+   "court": "FDIC",
+   "kind": "草案諮詢",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "美國聯邦存款保險公司（FDIC）",
+   "outletCode": "FDIC",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 1,
+   "author": "",
+   "title": "FDIC 就 GENIUS Act 穩定幣發行人週報與季報表格修正版徵詢意見，2027 年 1 月 25 日起適用週報",
+   "shortTitle": "FDIC 修正穩定幣發行人申報表格",
+   "point": "週報 2027 年 1 月 25 日起適用，意見至 1 月 13 日",
+   "titleOriginal": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "caseRef": "FR Doc. 2026-25362；OMB No. 3064-0225",
+   "tldr": "FDIC 把穩定幣發行人每週、每季要交的報表改版後再次徵求意見。規模較小（流通量 10 億美元以下）的發行人可以交簡化版。目前還沒有受 FDIC 監管的穩定幣發行人，這是在法律 2027 年 1 月 18 日生效前先把表格備好。",
+   "memo": "美國聯邦存款保險公司（FDIC）於 2026 年 12 月 14 日在聯邦公報刊登通知，就其監理之許可支付型穩定幣發行人申報表格修正版徵詢意見，依據為 GENIUS Act 及 12 CFR 第 350 編。發行人應每週提交 PS-01，流通總額未達 10 億美元且符合其他條件者得改用簡式 PS-01a，另應按季提交 PS-02。週報自 2027 年 1 月 25 日起適用，季報自同年 3 月 31 日起適用，首份應於 4 月 30 日前提交。意見徵詢至 2027 年 1 月 13 日。",
+   "context": "FDIC 於 2026 年 7 月 20 日首次公告申報表格（91 FR 45274），意見期至 9 月 18 日，收到約 14 份意見。\nFDIC 董事會於 12 月 10 日通過 GENIUS Act 最終規則，於 2027 年 1 月 18 日生效，其中第 350.7 條規定週報與季報義務。",
+   "facts": [
+    "週報期間為週二零時至次週一晚間 11 時 59 分，於週三下午 5 時（美東時間）前提交。",
+    "錢包資訊申報涵蓋持有流通量逾 2% 者，並以 50 個錢包為上限。",
+    "FDIC 表示目前尚無受其監理之許可發行人。",
+    "申報義務於母機構之申請經 FDIC 核准後始發生。"
+   ],
+   "issues": [
+    "週報頻率與錢包層級資料對發行人之遵循負擔是否相當？",
+    "大額持有人資訊之蒐集與保密如何平衡？"
+   ],
+   "holding": "・刪除交易量門檻：PS-01a 之適用資格不再以交易量判斷，改以跨品牌及關係企業合併之流通總額認定。\n・精簡項目：刪除一般附表及錢包、交易所層級交易量報告。\n・新增項目：前 20 大贖回之申報、合併之交易相對人與資本資訊，並增列現金及代幣化資產細目。\n・PS-02：涵蓋損益、資產負債、表外項目、資本及營運備援。\n・保密：週報預期保密，季報原則公開。",
+   "significance": "表格定案後，發行人須於法律生效一週後即具備每週申報準備資產與贖回資料之系統能力。後續應留意 1 月 13 日意見截止後之定案版本，以及 FDIC 是否公布結構化資料格式。",
+   "editorNote": "本網頁助理 註：本則刊登於前次更新之前，本次補錄。通知之前半經閱讀原文；錢包門檻、保密及 PS-02 附表內容依摘要整理。截止日 1 月 13 日依 Troutman Pepper Locke 電子報，並與公報刊登後 30 日之計算相符。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "監理申報",
+    "FDIC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-10-fin-fdic-genius-act-final-rule",
+    "2026-12-11-fin-fdic-genius-final-rule-federal-register"
+   ],
+   "sources": [
+    {
+     "label": "聯邦公報通知全文（PDF）",
+     "url": "https://public-inspection.federalregister.gov/2026-25362.pdf",
+     "official": true
+    },
+    {
+     "label": "Troutman Pepper Locke 電子報（12 月 17 日）",
+     "url": "https://www.troutman.com/insights/digital-assets-blockchain-newsletter-december-17-2026/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:33:43+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison",
+   "court": "FDIC",
+   "kind": "實務評論",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "Arnold & Porter",
+   "outletCode": "AP-LAW",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Eun Young Choi、Amber A. Hay、Anthony Raglani、Kevin M. Toomey、Christopher L. Allen、Adrien K. Anderson、James Moes（Arnold & Porter）",
+   "title": "Arnold & Porter 比較 FDIC 與 OCC 之 GENIUS Act 最終規則：架構相近，流動性下限與豁免程序有別",
+   "shortTitle": "律所比較 FDIC 與 OCC 穩定幣規則",
+   "point": "FDIC 未設 5% 流動性下限，亦未將豁免程序入規",
+   "titleOriginal": "Implementing the GENIUS Act: FDIC Issues Final Rule and OCC Begins Accepting PPSI Applications",
+   "caseRef": "91 FR 82356；91 FR 67000",
+   "tldr": "美國兩個銀行監理機關各有一套穩定幣規則，這篇律所文章逐項比對。兩套大致一樣，但準備金不足時 OCC 會自動啟動處置，FDIC 則保留裁量；現有發行人要申請豁免，也只有 OCC 有明確管道，而且 1 月 18 日後就不收。",
+   "memo": "Arnold & Porter 於 2026 年 12 月 18 日發布分析，比較 FDIC 與 OCC 之 GENIUS Act 最終規則。該所指出，兩者於收益禁止、準備資產組成及資本要求高度一致；惟 OCC 就準備不足設有自動效果並要求 5% 流動性下限，FDIC 則保留裁量且未設下限，亦未將豁免程序明文化。FDIC 申請案應於實質完備後 120 日內決定，逾期視為核准。OCC 自 2026 年 12 月 14 日起受理申請及豁免請求，惟 2027 年 1 月 18 日後收到之申請不予豁免。",
+   "context": "GENIUS Act 於 2027 年 1 月 18 日生效。OCC 於 2026 年 10 月 21 日、FDIC 於 12 月 10 日分別通過最終規則；FDIC 規則適用於其監理之存款機構之穩定幣發行子公司，新增 12 CFR 第 350 編。",
+   "facts": [
+    "資本下限為 500 萬美元，另須備置涵蓋 12 個月總費用之營運備援，其中至多半數得以合格次順位債務支應。",
+    "單一交易相對人曝險上限為準備資產之 40%。",
+    "24 小時內贖回達流通量 10% 者，應通知監理機關。",
+    "準備資產存款以公司存款身分受 25 萬美元標準上限保障，不轉付予持有人。"
+   ],
+   "issues": [
+    "兩機關規則差異是否影響發行人選擇監理管道？",
+    "既有發行人於生效日前未獲豁免者如何過渡？"
+   ],
+   "holding": "・與草案之差異：FDIC 刪除收益禁止之可反駁推定；容許以 93 日以內到期之國庫券辦理附買回；客戶授信禁止排除日內及短期清算授信；贖回起算採三要件判斷。\n・申請程序：30 日內認定是否實質完備，未表示者視為完備；駁回應於 30 日內說明理由，並得聲請聽證。\n・FDIC 與 OCC 之差異：準備不足之後果、流動性下限及豁免程序。\n・OCC 配套：發布執照手冊專冊及 Bulletin 2026-65。",
+   "significance": "對擬於美國發行或流通穩定幣之機構，監理管道之選擇將影響流動性配置與過渡期安排。應留意 2027 年 1 月 18 日前之豁免申請時限。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "準備資產",
+    "FDIC",
+    "OCC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-10-fin-fdic-genius-act-final-rule",
+    "2026-12-14-fin-occ-opens-genius-applications"
+   ],
+   "sources": [
+    {
+     "label": "Arnold & Porter 分析",
+     "url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/12/implementing-the-genius-act-fdic-issues-final-rule-and-occ-begins-accepting-ppsi-applications",
+     "official": false
+    },
+    {
+     "label": "FDIC 新聞稿",
+     "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-20T07:33:43+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-skadden-onchain-lending-pools",
+   "court": "SEC",
+   "kind": "實務評論",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "Skadden",
+   "outletCode": "SKADDEN",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Alexander C. Drylewski、Daniel Michael、Eryn M. Hughes、Grace Ko（Skadden, Arps, Slate, Meagher & Flom LLP）",
+   "title": "Skadden 評析 SEC 鏈上借貸池聲明：降低執法風險，但時間鎖、行銷與私人訴訟仍有空白",
+   "shortTitle": "Skadden 評 SEC 鏈上借貸池聲明",
+   "point": "聲明未處理時間鎖與行銷行為，私人訴訟風險仍在",
+   "titleOriginal": "SEC Staff Provides Clarity on the Application of Federal Securities Laws to Onchain Lending Pools",
+   "caseRef": "",
+   "tldr": "SEC 幕僚日前說某些自動化加密借貸池不算證券，Skadden 的律師認為這是好消息，但不是免死金牌。例如管理人改參數前要等幾天的「時間鎖」設計算不算有控制權，聲明沒說；投資人自己提告的風險也還在。",
+   "memo": "Skadden 於 2026 年 12 月 18 日發布分析，評述美國證券交易委員會（SEC）公司財務部 12 月 16 日之鏈上借貸池聲明。該所認為，聲明降低符合條件借貸池之執法風險，惟屬無法律效力之幕僚意見，並非正式之執法豁免；聲明未處理時間鎖機制、行銷推廣行為，以及《投資公司法》與《投資顧問法》上之地位，智能合約操作者仍可能依事實被認定為發行人，亦不排除私人依《1933 年證券法》第 12(a)(1) 條求償。該所建議業者盤點存取控制權限、檢視治理設計及行銷內容。",
+   "context": "SEC 公司財務部於 12 月 16 日表示，無需許可且不容任何人裁量實質影響報酬之非證券加密資產借貸池，其活動不涉及證券之要約或銷售，並與 BlockFi（2022 年）及 TradeStation Crypto（2024 年）收益計畫案相區別。",
+   "facts": [
+    "聲明涵蓋無存取控制之不可變更合約，以及存取控制不足以實質影響報酬之合約。",
+    "該所指出實務上時間鎖通常為 1 日至 7 日。"
+   ],
+   "issues": [
+    "受時間鎖拘束之參數調整權，是否仍屬得實質影響報酬之權限？",
+    "行銷內容是否可能使借貸池落入投資契約？"
+   ],
+   "holding": "・效果：降低符合條件者之執法風險，但非正式豁免。\n・判斷重點：能否實質影響報酬；具有此能力本身並非決定性因素。\n・未決事項：時間鎖、行銷推廣、發行人認定，以及投資公司法與投資顧問法地位。\n・私人訴訟：第 12(a)(1) 條請求權不受聲明排除。\n・建議：盤點存取控制、衡量治理設計、檢視行銷資料及評估其他監理地位。",
+   "significance": "多數借貸協定保留治理或參數調整機制，能否適用聲明仍須個案判斷，本文整理之未決事項可供設計與法遵檢核參考。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。\n以下為本網頁助理補充，非來源內容：「多數借貸協定保留治理或參數調整機制」係本網頁助理之一般性觀察。",
+   "tags": [
+    "DeFi",
+    "借貸",
+    "證券定性",
+    "Howey 測試",
+    "加密資產",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-16-fin-sec-corpfin-onchain-lending-pools"
+   ],
+   "sources": [
+    {
+     "label": "SEC 公司財務部聲明全文",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+     "official": true
+    },
+    {
+     "label": "Skadden 分析",
+     "url": "https://www.skadden.com/insights/publications/2026/12/sec-staff-provides-clarity-on-the-application-of-federal-securities-laws",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:33:43+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-huq-scotusblog-kalshi",
+   "court": "US",
+   "kind": "學術評論",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "SCOTUSblog",
+   "outletCode": "SCOTUSBLOG",
+   "date": "2026-12-14",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Aziz Huq（芝加哥大學法學院）",
+   "title": "Aziz Huq 析論 Kalshi 案聯邦最高法院受理前景：巡迴分歧與經濟利害使受理可能性高",
+   "shortTitle": "學者：最高法院可能受理 Kalshi 案",
+   "point": "第三巡迴與第四、六、九巡迴分歧，明年初決定是否受理",
+   "titleOriginal": "A collision between markets: The Kalshi litigation before the Supreme Court",
+   "caseRef": "Flaherty v. KalshiEX, LLC, No. 26-299",
+   "tldr": "在 Kalshi 上買「哪隊會贏」的合約，到底算聯邦管的金融商品，還是州政府管的賭博？各巡迴上訴法院看法不同。芝加哥大學的 Huq 教授認為錢的規模這麼大、法院又打架，最高法院很可能會接這個案子。",
+   "memo": "芝加哥大學法學院教授 Aziz Huq 於 2026 年 12 月 14 日在 SCOTUSblog 撰文，分析 Flaherty v. KalshiEX, LLC（No. 26-299）調卷聲請。其指出爭點在於運動事件合約是否屬《商品交易法》之「交換」，以及聯邦法是否以文義、領域或衝突優先排除州博弈法；第三巡迴採肯定見解，第六及第九巡迴採否定見解，第四巡迴亦維持有利於馬里蘭州之結果。作者認為，巡迴分歧及市場規模使最高法院受理之可能性高。",
+   "context": "Kalshi 於 2020 年 11 月經 CFTC 指定為契約市場，2025 年 1 月起提供運動事件合約，多州博弈主管機關要求其遵守州法。CFTC 於 2026 年 12 月 4 日通過放寬賭博類合約限制之最終規則。",
+   "facts": [
+    "作者引 Pew Research 資料稱，截至 2026 年 5 月，此類市場全球月交易量逾 240 億美元。",
+    "最高法院預計於 2027 年初決定是否受理。",
+    "第三巡迴及第四巡迴判決均為 2 比 1。"
+   ],
+   "issues": [
+    "運動賽事結果是否屬與經濟後果相關之「事件」而構成交換？",
+    "Puerto Rico v. Franklin California Tax-Free Trust（2016）後，反優先適用推定是否仍存？",
+    "若運動合約屬交換，州合法運動博弈業者是否反而違反商品交易法？"
+   ],
+   "holding": "・Kalshi 之兩項主張：運動合約屬交換而得於契約市場上架；商品交易法優先於州博弈法。\n・巡迴分歧：第三巡迴肯認領域及衝突優先；第九巡迴限縮解釋「事件」；第六巡迴認欠缺與經濟後果之關聯；第四巡迴以簡短意見維持馬里蘭州勝訴，並有兩份協同意見。\n・潛在後果：作者引第九巡迴 Nelson 法官之見解，若採 Kalshi 之解釋，任何下注運動賽事者均可能違反商品交易法。\n・結論：符合最高法院規則第 10 條之受理考量，作者預期將受理。",
+   "significance": "受理與否將決定聯邦與州就預測市場管轄爭議之走向。應留意最高法院 2027 年初之決定及其對其他巡迴聲請案之處理。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "聯邦優先適用",
+    "運動博弈",
+    "美國聯邦最高法院",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions"
+   ],
+   "sources": [
+    {
+     "label": "SCOTUSblog 評論原文",
+     "url": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:33:43+08:00"
+  },
   {
    "id": "2026-12-18-fin-bis-cpmi-brief-14-tokenisation-survey",
    "court": "BIS",
@@ -853,7 +1210,8 @@
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-15-fin-kalshi-scotus-gvr-petitions",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
-    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition",
+    "2026-12-14-fin-huq-scotusblog-kalshi"
    ],
    "sources": [
     {
@@ -1650,7 +2008,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-08-fin-sec-abero-onchain-lending-remarks"
+    "2026-12-08-fin-sec-abero-onchain-lending-remarks",
+    "2026-12-18-fin-skadden-onchain-lending-pools"
    ],
    "sources": [
     {
@@ -1722,7 +2081,8 @@
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
     "2026-12-16-fin-nebraska-sues-og-underdog",
     "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
-    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition",
+    "2026-12-14-fin-huq-scotusblog-kalshi"
    ],
    "sources": [
     {
@@ -21375,7 +21735,9 @@
     "2026-12-01-fin-house-fsc-prudential-regulators-genius",
     "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
     "2026-12-11-fin-fdic-genius-final-rule-federal-register",
-    "2026-12-10-fin-fsoc-2026-annual-report-digital-assets"
+    "2026-12-10-fin-fsoc-2026-annual-report-digital-assets",
+    "2026-12-14-fin-fdic-genius-reporting-forms",
+    "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison"
    ],
    "sources": [
     {
@@ -22136,7 +22498,8 @@
    ],
    "related": [
     "2026-12-10-fin-fdic-genius-act-final-rule",
-    "2026-12-14-fin-occ-opens-genius-applications"
+    "2026-12-14-fin-occ-opens-genius-applications",
+    "2026-12-14-fin-fdic-genius-reporting-forms"
    ],
    "sources": [
     {
@@ -22555,7 +22918,8 @@
    "related": [
     "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
     "2026-12-11-fin-fdic-genius-final-rule-federal-register",
-    "2026-12-15-fin-senate-banking-regulators-genius-wlf"
+    "2026-12-15-fin-senate-banking-regulators-genius-wlf",
+    "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison"
    ],
    "sources": [
     {
@@ -23722,6 +24086,36 @@
    "url": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box",
    "relatedId": "2026-12-15-fin-dutch-senate-box-3-crypto-accrual-tax",
    "caseId": ""
+  },
+  {
+   "id": "2027-01-13-fdic-genius-reporting-forms-deadline",
+   "date": "2027-01-13",
+   "court": "FDIC",
+   "title": "FDIC 穩定幣發行人申報表格意見徵詢截止",
+   "note": "聯邦公報刊登後 30 日；OMB No. 3064-0225。",
+   "url": "https://public-inspection.federalregister.gov/2026-25362.pdf",
+   "relatedId": "2026-12-14-fin-fdic-genius-reporting-forms",
+   "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "2027-01-25-fdic-genius-weekly-reports",
+   "date": "2027-01-25",
+   "court": "FDIC",
+   "title": "FDIC 穩定幣發行人週報（PS-01／PS-01a）開始適用",
+   "note": "季報 PS-02 自 3 月 31 日起適用，首份 4 月 30 日前提交；表格尚待定案，日期可能變動。",
+   "url": "https://public-inspection.federalregister.gov/2026-25362.pdf",
+   "relatedId": "2026-12-14-fin-fdic-genius-reporting-forms",
+   "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "2027-03-14-other-bnm-ringgit-stablecoin-deadline",
+   "date": "2027-03-14",
+   "court": "OTHER",
+   "title": "馬來西亞令吉穩定幣討論文件意見徵詢截止",
+   "note": "以電子郵件提交馬來西亞國家銀行。",
+   "url": "https://www.bnm.gov.my/news/discussion-paper-on-regulatory-approach-to-malaysian-ringgit-denominated-stablecoins/",
+   "relatedId": "2026-12-01-fin-bnm-ringgit-stablecoin-discussion-paper",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -24032,6 +24426,17 @@
    "caseRef": "No. 1:26-cr-00156（S.D.N.Y.）",
    "summary": "美國陸軍士兵被訴利用逮捕馬杜洛行動之機密資訊於 Polymarket 下注獲利；CFTC 另就同一事實提起民事訴訟（No. 26-cv-3369）。",
    "status": "陪審團 2026 年 12 月 18 日認定電匯詐欺罪成立、其餘四項罪名無罪，尚待量刑；CFTC 民事案依報導自 8 月 7 日起停止進行。"
+  },
+  {
+   "id": "parbas-v-huione",
+   "type": "案件",
+   "court": "US",
+   "forum": "美國科羅拉多州聯邦地方法院",
+   "name": "匯旺集團（Huione）受害人訴訟之加密資產凍結",
+   "nameOriginal": "Parbas v. Huione",
+   "caseRef": "No. 26-cv-05425（D. Colo.）",
+   "summary": "主張遭人口販運並被迫從事網路詐騙之個人，對 Huione Global 等提起民事訴訟，並聲請凍結相關穩定幣及交易所帳戶。",
+   "status": "法院 2026 年 11 月 18 日撤銷對 Tether 之暫時限制令；其餘限制延至 12 月 17 日並於同日就初步禁制令開庭，結果尚未見報導。"
   }
  ],
  "archives": []
