@@ -1,13 +1,344 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T23:02:38+08:00",
-  "lastRunLocal": "2026-12-19 23:02",
+  "lastRun": "2026-12-20T07:03:49+08:00",
+  "lastRunLocal": "2026-12-20 07:03",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 8 則：商務仲裁 1（法院裁判 1）、投資仲裁 7（仲裁判斷 1、條約與立法動態 5、機構 1）；部分來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 5 則：商務仲裁 5（法院裁判 1、仲裁判斷 1、案件動態 1、評論 2）、投資仲裁 0；部分來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
+  {
+   "id": "2026-12-18-arb-horse-tours-v-iraqi-airways-opposition",
+   "court": "NEWS",
+   "field": "commercial",
+   "kind": "案件動態",
+   "caseId": "horse-tours-v-iraqi-airways",
+   "jurisdiction": "美國",
+   "outlet": "Law360（僅標題）與 italaw 案件文件",
+   "outletCode": "L360",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "埃及旅行社在美國聲請執行對伊拉克航空的開羅仲裁判斷，連同利息近 10 億美元；據報伊拉克請求法院阻擋",
+   "shortTitle": "伊拉克在美阻擋航空公司近 10 億美元判斷",
+   "point": "開羅臨時仲裁判賠約 7.86 億美元，埃及最高法院已駁回對方上訴",
+   "titleOriginal": "Horse Tours and Travel SAE v. Iraqi Airways Company, Ministry of Transport of the Republic of Iraq and Republic of Iraq (D.D.C.), Petition to Confirm Arbitration Award, 24 July 2026",
+   "caseRef": "",
+   "tldr": "一家埃及旅行社曾替伊拉克航空做總代理，合約被終止後打贏了在開羅的仲裁。旅行社現在到美國法院要求承認這份判斷，連同利息將近 10 億美元；據報伊拉克已經出手阻擋。",
+   "memo": "埃及 Horse Tours and Travel SAE 於 2026 年 7 月 24 日具狀，依紐約公約及美國聯邦仲裁法第二章，向美國哥倫比亞特區聯邦地方法院聲請確認對伊拉克航空公司及伊拉克運輸部之臨時仲裁判斷，並列伊拉克共和國為相對人。該判斷於 2023 年 7 月 26 日在開羅作成，命給付損害賠償 786,306,177 美元、年息 5% 及仲裁費用 112 萬美元；聲請人主張連同利息已逾 9.68 億美元，且埃及最高法院業於 2026 年 6 月 1 日駁回相對人之上訴。另據 Law360 標題，伊拉克已請求法院阻擋該判斷，具體理由尚未能查閱。",
+   "context": "雙方於 2001 年簽訂總代理銷售契約，由 Horse Tours 為伊拉克航空代理業務，契約第 16 條及同年 3 月 15 日附約為仲裁協議。本案是依埃及 1994 年第 27 號仲裁法進行的臨時仲裁，仲裁地為開羅。\n據 italaw 的案件摘要，相對人於 2005 年終止或中止契約；仲裁期間多次有仲裁人辭任並重組仲裁庭，前後逾十年。\n美國聯邦仲裁法第 207 條規定，公約判斷應於作成後三年內聲請確認。",
+   "facts": [
+    "判斷作成於 2023 年 7 月 26 日，命相對人連帶給付：支出與損失 94,559,028 美元、所失利益 541,747,149 美元、商譽損害 1.5 億美元，合計 786,306,177 美元。",
+    "另加年息 5% 及仲裁費用 112 萬美元，其餘請求駁回。",
+    "聲請狀日期為 2026 年 7 月 24 日，距三年期限屆滿僅剩兩天；聲請狀計算至當日的總額為 968,644,337.61 美元。",
+    "聲請狀稱埃及最高法院於 2026 年 6 月 1 日駁回相對人就判斷所提的上訴。",
+    "Law360 於 12 月中旬以標題報導，伊拉克請求阻擋該判斷。"
+   ],
+   "issues": [
+    "外國主權豁免法（FSIA）第 1605(a)(6) 條的仲裁例外，以及第 1605(a)(1) 條的默示放棄，是否使美國法院對伊拉克有管轄權。",
+    "伊拉克共和國與運輸部是否受伊拉克航空所簽仲裁協議拘束。",
+    "有無紐約公約第 5 條拒絕承認的事由。"
+   ],
+   "holding": "・聲請人主張：相對人同意仲裁，即符合主權豁免的仲裁例外，並構成默示放棄豁免；判斷在仲裁地已告確定，且聲請未逾三年期限。\n・仲裁庭（據 italaw 摘要）：駁回相對人就仲裁庭組成、仲裁期限、部長外交豁免、契約無效及文書偽造等抗辯，損害數額主要採用法院選任鑑定人的意見。\n・伊拉克的主張內容：目前公開來源未能查閱。",
+   "significance": "法院將先處理主權豁免與管轄，再審查是否承認判斷。即使判斷獲確認，對國家財產執行仍須另外符合執行豁免的例外。",
+   "editorNote": "本網頁助理 註：Law360 內文須訂閱，僅見標題，故伊拉克的抗辯從簡；該報導日期未顯示，本則日期是依其相鄰編號的報導（2026-12-18）推估。判斷內容依 italaw 的機器摘要與聲請狀撰寫，未逐頁核對判斷原文。契約簽訂日，聲請狀作 2001 年 1 月 30 日，另一資料庫作「3/1/2001」，兩者不一致。聲請狀未載案號。\n以下為本網頁助理補充，非來源內容：「爭點」第二項與「後續影響」所述審查順序及執行豁免，為本網頁助理依美國法一般架構所作的說明。",
+   "tags": [
+    "美國",
+    "伊拉克",
+    "埃及",
+    "臨時仲裁",
+    "紐約公約",
+    "承認與執行",
+    "主權豁免",
+    "FSIA",
+    "國營事業",
+    "航空"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "聲請確認仲裁判斷狀全文（PDF，italaw）",
+     "url": "https://www.italaw.com/sites/default/files/case-documents/italaw181133%20-%20Horse%20Travel%20Company%20v.%20Iraqi%20Airways%20and%20Ministry%20of%20Transportation%20of%20Iraq%2C%20Petition%20to%20Confirm%20Arbitration%20Award%2C%20July%2024%2C%202026.pdf",
+     "official": false
+    },
+    {
+     "label": "仲裁判斷英譯本（PDF，italaw）",
+     "url": "https://www.italaw.com/sites/default/files/case-documents/italaw181132%20-%20Horse%20Travel%20Company%20v.%20Iraqi%20Airways%20and%20Ministry%20of%20Transportation%20of%20Iraq%2C%20Arbitral%20Award%2C%20July%2026%2C%202023%20%28English%29.pdf",
+     "official": false
+    },
+    {
+     "label": "italaw 案件頁面",
+     "url": "https://www.italaw.com/cases/14892",
+     "official": false
+    },
+    {
+     "label": "Law360 標題報導：伊拉克請求阻擋判斷（須訂閱）",
+     "url": "https://www.law360.com/internationalarbitration/articles/2569143",
+     "official": false
+    },
+    {
+     "label": "Global Arbitration Review 報導：判斷在美國法院曝光（僅摘要）",
+     "url": "https://globalarbitrationreview.com/article/billion-dollar-award-against-iraqi-airline-surfaces-in-us-court",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:03:49+08:00"
+  },
+  {
+   "id": "2026-12-18-arb-petrobras-third-cam-b3-award",
+   "court": "AWARD",
+   "field": "commercial",
+   "kind": "仲裁判斷",
+   "caseId": "petrobras-shareholder-arbitrations",
+   "jurisdiction": "巴西",
+   "outlet": "Petrobras 重大訊息",
+   "outletCode": "PBR",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "巴西石油公司在小股東資訊揭露求償仲裁中取得第三件最終勝訴判斷",
+   "shortTitle": "Petrobras 三度擊退小股東仲裁求償",
+   "point": "仲裁庭認公司不必賠償股價損失；據報仍有四件類似仲裁進行中",
+   "titleOriginal": "Petrobras announces Favorable Arbitration Ruling (Form 6-K, 18 December 2026)",
+   "caseRef": "",
+   "tldr": "小股東說巴西石油公司隱瞞資訊害他們賠錢，在巴西證交所的仲裁機構求償。仲裁庭認為公司不用負責，這是公司第三次拿到最終勝訴。",
+   "memo": "巴西石油公司（Petrobras）於 2026 年 12 月 18 日公告，巴西證券交易所（B3）市場仲裁庭（CAM）就小股東所提仲裁作成有利於該公司之最終判斷，為同類案件之第三件。聲請人主張公司資訊揭露不實致其受有投資損失；仲裁庭採納公司抗辯，依公司法及既有判例認定公司不負賠償責任。仲裁程序保密，公告未揭露當事人、請求金額及判斷日期。",
+   "context": "在巴西證交所特定板上市的公司，其章程通常載有仲裁條款，股東與公司間的爭議交由市場仲裁庭（Câmara de Arbitragem do Mercado, CAM）處理。\n據巴西法律媒體 Conjur 報導，本案起因於「洗車行動」貪腐調查所涉事實，股東主張公司當年未如實揭露。Petrobras 2024 年 9 月曾公告另一件最終判斷：由協會代表股東提起的集體仲裁，因協會欠缺代表股東求償的資格而終結。",
+   "facts": [
+    "聲請人為小股東，請求賠償因資訊揭露缺失所生的投資損失。",
+    "公司公告稱這是第三件對其有利的最終判斷。",
+    "Conjur 報導稱，尚有四件類似仲裁進行中；公司在荷蘭的集體訴訟第一審亦獲勝訴。"
+   ],
+   "issues": [
+    "上市公司應否就資訊揭露不實，對股東的股價損失負賠償責任。",
+    "責任應由公司，或由行為時的經營者負擔。"
+   ],
+   "holding": "・結果：仲裁庭採納公司抗辯，排除公司賠償責任。\n・理由：公司公告僅稱依公司法及既有判例。\n・Conjur 報導進一步指出，仲裁庭引用巴西高等法院（STJ）判例，認為如有責任，應由當時的經營者負擔。",
+   "significance": "公司表示，其他仲裁同樣保密，將繼續積極抗辯，並依法揭露重大訊息。",
+   "editorNote": "本網頁助理 註：本則依公司公告與新聞報導撰寫，判斷保密，未能取得原文；判斷作成日期未揭露。本案為巴西國內的證券仲裁，因涉及上市公司股東仲裁與集體求償而收錄。「由經營者負責」及待決案件數僅見於 Conjur 報導。\n以下為本網頁助理補充，非來源內容：「背景」所述上市公司章程仲裁條款，為一般性說明，本件所據仲裁條款未經公告揭露。",
+   "tags": [
+    "巴西",
+    "CAM-B3",
+    "證券仲裁",
+    "股東仲裁",
+    "資訊揭露",
+    "集體仲裁",
+    "國營事業"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Petrobras 向美國證管會申報之公告（Form 6-K）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001119639/000129281426005582/pbr20261218_6k.htm",
+     "official": false
+    },
+    {
+     "label": "Conjur 報導（葡萄牙文）",
+     "url": "https://conjur.com.br/2026-dez-19/petrobras-vence-terceira-arbitragem-na-b3-contra-acionistas-minoritarios/",
+     "official": false
+    },
+    {
+     "label": "InfoMoney／路透社報導（葡萄牙文）",
+     "url": "https://www.infomoney.com.br/mercados/petrobras-tem-decisao-favoravel-em-processo-sobre-perdas-por-falhas-de-informacao/",
+     "official": false
+    },
+    {
+     "label": "Petrobras 2024 年集體仲裁勝訴公告（葡萄牙文）",
+     "url": "https://agencia.petrobras.com.br/w/institucional/petrobras-informa-sobre-decisao-favoravel-em-arbitragem",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:03:49+08:00"
+  },
+  {
+   "id": "2026-12-04-arb-sdny-indian-oil-v-dti-rule-12",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "indian-oil-v-dti",
+   "jurisdiction": "美國",
+   "outlet": "美國紐約南區聯邦地方法院",
+   "outletCode": "SDNY",
+   "date": "2026-12-04",
+   "eventDate": "2026-12-04",
+   "importance": 1,
+   "author": "",
+   "title": "美國紐約南區聯邦地院：聲請確認外國仲裁判斷屬聲請而非訴狀，債務人不得一再提出駁回聲請拖延",
+   "shortTitle": "印度石油執行判斷，美國公司二度聲請駁回失敗",
+   "point": "法院認確認判斷之聲請不是訴狀，紐約公約抗辯應在答辯時一次提出",
+   "titleOriginal": "Indian Oil Corporation Limited v. DTI Financial Inc. d/b/a DGA Energy, No. 26 Civ. 24 (PAE) (S.D.N.Y. Dec. 4, 2026) (Order)",
+   "caseRef": "No. 1:26-cv-00024 (S.D.N.Y.)",
+   "tldr": "印度石油公司拿著仲裁判斷到紐約要求執行，對方先說文件沒有合法送達，被駁回後又提第二次駁回聲請。法院說不能這樣分次提，要反對就在正式答辯裡一次講清楚。",
+   "memo": "美國紐約南區聯邦地方法院（Engelmayer 法官）於 2026 年 12 月 4 日就 Indian Oil Corporation Ltd. v. DTI Financial Inc. 案裁定，駁回相對人第二次駁回聲請。法院認為，確認外國仲裁判斷之聲請性質上為聲請而非訴狀，能否適用聯邦民事訴訟規則第 12(b)(6) 條已有疑問；縱得適用，相對人於首次聲請僅爭執送達，依第 12(g)(2) 條亦不得再以當時即得主張之事由另行聲請。法院未認定紐約公約第 5 條抗辯已失權，許相對人於答辯時提出；聲請人請求之金錢制裁，留待本案終結時裁決。",
+   "context": "印度石油公司（IOCL）為印度國營石油公司，2026 年 1 月 2 日向紐約南區聯邦地院聲請確認對 DTI Financial（以 DGA Energy 名義營業）的外國仲裁判斷，公開資料所載金額約 920 萬美元。據仲裁人所屬事務所引述的報導標題，爭議涉及未交付的液化天然氣。\nDTI 先以送達不合法為由聲請駁回，遭法院駁回後，再提第二次聲請。",
+   "facts": [
+    "DTI 第一次聲請依規則第 12(b)(5) 條，僅主張送達不足，經法院駁回。",
+    "DTI 第二次聲請依規則第 12(b)(6) 條，提出紐約公約第 5 條的無能力及未能陳述意見等抗辯，依據包括前執行長 Deepak Gulati 2020 年 9 月 2 日的辭職信。",
+    "IOCL 另請求法院對 DTI 施以金錢制裁。"
+   ],
+   "issues": [
+    "確認外國仲裁判斷的聲請，可否以聯邦民事訴訟規則第 12(b)(6) 條聲請駁回。",
+    "第 12(g)(2) 條是否禁止分次提出駁回聲請。",
+    "未於首次聲請提出的紐約公約第 5 條抗辯，是否因此失權。"
+   ],
+   "holding": "・確認判斷的聲請是聲請（motion），不是訴狀（pleading），第 12(b)(6) 條是否適用已有疑問。\n・即使適用，第 12(g)(2) 條也禁止就先前已可主張的事由再次聲請。\n・第 12(c) 條的依訴狀裁判同樣不可用，因訴狀程序尚未終結，且聲請並非訴狀。\n・法院不認為 DTI 的抗辯已失權，准其在答辯書中提出。\n・制裁請求保留，待確認判斷的聲請裁決後再處理。\n・結果：第二次駁回聲請遭駁回。",
+   "significance": "DTI 應於裁定後兩週內提出答辯，IOCL 再行回覆，其後法院才會就紐約公約抗辯作實體判斷。裁定顯示，執行程序的債務人不宜把抗辯拆開分次提出。",
+   "editorNote": "本網頁助理 註：本則依第三方資料庫所載裁定撰寫。裁定未載仲裁機構、仲裁地、準據法與判斷金額；約 920 萬美元依 OffshoreAlert 的案件標題，液化天然氣爭議依 King & Spalding 轉引的報導標題，均未能核對判斷原文。本裁定作成於前次更新前，本次始發現並補收。\n以下為本網頁助理補充，非來源內容：「後續影響」末句為本網頁助理的歸納。",
+   "tags": [
+    "美國",
+    "印度",
+    "紐約公約",
+    "承認與執行",
+    "第5條",
+    "駁回聲請",
+    "程序抗辯",
+    "液化天然氣",
+    "國營事業"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "紐約南區聯邦地院裁定（Midpage 資料庫）",
+     "url": "https://app.midpage.ai/document/indian-oil-corporation-limited-v--511c6cb9-6997-4f17-b877-cfc390da3db5",
+     "official": false
+    },
+    {
+     "label": "Leagle 裁定頁面（僅部分內容）",
+     "url": "https://www.leagle.com/decision/infdco20261215951",
+     "official": false
+    },
+    {
+     "label": "OffshoreAlert 案件登錄：聲請執行判斷",
+     "url": "https://www.offshorealert.com/indian-oil-corporation-ltd-v-dti-financial-inc-petition-to-enforce-arbitration-award-9-2m/",
+     "official": false
+    },
+    {
+     "label": "King & Spalding 消息：仲裁庭判給印度石油約 900 萬美元",
+     "url": "https://www.kslaw.com/about/news/samaa-haridi-serves-on-a-tribunal-that-awarded-9m-to-indian-oil-corporation-in-an-arbitration-case-against-dti-financial-concerning-undelivered-lng-cargoes",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:03:49+08:00"
+  },
+  {
+   "id": "2026-12-16-arb-baker-mckenzie-2025-statistics",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Global Arbitration News（Baker McKenzie）",
+   "outletCode": "GAN",
+   "date": "2026-12-16",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Markus Altenkirch、Maria Clara von Rundstedt、Franziska Reese（Baker McKenzie）",
+   "title": "2025 年全球主要仲裁機構受案統計：總數 10,156 件，新加坡、德國等機構明顯成長",
+   "shortTitle": "2025 年各仲裁機構受案統計比較",
+   "point": "作者指出總數微增至 10,156 件，SIAC 增至 886 件，ICC 爭議金額則大減",
+   "titleOriginal": "Arbitration in 2025: Strong Demand Despite Economic and Geopolitical Challenges",
+   "caseRef": "",
+   "tldr": "律師整理了全球主要仲裁機構 2025 年的數字：案件總數只多了一點，但新加坡、德國、瑞士等機構成長不少，ICC 案件變多、金額卻少了一大半。",
+   "memo": "Markus Altenkirch 等三人於 Global Arbitration News 撰文指出，受調查仲裁機構 2025 年受理新案合計 10,156 件，略高於 2024 年之 10,084 件。其中 ICC 894 件、SIAC 886 件、HKIAC 388 件、LCIA 358 件、SCC 213 件，均較前一年增加；CIETAC 5,736 件、ICDR 725 件則減少。爭議金額方面，ICC 為 410 億美元，低於 2024 年之 1,020 億美元；SIAC 為 145.3 億美元，HKIAC 約 162 億美元。作者認為，儘管經濟與地緣政治情勢嚴峻，仲裁需求仍屬強勁。",
+   "context": "各仲裁機構每年分別公布統計，但計算方式不一。這篇文章把各機構 2025 年的數字放在一起，並與 2024 年比較。",
+   "facts": [
+    "新案件數（括號為 2024 年）：ICC 894（841）、SIAC 886（625）、HKIAC 388（352）、LCIA 358（356）、SCC 213（199）、DIS 204（142）、瑞士仲裁中心 125（100）、VIAC 53（45）。",
+    "件數減少者：CIETAC 5,736（6,013）、ICDR 725（811）、KCAB 327（349）、CAM-CCBC 122（126）、JCAA 9（19）。",
+    "ICSID 63 件（前一年 55 件）、PCA 53 件（前一年 51 件）。",
+    "國際案件比例：LCIA 96%、SIAC 89%、HKIAC 84.3%、VIAC 81%、ICC 69.4%。",
+    "緊急仲裁人聲請：ICC 30 件、SIAC 19 件、HKIAC 9 件、LCIA 7 件。"
+   ],
+   "issues": [
+    "全球仲裁需求的變化，以及各機構的消長。",
+    "快速程序與緊急仲裁人機制的使用情形。"
+   ],
+   "holding": "・作者認為多數機構恢復成長：ICC 2025 年名列其史上最忙的三年，SIAC 為史上第二高，瑞士仲裁中心創新高。\n・爭議金額起伏大：ICC 由 1,020 億美元降至 410 億美元，巴西 CAM-CCBC 則增加約 259%。\n・平均每案金額以 VIAC 約 9,940 萬美元最高，ICC 約 4,590 萬美元次之。\n・快速程序廣泛使用：ICC 169 件；SIAC 收到 130 件聲請，准許 55 件。\n・仲裁人多元化持續進展：ICC 女性仲裁人占 29.6%，高於前一年的 28.6%。",
+   "significance": "作者的結論是，儘管經濟與地緣政治環境不利，國際仲裁的需求依然穩健。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：數字均為作者彙整，未逐一核對各機構原始統計；文中內文與表格就瑞士仲裁中心、VIAC 的快速程序件數及 CIETAC 的涉外案件數有不一致，故未引用。\n以下為本網頁助理補充，非來源內容：CIETAC 一家即占總數過半，且多為中國國內案件，總數的增減不宜直接當成國際仲裁需求的指標。",
+   "tags": [
+    "案件統計",
+    "ICC",
+    "SIAC",
+    "HKIAC",
+    "LCIA",
+    "SCC",
+    "CIETAC",
+    "ICDR",
+    "ICSID",
+    "緊急仲裁人",
+    "快速程序"
+   ],
+   "related": [
+    "2026-12-10-arb-unctad-iia-note-isds-2025"
+   ],
+   "sources": [
+    {
+     "label": "Global Arbitration News 文章原文",
+     "url": "https://www.globalarbitrationnews.com/2026/12/16/arbitration-in-2025-strong-demand-despite-economic-and-geopolitical-challenges/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:03:49+08:00"
+  },
+  {
+   "id": "2026-12-19-arb-kab-hkaw-africa-asia",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-19",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Christopher Awodimila（HKIAC）、Leyou Tameru（Taza Legal）",
+   "title": "香港仲裁週談亞非投資：爭端安排應從融資與交易架構階段開始，並先確認投資協定是否生效",
+   "shortTitle": "亞非投資爭端，要從交易設計時預防",
+   "point": "作者指出中國與非洲多國簽有投資協定，但未必都已生效，須先查證",
+   "titleOriginal": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends",
+   "caseRef": "",
+   "tldr": "亞洲企業到非洲做基礎建設，合作動輒數十年。與談人提醒，爭端怎麼解決要在談融資和契約時就想好，也要先查清楚投資保護協定到底有沒有生效。",
+   "memo": "Christopher Awodimila 與 Leyou Tameru 於 Kluwer Arbitration Blog 撰文，記述 2026 年 10 月 23 日香港仲裁週亞非商務與爭端趨勢座談。與談人指出，非洲國家於契約中日益要求在地成分、環境條款及較平衡之爭端解決條款；大型基礎設施計畫之爭端規劃，應自融資及交易架構階段開始，並於履約期間管理證據。中國雖與多數非洲國家簽有雙邊投資協定，惟並非均已生效，投資人應先查證其效力。作者結論認為，仲裁仍為大型投資之主要機制，爭端預防與程序設計之重要性則將提高。",
+   "context": "與談人 Leyou Tameru 引用非洲進出口銀行資料指出，非洲區域內貿易約占全洲貿易的 15%，出口則逐漸由歐洲轉向中東與亞洲，尤其是中國。\n座談由 Kitty Zheng（匯仲律師事務所）主持，與談人另有 Elodie Dulac（Peter & Kim）及中國土木工程集團（CCECC）的 Zhang Nan。",
+   "facts": [
+    "非洲國家日益要求在當地加工並創造產業價值，反映在契約的在地成分與環境條款。",
+    "中國國有企業的基礎設施計畫，往往伴隨數十年的營運責任。",
+    "全球約三分之一的雙邊投資協定涉及非洲國家。"
+   ],
+   "issues": [
+    "長期基礎設施契約應如何安排爭端預防與解決機制。",
+    "中國與非洲國家間的投資協定是否生效，及其 ISDS 條款範圍。"
+   ],
+   "holding": "・Tameru：貿易方向改變，部分原因是許多非洲國家不再享有美國《非洲成長暨機會法》（AGOA）的優惠。\n・Zhang：CCECC 分四步處理爭端，即契約設計、履約期間的證據管理、跨文化溝通，最後才是仲裁或和解。\n・Dulac：中國較新的投資協定，ISDS 條款範圍較廣；但投資人須先確認協定是否已生效。\n・調解及調解與仲裁併用，對長期合作關係可能更重要，但許多非洲法域的調解制度仍未成熟。",
+   "significance": "作者認為，隨著亞非經貿關係加深，爭端預防與程序設計會愈來愈重要，仲裁仍是大型投資的主要途徑。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，各項主張為與談人意見，統計數字未另行核對。",
+   "tags": [
+    "非洲",
+    "中國",
+    "香港",
+    "HKIAC",
+    "雙邊投資協定",
+    "基礎設施",
+    "爭端預防",
+    "調解",
+    "國營事業"
+   ],
+   "related": [
+    "2026-12-17-arb-klgates-asia-treaty-protection"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 文章原文",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/hong-kong-arbitration-week-2026-anatomy-of-africa-asia-business-and-disputes-trends/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:03:49+08:00"
+  },
   {
    "id": "2026-12-18-arb-kab-downer-hybrid-clause",
    "court": "OTHER",
@@ -886,7 +1217,8 @@
     "案件統計"
    ],
    "related": [
-    "2026-12-10-arb-unctad-iia-note-isds-2025"
+    "2026-12-10-arb-unctad-iia-note-isds-2025",
+    "2026-12-19-arb-kab-hkaw-africa-asia"
    ],
    "sources": [
     {
@@ -15737,7 +16069,8 @@
    ],
    "related": [
     "2026-12-17-arb-gestion-peru-icsid-2026",
-    "2026-12-17-arb-klgates-asia-treaty-protection"
+    "2026-12-17-arb-klgates-asia-treaty-protection",
+    "2026-12-16-arb-baker-mckenzie-2025-statistics"
    ],
    "sources": [
     {
@@ -17138,6 +17471,42 @@
    "caseRef": "OSA(CAD) Nos. 103, 108 of 2026",
    "summary": "印度國營電力公司與中國大陸廠商就 Neyveli 火力電廠排煙脫硫契約之終止及履約保證兌領涉訟，雙方均聲請撤銷 2022 年仲裁判斷。",
    "status": "馬德拉斯高等法院合議庭廢棄撤銷判斷之裁定，兩件撤銷聲請發回獨任法官就實體審理（2026 年 12 月報導）。"
+  },
+  {
+   "id": "horse-tours-v-iraqi-airways",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "美國哥倫比亞特區聯邦地方法院",
+   "name": "Horse Tours 訴伊拉克航空（開羅判斷之執行）",
+   "nameOriginal": "Horse Tours and Travel SAE v. Iraqi Airways Company et al.",
+   "caseRef": "",
+   "summary": "埃及旅行社因與伊拉克航空的總代理銷售契約遭終止，於開羅臨時仲裁獲判約 7.86 億美元，現於美國聲請確認該判斷。",
+   "status": "美國哥倫比亞特區聯邦地方法院審理中；據 2026 年 12 月報導標題，伊拉克已請求法院阻擋該判斷。"
+  },
+  {
+   "id": "petrobras-shareholder-arbitrations",
+   "type": "議題",
+   "court": "AWARD",
+   "field": "commercial",
+   "forum": "B3 市場仲裁庭（CAM）",
+   "name": "Petrobras 小股東資訊揭露求償仲裁",
+   "nameOriginal": "Petrobras minority shareholder arbitrations (CAM-B3)",
+   "caseRef": "",
+   "summary": "Petrobras 小股東以公司資訊揭露不實致投資損失為由，在巴西證交所市場仲裁庭提起多件仲裁。",
+   "status": "公司於 2026 年 12 月 18 日公告取得第三件最終勝訴判斷，據報仍有四件類似仲裁進行中。"
+  },
+  {
+   "id": "indian-oil-v-dti",
+   "type": "案件",
+   "court": "COURT",
+   "field": "commercial",
+   "forum": "美國紐約南區聯邦地方法院",
+   "name": "印度石油訴 DTI Financial（判斷執行）",
+   "nameOriginal": "Indian Oil Corporation Limited v. DTI Financial Inc. d/b/a DGA Energy",
+   "caseRef": "No. 1:26-cv-00024 (S.D.N.Y.)",
+   "summary": "印度石油公司在紐約聲請確認對 DTI Financial 的外國仲裁判斷，公開資料所載金額約 920 萬美元。",
+   "status": "法院於 2026 年 12 月 4 日駁回 DTI 第二次駁回聲請，命其提出答辯，確認判斷之聲請仍待裁決。"
   }
  ]
 }
