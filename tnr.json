@@ -1,13 +1,208 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-19T23:17:42+08:00",
-  "lastRunLocal": "2026-12-19 23:17",
+  "lastRun": "2026-12-20T07:17:41+08:00",
+  "lastRunLocal": "2026-12-20 07:17",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 5 則：中國 1（調查報導 1）、伊朗 1（政府措施 1）、俄羅斯 1（事件 1）、其他 2（巴林、亞塞拜然事件各 1）"
+  "lastRunNote": "新增 3 則：印度 1（司法案件 1）、俄羅斯 1（研究報告 1）、其他 1（泰國處理緬甸流亡者政府措施 1）"
  },
  "items": [
+  {
+   "id": "2026-12-17-tnr-florida-summons-modi-sikh-brother",
+   "court": "IN",
+   "kind": "司法案件",
+   "caseId": "singh-v-modi-florida",
+   "jurisdiction": "美國、印度",
+   "outlet": "Outlook India；NE Now；Madhyamam",
+   "outletCode": "",
+   "date": "2026-12-17",
+   "eventDate": "2026-12-14",
+   "importance": 2,
+   "author": "",
+   "title": "美國佛州聯邦法院對莫迪等人簽發民事傳票：旅美錫克運動者指控印度警方為迫其噤聲而酷刑其兄弟",
+   "shortTitle": "旅美錫克人控莫迪 美法院發傳票",
+   "point": "指印度警方酷刑其在印兄弟以迫其噤聲；傳票未見送達，元首豁免為主要障礙",
+   "titleOriginal": "Why Did US Court Summon PM Modi And Amit Shah?",
+   "caseRef": "",
+   "tldr": "住在美國的錫克運動者 Sukhwinder Singh 告上美國法院，說印度警方抓了他在印度的兄弟並加以虐待，目的是要他在美國閉嘴。法院對印度總理莫迪等三人發出傳票。傳票只是訴訟的第一步，不代表法院認定指控屬實，而且現任政府首長通常享有豁免。",
+   "memo": "依 Outlook India 2026 年 12 月 17 日報導，美國佛羅里達南區聯邦地方法院於同年 12 月 14 日，就美國公民 Sukhwinder Singh 為其本人及其在印度之兄弟所提民事訴訟，對印度總理莫迪、內政部長 Amit Shah 及德里副省長 Taranjit Singh Sandhu 簽發傳票，被告應於受送達後 21 日內答辯。原告主張，印度警方拘禁並酷刑其兄弟，係為報復並壓制其在美國倡議卡利斯坦之言論。相關報導指尚未確認傳票已送達，且現任政府首長豁免為本案主要障礙；所查報導均未載印度政府之回應。",
+   "context": "卡利斯坦運動主張在印度旁遮普建立獨立的錫克國家。依報導，本案由「錫克正義」（Sikhs for Justice, SFJ）支持，印度已將該組織的 Gurpatwant Singh Pannun 列為恐怖分子；Pannun 本人曾是美國境內暗殺未遂案的目標（見本站 Gupta 案）。\n依 NE Now 與 Outlook India，2014 年莫迪訪紐約時也曾遭民事傳票，該案在美國政府主張其享有豁免後，於 2015 年 1 月遭駁回。",
+   "facts": [
+    "原告 Sukhwinder Singh 為歸化美國公民，住在印第安納波利斯；依 NE Now，其兄弟姓名未公開，訴狀稱他仍在印度並受威脅。",
+    "依 NE Now 引述訴狀，其兄弟於 10 月 10 日在德里參加抗議後遭拘禁，遭毆打、被迫維持壓力姿勢、剝奪睡眠，並受到法外處決與羅織恐怖主義罪名的威脅。",
+    "依 Outlook India，訴狀稱警方曾向當事人出示原告的社群媒體貼文及美國卡利斯坦集會照片。",
+    "訴狀以莫迪因 G20 峰會身在邁阿密、可受送達，作為管轄的依據。",
+    "依 Madhyamam 轉述《邁阿密先鋒報》，支持者曾嘗試在莫迪下榻飯店送達，未成功；Outlook India 稱 Pannun 懸賞 2 萬 1,000 美元徵求送達。",
+    "依巴基斯坦《The Nation》12 月 17 日報導，SFJ 稱已於莫迪訪問布魯塞爾期間，將本案文件送交歐洲議會議長 Metsola，並稱持有 12 月 16 日的收件章。"
+   ],
+   "issues": [
+    "現任政府首長在外國法院的豁免，是否及於指揮所屬酷刑的指控？",
+    "以短暫過境期間的送達建立對人管轄，是否成立？",
+    "對在母國親屬施壓以壓制境外言論，境外受害人可否在居住國法院請求賠償？"
+   ],
+   "holding": "・程序：傳票日期為 2026 年 12 月 14 日，受送達後 21 日內須答辯；報導稱是否送達尚不明。\n・請求：依 Madhyamam，請求未載明金額的補償性與懲罰性賠償，並聲請陪審團審判。\n・歸責理論：依 Madhyamam 轉述 Pannun 說法，對莫迪與 Shah 的請求以指揮責任為基礎；同報轉述《邁阿密先鋒報》指出，訴狀與 Pannun 均未提出莫迪親自下令的直接書證。\n・印度政府：所查報導未載對本案的回應。",
+   "significance": "本案把「以母國家屬施壓」的手法帶進居住國的民事法院。後續觀察傳票能否合法送達，以及美國政府是否再次主張豁免。",
+   "editorNote": "本網頁助理 註：以上均為民事訴狀的指控，未經法院認定；簽發傳票屬程序事項，不代表法院已確認管轄或指控有據。各報導對酷刑地點說法不一，部分導言稱在旁遮普，內文則述及德里抗議後遭拘禁。所查報導未載案號與所依據的法律；提起訴訟日期僅一家媒體稱為 12 月 14 日。英文 brother 未說明長幼，故譯為「兄弟」。本次未能取得訴狀或法院卷證。\n以下為本網頁助理補充，非來源內容：爭點與後續觀察為本網頁助理整理。",
+   "tags": [
+    "跨國鎮壓",
+    "印度",
+    "美國",
+    "錫克",
+    "卡利斯坦",
+    "家屬施壓",
+    "酷刑",
+    "民事訴訟",
+    "元首豁免",
+    "莫迪"
+   ],
+   "related": [
+    "2026-11-20-tnr-nikhil-gupta-sentenced-235-months"
+   ],
+   "sources": [
+    {
+     "label": "Outlook India 報導",
+     "url": "https://www.outlookindia.com/international/us-court-summons-pm-modi-amit-shah-over-alleged-torture-of-us-based-sikh-activists-brother",
+     "official": false
+    },
+    {
+     "label": "NE Now 報導",
+     "url": "https://nenow.in/national/us-court-summons-pm-modi-amit-shah-over-alleged-torture-of-sikh-activists-brother.html",
+     "official": false
+    },
+    {
+     "label": "Madhyamam 報導",
+     "url": "https://madhyamamonline.com/amp/india/miami-court-issues-summonses-to-modi-shah-in-sikh-activists-torture-suit-during-g20-visit-1582833",
+     "official": false
+    },
+    {
+     "label": "The Nation（巴基斯坦）報導：文件送交歐洲議會",
+     "url": "https://www.nation.com.pk/17-Dec-2026/sfj-submits-us-court-documents-european-parliament-modi-s-brussels-visit",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:17:41+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-ovd-info-2026-repression-review",
+   "court": "RU",
+   "kind": "研究報告",
+   "caseId": "russia-civil-death-law",
+   "jurisdiction": "",
+   "outlet": "OVD-Info",
+   "outletCode": "",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "OVD-Info 年度回顧：俄羅斯 2026 年以缺席追訴與「流亡者名單」將鎮壓延伸至境外",
+   "shortTitle": "OVD-Info 回顧俄 2026 年境外鎮壓",
+   "point": "流亡者名單累計 61 人；全年 70 個組織遭列極端或恐怖組織，為前一年 3.5 倍",
+   "titleOriginal": "How Repression in Russia Evolved in 2026",
+   "caseRef": "",
+   "tldr": "俄羅斯人權組織 OVD-Info 回顧 2026 年，指出人離開俄羅斯後仍會被追究：當局缺席起訴、罰款，還設了一份「流亡者名單」，讓上榜的人資產被凍結、辦不了領事業務。名單目前有 61 人。OVD-Info 自己今年也被列為「極端主義」組織。",
+   "memo": "依俄羅斯人權監測組織 OVD-Info 2026 年 12 月 18 日發布之年度回顧，俄羅斯當局對已離境之記者、運動者及人權捍衛者，持續以負面身分認定、罰款及缺席刑事追訴施壓，事由包括違反「外國代理人」規定及參與「不受歡迎組織」；司法部並於 2026 年設置名單，對規避行政或刑事責任而身在境外者凍結資產、拒絕領事服務及證件換發，截至該文撰寫時共 61 人。該組織另稱，同年有 70 個組織遭認定為極端或恐怖組織，為前一年之 3.5 倍。",
+   "context": "俄羅斯 2026 年通過俗稱「公民死亡」的法律，司法部自 10 月起公布名單並多次增列（見本站相關則）。\n依 OVD-Info，最高法院 4 月以「極端主義」為由禁止紀念組織（Memorial），當局 6 月 4 日又將 OVD-Info 認定為「極端主義」組織，並稱其為國際紀念組織的分支；OVD-Info 稱該說法不實。",
+   "facts": [
+    "OVD-Info 稱，流亡記者、運動者與人權捍衛者持續遭受負面認定、罰款與缺席刑事追訴。",
+    "名單所列者面臨資產凍結，並被拒絕領事服務與證件換發；撰文時共 61 人。",
+    "OVD-Info 的律師指出，許多移居國外者仍需要領事服務，例如辦理授權書，因此名單對當事人有實際影響。",
+    "該組織稱，遭認定為極端主義組織後，被迫與俄國境內律師中止合作，並停辦部分進行中的案件。"
+   ],
+   "issues": [
+    "以拒發證件與領事服務作為對境外批評者的制裁，是否符合遷徙自由與法律明確性的要求？",
+    "居住國應如何為無法換發護照的流亡者提供替代證件？"
+   ],
+   "holding": "・手段：缺席追訴、罰款、負面身分認定與「流亡者名單」併用。\n・效果：OVD-Info 將名單的限制形容為近似「公民死亡」。\n・數據：名單 61 人；2026 年 70 個組織遭認定為極端或恐怖組織。\n・該文未統計缺席追訴的總件數，也未載俄羅斯當局的回應。",
+   "significance": "回顧把個別案件放回全年脈絡，可與本站逐案紀錄對照。後續觀察名單增列速度，以及法律援助組織遭列管後對缺席案件辯護的影響。",
+   "editorNote": "本網頁助理 註：OVD-Info 本身是上述認定的當事人，立場宜併予斟酌。該文多數篇幅談俄國境內鎮壓，本則僅摘錄涉及境外部分及相關數據。61 人與本站 12 月 11 日所載數字相同，並非新增名單。\n以下為本網頁助理補充，非來源內容：爭點與後續觀察為本網頁助理整理。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "公民死亡",
+    "缺席審判",
+    "資產凍結",
+    "領事服務",
+    "外國代理人",
+    "流亡人士",
+    "年度報告"
+   ],
+   "related": [
+    "2026-12-11-tnr-russia-civic-death-registry-61",
+    "2026-12-17-tnr-russia-shedov-in-absentia"
+   ],
+   "sources": [
+    {
+     "label": "OVD-Info 年度回顧原文",
+     "url": "https://ovd.info/en/2026/12/18/how-repression-russia-evolved-2026",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:17:41+08:00"
+  },
+  {
+   "id": "2026-12-19-tnr-thailand-nsc-kyaw-han-rules",
+   "court": "OTHER",
+   "kind": "政府措施",
+   "caseId": "kyaw-han-thailand-detention",
+   "jurisdiction": "泰國",
+   "outlet": "The Nation（泰國）",
+   "outletCode": "",
+   "date": "2026-12-19",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "Kyaw Han 遭拘留後，泰國國家安全會議檢討在泰緬甸人管理規則，月底將開邊境安全會議",
+   "shortTitle": "泰國安會檢討在泰緬甸人規則",
+   "point": "若開聯盟領導人 Kyaw Han 去留未定；引渡程序可能需時一年以上",
+   "titleOriginal": "Thailand's National Security Council weighs new rules for Myanmar nationals after Kyaw Han's Dec 5 detention",
+   "caseRef": "",
+   "tldr": "緬甸反抗勢力領導人 Kyaw Han 在曼谷機場被扣後，緬甸要人，捷克說已給他庇護、要求放人。泰國國安會現在開始檢討住在泰國的緬甸人該怎麼管，月底會開邊境安全會議，但還沒公布具體做法。",
+   "memo": "依泰國《The Nation》2026 年 12 月 19 日引述 Bangkok Biznews 之報導，泰國國家安全會議於若開聯盟副主席 Kyaw Han 同年 12 月 5 日在曼谷機場遭拘留後，檢討在泰緬甸國民之管理規則，秘書長 Chaipruak Doungprapat 稱「正在考慮各種選項」，建議將提交總理 Anutin Charnvirakul，並預定於 12 月下旬召開西部邊境安全會議。緬甸要求移交其人受審，捷克使館則以其已獲庇護為由請求釋放；泰國國家人權委員會要求於完成風險評估前暫停遣返。",
+   "context": "Kyaw Han 現年 64 歲，為若開軍高層，兼任其政治組織若開聯盟副主席。泰國移民官員在例行查驗時，因緬甸發布的逮捕令將他扣留。\n泰國外長 12 月 7 日表示，緬甸須提出引渡請求由檢察官審查，捷克則須提出其難民身分的證明文件（見本站相關則）。",
+   "facts": [
+    "國安會秘書長稱正在考慮各種選項，具體規則尚未公布。",
+    "報導稱引渡程序可能需時一年以上。",
+    "泰國國家人權委員會要求暫停遣返以待風險評估，若無合法拘留依據則應儘速釋放。",
+    "報導引述 Bangkok Biznews，有 18 個族群組織與泰國的關係可能受本案影響。",
+    "依天主教亞洲新聞聯盟（UCA News）12 月 9 日報導，泰國與緬甸之間沒有引渡條約。"
+   ],
+   "issues": [
+    "泰國《防制酷刑及強迫失蹤法》第 13 條禁止將人送往有酷刑或強迫失蹤之虞的國家，如何適用於本案？",
+    "第三國已給予的庇護，對泰國的引渡或遣返決定有何效力？",
+    "針對特定國籍訂定新管理規則，是否會壓縮流亡異議者的庇護空間？"
+   ],
+   "holding": "・泰國國安會：檢討在泰緬甸人規則，月底開會，內容未定。\n・緬甸：要求移交受審。\n・捷克使館：稱當事人已獲庇護，請求釋放。\n・泰國國家人權委員會：要求暫停遣返並進行風險評估。",
+   "significance": "個案已擴及泰國對境內緬甸流亡者的整體政策。後續觀察月底會議結論，以及緬甸是否正式提出引渡請求。",
+   "editorNote": "本網頁助理 註：本則依單一媒體轉述，新規則尚在研議，未見泰國政府公告。Kyaw Han 為武裝組織高層，緬方以恐怖主義罪嫌通緝，是否屬跨國鎮壓，各方評價可能不同。\n以下為本網頁助理補充，非來源內容：爭點與後續觀察為本網頁助理整理。",
+   "tags": [
+    "跨國鎮壓",
+    "緬甸",
+    "泰國",
+    "捷克",
+    "若開軍",
+    "遣返",
+    "引渡",
+    "不遣返原則",
+    "庇護"
+   ],
+   "related": [
+    "2026-12-07-tnr-thailand-kyaw-han-no-deportation"
+   ],
+   "sources": [
+    {
+     "label": "The Nation（泰國）報導",
+     "url": "https://www.nationthailand.com/news/politics/40074811",
+     "official": false
+    },
+    {
+     "label": "天主教亞洲新聞聯盟（UCA News）報導",
+     "url": "https://www.ucanews.com/news/calls-grow-for-release-of-myanmar-rebel-leader-held-in-thailand/116620",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T07:17:41+08:00"
+  },
   {
    "id": "2026-12-18-tnr-iphr-draft-coe-tnr-convention",
    "court": "MULTI",
@@ -832,7 +1027,8 @@
     "反恐法"
    ],
    "related": [
-    "2026-12-11-tnr-suraj-giri-thailand-detention"
+    "2026-12-11-tnr-suraj-giri-thailand-detention",
+    "2026-12-19-tnr-thailand-nsc-kyaw-han-rules"
    ],
    "sources": [
     {
@@ -9915,7 +10111,8 @@
     "2026-11-16-tnr-nikhil-gupta-sentencing-memo",
     "2026-11-16-tnr-gupta-filing-pakistan-plot",
     "2026-12-10-tnr-groups-urge-carney-confront-modi",
-    "2026-12-11-tnr-modi-canada-visit-nijjar"
+    "2026-12-11-tnr-modi-canada-visit-nijjar",
+    "2026-12-17-tnr-florida-summons-modi-sikh-brother"
    ],
    "sources": [
     {
@@ -12095,7 +12292,8 @@
    ],
    "related": [
     "2026-12-01-tnr-russia-civic-death-registry-46",
-    "2026-12-05-tnr-russia-slepakov-interstate-wanted"
+    "2026-12-05-tnr-russia-slepakov-interstate-wanted",
+    "2026-12-18-tnr-ovd-info-2026-repression-review"
    ],
    "sources": [
     {
@@ -14230,7 +14428,8 @@
    ],
    "related": [
     "2026-12-05-tnr-russia-slepakov-interstate-wanted",
-    "2026-12-17-tnr-russia-yelovsky-in-absentia"
+    "2026-12-17-tnr-russia-yelovsky-in-absentia",
+    "2026-12-18-tnr-ovd-info-2026-repression-review"
    ],
    "sources": [
     {
@@ -14841,7 +15040,7 @@
    "nameOriginal": "Detention of ULA/AA leader Kyaw Han in Thailand",
    "caseRef": "",
    "summary": "已獲捷克庇護的若開聯盟高層 Kyaw Han 2026 年 12 月 5 日在曼谷機場遭泰國依緬甸軍政府反恐逮捕令拘留，緬方要求遣返。",
-   "status": "泰國外長 12 月 7 日表示不會遣返緬甸、將依法審查引渡請求與其捷克證件；捷克使館爭取其獲釋，人仍在泰國拘留中。"
+   "status": "泰國外長 12 月 7 日表示不會遣返緬甸、將依法審查引渡請求與其捷克證件；依 12 月 19 日報導，去留仍未定，泰國國安會正檢討在泰緬甸人管理規則，預定月底開會。"
   },
   {
    "id": "shen-yixin-australia-case",
@@ -14963,6 +15162,17 @@
    "caseRef": "",
    "summary": "歐洲理事會議會大會 2026 年 6 月 25 日以第 2309 號建議請部長委員會優先考慮制定跨國鎮壓國際法律文書，民間團體並提出公約草案。",
    "status": "IPHR 等團體 2026 年 12 月 15 日向成員國提出民間版草案；歐洲理事會尚未見啟動正式起草的公開消息。"
+  },
+  {
+   "id": "singh-v-modi-florida",
+   "type": "案件",
+   "court": "IN",
+   "forum": "美國佛羅里達南區聯邦地方法院",
+   "name": "旅美錫克運動者訴莫迪案（佛州）",
+   "nameOriginal": "Sukhwinder Singh civil suit against Narendra Modi et al. (S.D. Fla.)",
+   "caseRef": "",
+   "summary": "美國公民 Sukhwinder Singh 指控印度警方酷刑其在印度的兄弟，以壓制其在美國的卡利斯坦倡議，對印度總理莫迪等三人提起民事訴訟。",
+   "status": "法院 2026 年 12 月 14 日簽發傳票；是否送達尚不明，被告須於受送達後 21 日內答辯。"
   }
  ]
 }
