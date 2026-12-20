@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-20T07:33:43+08:00",
-  "lastRunLocal": "2026-12-20 07:33",
+  "lastRun": "2026-12-20T23:43:58+08:00",
+  "lastRunLocal": "2026-12-20 23:43",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 6 則：美國 5（司法案件 1、草案諮詢 1、實務評論 2、學術評論 1）、馬來西亞 1（草案諮詢 1）；部分官方頁面本次無法開啟"
+  "lastRunNote": "新增 10 則：美國 4（立法動態 1、草案諮詢 1、實務評論 2）、澳洲 1（執法案件）、西班牙 1（監理指引）、法國 1（立法動態）、南韓 1（政策動態）、巴基斯坦 1（草案諮詢）、俄羅斯 1（法規發布）；多數監理機關首頁本次無法開啟，改以搜尋查核"
  },
  "items": [
   {
@@ -660,7 +660,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-11-05-fin-france-self-custody-reporting-amendment"
+    "2026-11-05-fin-france-self-custody-reporting-amendment",
+    "2026-12-08-fin-france-bill-3590-privacy-coins"
    ],
    "sources": [
     {
@@ -1677,7 +1678,9 @@
     "EIOPA",
     "歐盟"
    ],
-   "related": [],
+   "related": [
+    "2026-12-16-fin-banco-de-espana-redsys-card-guidance"
+   ],
    "sources": [
     {
      "label": "EBA 新聞稿原文",
@@ -5301,7 +5304,9 @@
     "匯兌業",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-15-fin-austrac-cryptolink-registration-cancelled"
+   ],
    "sources": [
     {
      "label": "伊利諾州金融與專業監理廳新聞稿",
@@ -8790,7 +8795,8 @@
    ],
    "related": [
     "2026-11-25-fin-swiss-carf-57-partner-jurisdictions",
-    "2026-12-09-fin-hk-legco-fund-tax-regime-digital-assets"
+    "2026-12-09-fin-hk-legco-fund-tax-regime-digital-assets",
+    "2026-12-16-fin-pakistan-fbr-crs-crypto-draft"
    ],
    "sources": [
     {
@@ -9430,7 +9436,8 @@
    ],
    "related": [
     "2026-11-05-fin-greece-crypto-capital-gains-tax",
-    "2026-12-18-fin-france-2027-budget-drops-stablecoin-tax"
+    "2026-12-18-fin-france-2027-budget-drops-stablecoin-tax",
+    "2026-12-08-fin-france-bill-3590-privacy-coins"
    ],
    "sources": [
     {
@@ -14454,7 +14461,8 @@
     "2026-11-13-fin-house-oversight-prediction-markets-insider-memo",
     "2026-11-20-fin-sdny-remands-ny-v-kalshi",
     "2026-11-20-fin-house-prediction-markets-whistleblower-bill",
-    "2026-11-24-fin-ny-futures-act-event-contracts"
+    "2026-11-24-fin-ny-futures-act-event-contracts",
+    "2026-12-16-fin-no-betting-on-patients-act"
    ],
    "sources": [
     {
@@ -15045,7 +15053,8 @@
    "related": [
     "2026-11-06-fin-bank-of-russia-retail-crypto-access",
     "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
-    "2026-12-01-fin-russia-exchanges-start-crypto-trading"
+    "2026-12-01-fin-russia-exchanges-start-crypto-trading",
+    "2026-12-07-fin-russia-digital-depositary-capital"
    ],
    "sources": [
     {
@@ -16406,7 +16415,8 @@
     "瑞士"
    ],
    "related": [
-    "2026-11-04-fin-hk-legco-passes-carf-bill"
+    "2026-11-04-fin-hk-legco-passes-carf-bill",
+    "2026-12-16-fin-pakistan-fbr-crs-crypto-draft"
    ],
    "sources": [
     {
@@ -17270,7 +17280,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-27-fin-robinhood-arbitration-denied-sports-contracts"
+    "2026-11-27-fin-robinhood-arbitration-denied-sports-contracts",
+    "2026-12-18-fin-duane-morris-crypto-class-actions-2026"
    ],
    "sources": [
     {
@@ -18022,7 +18033,8 @@
    "related": [
     "2026-11-13-fin-bank-of-russia-organised-crypto-trading",
     "2026-11-30-fin-bank-of-russia-unfriendly-nonresident-crypto-ban",
-    "2026-12-17-fin-russia-duma-usdt-vat-exemption"
+    "2026-12-17-fin-russia-duma-usdt-vat-exemption",
+    "2026-12-07-fin-russia-digital-depositary-capital"
    ],
    "sources": [
     {
@@ -20837,7 +20849,9 @@
    "related": [
     "2026-11-05-fin-sec-broker-dealer-crypto-rule-oira",
     "2026-10-01-fin-sec-crypto-custody-proposal",
-    "2026-12-09-fin-sec-selway-trading-markets-agenda"
+    "2026-12-09-fin-sec-selway-trading-markets-agenda",
+    "2026-12-14-fin-sec-recordkeeping-ai-crypto-networks",
+    "2026-12-15-fin-sidley-sec-broker-dealer-crypto"
    ],
    "sources": [
     {
@@ -21053,7 +21067,8 @@
     "南韓"
    ],
    "related": [
-    "2026-12-03-fin-korea-daba-assembly-hearing"
+    "2026-12-03-fin-korea-daba-assembly-hearing",
+    "2026-12-13-fin-korea-fiu-kdac-otc-brokerage"
    ],
    "sources": [
     {
@@ -21183,7 +21198,8 @@
     "2026-12-08-fin-polymarket-us-sues-utah-first-amendment",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
-    "2026-12-17-fin-kalshi-ca4-rehearing-petition"
+    "2026-12-17-fin-kalshi-ca4-rehearing-petition",
+    "2026-12-16-fin-no-betting-on-patients-act"
    ],
    "sources": [
     {
@@ -22944,6 +22960,658 @@
     }
    ],
    "addedAt": "2026-12-15T07:28:27+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-austrac-cryptolink-registration-cancelled",
+   "court": "OTHER",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "澳洲",
+   "outlet": "澳洲交易報告及分析中心（AUSTRAC）",
+   "outletCode": "AUSTRAC",
+   "date": "2026-12-15",
+   "eventDate": "2026-11-12",
+   "importance": 2,
+   "author": "",
+   "title": "澳洲 AUSTRAC 註銷加密 ATM 業者 Cryptolink 之虛擬資產服務商登記，近百台機台不得營運",
+   "shortTitle": "澳洲註銷加密 ATM 商 Cryptolink 登記",
+   "point": "近百台機台停止營運，全澳業者由 10 家減至 3 家",
+   "titleOriginal": "AUSTRAC cancels Cryptolink registration as crypto ATM crackdown continues",
+   "caseRef": "",
+   "tldr": "澳洲洗錢防制主管機關 AUSTRAC 取消加密貨幣 ATM 業者 Cryptolink 的登記，理由是它沒有能力遵守洗錢防制法規。這家公司是澳洲第三大加密 ATM 業者，近百台機器不能再營運，全澳洲只剩三家業者。",
+   "memo": "澳洲交易報告及分析中心（AUSTRAC）於 2026 年 12 月 15 日公布，註銷 Cryptolink Pty Ltd 之虛擬資產服務提供者登記，認其欠缺履行洗錢防制義務所需之營運能力，並對其申報義務之履行有重大疑慮。依媒體報導，註銷決定日期為同年 11 月 12 日；該公司前於 2025 年 10 月提出可強制執行之承諾並繳納 56,340 澳元違規通知金額，2026 年 8 月 9 日起遭暫停登記三個月。",
+   "context": "AUSTRAC 於 2024 年 12 月成立加密資產專案小組，其後拒絕業者 Harro’s Empires 續行登記，並對加密 ATM 現金存提訂定 5,000 澳元上限及強制詐騙警語（依 Crypto News Australia 報導）。\nCryptolink 於 2025 年 10 月因大額現金交易申報逾期，提出可強制執行之承諾並收受違規通知。",
+   "facts": [
+    "Cryptolink 為澳洲第三大加密 ATM 業者，市占約 5.6%，註銷後近 100 台機台不得營運（AUSTRAC）。",
+    "AUSTRAC 執行長 Brendan Thomas 表示，澳洲加密 ATM 業者由 10 家減至 3 家，每年約有 2.75 億元流經加密 ATM。",
+    "依 Crypto News Australia 報導，AUSTRAC 登記處分名冊所載決定日期為 2026 年 11 月 12 日，12 月 15 日對外公布。",
+    "依同一報導，違規通知金額 56,340 澳元，涉及 1 萬澳元以上現金交易之門檻交易報告逾期；繳納不構成承認責任。",
+    "依同一報導，該公司其後仍未提交門檻交易報告，亦未回覆資料要求，故自 2026 年 8 月 9 日起遭暫停登記三個月，96 台機台下線。"
+   ],
+   "issues": [
+    "主管機關得否以「欠缺營運能力」作為註銷登記之獨立事由，其審查標準為何？",
+    "加密 ATM 之現金交易風險，應以登記、交易上限抑或全面禁止處理？"
+   ],
+   "holding": "・處分：註銷 Cryptolink 之虛擬資產服務提供者登記，其加密 ATM 不得營運。\n・理由：欠缺遵循洗錢防制義務所需之營運能力，且申報義務之履行有重大疑慮。\n・前階段措施：違規通知、可強制執行之承諾、暫停登記，最終註銷（依報導）。",
+   "significance": "本案呈現 AUSTRAC 由違規通知、承諾、暫停登記到註銷之漸進執法路徑，並以登記制直接縮減高風險通路。後續應留意該公司是否尋求救濟，以及其餘三家業者之監理措施。",
+   "editorNote": "本網頁助理 註：AUSTRAC 新聞稿頁面未顯示日期，公布日及決定日期係依媒體報導；新聞稿所載 2.75 億元未標明幣別。新聞稿未引述具體法條。",
+   "tags": [
+    "加密資產",
+    "加密 ATM",
+    "洗錢防制",
+    "虛擬資產服務商",
+    "登記註銷",
+    "AUSTRAC",
+    "澳洲"
+   ],
+   "related": [
+    "2026-10-08-fin-coinme-multistate-settlement"
+   ],
+   "sources": [
+    {
+     "label": "AUSTRAC 新聞稿原文",
+     "url": "https://www.austrac.gov.au/news-and-media/media-release/austrac-cancels-cryptolink-registration-crypto-atm-crackdown-continues",
+     "official": true
+    },
+    {
+     "label": "Crypto News Australia 報導",
+     "url": "https://cryptonews.com.au/news/australias-crypto-atm-crackdown-leaves-just-three-operators-135854/",
+     "official": false
+    },
+    {
+     "label": "SpendNode 報導",
+     "url": "https://www.spendnode.io/blog/australia-cancels-cryptolink-registration-blocking-nearly-100-atms/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-no-betting-on-patients-act",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "美國眾議員 Ocasio-Cortez 辦公室",
+   "outletCode": "US-HOUSE",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 1,
+   "author": "",
+   "title": "美國跨黨派議員提出《No Betting on Patients Act》，禁止預測市場就臨床試驗結果及 FDA 核准決定開設合約",
+   "shortTitle": "美議員提案禁止預測市場押注臨床試驗",
+   "point": "改循食品藥物法列為禁止行為，違者適用禁制令與刑事責任",
+   "titleOriginal": "Ocasio-Cortez and Moore Introduce Legislation to Ban Prediction Market Bets on Clinical Trials",
+   "caseRef": "",
+   "tldr": "Kalshi 等預測市場開放大家押注新藥試驗會不會成功。兩黨議員認為這可能影響試驗本身，提案把這類下注合約列為違反食品藥物法的行為。法案剛提出，還沒有經過表決。",
+   "memo": "美國眾議員 Ocasio-Cortez 與 Moore 於 2026 年 12 月 16 日提出《No Betting on Patients Act》，擬修正《聯邦食品、藥物及化粧品法》，將就臨床試驗結果、藥品核准及其他 FDA 監理措施買賣或上架預測市場合約列為禁止行為，適用該法既有之禁制令及刑事責任規定。依報導，參議院由 Alsobrooks 與 Justice 提出對應法案，並定於公布後 30 日施行；兩院均尚未表決。",
+   "context": "依報導，Kalshi 於 2026 年 7 月推出醫學研究相關合約試辦計畫，首批 13 檔，並稱僅限已完成收案之後期試驗，且禁止試驗人員、FDA 職員等參與交易。\n參議院已於 11 月 19 日通過 DEATH BETS Act；CFTC 於 12 月 4 日通過事件合約公共利益認定最終規則。",
+   "facts": [
+    "提案人為民主黨 Alexandria Ocasio-Cortez（紐約州）及共和黨 Riley Moore（西維吉尼亞州）。",
+    "新聞稿指適用對象包括 Kalshi、Polymarket 等預測市場，買、賣及上架均列為禁止行為。",
+    "依 Law Commentary 報導，範圍涵蓋藥品、生物製劑及醫療器材之臨床試驗時程或結果、FDA 核准、緊急使用授權及部分聯邦諮詢委員會行動。",
+    "依 Medical Daily 報導，新一屆國會將於 2027 年 1 月就任，本屆未通過即須重新提案。"
+   ],
+   "issues": [
+    "國會得否繞過《商品交易法》，以食品藥物法限制 CFTC 註冊平台之合約？",
+    "臨床試驗合約是否影響受試者留存及試驗執行者行為，而足以作為禁止之正當理由？",
+    "禁止特定標的與 CFTC 依第 40.11 條所為之公共利益認定，二者如何分工？"
+   ],
+   "holding": "・將買賣或上架臨床試驗結果、藥品核准及其他 FDA 監理措施之下注合約，列為《聯邦食品、藥物及化粧品法》之禁止行為。\n・違反者適用該法既有之禁制令救濟及刑事責任。\n・適用對象包括於 CFTC 註冊之平台（依報導）。\n・公布後 30 日施行（依報導）。",
+   "significance": "本案採取不修正《商品交易法》之立法途徑，若成為範例，其他部門法亦可能以相同方式排除特定事件合約。本屆會期將屆，應觀察 2027 年新國會是否重新提案。",
+   "editorNote": "本網頁助理 註：新聞稿未載法案編號；法案全文 PDF 未開啟，參議院對應法案、施行日及詳細範圍係依媒體報導。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "臨床試驗",
+    "FDA",
+    "國會",
+    "Kalshi",
+    "Polymarket",
+    "美國"
+   ],
+   "related": [
+    "2026-11-20-fin-senate-passes-death-bets-act",
+    "2026-12-09-fin-cftc-prediction-rule-federal-register"
+   ],
+   "sources": [
+    {
+     "label": "Ocasio-Cortez 眾議員新聞稿原文",
+     "url": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-moore-introduce-legislation-ban-prediction-market-bets",
+     "official": true
+    },
+    {
+     "label": "Law Commentary 分析",
+     "url": "https://www.lawcommentary.com/articles/aoc-kalshi-polymarket-ban-drug-trial-betting-bill",
+     "official": false
+    },
+    {
+     "label": "Medical Daily 報導",
+     "url": "https://www.medicaldaily.com/no-betting-patients-act-clinical-trial-fda-bets-482560",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-banco-de-espana-redsys-card-guidance",
+   "court": "OTHER",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "西班牙",
+   "outlet": "西班牙央行（Banco de España）",
+   "outletCode": "BDE",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-16",
+   "importance": 2,
+   "author": "",
+   "title": "西班牙央行就支付處理商 Redsys 資安事件發布指引，要求發卡機構評估風險、通知持卡人並視情形停卡換卡",
+   "shortTitle": "西班牙央行就 Redsys 資安事件發指引",
+   "point": "未偵測到盜刷不足以排除風險，不通知客戶須有書面評估",
+   "titleOriginal": "Orientaciones del Banco de España para la protección de la clientela ante ciberincidentes",
+   "caseRef": "presbe2026-120",
+   "tldr": "西班牙主要的刷卡處理公司 Redsys 遭駭，卡片資料可能外洩。西班牙央行要求發卡銀行查清哪些卡受影響、主動告知有風險的客戶，必要時停卡或免費換卡，並保留紀錄供央行查核。",
+   "memo": "西班牙央行於 2026 年 12 月 16 日就 Redsys 資安事件及支付卡資料可能外洩，對發卡機構發布客戶保護指引（presbe2026-120），期待其識別受影響卡片並評估盜用風險；涉及重大財務風險者應優先個別通知，未偵測到盜用尚不足以排除風險，決定不通知者須有客觀之書面評估；並應依風險評估預防性停卡或換卡。該指引不影響 DORA 第 19 條第 3 項及 GDPR 第 34 條之法定義務。",
+   "context": "依 Infobae 報導，Redsys 為西班牙主要支付處理平台，攻擊發生於 2026 年 11 月 30 日，約 50 萬張卡片資料外洩。\n歐盟《數位營運韌性法》（DORA）第 18 條及第 19 條分別規範資通訊事件之分類與通報。",
+   "facts": [
+    "指引對象為發卡機構，依所識別之風險程度適用，且不預斷事件性質、範圍或可能之違規。",
+    "重大事件應依 DORA 第 19 條第 1 項通報主管機關；屬重要信用機構者，由國家主管機關立即轉報歐洲央行。",
+    "央行得要求提供已通知持卡人數、換卡數、偵測之詐欺及申訴件數等資料。",
+    "依 Infobae 報導，BBVA 對出現可疑活動之卡片停卡，Kutxabank 更換所有可能受影響卡片，CaixaBank 及 Santander 因未偵測到盜刷而未停卡，但已加強監控。"
+   ],
+   "issues": [
+    "第三方支付處理商發生事件時，發卡機構對客戶之通知義務於何時成立？",
+    "未發現實際盜用時，得否不通知客戶？",
+    "DORA 之事件通報與 GDPR 之個資侵害通知如何併行？"
+   ],
+   "holding": "・風險評估：識別受影響卡片、持卡人及外洩資料，依 DORA 第 18 條分類並留存紀錄。\n・通知：外洩可能造成重大財務風險者應優先個別通知；事件屬重大且符合 DORA 第 19 條第 3 項要件者，必須通知受影響客戶；不通知須以客觀之書面評估為據。\n・通知方式：採足以確保送達之管道，說明清楚，避免附連結或可能助長冒名之指示。\n・停卡換卡：有重大盜用風險者應評估預防性停卡或更換；提供簡便免費之換卡申請屬良好實務。\n・監控與申訴：強化可疑交易監控，並確實適用未授權交易之責任及退款制度，不得將防詐負擔不當轉嫁客戶。\n・紀錄：保存事件經過、通知與否之理由及措施成效，供央行查核。",
+   "significance": "本指引將 DORA 之事件管理要求具體化為發卡機構對客戶之行為標準，對集中仰賴單一支付處理商之市場具參考價值。後續應留意央行是否就事件展開監理調查或裁罰。",
+   "editorNote": "本網頁助理 註：Infobae 所載外洩卡數為媒體報導，西班牙央行文件未載明數量。",
+   "tags": [
+    "支付服務",
+    "資訊安全",
+    "DORA",
+    "個人資料保護",
+    "消費者保護",
+    "委外風險",
+    "西班牙央行",
+    "西班牙",
+    "歐盟"
+   ],
+   "related": [
+    "2026-12-16-fin-esas-dora-ctpp-second-designation"
+   ],
+   "sources": [
+    {
+     "label": "西班牙央行指引全文（PDF）",
+     "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-120.pdf",
+     "official": true
+    },
+    {
+     "label": "西班牙央行新聞頁面",
+     "url": "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/orientaciones-del-banco-de-espana-para-la-proteccion-de-la-clientela-ante-ciberincidentes-.html",
+     "official": true
+    },
+    {
+     "label": "Infobae 報導",
+     "url": "https://www.infobae.com/espana/2026/12/16/el-banco-de-espana-pide-a-los-bancos-bloquear-o-sustituir-las-tarjetas-expuestas-en-el-ciberataque-a-redsys-si-hay-riesgo-de-fraude/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-pakistan-fbr-crs-crypto-draft",
+   "court": "OTHER",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "巴基斯坦",
+   "outlet": "Pakistan Observer",
+   "outletCode": "PO",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-15",
+   "importance": 1,
+   "author": "",
+   "title": "巴基斯坦聯邦稅務局預告修正《2002 年所得稅規則》，將加密資產、電子貨幣及 CBDC 納入 CRS 稅務資訊申報",
+   "shortTitle": "巴基斯坦擬將加密資產納入稅務申報",
+   "point": "草案徵求意見 7 日，僅為資訊申報，未另課新稅",
+   "titleOriginal": "FBR proposes bringing cryptocurrencies, digital money under tax reporting rules",
+   "caseRef": "S.R.O. 2375(I)/2026",
+   "tldr": "巴基斯坦稅務局提出草案，要求持有或經手加密資產、電子貨幣和央行數位貨幣的機構，把外國稅務居民客戶的資料報給稅務機關，以配合國際資訊交換標準。這只是申報規定，不是新的加密貨幣稅。",
+   "memo": "依 Pakistan Observer 2026 年 12 月 16 日報導，巴基斯坦聯邦稅務局（FBR）於 12 月 15 日發布 S.R.O. 2375(I)/2026 草案，擬修正《2002 年所得稅規則》，將特定加密資產、電子貨幣產品及央行數位貨幣納入共同申報準則（CRS）之金融帳戶資訊申報，並依《2001 年所得稅條例》第 237 條第 3 項徵求意見七日。草案就 90 日平均餘額不逾 1 萬美元之電子貨幣帳戶定有排除規定，未另課新稅。",
+   "context": "依 Dawn 報導，草案係接續《2026 年虛擬資產法》、巴基斯坦虛擬資產監理局（PVARA）之設立，以及央行允許銀行服務持照虛擬資產業者之政策調整。\nOECD 修正後之 CRS 將電子貨幣產品及 CBDC 納入申報範圍，並與加密資產申報框架（CARF）銜接。",
+   "facts": [
+    "代客戶持有特定電子貨幣產品或 CBDC 之實體，將列為存款機構。",
+    "前三年（或較短之存續期間）總收入至少 50% 來自相關加密資產交易或管理者，視為主要從事該業務，列為投資實體。",
+    "申報內容包括帳戶持有人姓名、地址、稅務居民國、稅籍編號、出生日期及地點，並涵蓋具控制權之人。",
+    "新納入之申報機構須就至多五個先前申報期間補行申報（依 Dawn 報導）。",
+    "已依 CARF 申報之總收益，原則上毋庸再依 CRS 重複申報（依 Daily Capital 報導）。"
+   ],
+   "issues": [
+    "虛擬資產業者於正式執照制度完備前即負申報義務，如何認定適用主體？",
+    "CRS 與 CARF 併行時，如何避免重複申報？"
+   ],
+   "holding": "・擴大申報標的：特定加密資產、電子貨幣產品及 CBDC。\n・擴大申報主體：代客持有電子貨幣或 CBDC 之機構，以及主要從事加密資產交易或管理之投資實體。\n・排除：任何連續 90 日彙總日終餘額移動平均不逾 1 萬美元之電子貨幣帳戶。\n・過渡：先前申報期間之補報，以及控制權人資料無法以電子方式檢索時之暫時寬免。\n・未另就加密資產持有或交易課徵新稅。",
+   "significance": "巴基斯坦於虛擬資產監理架構成形之際同步建立跨國稅務透明規範，業者應併行檢視執照與申報義務。後續應觀察意見期屆滿後之定案內容及施行期間。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理之草案，尚未定案；FBR 公告原文未能取得，內容未經官方文件核對。背景所述 OECD 修正 CRS 之範圍，為本網頁助理補充。",
+   "tags": [
+    "加密資產",
+    "稅制",
+    "CRS",
+    "CARF",
+    "CBDC",
+    "電子貨幣",
+    "虛擬資產服務商",
+    "巴基斯坦"
+   ],
+   "related": [
+    "2026-11-25-fin-swiss-carf-57-partner-jurisdictions",
+    "2026-11-04-fin-hk-legco-passes-carf-bill"
+   ],
+   "sources": [
+    {
+     "label": "Pakistan Observer 報導",
+     "url": "https://pakobserver.net/fbr-proposes-bringing-cryptocurrencies-digital-money-under-tax-reporting-rules/",
+     "official": false
+    },
+    {
+     "label": "Daily Capital 報導",
+     "url": "https://dailycapital.pk/news/fbr-crypto-assets-digital-money-tax-reporting-sro-2375-december-16/",
+     "official": false
+    },
+    {
+     "label": "Dawn 分析",
+     "url": "https://www.dawn.com/news/2051808/situationer-crypto-before-clarity-what-new-fbr-move-means",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-13-fin-korea-fiu-kdac-otc-brokerage",
+   "court": "KR",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "南韓",
+   "outlet": "Digital Asset（디지털애셋）",
+   "outletCode": "DA",
+   "date": "2026-12-13",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "南韓金融情報分析院受理 KDAC 變更申報，首度准許託管業者經營加密資產場外交易仲介",
+   "shortTitle": "南韓首准託管業者經營加密場外仲介",
+   "point": "KDAC 不得為交易當事人；未申報經營最重處 5 年徒刑",
+   "titleOriginal": "금융위, 가상자산 OTC 첫 허용...KDAC 변경신고 수리",
+   "caseRef": "",
+   "tldr": "南韓主管機關同意加密資產託管公司 KDAC 增加場外交易仲介服務，替託管客戶媒合買賣，但公司和員工不能自己下場交易。主管機關也提醒，用通訊軟體或網路留言板媒合買賣的人，如果實際上是在經營業務，一樣要先申報。",
+   "memo": "依 Digital Asset 及韓國經濟 TV 2026 年 12 月 13 日報導，南韓金融委員會所屬金融情報分析院（FIU）經 12 月 8 日申報審查委員會審議，受理託管業者 KDAC 增列加密資產交換仲介業務之變更申報，服務型態為場外交易櫃檯及交易布告欄，KDAC 及其職員不得為所仲介交易之當事人。依《特定金融交易資訊法》，未申報經營者最重處五年有期徒刑或五千萬韓元罰金，違反變更申報義務者最重處三年有期徒刑或三千萬韓元罰金。",
+   "context": "KDAC（韓國數位資產託管）於 2021 年 12 月完成加密資產保管管理業者申報，2026 年 7 月 15 日提出變更申報。\n《數位資產基本法》尚在國會審議，現行加密資產業者仍以《特定金融交易資訊法》之申報制度規範。",
+   "facts": [
+    "依 Digital Asset 報導標題，此為主管機關首度准許加密資產場外交易業務。",
+    "場外交易櫃檯由 KDAC 尋找並連結交易對手；交易布告欄則由客戶登載資產種類及數量，由他人承諾。",
+    "對轉介其他業者之交易或共享委託資訊設有限制。",
+    "審查項目包括資訊安全管理體系（ISMS）認證、客戶確認、交易監測、Travel Rule 等洗錢防制體系及客戶資產分離。"
+   ],
+   "issues": [
+    "以通訊軟體或網路布告欄媒合交易，於何種程度構成須申報之「營業」？",
+    "託管業者兼營仲介之利益衝突如何控管？"
+   ],
+   "holding": "・受理 KDAC 於託管業務外增列交換仲介業務。\n・KDAC 及其職員不得為所仲介交易之當事人。\n・實質經營仲介業務者，不論使用通訊軟體或線上布告欄，均須事前申報。\n・既有業者增列業務前，須先完成變更申報。",
+   "significance": "本次受理為機構投資人之大額場外交易開啟合規管道，亦劃出非正式場外媒合之刑事風險界線。後續應觀察其他託管業者是否跟進，以及《數位資產基本法》之業別規定。",
+   "editorNote": "本網頁助理 註：金融委員會新聞稿本次未能開啟，內容依媒體報導整理。Digital Asset 內文載決定日為 12 月 14 日，晚於其 12 月 13 日發布日，與韓國經濟 TV 所載 12 月 8 日審查委員會、13 日公布不符，本則採後者。",
+   "tags": [
+    "虛擬資產",
+    "虛擬資產保管",
+    "場外交易",
+    "虛擬資產服務商",
+    "洗錢防制",
+    "金融委員會",
+    "KDAC",
+    "南韓"
+   ],
+   "related": [
+    "2026-12-09-fin-korea-daba-not-tabled-subcommittee"
+   ],
+   "sources": [
+    {
+     "label": "Digital Asset 報導（韓文）",
+     "url": "https://www.digitalasset.works/news/articleView.html?idxno=44941",
+     "official": false
+    },
+    {
+     "label": "韓國經濟 TV 報導（韓文）",
+     "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110147",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-08-fin-france-bill-3590-privacy-coins",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "法國",
+   "outlet": "法國國民議會",
+   "outletCode": "AN-FR",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "importance": 2,
+   "author": "",
+   "title": "法國 26 名議員提出第 3590 號法案，擬處罰使用匿名功能加密資產與混幣技術，並要求申報自行保管錢包",
+   "shortTitle": "法國議員提案入罪化隱私幣與混幣",
+   "point": "最重處 5 年徒刑、37.5 萬歐元罰金，現待財政委員會審查",
+   "titleOriginal": "Proposition de loi visant à réguler le secteur des crypto-actifs",
+   "caseRef": "Proposition de loi n° 3590（XVIIe législature）",
+   "tldr": "法國 26 名國會議員提案，只要用具匿名功能的加密貨幣或混幣技術交易就可能坐牢，不以證明資金來自犯罪為要件。法案也要求申報超過 5 萬歐元的自管錢包，並對換成穩定幣的獲利課稅。法案目前只是提出，尚未審查。",
+   "memo": "法國國民議會議員 Sansu 等 26 人於 2026 年 12 月 8 日提出第 3590 號法案，擬增訂《刑法典》第 324-1-2 條，對使用內建匿名功能之加密資產或以任何帳戶、技術隱匿加密資產交易者，處五年有期徒刑及 37.5 萬歐元罰金；另修正《一般稅法典》第 1649 bis C 條，要求申報年度內任一時點總值逾 5 萬歐元之自行保管錢包，並取消轉換為電子貨幣代幣之免稅待遇。該案已交付財政委員會，尚未審議。",
+   "context": "法國《刑法典》第 324-1-1 條現行對使用匿名化工具之加密資產交易設有洗錢推定。歐盟《洗錢防制規則》（Regulation (EU) 2024/1624）則規範業者之客戶審查。\n政府版 2027 年預算已剔除穩定幣兌換課稅及自行保管錢包申報，本案為另行提出之議員提案。",
+   "facts": [
+    "提案人為 Nicolas Sansu，另有 25 名議員連署。",
+    "第 1 條：自行保管錢包於年度內任一時點總值逾 5 萬歐元者須申報；加密資產服務業者須申報帳戶之開立與關閉，並由稅務機關彙整登錄。",
+    "第 2 條：洗錢推定改以交易平台是否執行歐盟規則第 20 條至第 26 條之身分查核為準，並增訂獨立罪名。",
+    "第 3 條：轉換為電子貨幣代幣（含穩定幣）者，不再適用交換免稅規定。",
+    "法案未設施行日或過渡條款，第 1 條細節授權行政命令訂定。"
+   ],
+   "issues": [
+    "不以犯罪所得為要件處罰匿名技術之使用，是否符合比例原則及隱私權保障？",
+    "「隱匿」加密資產交易之技術範圍是否足夠明確，得否涵蓋一般隱私保護工具？",
+    "自行保管錢包之申報義務如何執行？"
+   ],
+   "holding": "・增訂《刑法典》第 324-1-2 條：使用內建匿名功能之加密資產，或使用匿名化、隱匿交易之帳戶或技術者，處五年有期徒刑及 37.5 萬歐元罰金。\n・修正《海關法典》第 L. 513-15 條及《刑法典》第 324-1-1 條：洗錢推定適用於未執行歐盟身分查核之平台交易。\n・修正《一般稅法典》：自行保管錢包申報門檻 5 萬歐元；業者申報帳戶開立及關閉；轉換為電子貨幣代幣列為課稅事件。",
+   "significance": "本案將洗錢防制由業者義務延伸至使用者刑事責任，若通過，將遠較歐盟現行對業者之要求嚴格。惟其為議員提案，相近之稅務措施近期已於預算程序遭剔除，後續視財政委員會是否排入議程。",
+   "editorNote": "本網頁助理 註：「不以證明犯罪所得為要件」係依條文結構及媒體解讀。本案稅務部分曾於本站 2026 年 12 月 18 日預算案條目提及，本則就法案全文補列。",
+   "tags": [
+    "加密資產",
+    "隱私幣",
+    "混幣",
+    "洗錢防制",
+    "自行保管",
+    "穩定幣",
+    "稅制",
+    "法國"
+   ],
+   "related": [
+    "2026-12-18-fin-france-2027-budget-drops-stablecoin-tax",
+    "2026-11-05-fin-france-self-custody-reporting-amendment"
+   ],
+   "sources": [
+    {
+     "label": "第 3590 號法案全文（法國國民議會）",
+     "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3590.html",
+     "official": true
+    },
+    {
+     "label": "Decrypt 報導（Yahoo Finance 轉載）",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/french-lawmakers-propose-five-jail-155652354.html",
+     "official": false
+    },
+    {
+     "label": "TFTC 報導",
+     "url": "https://www.tftc.io/france-bill-3590-privacy-coin-mixer-criminalization",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-14-fin-sec-recordkeeping-ai-crypto-networks",
+   "court": "SEC",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "WilmerHale",
+   "outletCode": "WH",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-10",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 提案修正投資顧問紀錄保存規則並設非核准通訊安全港，納入 AI 互動紀錄及加密網路「衍生紀錄」",
+   "shortTitle": "SEC 擬修紀錄保存規則納入 AI 與鏈上資料",
+   "point": "AI 代理間通訊須留存，意見至 2027 年 2 月 12 日",
+   "titleOriginal": "Off-Channel, Off the Hook? SEC Proposes Safe Harbor, Narrows Adviser Recordkeeping Requirements and Weighs In on AI",
+   "caseRef": "Release Nos. 34-107098；IA-7044；91 FR 82466",
+   "tldr": "美國證管會提出草案，讓投資顧問和券商在做好內控時，不會只因員工用未核准的通訊軟體談公事就受罰。草案也說明哪些 AI 對話要留存，並允許用區塊鏈上的資料產出法定紀錄。",
+   "memo": "美國證券交易委員會（SEC）於 2026 年 12 月 10 日提案修正《投資顧問法》紀錄保存規則，並就非核准管道通訊設附條件安全港，適用於投資顧問、券商等註冊機構（Release Nos. 34-107098、IA-7044；91 FR 82466）。依 WilmerHale 分析，草案允許由既有電子系統彙整產出「衍生紀錄」，並承認加密網路得為資料來源；AI 代理間之通訊及與客戶之聊天機器人對話則應留存。意見徵詢至 2027 年 2 月 12 日。",
+   "context": "SEC 近年就非核准通訊管道之紀錄缺失，與多家機構達成和解，民事罰款合計逾 20 億美元（依 WilmerHale）。\n投資顧問之紀錄保存義務規定於《投資顧問法》第 204-2 條規則。",
+   "facts": [
+    "草案於 2026 年 12 月 14 日刊登聯邦公報；最終規則刊登後設一年遵循期。",
+    "安全港條件包括：書面政策程序與年度訓練、年度檢視、及時改正缺失，以及保存相關紀錄；是否採用由業者自行決定。",
+    "僅提供予參與者之口頭溝通自動逐字稿或摘要，擬排除於留存義務之外。",
+    "依 Sidley 說明，摘要如置於共用資料夾或於分送前經修改，仍可能構成應留存之書面通訊。"
+   ],
+   "issues": [
+    "鏈上資料是否足以作為法定紀錄，鏈下資訊應如何補充及驗證？",
+    "AI 代理間之通訊，於何種範圍構成應留存之投資建議或交易紀錄？",
+    "安全港是否足以取代逐案執法？"
+   ],
+   "holding": "・安全港：具備合理設計之政策程序、訓練、年度檢視及改正機制者，得主張附條件安全港。\n・衍生紀錄：得以既有電子系統資料產出紀錄，惟須依請求及時以可讀格式提供；承認加密網路得為資料來源，但可能須以鏈下資料補充（依 WilmerHale）。\n・AI 查詢：受監督人員對 AI 工具之研究查詢，性質近於搜尋引擎查詢；輸出經傳送或發布後成為紀錄。\n・AI 對外互動：與客戶就投資建議之聊天機器人對話應留存。\n・AI 代理：例如一代理產生建議、另一代理執行交易，其間通訊屬應留存之紀錄。",
+   "significance": "本案為 SEC 於規則層次處理 AI 代理通訊及鏈上紀錄之重要提案，採用 AI 工具或投資代幣化資產之顧問應評估紀錄架構，並考慮於 2027 年 2 月 12 日前提出意見。",
+   "editorNote": "本網頁助理 註：SEC 提案全文及聯邦公報頁面本次未能開啟，內容依 WilmerHale 及 Sidley 之律所說明整理；加密網路部分僅見於 WilmerHale 之說明。",
+   "tags": [
+    "人工智慧",
+    "代理型 AI",
+    "紀錄保存",
+    "投資顧問",
+    "加密資產",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-08-fin-sec-broker-dealer-crypto-proposal"
+   ],
+   "sources": [
+    {
+     "label": "聯邦公報提案頁面",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+     "official": true
+    },
+    {
+     "label": "WilmerHale 分析",
+     "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261214-off-channel-off-the-hook-sec-proposes-safe-harbor-narrows-adviser-recordkeeping-requirements-and-weighs-in-on-ai",
+     "official": false
+    },
+    {
+     "label": "Sidley 分析",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/sec-proposes-off-channel-communications-safe-harbor",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-07-fin-russia-digital-depositary-capital",
+   "court": "OTHER",
+   "kind": "法規發布",
+   "caseId": "ru-crypto-market-regime",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Kommersant（生意人報）",
+   "outletCode": "KOM",
+   "date": "2026-12-07",
+   "eventDate": "2026-12-12",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯央行訂定數位存管機構資本規則，最低資本依業務分為 5,000 萬、1 億及 2.5 億盧布",
+   "shortTitle": "俄央行訂數位存管機構最低資本",
+   "point": "12 月 12 日起適用，加密貨幣不得計入自有資本",
+   "titleOriginal": "Банк России установил требования к капиталу цифровых депозитариев",
+   "caseRef": "俄羅斯央行指令第 7442-U 號（2026 年 9 月 11 日）",
+   "tldr": "俄羅斯替保管加密貨幣等數位資產的「數位存管機構」訂出最低資本，依業務分三級。公司自己持有的加密貨幣不能算進資本，只有符合評等要求的債券、存款等資產才算。",
+   "memo": "依 Kommersant 2026 年 12 月 7 日及 Mos.news 12 月 2 日報導，俄羅斯央行就數位存管機構及電子平台營運者之自有資本訂定指令，自 2026 年 12 月 12 日起適用，最低資本為 5,000 萬盧布，涉及外國系統或控制位址者為 1 億盧布，結算型存管機構為 2.5 億盧布。加密貨幣、外國數位工具及遭制裁凍結之資產不得計入；存款及公司債等須具兩家以上機構 BBB+ 以上國內評等。",
+   "context": "俄羅斯於 2026 年通過加密資產立法，並自 12 月 1 日起由交易所開辦交易；數位存管機構負責客戶數位資產之保管與登錄。\n依 cryptoregulations.net 整理，央行另以第 892-P 號規章訂定數位存管機構之資訊系統、帳戶類型及作業要求，12 月 10 日登記、14 日公布、12 月 25 日生效。",
+   "facts": [
+    "指令於 2026 年 11 月 30 日經司法部登記，正式公布後 10 日生效（依 Mos.news）。",
+    "信用機構不適用本指令。",
+    "自有資本按月底計算；因評等變動致資產不合格者有二個月調整期，主管機關提高評等門檻者有六個月（依 Kommersant）。",
+    "以名義帳戶結算之數位資產發行系統營運者，於 2027 年 3 月 1 日前通知央行者，得暫適用舊規定至該日（依 Mos.news）。",
+    "第 892-P 號規章之帳號編碼調整期限為 2027 年 9 月 1 日（依 cryptoregulations.net）。"
+   ],
+   "issues": [
+    "排除自有加密資產計入資本，是否足以隔離存管機構之市場風險？",
+    "涉外位址控制及外國保管帳戶之制裁風險如何處理？"
+   ],
+   "holding": "・最低資本：結算型 2.5 億盧布；提供識別位址存取、於其控制位址移轉資產或於外國保管機構開戶者 1 億盧布；其餘 5,000 萬盧布。\n・合格資產：存款、公司債及表彰金錢債權之數位權利，須具至少兩家機構 BBB+ 以上國內評等；股票須列於交易所第一或第二級上市名單。\n・不得計入：加密貨幣、外國數位工具、結構型及次順位債券、遭制裁凍結資產。",
+   "significance": "資本與作業規則相繼施行後，俄羅斯加密資產保管環節之監理架構趨於完整，並與其限制不友好國家非居民之措施併行，涉俄業者應留意歐美制裁風險。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理；俄羅斯央行第 2634 期公報目錄可見第 7442-U 號指令，第 892-P 號規章原文未能取得，僅有次級來源。",
+   "tags": [
+    "加密資產",
+    "保管",
+    "資本要求",
+    "數位存管機構",
+    "俄羅斯央行",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-12-01-fin-russia-exchanges-start-crypto-trading",
+    "2026-11-13-fin-bank-of-russia-organised-crypto-trading"
+   ],
+   "sources": [
+    {
+     "label": "俄羅斯央行公報第 45 期（俄文 PDF）",
+     "url": "https://www.cbr.ru/Queries/XsltBlock/File/131643/-1/2634",
+     "official": true
+    },
+    {
+     "label": "Kommersant 報導（俄文）",
+     "url": "https://www.kommersant.ru/doc/9164691",
+     "official": false
+    },
+    {
+     "label": "Mos.news 報導（俄文）",
+     "url": "https://mos.news/news/ekonomika_i_biznes/bank-rossii-ustanovil-tri-poroga-kapitala-dlya-tsifrovyh-depozitariev/",
+     "official": false
+    },
+    {
+     "label": "cryptoregulations.net 彙整",
+     "url": "https://cryptoregulations.net/news",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-sidley-sec-broker-dealer-crypto",
+   "court": "SEC",
+   "kind": "實務評論",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "Sidley Austin",
+   "outletCode": "SIDLEY",
+   "date": "2026-12-15",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Sidley Austin LLP",
+   "title": "Sidley 評析 SEC 券商加密資產財務責任規則草案：統一商法典第 8 編模式未能填補 SIPA 保障缺口",
+   "shortTitle": "Sidley 析 SEC 券商加密保管草案",
+   "point": "第 8 編模式未補 SIPA 保障缺口，保證金貸款處理仍不明",
+   "titleOriginal": "SEC Proposes Framework for Broker-Dealers to Custody and Trade Securities, Tokenized Securities, and Crypto Assets Under One Roof",
+   "caseRef": "Exchange Act Release No. 34-107081",
+   "tldr": "美國證管會打算讓券商在同一家公司保管股票、代幣化證券和加密貨幣。Sidley 律師事務所指出，加密貨幣客戶在券商倒閉時仍沒有一般證券投資人的法定保障，而且能不能拿加密貨幣做保證金交易也還不清楚。",
+   "memo": "Sidley Austin 於 2026 年 12 月 15 日發表評析，指 SEC 同月 8 日所提券商財務責任規則草案（Release No. 34-107081）以客戶書面同意適用統一商法典第 8 編金融資產之方式保護非證券加密資產，惟未解決《證券投資人保護法》（SIPA）不予保障之缺口，資產短缺時客戶僅得按比例受償；非證券加密資產之保證金貸款處理及智慧合約持有是否構成控制，亦未明確。意見期為刊登聯邦公報後 60 日。",
+   "context": "SEC 於 2026 年 12 月 8 日提案修正 Rule 15c3-1、15c3-3 並新增 Rule 15c3-6 及 15c3-6a（見本站條目）。SEC 另於 10 月就投資顧問及基金之加密資產保管提出草案。",
+   "facts": [
+    "依該文，最低淨資本分為 25 萬、10 萬、5 萬及 5,000 美元四級，承作非證券加密資產客戶帳戶者為 25 萬美元。",
+    "「易於變現」之現貨商品須符合三項條件：於三個以上受監理現貨場所交易、近 30 日每日交易量中位數至少 1,000 萬美元、平均市值至少 50 億美元；符合者扣減 20%，否則 100%。",
+    "集中度加計：單一部位逾暫定淨資本 10%，或合計逾 50%。",
+    "發行人或結算機構代幣化之證券，適用與原證券相同之扣減；第三方代幣化者須逐案證明流動性相當。",
+    "該文引述 SEC 經濟分析，指保管業務可能集中於少數業者。"
+   ],
+   "issues": [
+    "第 8 編金融資產模式於券商破產程序中是否足以保障客戶？",
+    "透過智慧合約持有資產是否符合「持有或控制」要件？",
+    "非證券加密資產得否於一般保證金帳戶取得貸款價值？"
+   ],
+   "holding": "・客戶保護：書面約定適用第 8 編不等同 SIPA 保障；依統一商法典第 8-503(b) 條，客戶就短缺部分按比例分擔。\n・持有或控制：以私鑰控制得構成持有，並賦予客戶請求交付之權利；智慧合約持有之定位仍未解決。\n・保證金：作者認為非證券加密資產依 Regulation T 無貸款價值，與一般保證金帳戶不合，可能僅得置於非目的性帳戶並衍生淨資本負擔。\n・與 10 月草案之差異：本案「銀行」定義較狹，未如投資顧問保管草案納入州信託公司途徑；自行保管則列為主要方式之一。\n・代幣化證券雖適用相同扣減，得否依 Regulation T 或 FINRA Rule 4210 融資，草案未說明。",
+   "significance": "本文整理之未決問題可作為業者提出意見之基礎，尤其破產保護、保證金及州信託公司資格。依本站既有紀錄，意見徵詢至 2027 年 2 月 16 日。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。\n本網頁助理 註：該文頁面未列作者姓名，且末段註釋僅取得摘要；以上分析均取自可閱讀之本文。",
+   "tags": [
+    "加密資產",
+    "代幣化證券",
+    "券商",
+    "保管",
+    "淨資本",
+    "SIPA",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-08-fin-sec-broker-dealer-crypto-proposal"
+   ],
+   "sources": [
+    {
+     "label": "SEC 提案全文（Release No. 34-107081，PDF）",
+     "url": "https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf",
+     "official": true
+    },
+    {
+     "label": "Sidley 分析",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/sec-proposes-framework-for-broker-dealers-to-custody-and-trade-securities-tokenized-securities",
+     "official": false
+    },
+    {
+     "label": "Sullivan & Worcester 分析",
+     "url": "https://www.sullivanlaw.com/viewpoints/sec-proposes-new-financial-responsibility-rules-for-broker-dealers-handling-crypto-assets-and-tokenized-securities",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-duane-morris-crypto-class-actions-2026",
+   "court": "US",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "Duane Morris",
+   "outletCode": "DM",
+   "date": "2026-12-18",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Justin R. Donoho（Duane Morris）",
+   "title": "Duane Morris 回顧 2026 年美國加密資產集體訴訟：交易所撮合交易非法定賣方，迷因幣證券定性分歧",
+   "shortTitle": "律師回顧 2026 年美國加密集體訴訟",
+   "point": "交易所僅撮合者非法定賣方，以自有庫存成交者則負責",
+   "titleOriginal": "Key Crypto Class Action Trends and Rulings 2026",
+   "caseRef": "",
+   "tldr": "這篇文章整理 2026 年美國法院對加密貨幣集體訴訟的重要判決。重點之一是：交易所用自己的庫存賣幣給客戶，可能要負賣方責任；如果只是幫買賣雙方配對，就不用。至於迷因幣算不算證券，各法院看法不同。",
+   "memo": "Duane Morris 律師 Donoho 於 2026 年 12 月 18 日撰文回顧當年度美國加密資產集體訴訟，指紐約南區聯邦地院於 Underwood v. Coinbase 案（2026 年 7 月 30 日）認定，交易所以自有庫存履行訂單時得為《證券法》第 12(a)(1) 條之法定賣方，單純撮合則否；各法院就迷因幣是否為投資契約及集體認證之結論分歧。作者預期 2027 年相關重要裁判及新案將持續增加。",
+   "context": "美國《證券法》第 12(a)(1) 條就違反註冊義務之證券銷售，賦予買受人對法定賣方之請求權，原告毋庸證明詐欺，故為加密資產集體訴訟常見請求基礎。",
+   "facts": [
+    "和解：FTX 多區訴訟 6,600 萬美元（佛州南區，5 月 22 日）、SafeMoon 1,200 萬美元（猶他區，6 月 22 日）。",
+    "集體認證：Tether & Bitfinex 案獲准但設有限制（紐約南區，3 月 6 日）；NVIDIA 案獲准（加州北區，3 月 25 日）；Smith v. Shahidi 案遭駁回（加州中區，3 月 9 日）。",
+    "第九巡迴於 Ripple 案（1 月 27 日）認請求已逾除斥期間。",
+    "作者指已有逾 30 州制定加密 ATM 消費者保護法；印第安納、明尼蘇達及佛蒙特三州於 2026 年立法全面禁止。"
+   ],
+   "issues": [
+    "交易所於何種交易結構下構成《證券法》之法定賣方？",
+    "迷因幣是否符合 Howey 標準之投資契約？",
+    "軟體開發者對第三人之犯罪行為是否負責？"
+   ],
+   "holding": "・法定賣方：Underwood v. Coinbase 區分庫存交易與撮合交易；Ocampo v. Stiftung（加州上訴法院）認造市商取得所有權並承擔風險時，開發者非法定賣方。\n・證券定性：Azad v. Jenner 駁回迷因幣訴訟，De Ford v. Koutoulas 則認迷因幣屬投資契約，結論分歧。\n・開發者責任：Risley v. Universal Navigation 以第三人犯罪行為為由駁回；Celsius 案則允許對 DeFi 開發者之過失請求續行。\n・作者歸納增長原因為流通代幣增加、監理機關執法趨緩，以及 AI 與加密資產匯流。",
+   "significance": "於聯邦監理機關執法趨緩之際，民事集體訴訟成為加密資產責任界線之主要形成場域。交易所以自有庫存或撮合成交之商業設計，直接影響其責任風險。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。\n本網頁助理 註：各裁判內容均依該文整理，未逐案核對原判決；該文原載 The Legal Intelligencer。",
+   "tags": [
+    "加密資產",
+    "集體訴訟",
+    "證券定性",
+    "法定賣方",
+    "迷因幣",
+    "DeFi",
+    "Coinbase",
+    "美國"
+   ],
+   "related": [
+    "2026-11-28-fin-gemini-sdny-sports-contracts-class-action"
+   ],
+   "sources": [
+    {
+     "label": "Duane Morris 分析",
+     "url": "https://www.duanemorris.com/articles/key_crypto_class_action_trends_rulings_2026_1226.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:43:58+08:00"
   }
  ],
  "agenda": [
@@ -24116,6 +24784,36 @@
    "url": "https://www.bnm.gov.my/news/discussion-paper-on-regulatory-approach-to-malaysian-ringgit-denominated-stablecoins/",
    "relatedId": "2026-12-01-fin-bnm-ringgit-stablecoin-discussion-paper",
    "caseId": ""
+  },
+  {
+   "id": "2027-02-12-sec-recordkeeping-comments",
+   "date": "2027-02-12",
+   "court": "SEC",
+   "title": "SEC 紀錄保存規則與非核准通訊安全港草案意見徵詢截止",
+   "note": "美國時間；含 AI 互動紀錄及鏈上衍生紀錄",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+   "relatedId": "2026-12-14-fin-sec-recordkeeping-ai-crypto-networks",
+   "caseId": ""
+  },
+  {
+   "id": "2026-12-22-other-pakistan-crs-crypto-comments",
+   "date": "2026-12-22",
+   "court": "OTHER",
+   "title": "巴基斯坦加密資產納入 CRS 申報草案意見徵詢截止（推算）",
+   "note": "依 12 月 15 日發布、徵求意見 7 日推算，實際期限以官方公告為準",
+   "url": "https://pakobserver.net/fbr-proposes-bringing-cryptocurrencies-digital-money-under-tax-reporting-rules/",
+   "relatedId": "2026-12-16-fin-pakistan-fbr-crs-crypto-draft",
+   "caseId": ""
+  },
+  {
+   "id": "2026-12-25-other-russia-digital-depositary-892p",
+   "date": "2026-12-25",
+   "court": "OTHER",
+   "title": "俄羅斯央行數位存管機構作業規章（第 892-P 號）生效",
+   "note": "依次級來源，官方文件未能核對",
+   "url": "https://cryptoregulations.net/news",
+   "relatedId": "2026-12-07-fin-russia-digital-depositary-capital",
+   "caseId": "ru-crypto-market-regime"
   }
  ],
  "cases": [
@@ -24260,7 +24958,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。依報導，Kalshi 12 月 18 日宣布與五個原住民族部落合組預測市場聯盟。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。依報導，Kalshi 12 月 18 日宣布與五個原住民族部落合組預測市場聯盟。眾議員 Ocasio-Cortez 與 Moore 12 月 16 日另提案禁止臨床試驗及 FDA 核准相關合約，尚未表決。"
   },
   {
    "id": "kr-tokenised-securities",
@@ -24392,7 +25090,7 @@
    "nameOriginal": "Russia crypto-asset trading and tax regime",
    "caseRef": "",
    "summary": "俄羅斯於 2026 年開放受監理之加密資產交易，並由央行及國會陸續訂定投資人限制、交易所規則與課稅規定。",
-   "status": "交易所已於 2026 年 12 月 1 日開辦交易；國家杜馬 12 月 17 日依報導三讀通過 USDT 等交易免增值稅，待聯邦委員會通過及總統簽署。"
+   "status": "交易所已於 2026 年 12 月 1 日開辦交易；國家杜馬 12 月 17 日依報導三讀通過 USDT 等交易免增值稅，待聯邦委員會通過及總統簽署。數位存管機構最低資本規則依報導自 12 月 12 日起適用，作業規章（第 892-P 號）依報導 12 月 25 日生效。"
   },
   {
    "id": "vn-crypto-asset-pilot",
