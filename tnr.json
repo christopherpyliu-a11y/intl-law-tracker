@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-20T07:17:41+08:00",
-  "lastRunLocal": "2026-12-20 07:17",
+  "lastRun": "2026-12-20T23:17:48+08:00",
+  "lastRunLocal": "2026-12-20 23:17",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：印度 1（司法案件 1）、俄羅斯 1（研究報告 1）、其他 1（泰國處理緬甸流亡者政府措施 1）"
+  "lastRunNote": "新增 1 則：其他 1（巴林異議者訴國際刑警組織司法案件 1，補登 10 月動態）"
  },
  "items": [
   {
@@ -13502,7 +13502,8 @@
    ],
    "related": [
     "2026-12-15-tnr-bahrain-salman-lebanon-extradition",
-    "2026-12-18-tnr-lebanon-salman-extradition-move"
+    "2026-12-18-tnr-lebanon-salman-extradition-move",
+    "2026-10-13-tnr-jaafar-v-interpol-lyon"
    ],
    "sources": [
     {
@@ -14571,6 +14572,78 @@
     }
    ],
    "addedAt": "2026-12-19T23:17:42+08:00"
+  },
+  {
+   "id": "2026-10-13-tnr-jaafar-v-interpol-lyon",
+   "court": "OTHER",
+   "kind": "司法案件",
+   "caseId": "jaafar-v-interpol-lyon",
+   "jurisdiction": "法國、塞爾維亞",
+   "outlet": "巴林人權與民主研究所（BIRD）",
+   "outletCode": "BIRD",
+   "date": "2026-10-13",
+   "eventDate": "2026-10-13",
+   "importance": 2,
+   "author": "",
+   "title": "遭塞爾維亞引渡的巴林異議人士 Ahmed Jaafar 在法國里昂控告國際刑警組織，主張紅色通緝造成其被捕與引渡；法院 10 月 13 日審理豁免爭議",
+   "shortTitle": "巴林異議者就紅色通緝告國際刑警",
+   "point": "里昂法院已審理豁免爭點，據稱 12 月 31 日宣示；歐洲人權法院曾認定塞爾維亞違約",
+   "titleOriginal": "Bahraini Dissident Extradited On Interpol Red Notice Sues The Organisation For Damages In Lyon",
+   "caseRef": "",
+   "tldr": "巴林異議人士 Ahmed Jaafar 因巴林聲請的紅色通緝在塞爾維亞被捕，並被送回巴林服無期徒刑。他現在到國際刑警組織總部所在的法國里昂提告求償。國際刑警組織主張自己享有豁免，法院要先決定這件案子能不能告。",
+   "memo": "依巴林人權與民主研究所（BIRD）2026 年 10 月 13 日新聞稿，巴林異議人士 Ahmed Jaafar Mohamed Ali 向法國里昂司法法院對國際刑警組織提起民事損害賠償訴訟，主張該組織應巴林請求發布紅色通緝構成過失，致其於 2021 年 11 月 3 日在貝爾格勒被捕，並於 2022 年 1 月 24 日遭塞爾維亞引渡至巴林；國際刑警組織主張訴訟豁免。法院於 2026 年 10 月 13 日就豁免之先決問題開庭，據稱訂於同年 12 月 31 日宣示裁判。",
+   "context": "Jaafar 為巴林政治反對人士，曾參與 2011 年抗爭後離境，2021 年 11 月赴塞爾維亞尋求庇護。巴林據以聲請通緝的是缺席審判所作的恐怖主義相關有罪判決，刑度為無期徒刑；BIRD 稱該等指控係捏造。\n歐洲人權法院 2022 年 1 月 21 日曾作成暫時措施，要求塞爾維亞暫勿引渡，塞爾維亞仍於三日後執行。該院 2025 年 3 月 25 日於 Ali v. Serbia 案（第 4662/22 號）認定塞爾維亞未充分審查酷刑風險，違反《歐洲人權公約》第 3 條；依律師 Roger Sahota 的評析，另認定違反第 34 條。該判決的對象是塞爾維亞，並非國際刑警組織。",
+   "facts": [
+    "依 BIRD，原告自 2022 年起關押於巴林 Jau 監獄，由律師 Alexandra Prassoloff 代理，請求賠償因紅色通緝、逮捕、引渡及拘禁所受的焦慮與痛苦；新聞稿未載求償金額。",
+    "塞爾維亞法院 2022 年 1 月 18 日認定符合引渡要件，同月 24 日以包機將其送往巴林。",
+    "BIRD 引述巴林通訊社 2022 年 1 月 29 日說法，稱該次移交是在國際刑警組織協助下完成。",
+    "依 Middle East Eye 2026 年 9 月 29 日報導，歐洲人權法院命塞爾維亞賠償 9,800 歐元，款項已提存於國內法院，原告律師稱因其在押而難以領取。",
+    "BIRD 稱，歐洲理事會部長委員會 2026 年 9 月 15 日要求塞爾維亞向巴林取得相關資訊。",
+    "原告指稱在獄中遭毆打、拒絕醫療及單獨監禁；此為其本人與親屬之陳述，未經獨立查證。"
+   ],
+   "issues": [
+    "國際刑警組織依總部協定享有的豁免，是否及於發布紅色通緝所生的損害賠償請求？",
+    "若無其他可求償的途徑，承認豁免是否侵害《歐洲人權公約》第 6 條所保障的近用法院權？",
+    "紅色通緝與後續逮捕、引渡及監禁之間，因果關係應如何認定？",
+    "對缺席審判且有酷刑疑慮的請求國通緝，國際刑警組織負有何種審查義務？"
+   ],
+   "holding": "・原告主張：國際刑警組織應巴林請求發布紅色通緝有過失，直接導致其被捕、引渡及在巴林遭受酷刑。\n・國際刑警組織：主張訴訟豁免；依 Sahota 評析，其詳細答辯並未公開。\n・程序：里昂司法法院 2026 年 10 月 13 日僅就豁免的先決問題開庭，尚未審理實體責任。\n・律師評析：總部協定第 5 條賦予豁免，第 24 條第 1 項雖設仲裁途徑，但 2016 年議定書排除資訊系統資料處理（含紅色通緝）爭議；此類爭議由檔案控制委員會（CCF）處理，而 CCF 可命刪除資料，不能判給賠償。\n・所見資料未載巴林政府對本訴訟的回應。",
+   "significance": "本案涉及紅色通緝的受害人能否直接向國際刑警組織求償，豁免裁判結果將影響其他被以紅色通緝追捕的流亡者。若法院承認豁免，受害人可能僅餘向 CCF 申請刪除資料或對執行引渡的國家究責。後續觀察 12 月 31 日的裁判及是否上訴。",
+   "editorNote": "本網頁助理 註：本則為補登，因裁判日期將至而收錄；裁判日期 12 月 31 日出自 BIRD，未見法院公告。原告主張主要經由 BIRD 轉述，律師評析出自英國 Berkeley Square Solicitors 合夥人 Roger J. Sahota。",
+   "tags": [
+    "跨國鎮壓",
+    "巴林",
+    "法國",
+    "塞爾維亞",
+    "異議人士",
+    "紅色通緝",
+    "國際刑警組織",
+    "引渡",
+    "缺席審判",
+    "不遣返原則",
+    "歐洲人權公約"
+   ],
+   "related": [
+    "2026-12-16-tnr-interpol-denies-salman-red-notice"
+   ],
+   "sources": [
+    {
+     "label": "巴林人權與民主研究所（BIRD）聲明",
+     "url": "https://birdbh.org/2026/10/bahraini-dissident-extradited-on-interpol-red-notice-sues-the-organisation-for-damages-in-lyon/",
+     "official": false
+    },
+    {
+     "label": "Berkeley Square Solicitors 律師評析",
+     "url": "https://www.bsblaw.co.uk/blog/can-interpol-be-sued-ahmed-jaafar-red-notice",
+     "official": false
+    },
+    {
+     "label": "Middle East Eye 報導（塞爾維亞執行歐洲人權法院判決）",
+     "url": "https://www.middleeasteye.net/news/council-of-europe-serbia-implement-judgement-bahrain-political-prisoner",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-20T23:17:48+08:00"
   }
  ],
  "agenda": [
@@ -14763,6 +14836,16 @@
    "url": "https://www.cna.com.tw/news/asoc/202612180330.aspx",
    "relatedId": "2026-12-18-tnr-bajiong-surveillance-guilty-pleas",
    "caseId": "bajiong-minnan-wolf-surveillance"
+  },
+  {
+   "id": "2026-12-31-other-jaafar-interpol-immunity",
+   "date": "2026-12-31",
+   "court": "OTHER",
+   "title": "巴林異議者 Ahmed Jaafar 訴國際刑警組織案豁免爭議裁判（法國里昂司法法院）",
+   "note": "里昂；日期依 BIRD 新聞稿，未見法院公告，可能變動。",
+   "url": "",
+   "relatedId": "2026-10-13-tnr-jaafar-v-interpol-lyon",
+   "caseId": "jaafar-v-interpol-lyon"
   }
  ],
  "archives": [],
@@ -15173,6 +15256,17 @@
    "caseRef": "",
    "summary": "美國公民 Sukhwinder Singh 指控印度警方酷刑其在印度的兄弟，以壓制其在美國的卡利斯坦倡議，對印度總理莫迪等三人提起民事訴訟。",
    "status": "法院 2026 年 12 月 14 日簽發傳票；是否送達尚不明，被告須於受送達後 21 日內答辯。"
+  },
+  {
+   "id": "jaafar-v-interpol-lyon",
+   "type": "案件",
+   "court": "OTHER",
+   "forum": "法國里昂司法法院（Tribunal judiciaire de Lyon）",
+   "name": "巴林異議者 Ahmed Jaafar 訴國際刑警組織案",
+   "nameOriginal": "Ahmed Jaafar Mohamed Ali v. INTERPOL (Tribunal judiciaire de Lyon)",
+   "caseRef": "",
+   "summary": "巴林異議人士 Ahmed Jaafar 因巴林聲請的紅色通緝在塞爾維亞被捕並遭引渡，於法國對國際刑警組織請求損害賠償；該組織主張訴訟豁免。",
+   "status": "里昂司法法院 2026 年 10 月 13 日就豁免之先決問題開庭，據 BIRD 稱訂於 12 月 31 日宣示裁判，實體責任尚未審理。"
   }
  ]
 }
