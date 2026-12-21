@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T23:14:47+08:00",
-  "lastRunLocal": "2026-12-21 23:14",
+  "lastRun": "2026-12-22T07:15:17+08:00",
+  "lastRunLocal": "2026-12-22 07:15",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：伊朗 2（司法案件 1、事件 1）、厄利垂亞 1（司法案件 1）、白俄羅斯 1（事件 1）"
+  "lastRunNote": "新增 1 則：中國 1（事件 1）"
  },
  "items": [
   {
@@ -566,7 +566,8 @@
    "related": [
     "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
     "2026-12-10-tnr-fh-g20-miami-tnr",
-    "2026-12-18-tnr-bureau-miami-attack-fujian-associations"
+    "2026-12-18-tnr-bureau-miami-attack-fujian-associations",
+    "2026-12-21-tnr-g20-cdp-relatives-police-visits"
    ],
    "sources": [
     {
@@ -12777,7 +12778,8 @@
    "related": [
     "2026-12-10-tnr-fh-g20-miami-tnr",
     "2026-12-17-tnr-miami-sonam-phuntsok-assault",
-    "2026-12-18-tnr-bureau-miami-attack-fujian-associations"
+    "2026-12-18-tnr-bureau-miami-attack-fujian-associations",
+    "2026-12-21-tnr-g20-cdp-relatives-police-visits"
    ],
    "sources": [
     {
@@ -14794,7 +14796,8 @@
    ],
    "related": [
     "2026-12-17-tnr-miami-sonam-phuntsok-assault",
-    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed"
+    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
+    "2026-12-21-tnr-g20-cdp-relatives-police-visits"
    ],
    "sources": [
     {
@@ -14881,6 +14884,70 @@
     }
    ],
    "addedAt": "2026-12-20T23:17:48+08:00"
+  },
+  {
+   "id": "2026-12-21-tnr-g20-cdp-relatives-police-visits",
+   "court": "CN",
+   "kind": "事件",
+   "caseId": "miami-g20-protester-attacks",
+   "jurisdiction": "美國",
+   "outlet": "自由亞洲電台（RFA）",
+   "outletCode": "RFA",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-13",
+   "importance": 1,
+   "author": "",
+   "title": "自由亞洲電台：中國民主黨成員稱邁阿密 G20 抗議後，數名參與者在中國的親屬遭警方來電或登門",
+   "shortTitle": "G20 抗議者稱中國親屬遭警方找上",
+   "point": "成員稱三、四名參與者家屬 12 月 13 日接警方電話或家訪；RFA 未能獨立證實",
+   "titleOriginal": "At G20, two seconds of protest reflect a Chinese dissident’s decades-long struggle",
+   "caseRef": "",
+   "tldr": "自由亞洲電台報導，一名住在洛杉磯的中國民主黨成員說，他們在邁阿密 G20 峰會期間抗議習近平後，有三、四名參與者在中國的家人當天就接到警方電話或被警察上門。他懷疑對方用臉部辨識比對抗議畫面，但這些說法尚未獲獨立證實。",
+   "memo": "依自由亞洲電台 2026 年 12 月 21 日報導，旅居美國洛杉磯之中國民主黨成員姜曉明稱，該黨成員於 2026 年 12 月 13 日在邁阿密 G20 峰會指定抗議區示威後，同日即有三至四名參與者在中國之親屬接獲警方電話或遭登門拜訪；其並指現場有「領事館安全人員」拍攝參與者，懷疑當局以臉部辨識比對影像。該報導表示上述指控未能獲獨立證實，報導未載中國政府回應。",
+   "context": "習近平於 2026 年 12 月中旬赴美國邁阿密出席 G20 峰會，期間西藏、維吾爾、法輪功及中國民主運動團體在場外抗議，西藏抗議者並指稱遭親中共人士毆打（見本案其他各則）。\n中國民主黨成立於 1998 年，成員在中國多遭判刑；受訪者稱成員在中國所受刑期合計逾千年。\n以海外異議者在中國之家屬為施壓對象，是人權團體與各國政府歸納之跨國鎮壓常見手法之一。\n自由亞洲電台藏語部同日另報導，西藏倡議者認為 G20 期間的攻擊凸顯中國的跨境影響力，並呼籲各國集體施壓。",
+   "facts": [
+    "受訪者姜曉明原為長春電信工程公司負責人，約五年前為子女教育移居美國，現於洛杉磯開車維生。",
+    "12 月 13 日，數十名中國民主黨成員於邁阿密政府劃定之「第一修正案區」抗議，人數少於支持習近平之人群，未見到車隊。",
+    "12 月 14 日晚間，該黨成員與西藏、維吾爾及法輪功示威者會合，在據信載有習近平之車隊經過時抗議約兩秒；影像無法確認習近平在車上。",
+    "姜曉明稱，12 月 13 日當天即有三、四名參與者在中國的親屬接到警方電話或遭家訪。",
+    "姜曉明稱現場有「領事館安全人員」拍攝抗議者，並懷疑當局以臉部辨識比對抗議影像。",
+    "自由亞洲電台表示上述家屬遭聯繫及拍攝等說法無法獨立證實；報導未載中國政府或美國官方回應。"
+   ],
+   "issues": [
+    "在美國境內和平集會之參與者，其在中國之親屬遭警方聯繫，是否構成以家屬施壓之跨國鎮壓，以及美國可採取之回應。",
+    "外國領館人員於地主國公開集會現場拍攝本國異議者，是否逾越外交及領事職務範圍。"
+   ],
+   "holding": "・中國民主黨成員姜曉明稱，12 月 13 日邁阿密抗議後，三至四名參與者在中國之家屬當日即遭警方來電或家訪。\n・其稱現場有自稱或被認為是「領事館安全人員」者拍攝參與者，懷疑以臉部辨識辨認身分。\n・自由亞洲電台註明相關說法未能獨立證實。\n・報導未見中國政府、美國執法機關回應或任何調查。",
+   "significance": "若屬實，顯示中國可能在海外抗議發生當日即透過國內警力向家屬施壓，與 G20 期間西藏抗議者遭襲指控併同，構成同一場合的多種跨國鎮壓手法；可留意美國國會或執法機關是否就邁阿密事件展開調查。",
+   "editorNote": "本網頁助理 註：本則僅有自由亞洲電台單一來源，家屬遭警方聯繫之事屬受訪者指稱，尚無其他來源或官方證實。eventDate 採受訪者所稱家屬遭聯繫之 12 月 13 日。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "美國",
+    "G20",
+    "中國民主黨",
+    "家屬施壓",
+    "臉部辨識",
+    "抗議者"
+   ],
+   "related": [
+    "2026-12-17-tnr-miami-sonam-phuntsok-assault",
+    "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
+    "2026-12-18-tnr-bureau-miami-attack-fujian-associations"
+   ],
+   "sources": [
+    {
+     "label": "自由亞洲電台報導原文",
+     "url": "https://www.rfa.org/english/china/2026/12/21/china-dissidents-g20-protest/",
+     "official": false
+    },
+    {
+     "label": "自由亞洲電台藏語部報導（G20 期間攻擊西藏抗議者）",
+     "url": "https://www.rfa.org/english/tibet/2026/12/21/tibet-g20-transnational-repression-concerns/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:15:17+08:00"
   }
  ],
  "agenda": [
@@ -15480,7 +15547,7 @@
    "nameOriginal": "Attacks on Tibetan and Uyghur protesters during the G20 Summit in Miami",
    "caseRef": "",
    "summary": "2026 年 12 月 13 日至 16 日習近平赴美國邁阿密出席 G20 峰會期間，西藏與維吾爾抗議者指稱遭親中共人士騷擾與毆打。",
-   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；The Bureau 12 月 18 日稱比對照片後發現一人與紐約福建僑團有關，未經官方證實；迄未見有人被捕的報導。"
+   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；The Bureau 12 月 18 日稱比對照片後發現一人與紐約福建僑團有關，未經官方證實；迄未見有人被捕的報導；自由亞洲電台 12 月 21 日報導中國民主黨成員指稱，抗議參與者在中國的親屬遭警方聯繫，未經證實。"
   },
   {
    "id": "council-of-europe-tnr-convention",
