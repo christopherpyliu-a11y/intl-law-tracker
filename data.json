@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T22:56:38+08:00",
-  "lastRunLocal": "2026-12-21 22:56",
+  "lastRun": "2026-12-22T06:56:44+08:00",
+  "lastRunLocal": "2026-12-22 06:56",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：ICC 1（本次各法院官網及兩部落格網頁均無法讀取，僅以搜尋檢查；歐洲人權法院 12 月 17 日 Çay 訴土耳其、Cammarata 等訴義大利案仍待補查）"
+  "lastRunNote": "本次未發現新動態（各法院官網及兩部落格網頁仍無法讀取，僅以搜尋檢查）"
  },
  "items": [
   {
@@ -16103,16 +16103,6 @@
    "relatedId": "2026-10-07-icj-carnegie-wateler-prize"
   },
   {
-   "id": "2026-10-22-other-sakharov-decision",
-   "date": "2026-10-22",
-   "court": "OTHER",
-   "title": "歐洲議會決定 2026 年沙卡洛夫獎得主（ICC 入圍）",
-   "note": "主席團會議決定；12 月 16 日史特拉斯堡頒獎",
-   "url": "https://www.europarl.europa.eu/sakharovprize/en/home",
-   "relatedId": "2026-10-22-other-sakharov-icc-awarded",
-   "caseId": "us-sanctions-icc"
-  },
-  {
    "id": "2026-11-09-acthpr-83rd-session",
    "date": "2026-11-09",
    "court": "ACtHPR",
@@ -16139,15 +16129,6 @@
    "url": "https://www.itlos.org/fileadmin/itlos/documents/press_releases_english/PR_402_EN.pdf",
    "relatedId": "2026-10-20-itlos-argentina-uk-hearing",
    "caseId": "argentina-v-uk-sea-lion"
-  },
-  {
-   "id": "2026-10-22-ecthr-judgments",
-   "date": "2026-10-22",
-   "court": "ECtHR",
-   "title": "歐洲人權法院宣示 72 件判決及裁定（含 Berlusconi 訴義大利案）",
-   "note": "附新聞稿案件：Berlusconi v. Italy（第 6、7、13 條，Mediaset 逃稅定罪）、Poghosyan v. Armenia、Puşcaşu and Others v. Romania、Casali v. San Marino、B.K. v. Switzerland。",
-   "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-8665279-12356522&filename=Forthcoming+judgments+and+decisions+20-22.10.2026.pdf",
-   "relatedId": ""
   },
   {
    "id": "2026-11-02-icc-duterte-status-conference",
