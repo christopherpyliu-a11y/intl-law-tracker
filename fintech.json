@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T23:28:08+08:00",
-  "lastRunLocal": "2026-12-21 23:28",
+  "lastRun": "2026-12-22T07:28:29+08:00",
+  "lastRunLocal": "2026-12-22 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：亞太與其他 2（政策動態 2）"
+  "lastRunNote": "新增 3 則：美國 2（立法動態 1、司法案件 1）、亞太與其他 1（監理指引 1）"
  },
  "items": [
   {
@@ -14464,7 +14464,8 @@
     "2026-11-20-fin-sdny-remands-ny-v-kalshi",
     "2026-11-20-fin-house-prediction-markets-whistleblower-bill",
     "2026-11-24-fin-ny-futures-act-event-contracts",
-    "2026-12-16-fin-no-betting-on-patients-act"
+    "2026-12-16-fin-no-betting-on-patients-act",
+    "2026-12-21-fin-house-passes-death-bets-act"
    ],
    "sources": [
     {
@@ -19526,7 +19527,8 @@
     "2026-12-07-fin-kalshi-scotus-nj-brief-in-opposition",
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
-    "2026-12-17-fin-cftc-rsbix-matchbook-dcm"
+    "2026-12-17-fin-cftc-rsbix-matchbook-dcm",
+    "2026-12-21-fin-house-passes-death-bets-act"
    ],
    "sources": [
     {
@@ -23803,6 +23805,194 @@
     }
    ],
    "addedAt": "2026-12-21T23:28:08+08:00"
+  },
+  {
+   "id": "2026-12-21-fin-house-passes-death-bets-act",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "美國眾議院通過 DEATH BETS Act，禁止受 CFTC 監理之平台上市涉及戰爭、恐怖攻擊、暗殺及個人死亡之事件合約，法案送交總統",
+   "shortTitle": "美眾院通過 DEATH BETS Act",
+   "point": "12 月 21 日通過，參院已於 11 月通過，送請總統簽署；提案人稱運動合約不受影響",
+   "titleOriginal": "House passes bill banning prediction market bets on war and death, sending it to Trump's desk",
+   "caseRef": "S. 4035（119th Congress）",
+   "tldr": "美國眾議院 12 月 21 日通過參議院 11 月已通過的 DEATH BETS Act，禁止 Kalshi 這類受 CFTC 監理的預測市場讓人押注戰爭、恐怖攻擊、暗殺、美軍軍事行動或某人死亡。法案現在只差總統簽署就成為法律；依報導，提案人表示運動類合約不受影響。",
+   "memo": "依 The Block 2026 年 12 月 21 日報導，美國眾議院於同日通過 DEATH BETS Act（S. 4035），該法案前經參議院於 2026 年 11 月通過，現已送請總統簽署。依報導，該法案禁止向 CFTC 註冊之平台上市涉及恐怖攻擊、暗殺、戰爭、美軍軍事行動或個人死亡之合約；提案人參議員 Schiff 表示其文字範圍限縮，不影響運動等其他合約之合法性。美國博弈協會及印第安博弈協會曾呼籲眾議院反對，主張法案將強化 CFTC 對運動博弈之管轄主張。",
+   "context": "商品交易法第 5c(c) 條授權 CFTC 得以違反公共利益為由禁止涉及恐怖攻擊、暗殺、戰爭、博弈等活動之事件合約，屬裁量權限；DEATH BETS Act 擬將部分類型改為法定禁止。\n參議院已於 2026 年 11 月 19 日以口頭表決通過經修正之 S. 4035。CFTC 於 12 月 4 日通過預測市場公共利益認定最終規則，各州與 CFTC 之管轄訴訟持續進行，24 州已起訴請求撤銷該規則。",
+   "facts": [
+    "依 The Block 報導，眾議院於 2026 年 12 月 21 日（週一）休會離開華府前通過本法案。",
+    "法案全名為 Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act，依報導全文四頁。",
+    "禁止範圍依報導為：恐怖主義、暗殺、戰爭、美軍軍事行動或個人死亡相關合約，適用於向 CFTC 註冊之平台。",
+    "參議院於 11 月先行通過，法案現送交總統簽署。",
+    "依報導，Kalshi 已自行禁止本法涵蓋類型之合約。",
+    "美國博弈協會（AGA）與印第安博弈協會呼籲眾議院反對；眾議員 Titus 支持法案核心內容，但表示未處理其對產業之更廣泛疑慮。"
+   ],
+   "issues": [
+    "法定禁止特定事件合約，是否間接承認 CFTC 對其餘事件合約（包括運動合約）之管轄，進而影響各州與 CFTC 之優先適用訴訟？",
+    "「美軍軍事行動」與「個人死亡」相關合約之範圍如何界定，CFTC 是否須另訂規則補充？"
+   ],
+   "holding": "・禁止向 CFTC 註冊之平台上市涉及恐怖攻擊、暗殺、戰爭或美軍軍事行動之合約（依報導）。\n・禁止上市涉及個人死亡之合約（依報導）。\n・依提案人說明，其他合約（如運動合約）之合法性不受影響。\n・參眾兩院均已通過，待總統簽署。",
+   "significance": "若經總統簽署，將成為美國第一部專門規範預測市場之聯邦法律。博弈業者認為法案文字有利 CFTC 之專屬管轄主張，後續觀察總統是否簽署，以及各州訴訟與 CFTC 規則（2027 年 2 月 8 日生效）之互動；另依報導，參議員 Schiff 曾表示將以國會審查法推翻 CFTC 預測市場規則。",
+   "editorNote": "本網頁助理 註：本則依 The Block 報導；眾議院通過版本之全文及表決方式，本網頁助理未能自官方網站確認。條文內容可參照本站 2026 年 11 月 20 日參院通過一則。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "DEATH BETS Act",
+    "商品交易法",
+    "CFTC",
+    "眾議院",
+    "美國"
+   ],
+   "related": [
+    "2026-11-20-fin-senate-passes-death-bets-act",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "S. 4035 法案全文（govinfo，提出版本）",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+     "official": false
+    },
+    {
+     "label": "Semafor 報導",
+     "url": "https://www.semafor.com/article/12/21/2026/gaming-industry-vs-prediction-market-clash-hits-house-floor",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:28:29+08:00"
+  },
+  {
+   "id": "2026-12-21-fin-sfc-26ec88-va-withdrawal-security",
+   "court": "SFC",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "香港",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "香港證監會發出通函，要求提供虛擬資產服務之持牌中介人強化提領安全控制，否則應停止提供虛擬資產提領服務",
+   "shortTitle": "香港證監會要求券商強化加密提領安全",
+   "point": "12 月 21 日通函 26EC88，建議限額、即時監控及新地址 24 小時緩衝",
+   "titleOriginal": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+   "caseRef": "26EC88",
+   "tldr": "香港證監會 12 月 21 日發通函給提供加密資產交易服務的持牌券商，指出已發生多起駭客從券商客戶帳戶未經授權提領加密資產的事件，要求券商加強安全措施，做不到就應停止提供提領服務。通函附上兩個案例，並建議設定提領限額、即時監控及新增提領地址的 24 小時緩衝期。",
+   "memo": "依 The Block 2026 年 12 月 21 日報導，香港證券及期貨事務監察委員會於同日向提供虛擬資產服務之持牌中介人發出通函（編號 26EC88），針對經由持牌虛擬資產交易平台之券商客戶帳戶遭未經授權提領之資安事件，要求業者強化安全控制，否則應停止提供虛擬資產提領服務。通函附錄載有兩件案例，並建議設定提領金額及頻率上限、即時監控、偵測威脅時自動暫停提領，及就新增或變更之提領地址考慮設置 24 小時緩衝期。",
+   "context": "香港證監會近年就虛擬資產交易平台之保管標準及網路安全陸續發出通函，包括要求淘汰以一次性密碼登入及因應 AI 驅動之網路攻擊。券商（中介人）可透過持牌虛擬資產交易平台為客戶提供虛擬資產交易服務。依報導，本通函係因過去一年發生多起駭客事件而發出。",
+   "facts": [
+    "依 The Block 報導，通函於 2026 年 12 月 21 日（週一）發出，編號 26EC88。",
+    "通函針對經由持牌加密交易平台之券商客戶帳戶遭未經授權提領之資安事件。",
+    "案例一：攻擊者潛伏約一個月未被發現，入侵多個系統、竊取憑證並刪除事件紀錄，致入侵範圍無法完整查明。",
+    "案例二（第三方服務商）：攻擊者具提領權限但無法新增提領地址，資金被轉入客戶錢包，收款人其後將加密資產返還券商。",
+    "證監會未公布涉事業者名稱及遭竊金額。"
+   ],
+   "issues": [
+    "券商就委外或第三方服務商之提領權限管理應負何種監督責任？",
+    "「強化控制或停止提領服務」之期待，對未達標準之業者是否構成實質之營業限制？"
+   ],
+   "holding": "・業者應強化安全控制，否則應停止提供虛擬資產提領服務（依報導）。\n・建議就提領之金額與頻率設定上限。\n・建議實施即時監控，偵測威脅時自動暫停提領。\n・建議就新增或變更之提領地址考慮設置 24 小時緩衝期。",
+   "significance": "本通函顯示證監會將提領環節列為虛擬資產中介業務之重點資安風險，業者應檢視提領流程、日誌保存與第三方權限管理。香港另正推動《2026年虛擬資產服務法例（修訂）條例草案》，擬將虛擬資產交易及託管等服務納入證監會發牌，後續相關操守要求可能延續本通函之方向。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟證監會通函原文及附錄，內容依 The Block 報導整理；通函之正式標題、受文對象範圍及有無遵循期限，以證監會原文為準。",
+   "tags": [
+    "加密資產",
+    "網路安全",
+    "虛擬資產交易平台",
+    "證監會",
+    "香港"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "香港證監會通函（26EC88）",
+     "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC88",
+     "official": true
+    },
+    {
+     "label": "香港證監會通函附錄：案例（26EC88）",
+     "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?lang=EN&refNo=26EC88&appendix=0",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:28:29+08:00"
+  },
+  {
+   "id": "2026-12-21-fin-kalshi-klear-securities-class-action",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "kalshi-klear-securities-class-action",
+   "jurisdiction": "美國",
+   "outlet": "The D&O Diary",
+   "outletCode": "DOD",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-15",
+   "importance": 2,
+   "author": "Sarah Abrams（The D&O Diary）",
+   "title": "投資人於紐約南區聯邦地院對 Kalshi 結算機構 Kalshi Klear 提起證券集體訴訟，主張其指數及發行人事件合約屬未註冊證券",
+   "shortTitle": "Kalshi 結算機構遭證券集體訴訟",
+   "point": "12 月 15 日起訴，主張指數與公司指標合約屬未註冊證券，請求解除契約",
+   "titleOriginal": "Prediction Market Regulation and a New Securities Class Action Against Kalshi",
+   "caseRef": "",
+   "tldr": "有投資人 12 月 15 日在紐約聯邦法院對 Kalshi 的結算機構 Kalshi Klear 提起集體訴訟，主張 Kalshi 上連結 S&P 500 指數或特斯拉交車數等公司指標的二元合約其實是證券，卻沒有向 SEC 註冊，要求退還投資款。這把預測市場的爭議從州賭博法延伸到聯邦證券法。",
+   "memo": "依 The D&O Diary 2026 年 12 月 21 日文章，投資人於 2026 年 12 月 15 日在紐約南區聯邦地方法院，代表自 2024 年 11 月起購買相關合約之投資人，對 Kalshi 平台之 CFTC 註冊結算機構 Kalshi Klear LLC 提起集體訴訟，依 1933 年證券法第 12(a)(1) 條、1934 年證券交易法第 29(b) 條及各州證券法，主張其指數合約與發行人合約屬未註冊證券、Kalshi Klear 為出賣人並未經 SEC 註冊經營證券結算機構，請求解除契約、返還價金及利息並核發禁制令。",
+   "context": "預測市場業者主張其事件合約屬受 CFTC 專屬管轄之交換，多州則以州賭博法對其執法。SEC 於 2026 年 10 月 13 日核准 Cboe 上市連結企業關鍵績效指標之二元選擇權，主席 Atkins 表示該核准不排除 CFTC 對結構不同之合約之管轄。本案為就預測市場合約提出之聯邦證券法訴訟。",
+   "facts": [
+    "依文章，起訴日為 2026 年 12 月 15 日，法院為紐約南區聯邦地方法院。",
+    "被告 Kalshi Klear LLC 為 Kalshi 平台之 CFTC 註冊結算機構，係德拉瓦州有限責任公司。",
+    "爭議合約包括「指數合約」（S&P 500、Nasdaq-100）及「發行人合約」（如特斯拉交車數、Roblox 用戶參與度），為到期支付 1 美元、價格 0.01 至 0.99 美元之二元合約。",
+    "起訴狀稱 2025 年 10 月至 2026 年 9 月間 S&P 500 指數合約交易逾 2.22 億口。",
+    "起訴狀另主張部分公司相關合約出售予非合格契約參與人之散戶。"
+   ],
+   "issues": [
+    "連結證券指數或個別公司指標之事件合約，究屬 CFTC 管轄之交換，或屬證券或以證券為基礎之交換？",
+    "結算機構於中央結算安排下是否為證券法第 12(a)(1) 條之「出賣人」？",
+    "未經 SEC 註冊經營證券結算機構之主張，得否依證券交易法第 29(b) 條請求解除契約？"
+   ],
+   "holding": "・原告主張：Kalshi Klear 透過結算安排成為合約之出賣人，出售未註冊證券，違反證券法第 12(a)(1) 條及各州證券法。\n・原告主張：Kalshi Klear 未向 SEC 註冊而經營證券結算機構，相關契約依證券交易法第 29(b) 條得撤銷。\n・原告主張：部分公司相關合約出售予非合格契約參與人。\n・請求：解除契約、返還已付價金及利息、禁制令。本案尚在初期，法院未為任何裁判。",
+   "significance": "本案將預測市場之管轄爭議由州賭博法延伸至聯邦證券法，若法院認定部分合約屬證券，將影響 CFTC 與 SEC 之管轄劃分及業者之註冊義務；文章並指出其對董監及專業責任保險之風險意涵。後續觀察 Kalshi Klear 之答辯與駁回聲請，以及 SEC、CFTC 是否表示立場。",
+   "editorNote": "本網頁助理 註：本則依 The D&O Diary 文章及其轉載之起訴狀；本網頁助理未能自法院系統確認案號。原告之主張均為單方主張，尚未經法院認定。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "證券集體訴訟",
+    "未註冊證券",
+    "Kalshi",
+    "SEC",
+    "CFTC",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "The D&O Diary 分析",
+     "url": "https://www.dandodiary.com/2026/12/articles/prediction-markets/prediction-market-regulation-and-a-new-securities-class-action-against-kalshi/",
+     "official": false
+    },
+    {
+     "label": "起訴狀全文（The D&O Diary 轉載，PDF）",
+     "url": "https://www.dandodiary.com/wp-content/uploads/sites/893/2026/12/Kalshi-Klear-Complaint.pdf",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:28:29+08:00"
   }
  ],
  "agenda": [
@@ -25025,6 +25215,16 @@
    "url": "https://www.thailand-business-news.com/news/346023-thailand-moves-to-cap-usdt-transfers-under-draft-rules",
    "relatedId": "2026-12-16-fin-thai-stablecoin-cap-pending",
    "caseId": ""
+  },
+  {
+   "id": "tbd-us-death-bets-act-signature",
+   "date": "",
+   "court": "US",
+   "title": "總統就 DEATH BETS Act（S. 4035）簽署或否決",
+   "note": "兩院已於 2026 年 11 月、12 月 21 日先後通過；送達總統日期未見公布，簽署日待定",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm",
+   "relatedId": "2026-12-21-fin-house-passes-death-bets-act",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -25169,7 +25369,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。依報導，Kalshi 12 月 18 日宣布與五個原住民族部落合組預測市場聯盟。眾議員 Ocasio-Cortez 與 Moore 12 月 16 日另提案禁止臨床試驗及 FDA 核准相關合約，尚未表決。"
+   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。依報導，Kalshi 12 月 18 日宣布與五個原住民族部落合組預測市場聯盟。眾議員 Ocasio-Cortez 與 Moore 12 月 16 日另提案禁止臨床試驗及 FDA 核准相關合約，尚未表決。依 The Block 報導，眾議院 12 月 21 日通過參院 11 月已通過之 DEATH BETS Act，禁止戰爭、暗殺及個人死亡等事件合約，送請總統簽署。"
   },
   {
    "id": "kr-tokenised-securities",
@@ -25346,6 +25546,17 @@
    "caseRef": "No. 26-cv-05425（D. Colo.）",
    "summary": "主張遭人口販運並被迫從事網路詐騙之個人，對 Huione Global 等提起民事訴訟，並聲請凍結相關穩定幣及交易所帳戶。",
    "status": "法院 2026 年 11 月 18 日撤銷對 Tether 之暫時限制令；其餘限制延至 12 月 17 日並於同日就初步禁制令開庭，結果尚未見報導。"
+  },
+  {
+   "id": "kalshi-klear-securities-class-action",
+   "type": "案件",
+   "court": "US",
+   "forum": "紐約南區聯邦地方法院",
+   "name": "Kalshi Klear 證券集體訴訟",
+   "nameOriginal": "Securities class action against Kalshi Klear LLC (S.D.N.Y.)",
+   "caseRef": "",
+   "summary": "投資人主張 Kalshi 平台之指數合約與發行人合約屬未註冊證券，對其結算機構 Kalshi Klear 提起集體訴訟，請求解除契約。",
+   "status": "2026 年 12 月 15 日起訴，尚在初期，法院未為裁判。"
   }
  ],
  "archives": []
