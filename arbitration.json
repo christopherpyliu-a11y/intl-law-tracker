@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T06:57:32+08:00",
-  "lastRunLocal": "2026-12-21 06:57",
+  "lastRun": "2026-12-21T22:58:16+08:00",
+  "lastRunLocal": "2026-12-21 22:58",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未發現可確認的新動態；多數來源網站本次無法開啟，僅能以搜尋補查",
+  "lastRunNote": "新增 1 則：商務仲裁 1（法院裁判 1）；本次多數來源網站無法開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -113,7 +113,9 @@
     "損害賠償",
     "自然正義"
    ],
-   "related": [],
+   "related": [
+    "2026-12-21-arb-nestle-mahagitsiri-thai-claim-dismissed"
+   ],
    "sources": [
     {
      "label": "新加坡高等法院判決 [2025] SGHC 181（駁回撤銷判斷聲請）",
@@ -16228,6 +16230,71 @@
     }
    ],
    "addedAt": "2026-10-21T11:18:27+08:00"
+  },
+  {
+   "id": "2026-12-21-arb-nestle-mahagitsiri-thai-claim-dismissed",
+   "court": "COURT",
+   "field": "commercial",
+   "kind": "法院裁判",
+   "caseId": "mahagitsiri-v-nestle",
+   "jurisdiction": "泰國",
+   "outlet": "Kaohoon International",
+   "outletCode": "KAOHOON",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "泰國中央智慧財產及國際貿易法院駁回 Mahagitsiri 家族對雀巢約 1,000 億泰銖的侵權求償，認定終止合資契約合法",
+   "shortTitle": "泰國法院駁回對雀巢的千億泰銖求償",
+   "point": "終止合資契約合法，找不到施壓逼賣股權或共同侵權的證據",
+   "titleOriginal": "Thai IP Court Dismisses THB100 Billion Claim in Nestlé Joint Venture Dispute（Chalermchai Mahagitsiri et al. v. Nestlé S.A. et al., Black Case No. TP.92/2025）",
+   "caseRef": "Black Case No. TP.92/2025（ทป 92/2568）",
+   "tldr": "雀巢結束與泰國 Mahagitsiri 家族生產雀巢咖啡的合資後，ICC 仲裁庭和新加坡法院都站在雀巢這邊。家族改在泰國法院主張雀巢聯手施壓、逼他們低價賣股，求償約 1,000 億泰銖；法院在 12 月 21 日全部駁回，認為雀巢終止契約合法，也沒有侵權。",
+   "memo": "泰國中央智慧財產及國際貿易法院於 2026 年 12 月 21 日就 Mahagitsiri 家族三名成員對 Nestlé S.A. 等六名被告所提約 1,000 億泰銖之共同侵權損害賠償訴訟（黑字案號 TP.92/2568）判決駁回原告之訴。法院認原告具當事人適格且請求未罹於時效，惟認定合資契約已明定期間屆滿，被告依約終止並無不法；說明終止效果之函件不構成脅迫；QCP 董事會僵局非單方所致，聲請解散 QCP 亦屬合法；就收取行銷費用、不當競爭及進口產品等主張均舉證不足；QCP 停業後被告僱用其員工亦非不法移轉人員。",
+   "context": "雀巢與 Mahagitsiri 家族依 1990 年合資契約，透過 Quality Coffee Products（QCP）在泰國生產雀巢咖啡，雙方各持股約五成；合資契約以英國法為準據法，爭議由 ICC 仲裁，仲裁地為新加坡。\n雀巢通知終止合資契約，契約於 2024 年 12 月 31 日屆滿。ICC 仲裁庭（ICC Case No. 27529/HTG/YMK）於 2024 年 12 月 20 日作成責任判斷，維持終止效力；新加坡高等法院以 [2025] SGHC 181 駁回撤銷判斷之聲請。\n家族於 2025 年 4 月 3 日在泰國起訴，主張雀巢集團公司與經理人共同侵權，案件後移由中央智慧財產及國際貿易法院審理，訂於 2026 年 12 月 21 日宣判（見本站 12 月 19 日一則）。",
+   "facts": [
+    "原告為 Chalermchai、Suvimol 與 Prayudh Mahagitsiri；被告為雀巢集團公司及經理人共六名。",
+    "原告主張被告聯手施壓，意圖迫使其以低價出售 QCP 股份，求償約 1,000 億泰銖。",
+    "法院於 2026 年 12 月 21 日上午 9 時宣判，駁回原告之訴。"
+   ],
+   "issues": [
+    "原告是否具當事人適格，請求是否罹於時效。",
+    "依約終止合資契約及後續作為，是否構成泰國法上的共同侵權。",
+    "董事會僵局、聲請解散 QCP、收取行銷費用、進口產品與僱用 QCP 員工，是否屬不法行為。"
+   ],
+   "holding": "・程序部分：法院認原告具當事人適格，請求亦未罹於時效。\n・終止契約：合資契約已明確約定期間屆滿，當事人得終止；說明終止效果的函件不是威脅，收購股份的提議也沒有脅迫或不當施壓的證據。\n・QCP 經營：即使不能使用雀巢咖啡商標與契約技術，QCP 仍有其他經營選項，終止並非為了摧毀 QCP 或製造僵局。\n・僵局與解散：僵局是雙方股東及董事對經營策略無法達成共識所致，非單方造成；聲請解散 QCP 並選任清算人屬合法權利行使，非意圖貶損股份價值。\n・行銷費用：無足夠證據證明不當向 QCP 收取經銷與行銷費用。\n・競爭與進口：無不法競爭；雙方知悉 Navanakorn 工廠生產特定配方咖啡，QCP 亦因此獲有收入；進口品屬其他品項或少量樣品，為避免缺貨而預作進口屬一般商業行為。\n・僱用員工：QCP 停業後員工需另謀工作，被告僱用前 QCP 員工不構成不法移轉人員。\n・結論：六名被告均未共同侵權，原告之訴駁回。",
+   "significance": "這是雀巢在本爭議中又一次勝訴：境外 ICC 仲裁已處理契約終止權，泰國法院在原告改以侵權為據的訴訟中，對同一事實作出與仲裁結果一致的結論。原告是否上訴，報導尚未提及。Chalermchai 另案請求約 219.8 億泰銖，仍在審理中。",
+   "editorNote": "本網頁助理 註：本則依 Kaohoon International 與泰國 PPTV 於 2026 年 12 月 21 日的報導撰寫，尚未取得判決原文；兩則報導列出的六項理由相同。報導未提及訴訟費用、上訴計畫或雙方聲明。Kaohoon 另稱第三原告已支付仲裁判斷所命金額及利息，原文語意不明，未予採納。\n以下為本網頁助理補充，非來源內容：從報導看，法院是就侵權要件逐項審查後駁回，並非以仲裁判斷的既判力或與仲裁結果牴觸為由，因此本判決對「境外仲裁判斷能否阻斷內國平行訴訟」的問題，參考價值有限。",
+   "tags": [
+    "泰國",
+    "新加坡",
+    "ICC",
+    "合資契約",
+    "平行程序",
+    "損害賠償",
+    "侵權"
+   ],
+   "related": [
+    "2026-12-19-arb-nestle-mahagitsiri-thai-damages-ruling"
+   ],
+   "sources": [
+    {
+     "label": "Kaohoon International 報導（2026 年 12 月 21 日）",
+     "url": "https://www.kaohooninternational.com/markets/596822",
+     "official": false
+    },
+    {
+     "label": "PPTV 報導（泰文，2026 年 12 月 21 日）",
+     "url": "https://www.pptvhd36.com/wealth/stock-investment/289080",
+     "official": false
+    },
+    {
+     "label": "Matichon 報導（泰文）",
+     "url": "https://www.matichon.co.th/economy/news_6021216",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T22:58:16+08:00"
   }
  ],
  "agenda": [
@@ -16467,7 +16534,7 @@
    "title": "Mahagitsiri 家族訴雀巢：泰國法院就約 1,000 億泰銖求償宣判",
    "note": "泰國時間上午 9 時，中央智慧財產及國際貿易法院第 15 法庭（依 The Nation 報導）",
    "url": "https://www.nationthailand.com/business/corporate/40074819",
-   "relatedId": "2026-12-19-arb-nestle-mahagitsiri-thai-damages-ruling",
+   "relatedId": "2026-12-21-arb-nestle-mahagitsiri-thai-claim-dismissed",
    "caseId": "mahagitsiri-v-nestle"
   }
  ],
@@ -17671,7 +17738,7 @@
    "nameOriginal": "Prayudh Mahagitsiri and others v. Nestlé S.A. and others",
    "caseRef": "Black Case No. TP.92/2025；ICC Case No. 27529/HTG/YMK；[2025] SGHC 181",
    "summary": "雀巢終止泰國咖啡合資契約，ICC 仲裁庭認定終止有效；合資家族另在泰國法院請求約 1,000 億泰銖損害賠償。",
-   "status": "新加坡高等法院已駁回撤銷 ICC 判斷的聲請；泰國法院訂於 2026 年 12 月 21 日就損害賠償訴訟宣判。"
+   "status": "泰國中央智慧財產及國際貿易法院已於 2026 年 12 月 21 日駁回家族約 1,000 億泰銖的侵權求償；是否上訴尚待觀察，另有一件約 219.8 億泰銖的求償仍在審理。"
   }
  ]
 }
