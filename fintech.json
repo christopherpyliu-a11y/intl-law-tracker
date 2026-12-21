@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T07:25:09+08:00",
-  "lastRunLocal": "2026-12-21 07:25",
+  "lastRun": "2026-12-21T23:28:08+08:00",
+  "lastRunLocal": "2026-12-21 23:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：台灣 1（政策動態 1）；週末期間多數監理機關無新發布"
+  "lastRunNote": "新增 2 則：亞太與其他 2（政策動態 2）"
  },
  "items": [
   {
@@ -11625,7 +11625,8 @@
     "泰國"
    ],
    "related": [
-    "2026-10-30-fin-thai-sec-digital-asset-derivatives-licensing"
+    "2026-10-30-fin-thai-sec-digital-asset-derivatives-licensing",
+    "2026-12-16-fin-thai-stablecoin-cap-pending"
    ],
    "sources": [
     {
@@ -23683,6 +23684,125 @@
     }
    ],
    "addedAt": "2026-12-21T07:25:09+08:00"
+  },
+  {
+   "id": "2026-12-21-fin-bitget-eu-mica-austria",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "奧地利；歐盟",
+   "outlet": "BeInCrypto",
+   "outletCode": "BIC",
+   "date": "2026-12-21",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "奧地利金融市場監理局（FMA）依 MiCA 核准 Bitget EU GmbH 為加密資產服務提供者，Bitget 將辦理歐洲經濟區通行",
+   "shortTitle": "Bitget 歐洲子公司獲奧地利 MiCA 許可",
+   "point": "12 月 21 日宣布，EEA 通行尚在辦理，交易平台營運未在許可範圍",
+   "titleOriginal": "Bitget Wins MiCA License as Binance Grows More Isolated in Europe",
+   "caseRef": "",
+   "tldr": "大型加密交易所 Bitget 的維也納子公司取得奧地利主管機關依歐盟 MiCA 規則發給的許可，可在歐盟提供兌換、保管、轉帳等服務；但要擴及其他歐洲國家，還要完成跨境通行程序。報導指出，前十大交易所中仍有幣安等少數未取得 MiCA 許可。",
+   "memo": "依 BeInCrypto、Crypto Economy 及 TronWeekly 2026 年 12 月 21 日報導，Bitget 於同日宣布其維也納子公司 Bitget EU GmbH 經奧地利金融市場監理局（FMA）依歐盟《加密資產市場規則》（MiCA）核准為加密資產服務提供者。依 TronWeekly 報導，許可範圍包括加密資產與法幣兌換、加密資產間兌換、保管及管理、代客轉移及代幣配售，不含投資建議及交易平台營運；該公司表示將完成歐洲經濟區通行程序後擴展服務，尚未公布上線日期。",
+   "context": "MiCA 自 2024 年 12 月 30 日起全面適用於加密資產服務提供者（CASP），各成員國過渡期最遲於 2026 年 7 月 1 日屆滿；取得一國許可之 CASP 得依通行（passporting）程序於其他成員國提供服務。\nESMA 於 2026 年 12 月 15 日發布聲明，提醒投資人查核其往來業者是否已獲 MiCA 許可，並指出未獲許可業者倒閉時投資人無補償機制。\n奧地利 FMA 已陸續核准多家國際交易所之歐洲子公司，報導亦指出部分業者以奧地利作為進入歐盟之門戶。",
+   "facts": [
+    "依 BeInCrypto 報導，Bitget 於 2026 年 12 月 21 日（星期一）宣布取得許可，核准機關為奧地利金融市場監理局（FMA），受許可主體為 Bitget EU GmbH。",
+    "依 TronWeekly 引述 Bitget EU，許可涵蓋五項服務：加密資產與法幣兌換、加密資產間兌換、保管及管理、代客轉移、代幣配售；投資建議及經營交易平台須另向 FMA 申請擴充。",
+    "依報導，Bitget 正辦理歐洲經濟區（EEA）通行程序，尚未公布各國上線日期；歐洲總部設於維也納，長期規劃逾 80 個職位。",
+    "依 BeInCrypto 報導，幣安已於 6 月 24 日撤回在希臘之 MiCA 申請，法國、西班牙、義大利及波蘭用戶僅能提領，帳戶預定 12 月 31 日關閉；前十大交易所中尚有幣安、MEXC 及 Upbit 未取得 MiCA 許可。"
+   ],
+   "issues": [
+    "以單一成員國許可經通行程序進入全歐盟市場，各國監理標準是否一致？",
+    "大型境外交易所透過歐盟子公司取得許可後，母集團其他業務與歐盟客戶之區隔如何確保？"
+   ],
+   "holding": "・許可機關及主體：奧地利 FMA 核准 Bitget EU GmbH 為 MiCA 下之 CASP。\n・服務範圍（依 TronWeekly）：法幣兌換、加密資產互換、保管及管理、轉移服務、代幣配售；不含投資建議及交易平台營運。\n・跨境：須完成 EEA 通行程序始得於其他成員國提供服務，時程未公布。",
+   "significance": "MiCA 過渡期屆滿後，歐盟加密市場加速向持牌業者集中；Bitget 取得許可，與幣安陸續退出部分歐盟市場形成對照。應留意其通行完成時程，以及 ESMA 與各國監理機關對未獲許可業者之執法。",
+   "editorNote": "本網頁助理 註：本則依新聞報導及 Bitget 於 X 之公告撰寫；本網頁助理未能開啟 FMA 公開登記資料及 Bitget 官方部落格新聞稿核對，FMA 實際核准日期報導未載，故事件日期留空。五項服務之內容僅見於 TronWeekly 報導。",
+   "tags": [
+    "加密資產",
+    "MiCA",
+    "CASP",
+    "奧地利金融市場監理局",
+    "奧地利",
+    "歐盟"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "BeInCrypto 報導",
+     "url": "https://beincrypto.com/bitget-mica-license-europe-austria/",
+     "official": false
+    },
+    {
+     "label": "Crypto Economy 報導",
+     "url": "https://crypto-economy.com/bitget-secures-austrian-mica-approval/",
+     "official": false
+    },
+    {
+     "label": "TronWeekly 報導",
+     "url": "https://www.tronweekly.com/bitget-secures-mica-license-for-five-crypto/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T23:28:08+08:00"
+  },
+  {
+   "id": "2026-12-16-fin-thai-stablecoin-cap-pending",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "泰國",
+   "outlet": "Thailand Business News",
+   "outletCode": "TBN",
+   "date": "2026-12-16",
+   "eventDate": "2026-12-14",
+   "importance": 1,
+   "author": "",
+   "title": "泰國證交會、央行與業者公會 12 月 14 日會商穩定幣轉帳限額，未公布修正規則，眾議院財政委員會預定 12 月 24 日聽取證交會說明",
+   "shortTitle": "泰國穩定幣轉帳限額仍未定案",
+   "point": "12 月 14 日會商未公布修正版；依報導眾院財委會 12 月 24 日聽取說明",
+   "titleOriginal": "Thailand Moves to Cap USDT Transfers Under Draft Rules",
+   "caseRef": "Or Nor Dor 82/2569",
+   "tldr": "泰國證交會 11 月提出的穩定幣每日轉帳上限（每人每家業者每天進出各 500 萬泰銖）意見徵詢已結束，但規則還沒定案。報導說，主管機關與業者 12 月 14 日開會後沒有公布修正內容，國會財政委員會將在 12 月 24 日請證交會說明。",
+   "memo": "依 Thailand Business News 2026 年 12 月 16 日報導，泰國證券交易委員會、泰國銀行及泰國數位資產業者公會於 2026 年 12 月 14 日就穩定幣轉帳限額公告草案（公聽案號 Or Nor Dor 82/2569，意見徵詢已於 11 月 26 日截止）會商，會後未公布修正規則，每人每日於每一業者轉入、轉出各 500 萬泰銖之上限是否維持及施行日期均未確定；眾議院財政委員會預定於 2026 年 12 月 24 日聽取證交會說明。另旅行規則公告預定於 2027 年 2 月 27 日施行，與本草案無涉。",
+   "context": "泰國證交會於 2026 年 9 月提出穩定幣交易監理原則，11 月 12 日將其具體化為公告草案並徵詢意見至 11 月 26 日，內容包括每日轉帳上限、禁止第三人錢包轉帳及場外交易最低金額 300 萬泰銖（見相關條目）。\n依 Silk Legal 11 月 24 日評析，證交會曾公開為限額辯護，並說明既有轉帳條款須於施行後 60 日內調整。",
+   "facts": [
+    "依 Thailand Business News 報導，證交會、泰國銀行及業者公會於 2026 年 12 月 14 日開會，未公布修正後規則；500 萬泰銖上限尚未確認，亦未訂施行日期。",
+    "依同報導，穩定幣兌泰銖交易對之造市者豁免於上限；2026 年 1 月至 5 月間，外幣穩定幣（含 USDT）占業者交易金額 85%；證交會稱逾 99% 投資人交易金額低於上限。",
+    "依同報導，眾議院財政委員會預定於 2026 年 12 月 24 日聽取證交會說明。",
+    "依同報導，數位資產旅行規則公告將於 2027 年 2 月 27 日施行，獨立於穩定幣草案。",
+    "依 Silk Legal 報導，草案係以公聽案號 Or Nor Dor 82/2569 於 11 月 12 日公布。"
+   ],
+   "issues": [
+    "國會介入後，限額規模與豁免範圍是否調整？",
+    "在 USDT 占交易大宗之情況下，限額對合規業者與境外平台間競爭之影響。"
+   ],
+   "holding": "・現況：意見徵詢已截止，12 月 14 日主管機關與業者會商後未公布修正版本。\n・未定事項：每日 500 萬泰銖上限是否維持、施行日期。\n・後續程序：依報導眾議院財政委員會 12 月 24 日聽取證交會說明。",
+   "significance": "泰國穩定幣轉帳限額為亞洲少見之量化管制，國會聽證可能影響最終內容與施行時程；應留意 12 月 24 日聽證結果及證交會發布之最終公告。",
+   "editorNote": "本網頁助理 註：12 月 14 日會商及 12 月 24 日國會聽證僅見於 Thailand Business News 單一報導，本網頁助理未能於泰國國會或證交會網站核實。草案公布日期，Silk Legal 與 FinanceFeeds 載為 11 月 12 日，MediaNama 載為 11 月 11 日。",
+   "tags": [
+    "穩定幣",
+    "洗錢防制",
+    "泰國證券交易委員會",
+    "泰國銀行",
+    "泰國"
+   ],
+   "related": [
+    "2026-11-12-fin-thai-sec-stablecoin-transaction-draft"
+   ],
+   "sources": [
+    {
+     "label": "Thailand Business News 報導",
+     "url": "https://www.thailand-business-news.com/news/346023-thailand-moves-to-cap-usdt-transfers-under-draft-rules",
+     "official": false
+    },
+    {
+     "label": "Silk Legal 分析",
+     "url": "https://silklegal.com/thailands-sec-defends-proposed-limits-on-stablecoin-transfers/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T23:28:08+08:00"
   }
  ],
  "agenda": [
@@ -24895,6 +25015,16 @@
    "url": "",
    "relatedId": "2026-12-14-fin-tw-zone-wallet-vasp-exit",
    "caseId": "taiwan-vasp-act"
+  },
+  {
+   "id": "2026-12-24-other-thai-house-finance-stablecoin",
+   "date": "2026-12-24",
+   "court": "OTHER",
+   "title": "泰國眾議院財政委員會聽取證交會說明穩定幣轉帳限額草案",
+   "note": "曼谷；依 Thailand Business News 單一報導，日期可能變動",
+   "url": "https://www.thailand-business-news.com/news/346023-thailand-moves-to-cap-usdt-transfers-under-draft-rules",
+   "relatedId": "2026-12-16-fin-thai-stablecoin-cap-pending",
+   "caseId": ""
   }
  ],
  "cases": [
