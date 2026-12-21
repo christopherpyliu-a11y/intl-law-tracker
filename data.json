@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T06:56:21+08:00",
-  "lastRunLocal": "2026-12-21 06:56",
+  "lastRun": "2026-12-21T22:56:38+08:00",
+  "lastRunLocal": "2026-12-21 22:56",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未新增：本次執行無法讀取各法院官網及兩部落格網頁（僅能以搜尋檢查，未發現新動態）；歐洲人權法院 12 月 17 日對俄羅斯衝突相關裁判、Çay 訴土耳其及 Cammarata 等訴義大利案仍待補查"
+  "lastRunNote": "新增 1 則：ICC 1（本次各法院官網及兩部落格網頁均無法讀取，僅以搜尋檢查；歐洲人權法院 12 月 17 日 Çay 訴土耳其、Cammarata 等訴義大利案仍待補查）"
  },
  "items": [
   {
@@ -15538,7 +15538,8 @@
    ],
    "related": [
     "2026-12-10-icc-duterte-go-recess",
-    "2026-12-15-icc-duterte-p0019-p0025-admitted"
+    "2026-12-15-icc-duterte-p0019-p0025-admitted",
+    "2026-12-20-icc-duterte-march-break-opposed"
    ],
    "addedAt": "2026-12-19T07:01:53+08:00"
   },
@@ -15998,6 +15999,68 @@
     }
    ],
    "addedAt": "2026-12-20T07:00:01+08:00"
+  },
+  {
+   "id": "2026-12-20-icc-duterte-march-break-opposed",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-20",
+   "eventDate": "",
+   "importance": 1,
+   "title": "杜特蒂案：檢方反對辯方請求於明年 3 月增加審判休庭期間，理由為證人出庭已排定",
+   "shortTitle": "杜特蒂案：檢方反對 3 月休庭",
+   "point": "檢方指證人出庭時程已排定，並堅持被告具受審能力",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – prosecution response to defence request for a March trial break",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂的辯護團隊請求審判在明年 3 月多休息一段時間，檢方表示反對，理由是已經安排好證人在那段期間出庭，而且杜特蒂身體狀況足以受審。分庭尚未裁定。",
+   "memo": "國際刑事法院杜特蒂案檢察官於 2026 年 12 月間提出書狀，反對辯護方請求於 2027 年 3 月增加審判休庭期間，理由為該期間已排定證人出庭，且被告具受審能力；第一審分庭尚未就該請求作成裁定。",
+   "context": "杜特蒂被控於擔任納卯市長及菲律賓總統期間，就「反毒戰爭」中的殺害行為犯危害人類罪，審判預定於 2027 年進行。\n第一審分庭先前已調整開庭時程，改為每週開庭四天、每天兩節（見相關條目），並表示無意在審判中安排過多休庭。",
+   "facts": [
+    "辯護方向第一審分庭請求於 2027 年 3 月另行增加審判休庭期間。",
+    "檢察官提出回應反對該請求，並指出證人出庭已排入該期間。",
+    "菲律賓多家媒體於 2026 年 12 月 20 日報導此一回應。"
+   ],
+   "issues": [
+    "審判分庭安排開庭時程與休庭之裁量（羅馬規約第 64 條第 2 項、第 3 項）",
+    "被告健康狀況與受審能力對審判進行之影響"
+   ],
+   "holding": "本則為當事人書狀，尚無裁判結果。依報導，檢方主張證人時程已定、增加休庭將延宕審判，並再次表示被告具受審能力。",
+   "significance": "分庭將就是否准許 3 月增加休庭作成決定；此將影響 2027 年上半年的證人訊問安排。",
+   "editorNote": "本網頁助理 註：本次執行無法開啟法院網站及新聞原文，本則僅依多家媒體報導標題所示內容撰寫（檢方反對辯方 3 月休庭請求、理由為證人已排定、堅持被告具受審能力）；辯方請求的具體期間與理由、檢方書狀提出日期均未能查證，待後續補充。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "審判程序"
+   ],
+   "sources": [
+    {
+     "label": "BusinessWorld 報導",
+     "url": "https://bworldonline.com/the-nation/2026/12/20/802357/icc-prosecutors-oppose-duterte-camps-march-trial-break-request/",
+     "official": false
+    },
+    {
+     "label": "Philippine Canadian Inquirer 報導",
+     "url": "https://canadianinquirer.net/2026/12/20/icc-prosecution-opposes-additional-march-break-in-rodrigo-duterte-trial-over-witness-schedule/",
+     "official": false
+    },
+    {
+     "label": "DZRH 報導",
+     "url": "https://www.dzrh.com.ph/post/icc-prosecution-opposes-additional-march-break-in-duterte-trial",
+     "official": false
+    },
+    {
+     "label": "Malaya Business Insight 報導",
+     "url": "https://malaya.com.ph/news/national-news/icc-prosecutors-reject-trial-break-insist-duterte-fit/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T22:56:38+08:00",
+   "related": [
+    "2026-12-18-icc-duterte-sitting-schedule"
+   ]
   }
  ],
  "agenda": [
