@@ -1,13 +1,247 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T07:13:06+08:00",
-  "lastRunLocal": "2026-12-21 07:13",
+  "lastRun": "2026-12-21T23:14:47+08:00",
+  "lastRunLocal": "2026-12-21 23:14",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 4 則：伊朗 2（司法案件 1、事件 1）、厄利垂亞 1（司法案件 1）、白俄羅斯 1（事件 1）"
  },
  "items": [
+  {
+   "id": "2026-12-21-tnr-haarlem-tahmasbi-verdict",
+   "court": "IR",
+   "kind": "司法案件",
+   "caseId": "haarlem-tahmasbi-plot",
+   "jurisdiction": "荷蘭",
+   "outlet": "荷蘭公共廣播（NOS）",
+   "outletCode": "",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "荷蘭法院就 2024 年哈倫刺殺伊朗流亡作家 Siamak Tahmasbi 未遂案宣判，在逃主嫌判 20 年，其餘被告判 11 月至 13 年 4 月；法院未認定伊朗為幕後指使者",
+   "shortTitle": "哈倫刺殺伊朗作家案宣判",
+   "point": "在逃主嫌 Bounouare 判 20 年，兩名執行者判 13 年 4 月及 13 年",
+   "titleOriginal": "Celstraffen tot 20 jaar voor mislukte moordaanslag op Iraanse activist in Haarlem",
+   "caseRef": "",
+   "tldr": "2024 年 6 月有兩名男子帶著三把上膛槍枝和大鎚，準備闖入伊朗流亡作家 Siamak Tahmasbi 在荷蘭哈倫的住處殺害他，因他按下緊急按鈕、警方及時趕到而未成功。法院 12 月 21 日判處 6 名被告刑期，在逃主嫌判 20 年。法院只認定是「國際性受僱殺人組織」下的指令，沒有認定伊朗；荷蘭情報機關則認為伊朗可能是幕後主使。",
+   "memo": "依荷蘭公共廣播（NOS）及 Crimesite 2026 年 12 月 21 日報導，荷蘭法院於同日就 2024 年 6 月 5 日至 6 日間於哈倫企圖殺害伊朗流亡記者暨運動者 Siamak Tadayon Tahmasbi 未遂案宣判，判處在逃主嫌 Sami Bekal Bounouare 有期徒刑 20 年（與檢方求刑相同）、執行者 Mehrez A. 13 年 4 月、Gabriel O. 13 年、協助準備之被告 9 年 6 月、負責觀察被害人住處之 Chahinez K. 3 年、提供槍枝之被告 11 月（折抵其在法國羈押 400 日）。法院認定指令來自國際性受僱殺人組織，並認被害人因新聞工作遭鎖定屬可信，但未認定伊朗國家責任；荷蘭情報及安全總局（AIVD）則認為本案可能出自伊朗政權。",
+   "context": "Siamak Tadayon Tahmasbi 為在荷蘭獲政治庇護之伊朗記者與運動者。檢方 2026 年 11 月 12 日對 6 名被告求處最高 20 年徒刑，主嫌 Bounouare 在逃、缺席審理。\n荷蘭情報及安全總局（AIVD）認為本案可能出自伊朗政權。依 Crimesite 報導，警方另懷疑 Bounouare 涉及 2021 年荷蘭 Capelle aan den IJssel 之 Wisam Al-Albassi 命案及 2023 年 11 月 9 日馬德里槍擊西班牙政治人物 Alejo Vidal-Quadras 案，惟均屬懷疑、尚未定罪。",
+   "facts": [
+    "2024 年 6 月 5 日至 6 日夜間，兩名執行者攜三把上膛槍枝及大鎚至被害人住處，計畫破窗射殺；被害人發現陽台上有人後按下緊急按鈕，機車警員當場逮捕兩人。",
+    "依 Crimesite 引述檢方，Bounouare 曾於 2024 年 5 月 19 日先派另一組人前往哈倫，並稱此為「非常容易的任務」。",
+    "2026 年 12 月 21 日（週一）宣判：Bounouare 20 年；突尼西亞籍 Mehrez A. 13 年 4 月；哥倫比亞籍 Gabriel O. 13 年；42 歲哥倫比亞籍協助者 9 年 6 月；來自斯海爾托亨博斯（Den Bosch）的 Chahinez K. 3 年；23 歲法國籍被告 11 月（已於法國羈押 400 日）。",
+    "依 Crimesite 報導，第六名被告僅就非法持有槍枝部分定罪。",
+    "檢方求刑 Mehrez A. 15 年 2 月、Gabriel O. 13 年 3 月、Chahinez K. 6 年，判決均較求刑為低。",
+    "荷蘭當局懸賞 5 萬歐元緝捕 Bounouare。"
+   ],
+   "issues": [
+    "刑事法院僅認定國際受僱殺人組織下令，未處理國家指使問題；如何就疑似伊朗以犯罪網絡代行之跨國鎮壓追究國家責任？",
+    "主嫌在逃且涉多國案件，荷、西等國之跨國偵查與緝捕如何協調？"
+   ],
+   "holding": "・法院認定預謀之攻擊「只能形容為冷血的受僱殺人」，並稱殺人計畫因被害人警覺果斷及警方迅速介入而未得逞。\n・法院依主嫌與共犯之通訊認定主嫌不斷催促完成任務。\n・法院認定指令來自國際性受僱殺人組織，相關調查另行進行；並認被害人因其新聞工作遭鎖定屬可信。\n・Mehrez A. 曾於庭上表示不認識被害人、只為錢行事。\n・報導未載伊朗政府回應，亦未載是否上訴。",
+   "significance": "本判決就疑似伊朗指使、以犯罪網絡代行之行刺流亡人士案作成有罪判決，惟法院未觸及國家指使；後續留意在逃主嫌之緝捕、是否上訴，以及西班牙 Vidal-Quadras 案等關聯案件。",
+   "editorNote": "本網頁助理 註：報導就法院名稱記載不一（NOS 稱史基浦機場高度戒備法庭，Crimesite 稱哈倫法院），本院審理一般在史基浦之高度戒備法庭進行；Crimesite 稱「五名被告」遭判刑，但內文列出六人量刑，本則依兩篇報導列出。NOS 導言將被害人名字拼作 Siamah，應為誤植。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "荷蘭",
+    "暗殺陰謀",
+    "犯罪網絡代理",
+    "流亡作家"
+   ],
+   "related": [
+    "2026-11-12-tnr-haarlem-tahmasbi-plot-sentences"
+   ],
+   "sources": [
+    {
+     "label": "NOS 報導（宣判）",
+     "url": "https://nos.nl/artikel/2644905-celstraffen-tot-20-jaar-voor-mislukte-moordaanslag-op-iraanse-activist-in-haarlem",
+     "official": false
+    },
+    {
+     "label": "Crimesite 報導（宣判）",
+     "url": "https://www.crimesite.nl/tot-20-jaar-celstraf-voor-liquidatiepoging-op-iraanse-activist-in-haarlem/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T23:14:47+08:00"
+  },
+  {
+   "id": "2026-12-18-tnr-us-court-tro-ghirmay",
+   "court": "ER",
+   "kind": "司法案件",
+   "caseId": "ghirmay-eritrea-return",
+   "jurisdiction": "美國、赤道幾內亞",
+   "outlet": "GSM Global News",
+   "outletCode": "",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "美國聯邦地院核發暫時限制令，禁止美國官員協助赤道幾內亞將厄利垂亞難民 Filimon Ghirmay 移送回厄利垂亞，並命其請求赤道幾內亞暫緩",
+   "shortTitle": "美法院禁官員協助遣返 Ghirmay",
+   "point": "限制令效力至 2027 年 1 月 8 日聽證；12 月 20 日班機是否成行未獲證實",
+   "titleOriginal": "Judge Bars U.S. Officials From Facilitating Transfer of Eritrean Man From Equatorial Guinea to Eritrea; UN Experts Urge Halt to Deportation Flight",
+   "caseRef": "Asefaw Ghirmay v. Mullin, No. 3:26-cv-07157（S.D. Cal.）",
+   "tldr": "Filimon Ghirmay 是厄利垂亞難民，美國移民法官曾認定他回國會受迫害，美國卻把他送到赤道幾內亞，當地又準備把他送回厄利垂亞。美國南加州聯邦地院法官 12 月 18 日部分准許暫時限制令，禁止美國官員協助這次移送，並要求美方在 24 小時內請赤道幾內亞暫緩。原訂 12 月 20 日的班機是否起飛，目前沒有公開證實。",
+   "memo": "依 GSM Global News 2026 年 12 月 18 日報導，美國加州南區聯邦地方法院法官 Cathy Ann Bencivengo 於同日就 Asefaw Ghirmay v. Mullin 案（No. 3:26-cv-07157）部分准許暫時限制令，禁止美國官員請求、安排、資助或協助赤道幾內亞將厄利垂亞難民 Filimon Asefaw Ghirmay 移送回厄利垂亞，命被告於 24 小時內通知赤道幾內亞官員並請求暫緩，並保全相關文件；被告應於 12 月 21 日及 2027 年 1 月 6 日提出狀況報告，限制令效力至 2027 年 1 月 8 日聽證為止。法院認移送可能於 48 小時內發生。Ghirmay 曾於 2025 年 7 月經美國移民法官准予暫緩遣返（withholding of removal）。",
+   "context": "Ghirmay 為 26 歲厄利垂亞基督徒難民，2025 年 11 月 23 日與其他 8 名男子遭美國以私人包機送往赤道幾內亞首都馬拉博，被安置於 Bamy Hotel。美國移民法官先前認定其返回厄利垂亞將遭迫害，准予暫緩遣返，惟此保護僅禁止美國將其送往厄利垂亞。\n國際特赦組織 12 月 15 日、聯合國與區域人權專家 12 月 18 日先後警告赤道幾內亞將於 12 月 20 日將其遣返厄利垂亞。",
+   "facts": [
+    "2026 年 12 月 18 日，Bencivengo 法官部分准許暫時限制令，報導未說明駁回部分之內容。",
+    "法院認定移送可能於「不到 48 小時內」發生。",
+    "命令內容：被告須於 24 小時內通知赤道幾內亞官員並請求暫緩；不得請求、安排、資助或協助移送；保全文件；12 月 21 日及 2027 年 1 月 6 日提出狀況報告；無須提供擔保。",
+    "限制令效力至 2027 年 1 月 8 日聽證。",
+    "依 Antigua News 12 月 19 日報導，赤道幾內亞官員告知 Ghirmay 班機已訂於 12 月 20 日；截至 GSM 報導時，未見公開證實移送是否已發生。"
+   ],
+   "issues": [
+    "第三國遣送安排下，原遣送國（美國）對受移民法保護者之不遣返義務是否延伸至其後由第三國轉送回迫害國之情形？",
+    "美國法院命令僅約束美國官員，能否實際阻止赤道幾內亞之遣返？"
+   ],
+   "holding": "・法院部分准許 Ghirmay 之暫時限制令聲請，禁止美國官員協助其被移送回厄利垂亞，並命美方請求赤道幾內亞暫緩。\n・報導未載美國政府、赤道幾內亞或厄利垂亞之回應。",
+   "significance": "本案顯示美國第三國遣送政策可能使受保護之難民仍被送回迫害國；後續留意 12 月 20 日班機是否成行、美方 12 月 21 日之狀況報告及 2027 年 1 月 8 日聽證。",
+   "editorNote": "本網頁助理 註：本則依 GSM Global News 二手報導撰寫，未取得法院命令原文；案號依法律資料庫 midpage 之案件標題。Antigua News 標題所稱「美國法官禁止送回厄利垂亞」係指 2025 年移民法官之保護決定，與本則 12 月 18 日聯邦地院限制令不同。",
+   "tags": [
+    "跨國鎮壓",
+    "厄利垂亞",
+    "赤道幾內亞",
+    "美國",
+    "難民",
+    "遣返",
+    "不遣返原則",
+    "第三國遣送"
+   ],
+   "related": [
+    "2026-12-18-tnr-un-experts-ghirmay-eritrea",
+    "2026-12-15-tnr-amnesty-ghirmay-eritrea-return"
+   ],
+   "sources": [
+    {
+     "label": "GSM Global News 報導（暫時限制令）",
+     "url": "https://gsmglobalnews.com/article/d20261218-ghirmay1.html",
+     "official": false
+    },
+    {
+     "label": "Antigua News 報導（班機日期）",
+     "url": "https://antigua.news/2026/12/19/filimon-ghirmay-eritrea-deportation-equatorial-guinea",
+     "official": false
+    },
+    {
+     "label": "midpage 案件資料",
+     "url": "https://app.midpage.ai/document/asefaw-ghirmay-v-mullin--4961d0e7-c541-4d44-bf68-4edb2d78780a",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T23:14:47+08:00"
+  },
+  {
+   "id": "2026-12-19-tnr-belarus-malevic-parents-search",
+   "court": "BY",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "白俄羅斯、立陶宛",
+   "outlet": "Pozirk",
+   "outletCode": "",
+   "date": "2026-12-19",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "依白俄羅斯記者協會，明斯克調查人員搜索流亡立陶宛之 Małanka Media 總編輯 Maryja Malevič 雙親住處，並詢問其是否打算返國；另一名流亡記者 Semchanka 遭列入俄白跨國通緝",
+   "shortTitle": "白俄搜索流亡總編輯雙親住處",
+   "point": "其母稱女兒被控密謀推翻政府；同月十餘名流亡記者報告類似情形",
+   "titleOriginal": "Belarus investigators search Małanka Media editor’s parents in Belarus",
+   "caseRef": "",
+   "tldr": "白俄羅斯獨立媒體 Małanka Media 的總編輯 Maryja Malevič 住在立陶宛。依白俄羅斯記者協會的說法，明斯克的調查人員持法院搜索令搜了她父母家，還問她做什麼工作、會不會回國；她母親說女兒似乎被控密謀推翻政府。另一位流亡波蘭的記者 Dzmitry Semchanka 也被列入俄羅斯的通緝資料庫。",
+   "memo": "依 Pozirk 2026 年 12 月 19 日引述白俄羅斯記者協會（BAJ）報導，明斯克調查人員持法院核發之搜索令，搜索旅居立陶宛之獨立媒體 Małanka Media 總編輯 Maryja Malevič 雙親住處，未向其母出示文件，並詢問 Malevič 之工作及是否有意返國；其母稱 Malevič 似被控密謀推翻政府。Małanka Media 於 2023 年 2 月遭白俄羅斯列為極端主義組織。另依 BAJ 12 月 18 日報導，流亡波蘭之 Belsat 記者 Dzmitry Semchanka 於 12 月 17 日出現於俄羅斯聯邦通緝資料庫，由莫吉廖夫州內務局發動，罪名未載。白俄羅斯當局未見回應。",
+   "context": "白俄羅斯持續對流亡記者採取缺席追訴、列管「極端主義」及向國內家屬施壓等手段。依 Pozirk，11 月至 12 月間已有十餘名白俄羅斯記者（涉 Belsat、Pozirk 等媒體）報告類似情形。依 BAJ，逾 135 名白俄羅斯記者與媒體工作者列於跨國（俄白）通緝資料庫。\n聯合國專家 12 月中旬亦對白俄羅斯加劇跨國鎮壓流亡人權捍衛者表示關切。",
+   "facts": [
+    "明斯克調查人員依法院搜索令搜索 Malevič 雙親住處，未向其母出示文件。",
+    "調查人員詢問 Malevič 之工作及是否打算返回白俄羅斯。",
+    "其母稱，女兒顯然被控密謀推翻政府。",
+    "Małanka Media 於 2023 年 2 月遭列為極端主義組織。",
+    "Belsat 記者 Dzmitry Semchanka 於 2026 年 12 月 17 日出現於俄羅斯聯邦通緝資料庫，由莫吉廖夫州內務局發動，所涉刑法條文未載；其曾以「煽動仇恨」罪服刑，2025 年 7 月獲釋後離境，現居波蘭。"
+   ],
+   "issues": [
+    "以搜索國內家屬住處及跨國通緝對流亡記者施壓，構成家屬施壓與濫用司法合作之跨國鎮壓。",
+    "俄白「聯盟國家」跨國通緝資料庫使流亡者在第三國面臨引渡或拘押風險。"
+   ],
+   "holding": "・調查人員搜索 Malevič 雙親住處並詢問其動向。\n・Semchanka 遭列入俄羅斯聯邦通緝資料庫。\n・報導均未載白俄羅斯官方說明。",
+   "significance": "顯示白俄羅斯對流亡媒體的施壓由缺席審判延伸至搜索國內家屬及跨國通緝；留意對 Malevič 是否正式起訴或缺席審判。",
+   "editorNote": "本網頁助理 註：搜索之確切日期報導未載，eventDate 留空；Pozirk 部分內容需付費，本則依可閱讀之主文撰寫。Semchanka 部分依 BAJ 12 月 18 日報導。",
+   "tags": [
+    "跨國鎮壓",
+    "白俄羅斯",
+    "立陶宛",
+    "波蘭",
+    "流亡記者",
+    "家屬施壓",
+    "通緝",
+    "極端主義"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Pozirk 報導",
+     "url": "https://pozirk.online/en/news/216783",
+     "official": false
+    },
+    {
+     "label": "白俄羅斯記者協會（BAJ）報導（Semchanka 遭通緝）",
+     "url": "https://baj.media/en/former-political-prisoner-and-journalist-dzmitry-semchanka-added-to-interstate-wanted-list/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T23:14:47+08:00"
+  },
+  {
+   "id": "2026-12-21-tnr-sweden-kiani-shooting",
+   "court": "IR",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "瑞典",
+   "outlet": "伊朗全國抵抗委員會（NCRI）",
+   "outletCode": "",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-20",
+   "importance": 1,
+   "author": "",
+   "title": "依瑞典伊朗人團體聲明，伊朗人民聖戰者組織支持者 Youssef Kiani 於斯德哥爾摩郊區遭槍擊未受傷，團體指為伊朗政權特工所為",
+   "shortTitle": "伊朗異議者稱在瑞典遭槍擊",
+   "point": "團體指伊朗特工所為，未見瑞典警方證實或有人被捕的報導",
+   "titleOriginal": "Iranian Dissident Survives Assassination Attempt in Sweden",
+   "caseRef": "",
+   "tldr": "與伊朗反對派「人民聖戰者組織」（MEK）有關的網站報導，支持該組織的伊朗工程師 Youssef Kiani 12 月 20 日晚上在斯德哥爾摩郊區遭到槍擊，沒有受傷。瑞典的伊朗人團體指控是伊朗政權特工所為，但目前沒有看到瑞典警方或其他媒體證實。",
+   "memo": "依伊朗全國抵抗委員會（NCRI）網站 2026 年 12 月 21 日引述瑞典伊朗人團體聲明，伊朗人民聖戰者組織（MEK）支持者、伊朗籍工程師 Youssef Kiani 於 2026 年 12 月 20 日晚間在斯德哥爾摩郊區遭槍擊，未受傷；該等團體指控係伊朗政權特工所為，並要求關閉伊朗使館、驅逐伊朗情報部及革命衛隊相關人員。截至本則收錄時，未見瑞典警方說明、逮捕或伊朗政府回應之報導。",
+   "context": "依 2026 年 4 月多家媒體報導，瑞典曾有 5 名未成年人因涉嫌謀殺一名伊朗異議人士未遂受審。NCRI 為 MEK 之政治組織。",
+   "facts": [
+    "依團體聲明，槍擊發生於 2026 年 12 月 20 日（週日）晚間，地點為斯德哥爾摩郊區。",
+    "Kiani 未受傷。",
+    "團體將攻擊歸咎於伊朗政權特工，並要求關閉伊朗使館、驅逐伊朗情報部及革命衛隊人員。"
+   ],
+   "issues": [
+    "伊朗是否再度透過代理人在歐洲對異議人士動武，有待瑞典警方偵查。"
+   ],
+   "holding": "・依瑞典伊朗人團體聲明，Kiani 遭槍擊未受傷，團體指為伊朗特工所為。\n・未見瑞典警方說明或伊朗政府回應。",
+   "significance": "若經證實，將為伊朗在瑞典針對異議人士之又一暴力事件；留意瑞典警方是否立案及公布偵查結果。",
+   "editorNote": "本網頁助理 註：本則唯一來源為與 MEK 有關之 NCRI 網站，屬當事人陣營說法，尚未見瑞典警方或獨立媒體證實，請審慎看待；該網頁配圖標示為 AI 生成。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "瑞典",
+    "暗殺陰謀",
+    "人民聖戰者組織"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "NCRI 報導",
+     "url": "https://www.ncr-iran.org/en/news/iran-resistance/iranian-dissident-survives-assassination-attempt-in-sweden/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-21T23:14:47+08:00"
+  },
   {
    "id": "2026-12-17-tnr-florida-summons-modi-sikh-brother",
    "court": "IN",
@@ -549,7 +783,8 @@
     "宗教自由"
    ],
    "related": [
-    "2026-12-15-tnr-amnesty-ghirmay-eritrea-return"
+    "2026-12-15-tnr-amnesty-ghirmay-eritrea-return",
+    "2026-12-18-tnr-us-court-tro-ghirmay"
    ],
    "sources": [
     {
@@ -10395,7 +10630,8 @@
     "流亡作家"
    ],
    "related": [
-    "2026-11-26-tnr-iiss-iran-external-ops-europe"
+    "2026-11-26-tnr-iiss-iran-external-ops-europe",
+    "2026-12-21-tnr-haarlem-tahmasbi-verdict"
    ],
    "sources": [
     {
@@ -14214,7 +14450,8 @@
     "宗教自由"
    ],
    "related": [
-    "2026-12-18-tnr-un-experts-ghirmay-eritrea"
+    "2026-12-18-tnr-un-experts-ghirmay-eritrea",
+    "2026-12-18-tnr-us-court-tro-ghirmay"
    ],
    "sources": [
     {
@@ -14846,6 +15083,16 @@
    "url": "",
    "relatedId": "2026-10-13-tnr-jaafar-v-interpol-lyon",
    "caseId": "jaafar-v-interpol-lyon"
+  },
+  {
+   "id": "2027-01-08-er-ghirmay-tro-hearing",
+   "date": "2027-01-08",
+   "court": "ER",
+   "title": "Ghirmay 訴 Mullin 案暫時限制令聽證（美國加州南區聯邦地方法院）",
+   "note": "暫時限制令效力至本聽證；日期依二手報導，可能變動。",
+   "url": "https://gsmglobalnews.com/article/d20261218-ghirmay1.html",
+   "relatedId": "2026-12-18-tnr-us-court-tro-ghirmay",
+   "caseId": "ghirmay-eritrea-return"
   }
  ],
  "archives": [],
@@ -15090,7 +15337,7 @@
    "nameOriginal": "Attempted assassination of Siamak Tahmasbi (Haarlem)",
    "caseRef": "",
    "summary": "2024 年 6 月有人在荷蘭哈倫企圖殺害伊朗流亡作家暨運動者 Siamak Tahmasbi，荷蘭情報機關認為可能由伊朗下令，6 人遭起訴。",
-   "status": "檢方 2026 年 11 月 12 日求處最高 20 年徒刑（主嫌 Bounouare 在逃、缺席審理），判決預定 12 月 21 日宣示。"
+   "status": "2026 年 12 月 21 日宣判：在逃主嫌 Bounouare 判 20 年、執行者 Mehrez A. 13 年 4 月與 Gabriel O. 13 年，其餘被告 11 月至 9 年 6 月；法院未認定伊朗國家責任。"
   },
   {
    "id": "nicaragua-tnr-costa-rica",
@@ -15217,12 +15464,12 @@
    "id": "ghirmay-eritrea-return",
    "type": "案件",
    "court": "ER",
-   "forum": "",
+   "forum": "美國加州南區聯邦地方法院",
    "name": "厄利垂亞難民 Ghirmay 赤道幾內亞遣返案",
    "nameOriginal": "Filimon Ghirmay (Equatorial Guinea/Eritrea)",
-   "caseRef": "",
+   "caseRef": "No. 3:26-cv-07157",
    "summary": "厄利垂亞基督徒難民 Filimon Ghirmay 於 2025 年 11 月遭美國移送至赤道幾內亞，國際特赦組織稱其面臨被遣返厄利垂亞的風險。",
-   "status": "聯合國與區域人權專家 2026 年 12 月 18 日要求停止遣返；當事人仍被拘於馬拉博，遣返班機據稱訂於 12 月 20 日。"
+   "status": "美國加州南區聯邦地院 2026 年 12 月 18 日核發暫時限制令，禁止美國官員協助移送並命請求赤道幾內亞暫緩，效力至 2027 年 1 月 8 日聽證；原訂 12 月 20 日班機是否成行未獲證實。"
   },
   {
    "id": "miami-g20-protester-attacks",
