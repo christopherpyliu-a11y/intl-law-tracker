@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T22:58:16+08:00",
-  "lastRunLocal": "2026-12-21 22:58",
+  "lastRun": "2026-12-22T07:00:49+08:00",
+  "lastRunLocal": "2026-12-22 07:00",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "新增 1 則：商務仲裁 1（法院裁判 1）；本次多數來源網站無法開啟，改以搜尋補查",
+  "lastRunNote": "新增 3 則：商務仲裁 2（評論 2）、投資仲裁 1（評論 1）；多數來源網站無法直接開啟，改以搜尋補查",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -53,7 +53,8 @@
     "國營事業"
    ],
    "related": [
-    "2026-12-17-arb-klgates-asia-treaty-protection"
+    "2026-12-17-arb-klgates-asia-treaty-protection",
+    "2026-12-20-arb-kab-hkaw-prc-hk-cross-border"
    ],
    "sources": [
     {
@@ -3787,7 +3788,8 @@
    "related": [
     "2026-12-17-arb-gestion-peru-icsid-2026",
     "2026-12-17-arb-klgates-asia-treaty-protection",
-    "2026-12-16-arb-baker-mckenzie-2025-statistics"
+    "2026-12-16-arb-baker-mckenzie-2025-statistics",
+    "2026-12-14-arb-linklaters-isds-costs-damages-study"
    ],
    "sources": [
     {
@@ -8043,7 +8045,8 @@
     "國際仲裁法"
    ],
    "related": [
-    "2026-10-15-arb-cietac-emergency-arbitrator-interpretation"
+    "2026-10-15-arb-cietac-emergency-arbitrator-interpretation",
+    "2026-12-20-arb-kab-hkaw-prc-hk-cross-border"
    ],
    "sources": [
     {
@@ -16295,6 +16298,214 @@
     }
    ],
    "addedAt": "2026-12-21T22:58:16+08:00"
+  },
+  {
+   "id": "2026-12-21-arb-kab-rutas-de-lima-third-award",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "rutas-de-lima-v-mml",
+   "jurisdiction": "秘魯",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-21",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Lourdes Luna Valdez、Carlos Chuquilin Vasquez（Hernández & Cía.）、Valeria Moreno（Payet, Rey, Cauvi, Pérez Abogados）",
+   "title": "利馬高速公路特許案第三次仲裁：仲裁庭多數意見認定利馬市政府以公益為由終止契約違約、終止不生效力",
+   "shortTitle": "利馬市終止公路特許違約，仲裁庭認定無效",
+   "point": "作者指出各項終止理由均未通過比例原則審查，但臨時措施的實際效果仍有疑問",
+   "titleOriginal": "Third Time's the Charm? Notes on the Latest Award in the Rutas de Lima v. MML Saga",
+   "caseRef": "PCA Case No. 2023-34",
+   "tldr": "Brookfield 旗下的 Rutas de Lima 經營利馬三條收費公路，和利馬市政府已打了三次仲裁。第三次仲裁的部分判斷認定，市政府以公共利益為由提前終止特許契約，理由不符比例原則，終止不生效力；但部分請求遭駁回，且一名仲裁人不同意。作者認為市政府這一回合並沒有贏。",
+   "memo": "Lourdes Luna Valdez、Carlos Chuquilin Vasquez 與 Valeria Moreno 於 Kluwer Arbitration Blog 撰文評析 Rutas de Lima 訴利馬市政府案（PCA Case No. 2023-34）2026 年 6 月 12 日之部分仲裁判斷。仲裁庭一致駁回第 2 至第 4 項請求，並以多數意見部分准許第 1 項請求，另認定市政府依特許契約第 17.7 條以公益為由終止契約，各項理由均未通過比例原則審查，構成違約且終止不生效力。多數意見並認為，秘魯憲法法院暫停單一收費站收費之判決，未使維持現狀之臨時措施失其作用，少數仲裁人則持不同意見。作者主張市政府並未贏得本回合，並指出該認定可能影響 Brookfield 對秘魯之 ICSID 仲裁。",
+   "context": "Rutas de Lima 於 2013 年 1 月 9 日與利馬市政府（MML）簽訂 30 年特許契約，經營利馬三條高速公路及 12 座收費站。契約第 17.7 條允許市政府以公共利益為由單方終止，但須給予補償。\n雙方前兩次仲裁依 UNCITRAL 仲裁規則進行，仲裁地為美國華盛頓特區：第一次判斷作成於 2020 年 5 月 11 日，第二次於 2022 年 12 月 16 日；華盛頓特區聯邦地方法院於 2024 年 3 月駁回市政府撤銷判斷的聲請。依文章，截至 2024 年 2 月 29 日，市政府就兩份判斷分別約欠 1.878 億美元及 1,050 萬美元。\n第三次仲裁由常設仲裁法院（PCA）管理，為臨時仲裁，仲裁庭由 David Arias、Luca Radicati 與 Jorge Balbi 組成。",
+   "facts": [
+    "第三次仲裁於 2022 年 12 月 29 日提起，原有第 1 至第 4 項請求，請求總額約 4.371 億美元。",
+    "市政府於 2023 年 1 月 30 日通知終止特許契約，2023 年 7 月 29 日生效；Rutas de Lima 追加第 5 項請求，爭執終止的合法性。",
+    "仲裁庭於 2023 年 6 月 13 日以第 5 號程序令暫停終止效力並維持現狀。",
+    "秘魯憲法法院於 2024 年 3 月 11 日在 Pairazamán 案判決暫停 Chillón 收費站收費，並認為特許契約違反公共利益；其後秘魯法院又陸續暫停 Conchán、Villa 及 Punta Negra 等收費站收費。",
+    "仲裁庭於 2025 年 12 月駁回市政府撤銷臨時措施的聲請；依文章，Rutas de Lima 至 2025 年 12 月已停止營運。",
+    "Brookfield 於 2025 年 3 月 12 日依加拿大－秘魯自由貿易協定，向 ICSID 對秘魯提出約 27 億美元的請求。"
+   ],
+   "issues": [
+    "市政府依特許契約第 17.7 條以公共利益為由終止契約，是否合法、是否須通過比例原則審查。",
+    "國內法院判決暫停部分收費站收費後，仲裁庭維持現狀的臨時措施是否仍有實效（2021 年 UNCITRAL 仲裁規則第 26 條第 5 項）。"
+   ],
+   "holding": "・作者整理判斷結果：第 2 至第 4 項請求（約占請求總額 22%）經全體一致駁回；第 1 項請求經多數意見部分准許；第 5 項請求經多數意見准許，認定各項終止理由均未通過比例原則審查，依契約及秘魯法終止不生效力。\n・多數意見認為，憲法法院判決只影響 12 座收費站中的 1 座，仲裁庭也拒絕撤銷臨時措施，因此臨時措施並未失效；少數意見（Balbi）則認為臨時措施實際上已形同虛設。\n・作者認為多數意見依 2021 年 UNCITRAL 仲裁規則第 26 條第 5 項在形式上站得住，但考量其後多座收費站被法院暫停收費、Rutas de Lima 已停止營運，實際情況並不明朗。\n・作者結論：市政府並未贏得第三回合，而終止違約的認定可能影響 Brookfield 對秘魯的 ICSID 仲裁。",
+   "significance": "作者認為本件為雙方第三輪仲裁的重要階段結果，終止無效的認定可能延伸影響 Brookfield 依加拿大－秘魯自由貿易協定對秘魯提起的約 27 億美元 ICSID 請求。部分判斷之後，第三次仲裁的其餘程序及可能的撤銷程序仍待觀察。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依 Kluwer Arbitration Blog 文章撰寫，部分仲裁判斷原文（Jus Mundi）未另行閱讀；文章未說明第三次仲裁的仲裁地。本件為契約仲裁，當事人一方為地方政府，故歸入商務仲裁。\n以下為本網頁助理補充，非來源內容：「重要性」一欄關於後續程序的說明，為本網頁助理整理。",
+   "tags": [
+    "PCA",
+    "秘魯",
+    "國家契約",
+    "特許契約",
+    "契約終止",
+    "比例原則",
+    "暫時性措施",
+    "UNCITRAL",
+    "不同意見書",
+    "收費公路"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Rutas de Lima 第三次仲裁部分判斷（Jus Mundi）",
+     "url": "https://jusmundi.com/en/document/decision/en-rutas-de-lima-s-a-c-v-municipalidad-metropolitana-de-lima-iii-partial-award-friday-12th-june-2026",
+     "official": false
+    },
+    {
+     "label": "秘魯憲法法院 Pairazamán 案判決",
+     "url": "https://www.tc.gob.pe/jurisprudencia/2024/01072-2023-HC.htm",
+     "official": true
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章原文",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/third-times-the-charm-notes-on-the-latest-award-in-the-rutas-de-lima-v-mml-saga/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:00:49+08:00"
+  },
+  {
+   "id": "2026-12-20-arb-kab-hkaw-prc-hk-cross-border",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "香港",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-20",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Christopher Awodimila（HKIAC）",
+   "title": "香港仲裁週談兩岸跨境仲裁：與談人肯定中國仲裁法修正，但對香港是否改採法律問題上訴「選擇退出」制意見分歧",
+   "shortTitle": "香港該不該放寬仲裁判斷上訴？",
+   "point": "與談人對改為預設可上訴意見分歧，反對者強調終局性與成本",
+   "titleOriginal": "Hong Kong Arbitration Week 2026: Iteration and Assurance: Cross-Border Arbitration in PRC and Hong Kong",
+   "caseRef": "",
+   "tldr": "香港仲裁週一場由上海國際仲裁中心主辦的座談，討論中國新仲裁法與香港仲裁條例修法。與談人大多肯定中國新法允許涉外案件約定仲裁地等改變；但對香港是否讓當事人預設就能對仲裁判斷的法律問題上訴，看法明顯分歧。",
+   "memo": "Christopher Awodimila 於 Kluwer Arbitration Blog 撰文，記述 2026 年 10 月 23 日香港仲裁週上海國際仲裁中心（SHIAC）主辦之兩岸跨境仲裁座談。與談人肯定中國修正仲裁法第 82 條允許涉外仲裁約定仲裁地、明定管轄權自決及於特定地點開放臨時仲裁，惟指出緊急仲裁人及仲裁人揭露義務仍欠明確。就香港仲裁條例修法，與談人支持電子簽署、簡易處分及取消執行之自動暫緩，但對法律問題上訴改採選擇退出制意見分歧，反對者以終局性、成本及外國法適用為由。與談人並討論新加坡高等法院 Zhejiang Crystal-Optech v Moveon Technologies [2026] SGHC 186 號判決拒絕執行 CIETAC 緊急仲裁人裁決，提醒不宜擴大解讀為否定外國緊急救濟。",
+   "context": "座談於香港仲裁週最後一天（2026 年 10 月 23 日）舉行，由上海國際仲裁中心及其香港中心合辦，海問律師事務所劉衛東（Edward Liu）主持，與談人為 Leng Sun Chan SC、Ing Loong Yang、Min Kyung Kim、李連君（Lianjun Li）及上海國際仲裁中心徐所生（Suosheng Xu）。\n香港律政司於 2026 年 9 月就修訂《仲裁條例》（第 609 章）展開諮詢，諮詢期至 2026 年 10 月 27 日止。",
+   "facts": [
+    "依上海國際仲裁中心秘書長王偉軍所述，該中心名冊有 1,844 名仲裁人，來自 133 個法域，其中 101 名來自香港。",
+    "上海國際仲裁中心香港中心自 2024 年設立以來，已審結兩件案件，總爭議金額逾 3.13 億港元。",
+    "香港律政司副司長張國鈞在開幕致詞中提及中國仲裁法修正及香港仲裁條例修法諮詢。"
+   ],
+   "issues": [
+    "香港是否應將法律問題上訴由「選擇加入」（附表 2）改為預設適用的「選擇退出」制。",
+    "中國修正仲裁法對涉外仲裁的影響，包括仲裁地約定、臨時仲裁、緊急仲裁人與仲裁人揭露。",
+    "外國緊急仲裁人裁決在他法域的執行基礎。"
+   ],
+   "holding": "・徐所生：中國修法延續以機構為中心的模式；第 82 條允許涉外仲裁當事人約定仲裁地、明定管轄權自決，並在指定地點開放特定涉外爭議臨時仲裁，值得肯定；但新法未明文規定緊急仲裁人，仲裁人揭露也需要更多指引。\n・李連君：希望香港仿照英國，明定仲裁協議準據法與費用規則。\n・Yang：支持電子簽署、簡易處分及取消執行的自動暫緩；但反對把法律問題上訴改為選擇退出制，認為是根本性的轉變，將影響終局性、增加成本，且涉及外國法時有困難。劉衛東與李連君則支持改為選擇退出制。\n・Chan SC：新加坡區分《國際仲裁法》（原則上無一般上訴）與《仲裁法》（國內案件可上訴）；並說明 Zhejiang Crystal-Optech 案中，新加坡高等法院因仲裁地法欠缺充分依據、當事人亦無另行授權，拒絕執行 CIETAC 緊急仲裁人裁決，但不應解讀為全面否定外國緊急救濟。",
+   "significance": "作者總結，與會者認為修法是在仲裁終局性與糾正重大法律錯誤之間取得平衡；香港仲裁條例修法諮詢已截止，後續修法方向值得留意。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，各項主張為與談人意見；同一系列前一篇（亞非投資爭端座談）已另立條目，二者以相關條目連結。香港諮詢期間依本站議程既有資料。",
+   "tags": [
+    "香港",
+    "中國大陸",
+    "SHIAC",
+    "HKIAC",
+    "仲裁法修正",
+    "仲裁條例",
+    "法律問題上訴",
+    "緊急仲裁人",
+    "CIETAC",
+    "新加坡",
+    "臨時仲裁",
+    "管轄權自決"
+   ],
+   "related": [
+    "2026-12-19-arb-kab-hkaw-africa-asia",
+    "2026-11-12-arb-kab-crystal-optech-ea-power"
+   ],
+   "sources": [
+    {
+     "label": "新加坡高等法院 Zhejiang Crystal-Optech 案判決",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_186",
+     "official": true
+    },
+    {
+     "label": "香港仲裁法改革諮詢文件（HKIAC 轉載）",
+     "url": "https://hkiac.org/wp-content/uploads/2026/10/Arbitration_Law_Reform_-_Paper-for-Stakeholder-Consultation.pdf",
+     "official": false
+    },
+    {
+     "label": "Kluwer Arbitration Blog 文章原文",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/hong-kong-arbitration-week-2026-iteration-and-assurance-cross-border-arbitration-in-prc-and-hong-kong/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:00:49+08:00"
+  },
+  {
+   "id": "2026-12-14-arb-linklaters-isds-costs-damages-study",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "caseId": "",
+   "jurisdiction": "",
+   "outlet": "Linklaters",
+   "outletCode": "LL",
+   "date": "2026-12-14",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Linklaters",
+   "title": "Linklaters 實證研究：ICSID 案件投資人勝訴率升至 57%，但平均賠償額下降 42%，程序平均耗時 5.5 年",
+   "shortTitle": "投資人勝率升高，平均賠償卻大減",
+   "point": "作者指出投資人平均花費 940 萬美元，分階段審理比例倍增至 47%",
+   "titleOriginal": "Investor-State Arbitration Report 2026: Success rates rise, but a win is no guarantee of damages",
+   "caseRef": "",
+   "tldr": "Linklaters 分析 2020 年 6 月至 2026 年 5 月間 148 件 ICSID 仲裁判斷。投資人贏的比例比上一次研究高，但拿到的平均賠償大幅減少；打一場投資仲裁平均要五年半，雙方花費也都在增加。",
+   "memo": "Linklaters 於 2026 年 12 月 14 日發表投資人與地主國仲裁實證研究，分析 2020 年 6 月至 2026 年 5 月間 148 件 ICSID 仲裁判斷及 48 件撤銷決定。據報導，投資人於 57% 案件中就責任勝訴（前次研究為 47%），惟平均賠償額下降 42% 至 1.818 億美元，另有 8 件認定責任而未判給賠償；投資人平均支出 940 萬美元、地主國 520 萬美元、仲裁人報酬平均 120 萬美元，均較前次增加。程序平均歷時 5.5 年，分階段審理之比例由 26% 升至 47%。",
+   "context": "本研究延續 Allen & Overy（今 A&O Shearman）與英國國際法暨比較法研究所（BIICL）2012、2017 及 2021 年就投資仲裁費用、損害賠償與期間所作的實證研究系列；UNCITRAL 第三工作組研議程序效率時曾大量引用 2017 年版本。\nLinklaters 網頁僅提供報告 PDF 下載，以下數據依俄文法律新聞網站 pravo.ru 對報告的報導。",
+   "facts": [
+    "研究樣本：2020 年 6 月至 2026 年 5 月間作成的 148 件 ICSID 仲裁判斷及 48 件 ICSID 撤銷決定。",
+    "責任勝負：投資人勝訴 85 件（57%），前次研究為 47%；地主國勝訴 62 件（42%）；另有 8 件認定責任但未判給賠償。",
+    "賠償：平均判賠額下降 42% 至 1.818 億美元；期間最高額為 Naftogaz 訴俄羅斯案的 42.3 億美元。",
+    "請求額：地主國勝訴案件的平均請求額為 9.533 億美元，投資人勝訴案件為 5.01 億美元，報告未將請求額與勝率直接連結。",
+    "費用：投資人平均支出增加 31% 至 940 萬美元；地主國平均 520 萬美元（增加 18%）；仲裁人報酬平均增加 20% 至 120 萬美元；有 36 件地主國未委任外部律師。",
+    "期間：平均 5.5 年；投資人勝訴案件平均 6.3 年，地主國勝訴案件 4.3 年；言詞辯論後等待判斷平均約 1.5 年，約占全程 29%。",
+    "分階段審理：比例由前次的 26% 升至 47%；69 件分階段案件中，18 件在第一階段即以管轄權抗辯結案，平均 3.4 年，投資人費用較未分階段案件低 56%。"
+   ],
+   "issues": [
+    "投資仲裁的勝訴率、賠償額、費用與期間的趨勢。",
+    "分階段審理對程序期間與費用的影響。"
+   ],
+   "holding": "・投資人勝訴比例上升，但勝訴不保證獲得可觀賠償，平均判賠額明顯下降。\n・投資人與地主國費用差距，與投資人須同時證明責任及損害數額、部分國家使用內部律師有關。\n・程序期間仍長，言詞辯論後等待判斷的時間約占三成。\n・分階段審理大幅增加；因管轄權抗辯而早期結案的案件，可明顯節省時間與費用。",
+   "significance": "本研究可供評估投資仲裁的成本效益與訴訟策略，例如是否聲請分階段審理、如何預估費用與期間；其數據亦可能成為 UNCITRAL 第三工作組討論程序效率與費用的參考。",
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則依 Linklaters 發布頁面及 pravo.ru 對報告的報導撰寫，尚未取得報告 PDF 原文，所有數據均取自 pravo.ru 報導；報導所稱「前次研究」未指明為哪一年版本。報告發布日期早於本站前次更新，因前次未及收錄而於本次補列。\n以下為本網頁助理補充，非來源內容：「背景」一欄關於系列研究沿革，依 BIICL 網頁整理；「重要性」一欄為本網頁助理整理。",
+   "tags": [
+    "ICSID",
+    "案件統計",
+    "仲裁費用",
+    "損害賠償",
+    "分階段審理",
+    "程序期間",
+    "撤銷（annulment）",
+    "實證研究"
+   ],
+   "related": [
+    "2026-12-10-arb-unctad-iia-note-isds-2025"
+   ],
+   "sources": [
+    {
+     "label": "Linklaters 研究報告發布頁",
+     "url": "https://www.linklaters.com/insights/publications/2026/december/investor-state-arbitration-report-costs-damages",
+     "official": false
+    },
+    {
+     "label": "pravo.ru 報導（俄文）",
+     "url": "https://pravo.ru/news/267241/",
+     "official": false
+    },
+    {
+     "label": "BIICL 2021 年同系列研究",
+     "url": "https://biicl.org/publications/empirical-study-costs-damages-and-duration-in-investor-state-arbitration",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T07:00:49+08:00"
   }
  ],
  "agenda": [
@@ -17739,6 +17950,18 @@
    "caseRef": "Black Case No. TP.92/2025；ICC Case No. 27529/HTG/YMK；[2025] SGHC 181",
    "summary": "雀巢終止泰國咖啡合資契約，ICC 仲裁庭認定終止有效；合資家族另在泰國法院請求約 1,000 億泰銖損害賠償。",
    "status": "泰國中央智慧財產及國際貿易法院已於 2026 年 12 月 21 日駁回家族約 1,000 億泰銖的侵權求償；是否上訴尚待觀察，另有一件約 219.8 億泰銖的求償仍在審理。"
+  },
+  {
+   "id": "rutas-de-lima-v-mml",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "commercial",
+   "forum": "常設仲裁法院（PCA）",
+   "name": "Rutas de Lima 訴利馬市政府（收費公路特許）",
+   "nameOriginal": "Rutas de Lima S.A.C. v. Municipalidad Metropolitana de Lima",
+   "caseRef": "PCA Case No. 2023-34",
+   "summary": "Brookfield 旗下特許公司與利馬市政府就三條收費公路的 30 年特許契約多次仲裁，第三次仲裁涉及市政府以公益為由終止契約；Brookfield 另依加拿大－秘魯自由貿易協定向 ICSID 對秘魯求償。",
+   "status": "第三次仲裁於 2026 年 6 月 12 日作成部分判斷，多數意見認定市政府終止契約違約且不生效力，其餘程序仍在進行。"
   }
  ]
 }
