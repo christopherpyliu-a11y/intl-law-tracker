@@ -1,11 +1,228 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-14T08:12:03+08:00",
-  "lastRunLocal": "2026-12-14 08:12",
-  "lastRunNote": "新增每週重點（12 月 7 日至 13 日）：國際公法 22 則、國際仲裁法 0 則、跨國鎮壓 17 則、Fintech Law 35 則"
+  "lastRun": "2026-12-21T08:12:26+08:00",
+  "lastRunLocal": "2026-12-21 08:12",
+  "lastRunNote": "新增每週重點（12 月 14 日至 20 日）：國際公法 34 則、國際仲裁法 47 則、跨國鎮壓 38 則、Fintech Law 57 則"
  },
  "issues": [
+  {
+   "id": "2026-12-14",
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "published": "2026-12-21",
+   "title": "本週重點｜12 月 14 日至 20 日",
+   "lead": "本週國際公法以國際刑事法院公開委內瑞拉情勢逮捕令、歐洲人權法院就 2008 年戰爭判俄羅斯賠償個別被害人為主。國際仲裁法方面，美國國會通過封鎖制裁相關外國判斷執行的法案，新加坡法院認定委內瑞拉退出 ICSID 後仍不得主張豁免；跨國鎮壓方面，英國判處替伊朗監視記者的兩名男子，加拿大立法將跨國鎮壓列為制裁事由。Fintech Law 方面，歐洲議會通過 PSD3 與 PSR，英格蘭銀行定案系統性穩定幣規則，預測市場訴訟持續擴大。",
+   "sections": [
+    {
+     "section": "pil",
+     "count": 34,
+     "summary": "本週國際公法以國際刑事法院與歐洲人權法院為主：ICC 公開委內瑞拉情勢兩張逮捕令、因格達費之子死亡終止其程序，並在領取沙卡洛夫獎時呼籲歐盟啟動阻斷法規因應美國制裁；杜特蒂案另有多項程序裁定。歐洲人權法院就 2008 年戰爭判俄羅斯賠償個別被害人，並對土耳其、亞塞拜然、丹麥、捷克等國作成判決。緬甸種族滅絕判決的效應延續，德國在尼加拉瓜訴德國案中指該判決偏離先例，學界亦續有評論。",
+     "highlights": [
+      {
+       "itemId": "2026-12-15-ecthr-georgia-2008-war-individual-cases",
+       "note": "四件判決涵蓋 510 名被害人、約 650 萬歐元，將國家間案件的有效控制認定落實為個人賠償；俄方已表示不履行。"
+      },
+      {
+       "itemId": "2026-12-17-icc-venezuela-granko-hernandez-warrants",
+       "note": "委內瑞拉情勢首次公開的逮捕令，指兩人涉軍事反情報局酷刑等罪；委國退出規約將於明年 7 月生效。"
+      },
+      {
+       "itemId": "2026-12-14-icj-nicaragua-germany-myanmar-departure",
+       "note": "德國指緬甸案放寬防止義務前提、損其抗辯；先決性抗辯判決預計 2 月前作成，將首次檢驗新見解。"
+      },
+      {
+       "itemId": "2026-12-14-icc-saif-gaddafi-terminated",
+       "note": "通緝逾 15 年未到案，法院依官方死亡文件撤回逮捕令、終止程序，不會就其被控罪行作出判斷。"
+      },
+      {
+       "itemId": "2026-12-15-icc-sakharov-ceremony-blocking-statute",
+       "note": "法院代表要求歐盟啟動阻斷法規並提供央行帳戶；美國制裁過渡期許可明年 4 月 7 日屆滿，歐盟尚未實施。"
+      },
+      {
+       "itemId": "2026-12-16-iacthr-maes-de-cabo-frio-brazil",
+       "note": "法院認定巴西究責各階段失靈，並將法官以性別刻板印象歸咎母親列為違約因素，命道歉與賠償。"
+      }
+     ]
+    },
+    {
+     "section": "arb",
+     "count": 47,
+     "summary": "本週國際仲裁法以國家相關案件為主軸：美國國會通過法案，封鎖因遵守美國制裁而生之外國判決與仲裁判斷的執行；新加坡法院認定委內瑞拉退出 ICSID 公約後仍不得主張豁免。投資仲裁方面，宏都拉斯遭判賠 3.872 億美元，Keystone XL 遺留投資案以無管轄權駁回，UNIDROIT 與 ICC 通過投資契約原則。商務仲裁方面，Reliance 與印度政府和解天然氣竄流案，法國最高法院、新加坡上訴法院與英國法院亦有判斷執行相關裁判。",
+     "highlights": [
+      {
+       "itemId": "2026-12-14-arb-us-russian-litigation-act-passed",
+       "note": "因遵守美國制裁而生的外國判決與仲裁判斷，一律不得在美請求執行；主要針對俄國法院判決，待總統簽署。"
+      },
+      {
+       "itemId": "2026-12-14-arb-insc-reliance-india-gas-migration-settlement",
+       "note": "仲裁勝訴方反付約 17.7 億美元和解，判斷與高院撤銷裁判的命令均除去；BP、Niko 相關案件仍在調解。"
+      },
+      {
+       "itemId": "2026-12-14-arb-unidroit-icc-investment-contract-principles",
+       "note": "國家與外國投資人契約的通用原則，含穩定條款、反請求與放棄條約仲裁；不具拘束力，須納入契約。"
+      },
+      {
+       "itemId": "2026-12-15-arb-sicc-conocophillips-v-venezuela-denunciation",
+       "note": "法院認定退約前同意所生義務不因退約消滅，將 NextEra 案見解延伸至已退出 ICSID 公約的國家。"
+      },
+      {
+       "itemId": "2026-12-16-arb-inversiones-continental-v-honduras-award",
+       "note": "涉 2015 年強制清算 Banco Continental；宏國主張最終受益人為本國國民、仲裁庭逾越權限，擬聲請撤銷。"
+      },
+      {
+       "itemId": "2026-12-18-arb-apmc-v-usa-award-jurisdiction",
+       "note": "仲裁庭認定許可撤銷時 NAFTA 保護已屆期而無管轄權，為 Keystone XL 第二件因時間管轄失敗的仲裁。"
+      }
+     ]
+    },
+    {
+     "section": "tnr",
+     "count": 38,
+     "summary": "本週跨國鎮壓以東道國司法與立法為主：英國法院判處兩名替伊朗監視伊朗國際台記者的男子，加拿大 C-219 法案獲御准，將跨國鎮壓列為制裁事由；台灣跟監八炯案三名被告認罪。黎巴嫩逮捕並傾向引渡巴林異議者 Salman，赤道幾內亞擬遣返厄利垂亞難民亦受聯合國專家關切。俄羅斯續對多名流亡記者缺席判刑，國際特赦組織與美國 CECC 則分別發布涉及中國與香港跨國鎮壓的報告。",
+     "highlights": [
+      {
+       "itemId": "2026-12-17-tnr-iran-intl-trial-sentencing",
+       "note": "依《國家安全法》量刑，法官將使他人不敢發聲的寒蟬效應列為理由，並認定主要組織者準備動用嚴重暴力。"
+      },
+      {
+       "itemId": "2026-12-16-tnr-canada-c219-royal-assent",
+       "note": "私人法案獲御准，首次在制裁法明文定義跨國鎮壓，涵蓋監視與騷擾；尚待觀察首件依此事由的制裁。"
+      },
+      {
+       "itemId": "2026-12-18-tnr-lebanon-salman-extradition-move",
+       "note": "國際刑警組織否認發紅色通緝；不具名官員稱黎國傾向引渡，尚待內閣決定，人權團體擔心其遭酷刑。"
+      },
+      {
+       "itemId": "2026-12-18-tnr-bajiong-surveillance-guilty-pleas",
+       "note": "三人依個資法被訴並認罪，1 月 26 日宣判；八炯稱現行法無從加重處罰協力者，法務部擬增訂專罪。"
+      },
+      {
+       "itemId": "2026-12-16-tnr-russia-nevzorov-in-absentia-11-years",
+       "note": "兩人先遭認定為「極端主義組織」，替自己募款即成資助極端主義；同週俄國另缺席判處多名流亡者。"
+      },
+      {
+       "itemId": "2026-12-15-tnr-amnesty-xinjiang-report-tnr-chapter",
+       "note": "專章依受訪者陳述，指中國以通訊監控、引渡威脅與親屬施壓對付境外族人；該組織稱中方未回覆。"
+      }
+     ]
+    },
+    {
+     "section": "fin",
+     "count": 57,
+     "summary": "本週 Fintech Law 以支付與穩定幣規則定案、預測市場訴訟為主：歐洲議會通過 PSD3 與 PSR，英格蘭銀行定案系統性穩定幣規則，OCC 開放 GENIUS Act 許可申請。預測市場方面，麻州最高法院維持 Kalshi 禁令，24 州起訴 CFTC，多州與最高法院程序同步進行，美軍士兵押注案陪審團作出裁決。另有 Block 與司法部達成 9.64 億美元緩起訴、歐盟第 22 輪制裁首次以國別禁止加密平台往來，SEC 幕僚亦就代幣化 ETF 與鏈上借貸池表示意見。",
+     "highlights": [
+      {
+       "itemId": "2026-12-15-fin-ep-plenary-adopts-psd3-psr",
+       "note": "業者防詐不力須賠客戶損失，冒名詐騙可全額退款，平台未下架亦可能負責；待公報刊登後分階段適用。"
+      },
+      {
+       "itemId": "2026-12-15-fin-boe-systemic-stablecoin-final-policy",
+       "note": "準備資產至少三成存央行、每檔暫設 400 億英鎊上限、24 小時內贖回；守則待政府完成信託立法後訂定。"
+      },
+      {
+       "itemId": "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+       "note": "依路透報導，為首個維持同類禁令的州最高法院；同日另有 24 州起訴 CFTC，挑戰其預測市場新規則。"
+      },
+      {
+       "itemId": "2026-12-17-fin-block-doj-dpa-964m",
+       "note": "Cash App 洗錢防制缺失含比特幣交易監控；三年緩起訴，期滿守約即撤銷指控，支付業者亦有刑責風險。"
+      },
+      {
+       "itemId": "2026-12-17-fin-eu-22nd-sanctions-adopted-crypto",
+       "note": "首次以整個國家為對象禁止加密平台往來；依報導 KuCoin 亦列名並稱將救濟，14 日先達成政治協議。"
+      },
+      {
+       "itemId": "2026-12-18-fin-van-dyke-polymarket-verdict",
+       "note": "首件進入審判的預測市場內線交易刑案，陪審團認定電匯詐欺成立、其餘四罪不成立，刑度尚未宣告。"
+      }
+     ]
+    }
+   ],
+   "ahead": [
+    {
+     "date": "2026-12-21",
+     "section": "arb",
+     "court": "COURT",
+     "title": "Mahagitsiri 家族訴雀巢：泰國法院就約 1,000 億泰銖求償宣判",
+     "note": "泰國時間上午 9 時，中央智慧財產及國際貿易法院第 15 法庭（依 The Nation 報導）",
+     "url": "https://www.nationthailand.com/business/corporate/40074819"
+    },
+    {
+     "date": "2026-12-21",
+     "section": "tnr",
+     "court": "IR",
+     "title": "哈倫刺殺伊朗作家 Tahmasbi 未遂案宣判（荷蘭北荷蘭地方法院）",
+     "note": "報導僅稱 12 月 21 日宣判，年份推定 2026 年；日期可能變動。",
+     "url": "https://nltimes.nl/2026/11/12/six-face-20-years-prison-attempted-assassination-iranian-activist"
+    },
+    {
+     "date": "2027-01-01",
+     "section": "arb",
+     "court": "LAW",
+     "title": "法國第 2026-741 號仲裁法修正命令施行",
+     "note": "修正民事訴訟法仲裁編，包括管轄權自決消極效力之排除約定、暫時性措施假執行、強制金結算及判斷承認等",
+     "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf"
+    },
+    {
+     "date": "2027-01-07",
+     "section": "fin",
+     "court": "EU",
+     "title": "歐盟禁止與吉爾吉斯加密平台交易開始適用",
+     "note": "依媒體引述公報文本，尚待以公報原文確認",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+    },
+    {
+     "date": "2027-01-11",
+     "section": "arb",
+     "court": "LAW",
+     "title": "UNCITRAL 第三工作組（ISDS 改革）第 56 屆會議",
+     "note": "2027 年 1 月 11 日至 15 日，維也納；第 57 屆會議預定 2027 年 3 月 1 日至 5 日於紐約舉行",
+     "url": "https://uncitral.un.org/en/working_groups/3/investor-state"
+    },
+    {
+     "date": "2027-01-12",
+     "section": "pil",
+     "court": "ICC",
+     "title": "杜特蒂案審判休庭後續行",
+     "note": "海牙國際刑事法院第三審判分庭；當地時間 11:00–12:30、14:00–15:30。本期至 2 月 19 日，原則上每週四天；檢方下一批證人。",
+     "url": "https://www.icc-cpi.int/philippines/duterte"
+    },
+    {
+     "date": "2027-01-18",
+     "section": "fin",
+     "court": "OCC",
+     "title": "GENIUS Act 與 OCC 施行規則生效",
+     "note": "OCC 與 FDIC（91 FR 82356）施行規則同日生效；洗錢防制與制裁規則另訂。",
+     "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    },
+    {
+     "date": "2027-01-20",
+     "section": "pil",
+     "court": "ICC",
+     "title": "賽義德案：第六審判分庭宣告刑度",
+     "note": "海牙國際刑事法院；檢方請求至少 20 年有期徒刑。宣告時間尚未查得。",
+     "url": "https://www.icc-cpi.int/news/said-case-trial-chamber-vi-deliver-sentence-20-january-2027"
+    },
+    {
+     "date": "2027-01-25",
+     "section": "pil",
+     "court": "ICJ",
+     "title": "伊朗訴美國（若干伊朗資產案）：伊朗賠償階段訴狀期限",
+     "note": "依 2026 年 11 月 16 日院長命令延長",
+     "url": "https://www.icj-cij.org/case/164"
+    },
+    {
+     "date": "2027-01-26",
+     "section": "tnr",
+     "court": "CN",
+     "title": "徵信業者受託跟監八炯、閩南狼案一審宣判（新北地方法院）",
+     "note": "新北地方法院；日期依中央社、自由時報報導，可能變動",
+     "url": "https://www.cna.com.tw/news/asoc/202612180330.aspx"
+    }
+   ],
+   "note": "本期由本網頁助理依本站 2026 年 12 月 14 日至 20 日收錄的動態整理；各則下方的短評是本網頁助理的觀察，非來源內容。完整內容與出處請點入各則。"
+  },
   {
    "id": "2026-12-07",
    "from": "2026-12-07",
