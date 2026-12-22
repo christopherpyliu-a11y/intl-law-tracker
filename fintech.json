@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-22T23:24:18+08:00",
-  "lastRunLocal": "2026-12-22 23:24",
+  "lastRun": "2026-12-23T07:30:01+08:00",
+  "lastRunLocal": "2026-12-23 07:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 2（法規發布 1、政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 2（司法案件 1、草案諮詢 1）"
  },
  "items": [
   {
@@ -24140,6 +24140,145 @@
     }
    ],
    "addedAt": "2026-12-22T23:24:18+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-bitgo-v-galaxy-chancery-sab121",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "",
+   "jurisdiction": "美國德拉瓦州",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "德拉瓦州衡平法院判決 Galaxy Digital 違約終止併購，應賠償 BitGo 1 億美元；認定併購契約未要求 BitGo 2021 年財報適用 SEC 員工會計公告 SAB 121",
+   "shortTitle": "德州衡平法院判 Galaxy 賠 BitGo 1 億美元",
+   "point": "12 月 21 日判決：契約未要求適用 SAB 121，Galaxy 終止併購屬違約",
+   "titleOriginal": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+   "caseRef": "",
+   "tldr": "加密資產公司 Galaxy Digital 原本要以約 12 億美元收購託管業者 BitGo，2022 年以 BitGo 財報沒有依照 SEC 員工會計公告 SAB 121 處理客戶加密資產為由取消交易。德拉瓦州衡平法院審理後認為，合約根本沒要求適用 SAB 121，Galaxy 取消交易是違約，判賠相當於終止費的 1 億美元加利息。",
+   "memo": "依 The Block 及 Bitcoin Magazine 2026 年 12 月 22 日報導，美國德拉瓦州衡平法院 Kathaleen St. J. McCormick 院長於 2026 年 12 月 21 日作成 79 頁審理後判決，認定 Galaxy Digital 於 2022 年 8 月 12 日終止與 BitGo 之修正併購契約，係不法拒絕履行並違反契約第 9.04 條，因契約未要求 BitGo 2021 年經查核財務報表適用 SEC 員工會計公告第 121 號（SAB 121），Galaxy 之終止權未曾發生；法院判命 Galaxy 給付 1 億美元及自 2022 年 8 月 12 日起按季複利計算之法定判決前利息，惟駁回 BitGo 綜效損失之請求。Galaxy 得上訴於德拉瓦州最高法院。",
+   "context": "Galaxy Digital 於 2021 年 5 月同意以約 12 億美元收購數位資產託管業者 BitGo，2022 年 3 月修正契約，約定 Galaxy 如未能於 2022 年 12 月 31 日前取得有效之註冊聲明，應支付 1 億美元反向終止費，條件之一為 BitGo 交付經查核之 2021 年財務報表。\nSEC 員工會計公告第 121 號（SAB 121）於 2022 年 4 月生效，要求為客戶保管加密資產之企業於資產負債表認列保管義務負債。Galaxy 於 2022 年 8 月以 BitGo 財報未適用 SAB 121 等為由終止交易並稱毋庸支付終止費。\nBitGo 於 2022 年 9 月起訴，衡平法院 2023 年駁回；德拉瓦州最高法院 2024 年 5 月以契約「2021 年經查核財務報表」定義不明確為由廢棄發回，案件進入審理。",
+   "facts": [
+    "判決日期：2026 年 12 月 21 日；法院：德拉瓦州衡平法院；法官：Kathaleen St. J. McCormick 院長（依 Bitcoin Magazine 報導判決書 79 頁）",
+    "法院認定 Galaxy 不法拒絕履行修正併購契約並違反第 9.04 條",
+    "法院認定契約未要求 BitGo 於 2022 年 4 月 30 日交付之 2021 年經查核財報適用 SAB 121，Galaxy 終止權未曾發生",
+    "依報導法院另認定 Galaxy 未依約通知 BitGo 其收到之 SEC 執法函、SEC 傳票、CFTC 傳票及 FINRA 調查要求",
+    "賠償：1 億美元，加計自 2022 年 8 月 12 日起按季複利之德拉瓦州法定判決前利息及判決後利息",
+    "法院駁回 BitGo 最高約 1.76 億美元之綜效損失請求，理由為 SEC 不太可能及時同意 Galaxy 之註冊聲明；亦未認定 Galaxy 違反商業上合理努力義務",
+    "依 Bitcoin Magazine 報導，當事人應於 20 個營業日內提出判決主文草案；截至 12 月 22 日雙方均未公開回應"
+   ],
+   "issues": [
+    "SEC 員工會計公告（非委員會規則或解釋）是否構成併購契約所稱財務報表之適用會計要求",
+    "加密資產託管業者之會計處理爭議能否作為併購方終止交易之依據",
+    "反向終止費條款與損害賠償之關係"
+   ],
+   "holding": "・法院認定 Galaxy 2022 年 8 月 12 日之終止構成不法拒絕履行，並違反修正併購契約第 9.04 條\n・修正契約並未要求 BitGo 之 2021 年經查核財報適用 SAB 121，故 Galaxy 據以終止之權利從未發生；依報導，法院並指 Galaxy 於十個月間接受 BitGo 查核報告後始於最後期限前提出異議\n・Galaxy 另違反通知義務，未告知 BitGo 其所受 SEC、CFTC 及 FINRA 之調查與傳票\n・BitGo 未能證明 Galaxy 違反商業上合理努力義務；綜效損失請求因無法證明 SEC 會及時核准註冊聲明而駁回\n・判命 Galaxy 給付 1 億美元及判決前、後利息",
+   "significance": "判決顯示 SEC 員工層級之會計公告如未經契約明定，不當然構成併購契約之財報要求，對數位資產業併購契約之財報與終止條款具參考價值。後續觀察 Galaxy 是否上訴德拉瓦州最高法院，以及判決主文確定之金額。",
+   "editorNote": "本網頁助理 註：本則依 The Block、Bitcoin Magazine 及 TheStreet 報導整理，未能直接開啟衡平法院判決書；案號未經核實。審理期日報導有出入（Bitcoin Magazine 稱 2026 年 5 月 18 日至 22 日，The Block 稱 5 月及 6 月）。以下為本網頁助理補充，非來源內容：SEC 已於 2025 年 1 月以 SAB 122 撤回 SAB 121。",
+   "tags": [
+    "加密資產",
+    "託管",
+    "SAB 121",
+    "會計",
+    "併購",
+    "德拉瓦州",
+    "BitGo",
+    "Galaxy Digital",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "德拉瓦州衡平法院判決書（PDF，依報導引用）",
+     "url": "https://courts.delaware.gov/opinions/download.aspx?id=405340",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+     "official": false
+    },
+    {
+     "label": "Bitcoin Magazine 報導",
+     "url": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
+     "official": false
+    },
+    {
+     "label": "TheStreet 報導",
+     "url": "https://thestreet.com/crypto/markets/a-crypto-breakup-just-cost-100-million",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T07:30:01+08:00"
+  },
+  {
+   "id": "2026-12-15-fin-cftc-strategic-plan-2026-2030",
+   "court": "CFTC",
+   "kind": "草案諮詢",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "美國商品期貨交易委員會（CFTC）",
+   "outletCode": "CFTC",
+   "date": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "importance": 1,
+   "author": "",
+   "title": "CFTC 就 2026–2030 年策略計畫草案徵求意見，列明與 SEC 調和加密資產分類、為加密資產及事件合約建立明確標準等目標",
+   "shortTitle": "CFTC 就 2026–2030 策略計畫徵詢意見",
+   "point": "擬與 SEC 建立加密資產分類，意見至 12 月 29 日",
+   "titleOriginal": "CFTC 2026-2030 Strategic Plan; Request for Public Comment",
+   "caseRef": "FR Doc. 2026-25400",
+   "tldr": "美國商品期貨交易委員會公布未來五年的策略計畫草案，請各界在 12 月 29 日前表示意見。草案把加密資產、事件合約（預測市場）、代幣化商品列為重點，並說要和證券交易委員會一起訂出清楚的加密資產分類。",
+   "memo": "美國商品期貨交易委員會（CFTC）於 2026 年 12 月 15 日於聯邦公報刊登 2026–2030 年策略計畫草案徵求意見公告（FR Doc. 2026-25400），意見應於刊登後 14 日內經 Regulations.gov 提出。草案設定四大目標：現代化規範以促進創新、終結以執法代替規範並部署先進市場監視、現代化機關運作及建立卓越文化；其中目標 1.3 明定將與 SEC 調和監理，以明確分類界定加密證券與商品，並釐清加密資產、穩定幣及永續期貨之監理界線。策略計畫屬政策目標，本身不變更現行規則。",
+   "context": "聯邦機關依《政府績效與成果法》須定期訂定策略計畫。CFTC 前一期計畫涵蓋 2022–2026 年。\n本計畫草案係由主席 Michael S. Selig 主導，與 CFTC 近期就加密資產市場結構（Regulation CTX／CAM 預先通知）、預測市場公共利益認定最終規則及個股永續期貨等措施方向一致。",
+   "facts": [
+    "聯邦公報文件 FR Doc. 2026-25400，2026 年 12 月 14 日送公開檢閱，12 月 15 日刊登",
+    "意見期間：刊登後 14 日（依 TokenPost 報導截止日為 2026 年 12 月 29 日）",
+    "四大目標：1. 現代化規範以促進創新；2. 終結以執法代替規範並部署先進市場監視；3. 現代化 CFTC 以因應未來市場；4. 發展卓越文化",
+    "主席序言提及加密資產、代幣化商品、永續期貨及事件合約，並稱將與 SEC 調和規則，提供加密資產明確分類",
+    "目標 1.1 將加密資產、事件合約（含預測市場）及運算力衍生性商品納入「面向未來」之規範",
+    "目標 2.2 擬運用「超級智慧」（SI）、代理式工具及進階分析持續監視市場；目標 4.3 培養 SI、資料科學及區塊鏈鑑識專業"
+   ],
+   "issues": [
+    "CFTC 與 SEC 就加密資產「證券／商品」界線之分類調和方式與法律基礎",
+    "「終結以執法代替規範」對未來加密資產執法案件之影響",
+    "在 CLARITY Act 等市場結構立法停滯下，以行政規劃推動加密資產監理之範圍"
+   ],
+   "holding": "・目標 1「現代化規範以促進創新」：1.1 使規範面向未來（涵蓋加密資產、事件合約、運算力衍生性商品）、1.2 依風險校準規則、1.3 調和監理框架，與 SEC 以明確分類劃定加密證券與商品界線，並釐清加密資產、穩定幣及永續期貨之監理邊界\n・目標 2「終結以執法代替規範並部署先進市場監視」：聚焦重大不法、運用 SI 與代理式工具監視市場、建立透明執法標準，並與國內外機關協調避免重複或衝突行動\n・目標 3「現代化 CFTC」：資料與科技現代化、資料策略、運用 SI 強化資安\n・目標 4「卓越文化」：包括建立新興市場之機關能量，培養 SI 及區塊鏈鑑識專業",
+   "significance": "策略計畫本身不具拘束力，但揭示 CFTC 未來五年加密資產、預測市場及代幣化監理之政策優先順序，尤其與 SEC 共同建立加密資產分類之承諾。意見截止日為 12 月 29 日，後續觀察定稿內容及 SEC、CFTC 聯合分類規則之推出。",
+   "editorNote": "本網頁助理 註：意見截止日依 TokenPost 報導為 2026 年 12 月 29 日，與聯邦公報「刊登後 14 日」之規定相符；聯邦公報正式頁碼未能確認。策略計畫草案未載明發布日期。",
+   "tags": [
+    "加密資產",
+    "預測市場",
+    "代幣化",
+    "人工智慧",
+    "CFTC",
+    "SEC",
+    "監理調和",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "聯邦公報公開檢閱文件（FR Doc. 2026-25400，PDF）",
+     "url": "https://public-inspection.federalregister.gov/2026-25400.pdf",
+     "official": true
+    },
+    {
+     "label": "CFTC 2026–2030 策略計畫草案全文（PDF）",
+     "url": "https://www.cftc.gov/media/15131/CFTC2026_2030StrategicPlan/download",
+     "official": true
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/80715",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T07:30:01+08:00"
   }
  ],
  "agenda": [
@@ -25382,6 +25521,16 @@
    "url": "https://www.sec.gov/files/rules/final/2026/34-107265_0.pdf",
    "relatedId": "2026-12-18-fin-sec-rescinds-reg-nms-rule-611",
    "caseId": "us-crypto-market-structure"
+  },
+  {
+   "id": "2026-12-29-cftc-strategic-plan-comments",
+   "date": "2026-12-29",
+   "court": "CFTC",
+   "title": "CFTC 2026–2030 年策略計畫草案意見徵詢截止",
+   "note": "聯邦公報刊登後 14 日（依報導為 12 月 29 日，美東時間）",
+   "url": "https://public-inspection.federalregister.gov/2026-25400.pdf",
+   "relatedId": "2026-12-15-fin-cftc-strategic-plan-2026-2030",
+   "caseId": "us-crypto-market-structure"
   }
  ],
  "cases": [
@@ -25405,7 +25554,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。 SEC 公司財務部依報導於 12 月 18 日就 Equiniti 與 Bullish 股票代幣化計畫發布不行動函。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。 SEC 公司財務部依報導於 12 月 18 日就 Equiniti 與 Bullish 股票代幣化計畫發布不行動函；CFTC 12 月 15 日公布 2026–2030 策略計畫草案徵求意見（至 12 月 29 日），承諾與 SEC 建立加密資產分類。"
   },
   {
    "id": "icba-v-occ-trust-charters",
