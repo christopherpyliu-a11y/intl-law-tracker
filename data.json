@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-22T22:57:54+08:00",
-  "lastRunLocal": "2026-12-22 22:57",
+  "lastRun": "2026-12-23T06:58:47+08:00",
+  "lastRunLocal": "2026-12-23 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態（多數法院官網及兩部落格網頁仍無法讀取，以新聞搜尋補充檢查）；更正 12 月 20 日杜特蒂案一則之分庭名稱"
+  "lastRunNote": "新增 3 則：ICC 1、EJIL 評論 2（多數法院官網與 Opinio Juris 網頁無法讀取，以新聞搜尋補充檢查）"
  },
  "items": [
   {
@@ -8671,7 +8671,8 @@
     "2026-12-14-icj-nicaragua-germany-myanmar-departure",
     "2026-12-15-ejil-gambia-myanmar-nvc-restitution",
     "2026-12-12-oj-gambia-myanmar-fact-finding",
-    "2026-12-18-ejil-gambia-myanmar-nationality-law"
+    "2026-12-18-ejil-gambia-myanmar-nationality-law",
+    "2026-12-21-ejil-gambia-myanmar-incitement"
    ]
   },
   {
@@ -10357,7 +10358,8 @@
     "2026-11-11-itlos-argentina-uk-order-date",
     "2026-11-11-itlos-argentina-uk-hearing-day2",
     "2026-10-12-ejil-argentina-unclos",
-    "2026-10-12-oj-sea-lion-hamburg"
+    "2026-10-12-oj-sea-lion-hamburg",
+    "2026-12-22-ejil-itlos-coastal-state-rule"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -13814,7 +13816,8 @@
    "addedAt": "2026-12-15T23:04:18+08:00",
    "related": [
     "2026-10-22-other-sakharov-icc-awarded",
-    "2026-12-07-icc-asp25-concludes-contact-group"
+    "2026-12-07-icc-asp25-concludes-contact-group",
+    "2026-12-22-icc-abn-amro-registrar-euro-funding"
    ]
   },
   {
@@ -16061,6 +16064,193 @@
    "related": [
     "2026-12-18-icc-duterte-sitting-schedule"
    ]
+  },
+  {
+   "id": "2026-12-22-icc-abn-amro-registrar-euro-funding",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "title": "據報荷蘭銀行 ABN Amro 擬自 2 月起終止對國際刑事法院的銀行服務；書記官長呼籲締約國立即建立以歐元計價的集中資金機制",
+   "shortTitle": "ABN Amro 傳將切斷 ICC 銀行往來",
+   "point": "書記官長稱不能指望商業銀行承擔制裁風險，要求歐洲政府支持歐元資金機制",
+   "titleOriginal": "ABN Amro plans to cut banking ties with ICC amid U.S. sanctions fears; States must act 'right now' to protect ICC from US sanctions, top court official says (Reuters)",
+   "caseRef": "",
+   "tldr": "國際刑事法院在海牙的主要往來銀行 ABN Amro，據路透社引述消息人士，打算從明年 2 月開始逐步停止為法院提供服務，因為怕被美國制裁處罰。法院書記官長則說，法院的運作不能靠商業銀行願不願意冒險，要求各締約國，特別是歐洲國家，馬上建立一套不依賴美元、以歐元計價的資金機制。",
+   "memo": "據路透社 2026 年 12 月 22 日報導，荷蘭國家持股近兩成之 ABN Amro 銀行擬自 2 月起逐步終止對國際刑事法院之銀行服務，以避免違反美國於 2026 年 10 月對該院整體實施之制裁；美方相關交易豁免將於 4 月 7 日屆滿。該院書記官長 Osvaldo Zavala Giler 表示法院尚未接獲正式終止通知，並呼籲締約國及歐盟立即建立由歐洲各國政府支持、不依賴美元之歐元集中資金機制。荷蘭總理 Rob Jetten 據報已促請該行續與法院往來。",
+   "context": "美國自 2025 年起陸續制裁國際刑事法院檢察官及法官，2026 年 10 月將制裁擴及法院整體，並以過渡期許可允許若干必要交易至 2027 年 4 月 7 日。\n法院第一副院長 Aitala 於 12 月 15 日領取沙卡洛夫獎時，已要求歐盟啟動阻斷法規並為法院設立歐元區央行支持的帳戶（本站同日收錄）。本則為法院主要往來銀行傳出撤離計畫後，法院行政首長再度公開喊話。",
+   "facts": [
+    "路透社引述兩名消息人士稱，ABN Amro 計畫於 2 月開始逐步終止對國際刑事法院的銀行服務，時間在美國財政部相關交易豁免 4 月 7 日屆滿之前。",
+    "ABN Amro 是法院在海牙的主要往來銀行，荷蘭國家持股近 20%；該行在美國有大規模清算業務，據 NOS 報導其年度獲利約兩成來自美國市場。",
+    "ABN Amro 表示不評論個別客戶，但一向遵守適用的制裁法規。",
+    "書記官長 Osvaldo Zavala Giler 於 12 月 21 日（週一）向路透社表示，法院尚未接獲正式的終止日期通知，法院不能期待商業銀行承擔美國制裁的風險。",
+    "Zavala 要求締約國（包括歐盟）把政治支持轉化為實際方案，緊急建立由歐洲各國政府支持、不依賴美元的歐元集中資金機制。",
+    "據 DutchNews 報導，荷蘭總理 Rob Jetten 已促請 ABN Amro 繼續以法院為客戶。"
+   ],
+   "issues": [
+    "締約國依羅馬規約維持法院運作與合作的義務，能否及於提供替代金融管道",
+    "第三國域外制裁對所在國金融機構的效力，及歐盟或荷蘭可採取的反制手段（如阻斷法規）",
+    "地主國荷蘭在總部協定下對法院運作的支持責任"
+   ],
+   "holding": "・ABN Amro 尚未公開證實計畫；報導係依匿名消息人士。\n・法院方面：書記官長稱未獲正式通知，並提出歐元集中資金機制的具體要求，未提及阻斷法規。\n・荷蘭政府：總理據報已要求該行保留法院客戶；其他政府對書記官長呼籲的回應，報導未提及。",
+   "significance": "法院主要往來銀行若在 2 月開始撤離，法院將在美方豁免 4 月 7 日屆滿前就面臨支付薪資、調查與證人保護的資金斷鏈風險。接下來可觀察荷蘭政府作為大股東與地主國的處理、歐盟是否啟動阻斷法規或提供央行帳戶，以及其他銀行是否跟進。",
+   "editorNote": "本網頁助理 註：本則依路透社報導的轉載（Al Jazeera、NL Times、DutchNews）撰寫，未取得官方新聞稿；路透社原文頁面無法讀取。ABN Amro 的計畫僅見於路透社引述的匿名消息人士。報導未載明「2 月」與「4 月 7 日」的年份，依先前報導應為 2027 年。NL Times 稱 4 月 7 日為財政部豁免屆滿日，DutchNews 則稱為制裁全面生效日，兩者說法不同但所指應為同一日期。",
+   "tags": [
+    "國際刑事法院",
+    "美國制裁",
+    "制裁",
+    "美國",
+    "荷蘭",
+    "歐盟",
+    "銀行",
+    "書記官長"
+   ],
+   "sources": [
+    {
+     "label": "Reuters 報導（Al Jazeera 轉載）",
+     "url": "https://aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions",
+     "official": false
+    },
+    {
+     "label": "NL Times 報導（ABN Amro 計畫）",
+     "url": "https://nltimes.nl/2026/12/22/abn-amro-plans-cut-banking-ties-icc-amid-us-sanctions-fears",
+     "official": false
+    },
+    {
+     "label": "DutchNews 報導",
+     "url": "https://dutchnews.nl/2026/12/abn-amro-plans-to-cut-ties-with-icc-over-us-sanctions-reuters",
+     "official": false
+    },
+    {
+     "label": "Reuters 報導（US News 轉載）",
+     "url": "https://www.usnews.com/news/top-news/articles/2026-12-22/exclusive-states-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T06:58:47+08:00",
+   "related": [
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
+   ]
+  },
+  {
+   "id": "2026-12-21-ejil-gambia-myanmar-incitement",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-21",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Matthew Gillett（聯合國任意拘禁問題工作組成員）、Vanessa Topp（艾塞克斯大學博士生暨助理講師）、Richard Ashby Wilson（普林斯頓大學人類學教授）",
+   "title": "作者認為：國際法院在緬甸案中未認定緬甸應對直接公然煽動種族滅絕負責，是判決的錯誤",
+   "shortTitle": "緬甸案應認定直接公然煽動種族滅絕",
+   "point": "作者主張煽動是獨立罪行，不以煽動平民為限，也不因已認定犯下種族滅絕而被吸收",
+   "titleOriginal": "The ICJ's The Gambia v Myanmar Ruling Erred in Not Finding Direct and Public Incitement to Genocide",
+   "caseRef": "General List No. 178",
+   "tldr": "緬甸軍方曾透過臉書大量散布仇恨羅興亞人的貼文。國際法院判緬甸犯下種族滅絕，卻沒有另外認定緬甸「直接公然煽動種族滅絕」，理由之一是貼文主要針對軍警而非一般民眾。三位作者認為這樣的推理不對，法院錯失了確認國家官員網路煽動責任的機會。",
+   "memo": "Matthew Gillett、Vanessa Topp 與 Richard Ashby Wilson 於 EJIL:Talk! 撰文主張，國際法院甘比亞訴緬甸案實體判決未依種族滅絕公約第 3 條 c 款認定緬甸應負直接公然煽動種族滅絕責任，係屬錯誤。作者指出，該罪不以煽動私人為要件，法院既承認軍方臉書網絡觸及廣大平民，即不應以貼文主要針對安全部隊為由排除；依盧安達國際刑事法庭判例，煽動為獨立罪行而非參與形式，不因已認定實施種族滅絕而被吸收；法院否認貼文具特定意圖，亦與其以仇恨言論推論種族滅絕意圖之論述不一致。",
+   "context": "國際法院於 2026 年 11 月 19 日作成甘比亞訴緬甸案實體判決，認定緬甸對羅興亞人實施種族滅絕（本站已收錄）。甘比亞另主張緬甸應依公約第 3 條 c 款就直接公然煽動種族滅絕負責，法院未予認定。\n作者稱本案是第一件「數位種族滅絕」案件，因緬甸軍方利用臉書散布仇恨言論。",
+   "facts": [
+    "依作者引述，判決第 502 段認為相關訊息主要針對安全部隊與國家人員，而非平民；並將煽動視為已被「實施」種族滅絕（第 3 條 a 款）的認定所吸收。",
+    "作者引述判決第 503 段，指法院承認軍方的臉書網絡觸及廣大平民受眾。",
+    "作者引用 2018 年路透社調查記錄超過 1,000 則緬甸文仇恨貼文，以及聯合國事實調查團報告第 1327 段對網路言論營造氛圍的描述。"
+   ],
+   "issues": [
+    "直接公然煽動種族滅絕（公約第 3 條 c 款）是否以煽動私人或平民為要件",
+    "煽動是獨立罪行或參與形式，是否因已認定實施種族滅絕而被吸收",
+    "仇恨言論可用於推論國家的種族滅絕意圖，卻不足以證明煽動者的特定意圖，兩者是否一致"
+   ],
+   "holding": "・對象：作者主張煽動罪不要求煽動對象是私人；判決第 496 段自己也說煽動不以種族滅絕實際發生為要件，法院等於另外加上了「公眾影響」的要件。\n・獨立罪行：作者援引盧安達國際刑事法庭 Akayesu、Kajelijeli、Ngirabatware、Niyitegeka、Nzabonimana 等案及 Nahimana 案上訴判決第 678 段，認為煽動是實質罪行而非參與形式；依前南斯拉夫國際刑事法庭 Čelebići 案的累積罪名標準，不應被吸收。作者並指出羅馬規約第 25 條第 3 項 e 款將煽動列在參與形式中，造成混淆。\n・特定意圖：判決第 505 段不認為貼文具特定意圖，作者認為這與第 404 段及第 436 段把軍方仇恨言論運動視為種族滅絕意圖指標的論述互相矛盾。",
+   "significance": "作者認為法院錯失確認國家官員應為直接公然煽動種族滅絕負責的機會；在社群媒體成為散布仇恨主要管道的時代，此一缺口對日後追究數位煽動責任有不利影響。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：判決段次均依作者引述，未逐一核對判決原文。作者於文末介紹其合著專書。",
+   "tags": [
+    "種族滅絕公約",
+    "直接公然煽動",
+    "煽動",
+    "種族滅絕意圖",
+    "仇恨言論",
+    "社群媒體",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-icjs-the-gambia-v-myanmar-ruling-erred-in-not-finding-direct-and-public-incitement-to-genocide/",
+     "official": false
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-23T06:58:47+08:00",
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+   ]
+  },
+  {
+   "id": "2026-12-22-ejil-itlos-coastal-state-rule",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "argentina-v-uk-sea-lion",
+   "date": "2026-12-22",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Nahuel Maisley（布宜諾斯艾利斯大學國際法教授、紐約大學全球副教授）",
+   "title": "作者主張：ITLOS 駁回阿根廷臨時措施時採取過寬的「沿海國規則」，等於把殖民占有當作預設權源，附件七仲裁庭應改採狹義解釋",
+   "shortTitle": "ITLOS 西南大西洋裁定：殖民占有成預設權源",
+   "point": "作者主張只有非先決定主權不能解決的請求才應排除，附件七仲裁庭應採狹義解讀",
+   "titleOriginal": "Colonial Possession as Title by Default: The Coastal State Rule in ITLOS's South-West Atlantic Ocean Order",
+   "caseRef": "",
+   "tldr": "國際海洋法法庭 11 月底駁回阿根廷要求暫停英國支持的福克蘭（馬維納斯）群島北方油田開發的聲請，理由是阿根廷每項請求都以先決定群島主權為前提，而法庭無權處理主權爭議。作者認為這種看法太寬，實際效果是讓目前占有群島的英國被當成沿海國，並主張後續的仲裁庭應採較窄的標準。",
+   "memo": "Nahuel Maisley 於 EJIL:Talk! 撰文主張，國際海洋法法庭 2026 年 11 月 28 日駁回阿根廷就西南大西洋油氣開發案所提臨時措施聲請之裁定，以各項請求均「以先決定領土主權為前提」而依海洋法公約第 288 條第 1 項排除，係採廣義之「沿海國規則」，實際上使現時占有成為預設權源。作者主張應採狹義解讀，僅排除非決定主權即無從解決之請求；依公約第 77 條及第 81 條、第 83 條第 3 項、維也納條約法公約第 31 條第 3 項 c 款及聯大第 31/49 號決議，單方開發爭議大陸礁層之行為本身即可審查，附件七仲裁庭不受該裁定拘束。",
+   "context": "阿根廷依聯合國海洋法公約附件七對英國提起仲裁，挑戰英國支持的 Sea Lion 油田開發（據作者，預計 2027 年鑽探、2028 年生產），並請求 ITLOS 在仲裁庭組成前規定臨時措施。ITLOS 於 11 月 28 日以 18 票對 3 票駁回（本站已收錄）。\n英國自 1833 年起控制群島；聯大 1965 年第 2065(XX) 號決議承認雙方存在主權爭議，並將之定位為去殖民化問題。",
+   "facts": [
+    "阿根廷請求命令停止新的鑽探或生產設施、禁止使用探勘資料、不得妨礙環境保護，以及不得使爭端惡化。",
+    "依作者，法庭未判斷權利可信性、不可回復損害或急迫性，而以每項請求均以先決定領土主權為前提（裁定第 79 段）為由，認定超出公約第 288 條第 1 項的管轄。",
+    "裁定第 100 段認為第 83 條第 3 項僅適用於不同海岸所生的權利重疊；第 133 段並指出附件七仲裁庭不受本裁定拘束。"
+   ],
+   "issues": [
+    "海洋法公約第 288 條第 1 項的管轄範圍，與涉及領土主權的「混合爭端」",
+    "沿海國規則應採廣義（凡涉及誰是沿海國即排除）或狹義（僅排除非決定主權不能解決者）",
+    "第 77 條、第 81 條與第 83 條第 3 項能否限制對爭議大陸礁層的單方開發"
+   ],
+   "holding": "・規則溯源：作者把裁定的推理稱為「沿海國規則」，追溯至查哥斯群島仲裁判斷（2015 年）、南海仲裁案管轄權判斷（2015 年）及沿海國權利案（2020 年）。\n・兩種解讀：廣義解讀排除一切觸及沿海國身分的請求，為本裁定所採；狹義解讀只排除非先決定主權不能解決的請求。\n・狹義的理由：第 77 條第 2、3 項及第 81 條賦予沿海國專屬權利，任何人未經其明示同意不得開發；無論誰是沿海國，單方開發都可能造成資源不可回復的取走。作者並援引第 83 條第 3 項、迦納／象牙海岸案臨時措施命令（2015 年）第 108(1)(a) 段、維也納條約法公約第 31 條第 3 項 c 款結合聯合國憲章第 2 條第 3 項、聯大第 31/49 號決議（1976 年）、公約前言與科孚海峽案。\n・對裁定的批評：廣義解讀的實際效果是把現時的殖民占有當成預設權源；作者並引 Patel 法官不同意見與 Brown 法官聲明支持其觀點。",
+   "significance": "作者呼籲即將組成的附件七仲裁庭採取狹義解讀，使單方開發爭議海域資源的行為可以受到審查，而不因主權爭議被整體排除。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：裁定段次及判決年份均依作者引述，未逐一核對原文。作者任教於阿根廷的大學，可一併留意其立場背景。",
+   "tags": [
+    "國際海洋法法庭",
+    "海洋法公約",
+    "臨時措施",
+    "第288條",
+    "混合爭端",
+    "領土主權",
+    "大陸礁層",
+    "第83條",
+    "福克蘭群島",
+    "阿根廷",
+    "英國"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/colonial-possession-as-title-by-default-the-coastal-state-rule-in-itloss-south-west-atlantic-ocean-order/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T06:58:47+08:00",
+   "related": [
+    "2026-11-28-itlos-argentina-uk-pm-rejected"
+   ]
   }
  ],
  "agenda": [
@@ -16601,7 +16791,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "國際刑事法院於 2026 年 12 月 15 日領取沙卡洛夫獎時要求歐盟立即啟動阻斷法規，歐盟尚未採取具體措施；締約國大會已設聯絡小組尋求與美方對話，制裁將於 2027 年 4 月 7 日全面生效。"
+   "status": "據路透社 12 月 22 日報導，法院主要往來銀行 ABN Amro 擬自 2 月起終止服務，書記官長要求締約國立即建立歐元資金機制；歐盟尚未啟動阻斷法規，美方豁免將於 2027 年 4 月 7 日屆滿。"
   },
   {
    "id": "icc-governance",
