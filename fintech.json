@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-22T07:28:29+08:00",
-  "lastRunLocal": "2026-12-22 07:28",
+  "lastRun": "2026-12-22T23:24:18+08:00",
+  "lastRunLocal": "2026-12-22 23:24",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（立法動態 1、司法案件 1）、亞太與其他 1（監理指引 1）"
+  "lastRunNote": "新增 2 則：美國 2（法規發布 1、政策動態 1）"
  },
  "items": [
   {
@@ -2210,7 +2210,8 @@
    ],
    "related": [
     "2026-12-03-fin-occ-payward-corporate-decision-1399",
-    "2026-11-09-fin-coinbase-occ-final-trust-charter"
+    "2026-11-09-fin-coinbase-occ-final-trust-charter",
+    "2026-12-21-fin-occ-bridge-trust-bank-final"
    ],
    "sources": [
     {
@@ -5612,7 +5613,8 @@
     "2026-10-23-fin-sec-fy2027-exam-priorities",
     "2026-10-26-fin-okxice-issuer-objections",
     "2026-11-11-fin-okxice-tsv-launch-date",
-    "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml"
+    "2026-11-16-fin-senators-letter-sec-tokenized-stock-aml",
+    "2026-12-18-fin-sec-rescinds-reg-nms-rule-611"
    ],
    "sources": [
     {
@@ -5783,7 +5785,8 @@
    ],
    "related": [
     "2026-10-21-fin-occ-genius-act-final-rule",
-    "2026-10-26-fin-occ-ripple-trust-bank-final"
+    "2026-10-26-fin-occ-ripple-trust-bank-final",
+    "2026-12-21-fin-occ-bridge-trust-bank-final"
    ],
    "sources": [
     {
@@ -6269,7 +6272,8 @@
    ],
    "related": [
     "2026-10-02-fin-icba-sues-occ-trust-charters",
-    "2026-11-09-fin-coinbase-occ-final-trust-charter"
+    "2026-11-09-fin-coinbase-occ-final-trust-charter",
+    "2026-12-21-fin-occ-bridge-trust-bank-final"
    ],
    "sources": [
     {
@@ -15548,7 +15552,8 @@
     "2026-11-25-fin-senate-dems-sec-withdraw-crypto-exemptions",
     "2026-12-03-fin-sec-atkins-tokenized-securities-rulemaking",
     "2026-12-15-fin-sec-wisdomtree-tokenized-etf-no-action",
-    "2026-12-15-fin-finra-nantx-onchain-nms-ats"
+    "2026-12-15-fin-finra-nantx-onchain-nms-ats",
+    "2026-12-18-fin-sec-rescinds-reg-nms-rule-611"
    ],
    "sources": [
     {
@@ -22939,7 +22944,8 @@
     "2026-12-09-fin-occ-gould-genius-bsa-rule-waivers",
     "2026-12-11-fin-fdic-genius-final-rule-federal-register",
     "2026-12-15-fin-senate-banking-regulators-genius-wlf",
-    "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison"
+    "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison",
+    "2026-12-21-fin-occ-bridge-trust-bank-final"
    ],
    "sources": [
     {
@@ -23993,6 +23999,147 @@
     }
    ],
    "addedAt": "2026-12-22T07:28:29+08:00"
+  },
+  {
+   "id": "2026-12-21-fin-occ-bridge-trust-bank-final",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "icba-v-occ-trust-charters",
+   "jurisdiction": "美國",
+   "outlet": "Bridge（Stripe 子公司）",
+   "outletCode": "BRIDGE",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "Stripe 旗下 Bridge 宣布取得 OCC 最終核准設立全國性信託銀行，將辦理美元穩定幣發行與託管錢包業務",
+   "shortTitle": "Stripe 旗下 Bridge 信託銀行獲最終核准",
+   "point": "12 月 21 日宣布，2 月附條件核准後完成籌設，將移轉穩定幣發行業務",
+   "titleOriginal": "Bridge National Trust Bank receives final approval from the OCC",
+   "caseRef": "",
+   "tldr": "支付公司 Stripe 旗下的穩定幣業者 Bridge 表示，美國貨幣監理署（OCC）已最終核准其設立 Bridge National Trust Bank。這家聯邦信託銀行可發行以美元支撐的穩定幣、提供穩定幣託管錢包及法幣與穩定幣兌換服務，Bridge 計畫在未來數週把既有客戶的穩定幣發行移到這家銀行。",
+   "memo": "依 Bridge 公司 2026 年 12 月 21 日公告，美國貨幣監理署（OCC）已最終核准其子公司 Bridge National Trust Bank 設立為全國性信託銀行，完成 2026 年 2 月附條件初步核准（Corporate Decision 1365）後之籌設程序；該行得辦理美元支撐穩定幣之發行、穩定幣受託保管錢包及法幣與穩定幣兌換相關服務，並受 OCC 就治理、風險管理及營運韌性之監理。依 The Paypers 報導，附條件核准要求第一類資本 4,500 萬美元及最初三年之合格流動資產，且自 2027 年 1 月 18 日起於美國發行支付型穩定幣另須依 GENIUS Act 取得許可。",
+   "context": "OCC 自 2025 年 12 月起陸續附條件核准加密與支付業者申設全國性信託銀行，Circle（2026 年 7 月）、Ripple（10 月）、Coinbase（11 月）已取得最終核准。\nBridge 於 2025 年 10 月提出申請，2026 年 2 月 12 日獲附條件初步核准（Corporate Decision 1365）。\n美國獨立社區銀行家協會（ICBA）於 2026 年 10 月 2 日起訴 OCC，爭執其核發不從事受託業務之信託銀行執照的權限；依報導 OCC 已於 12 月 14 日聲請駁回。\nGENIUS Act 施行規則於 2027 年 1 月 18 日生效，OCC 已於 12 月開始受理支付型穩定幣發行人許可申請。",
+   "facts": [
+    "Bridge 於 2026 年 12 月 21 日公告 OCC 已於當日給予最終核准。",
+    "銀行名稱為 Bridge National Trust Bank，屬聯邦特許之全國性信託銀行。",
+    "依公告，得辦理美元支撐穩定幣發行、穩定幣託管錢包，以及供開發者與用戶買賣、兌換法幣與穩定幣之相關服務。",
+    "依 The Paypers 報導，附條件核准要求第一類資本 4,500 萬美元及最初三年最低合格流動資產；業務範圍窄於商業銀行，Stripe 不因此成為銀行控股公司，所發行或保管之代幣非存款、無聯邦存款保險。",
+    "依同一報導，Bridge 計畫於未來數週將新舊穩定幣發行移至該行，受影響客戶包括 Phantom、MetaMask、Hyperliquid 與 Klarna。",
+    "公告未提及 GENIUS Act 發行人許可之申請狀態，亦未載明 OCC 文件編號。"
+   ],
+   "issues": [
+    "以全國性信託銀行執照辦理穩定幣發行，是否符合《國家銀行法》對受託業務的界定（ICBA 訴 OCC 案爭點）？",
+    "信託銀行執照與 GENIUS Act 支付型穩定幣發行人許可如何銜接，既有發行業務能否於 2027 年 1 月 18 日前完成轉換？"
+   ],
+   "holding": "・OCC 最終核准 Bridge National Trust Bank 設立，完成 2026 年 2 月附條件核准後之籌設程序。\n・核准業務：美元支撐穩定幣發行、穩定幣託管錢包、法幣與穩定幣兌換相關服務。\n・該行受 OCC 依聯邦銀行標準監理治理、風險管理與營運韌性。\n・依報導，附條件核准之資本要求為第一類資本 4,500 萬美元，並須維持最初三年之合格流動資產。",
+   "significance": "Bridge 是大型支付公司旗下首家取得 OCC 最終核准、可直接發行穩定幣的信託銀行，並為多家錢包與金融科技業者提供白牌穩定幣，將使相當比重的第三方品牌穩定幣移入聯邦監理。後續應注意其是否取得 GENIUS Act 發行人許可或豁免，以及 ICBA 訴 OCC 案對此類執照合法性的判斷。",
+   "editorNote": "本網頁助理 註：最終核准日期與業務範圍依 Bridge 公告，資本條件與客戶移轉計畫依 The Paypers 報導；本網頁助理未在 OCC 網站找到本次最終核准的公告文件，附條件核准文件編號 1365 係依 OCC 其他核准文件之註腳。",
+   "tags": [
+    "信託執照",
+    "穩定幣",
+    "OCC",
+    "Bridge",
+    "Stripe",
+    "GENIUS Act",
+    "美國"
+   ],
+   "related": [
+    "2026-10-02-fin-icba-sues-occ-trust-charters",
+    "2026-10-26-fin-occ-ripple-trust-bank-final",
+    "2026-12-14-fin-occ-opens-genius-applications",
+    "2026-12-16-fin-robinhood-occ-trust-bank-application"
+   ],
+   "sources": [
+    {
+     "label": "OCC 2026 年 2 月附條件核准文件（Corporate Decision 1365，PDF）",
+     "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-actions/2026/cd1365.pdf",
+     "official": true
+    },
+    {
+     "label": "Bridge 公告",
+     "url": "https://www.bridge.xyz/blog/bridge-receives-occ-final-approval",
+     "official": false
+    },
+    {
+     "label": "The Paypers 報導",
+     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripes-bridge-gains-final-occ-approval-for-national-trust-bank",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T23:24:18+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-sec-rescinds-reg-nms-rule-611",
+   "court": "SEC",
+   "kind": "法規發布",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "美國證券交易委員會（SEC）",
+   "outletCode": "SEC",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "SEC 廢止 NMS 規則第 611 條「委託保護」與第 610 條(e)禁止鎖定／交叉報價規定，市場評論稱有利代幣化股票鏈上交易",
+   "shortTitle": "SEC 廢止委託保護規則 611",
+   "point": "12 月 18 日通過，聯邦公報刊登後 180 天生效；SEC 稱代幣化股票受益屬附帶效果",
+   "titleOriginal": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "caseRef": "Exchange Act Release No. 34-107265",
+   "tldr": "美國證券交易委員會（SEC）廢止了實施約 20 年的「禁止穿價成交」規則（Rule 611）及禁止鎖定／交叉報價規則。今後券商如何為客戶下單，主要回歸「最佳執行」義務。業界與律師認為，這可讓結合自動做市商（AMM）等機制的鏈上代幣化股票交易更容易與傳統市場接軌。",
+   "memo": "美國證券交易委員會（SEC）於 2026 年 12 月 18 日以 Exchange Act Release No. 34-107265 通過修正 Regulation NMS，廢止第 611 條（委託保護／禁止穿價成交）與第 610 條(e)（禁止鎖定及交叉報價），並修正相關定義，將全國最佳買賣報價限於自動化交易中心之自動化報價；修正於聯邦公報刊登後 180 日生效，券商委託處理改依 FINRA 第 5310 條最佳執行義務辦理。依 Sidley Austin 分析，SEC 於發布文件中承認廢止可促進代幣化 NMS 股票及鏈上交易之創新與競爭，惟強調此屬其市場結構理由之附帶效益。",
+   "context": "Rule 611 於 2005 年隨 Regulation NMS 訂定，要求交易中心防止以劣於其他市場受保護報價之價格成交；Rule 610(e) 禁止交易所會員顯示鎖定或交叉之報價。\nSEC 於 2026 年 6 月提案廢止二規則；加密產業團體與部分律所認為，此類以集中交易所間相互委託傳送為前提的規則，不適合在區塊鏈上直接交易的資產。\nSEC 於 2026 年 9 月以五年期創新豁免允許「代幣化證券交易場所」（TSV）交易代幣化上市股票，依報導 TSV 原已豁免適用 Rule 611 與 610(e)。",
+   "facts": [
+    "SEC 於 2026 年 12 月 18 日通過，發布文件編號 Release No. 34-107265，全文約 578 頁。",
+    "廢止 Rule 611 與 Rule 610(e) 及相關 Rule 600 定義，NBBO 定義限於自動化交易中心之自動化報價。",
+    "生效日為聯邦公報刊登後 180 日；依 Sidley 推估，若 12 月 24 日刊登，約為 2027 年 6 月 22 日。",
+    "SEC 拒絕一年以上過渡期、分階段或試行方案；FINRA 預計於生效前至少 90 日發布修訂之最佳執行指引。",
+    "SEC 主席 Atkins 稱穿價限制妨礙投資人選擇、降低市場效率並抑制創新。",
+    "依 CoinDesk 報導，Citadel Securities 曾批評提案並質疑 SEC 權限，TD Securities 預期將有訴訟。"
+   ],
+   "issues": [
+    "廢止委託保護後，最佳執行義務能否充分保護散戶委託價格？",
+    "SEC 是否有權廢止國會授權建立全國市場系統下之核心規則（反對者可能提起訴訟）？",
+    "代幣化股票與鏈上交易場所如何與傳統交易所報價整合，是否須另訂規則？"
+   ],
+   "holding": "・廢止 Regulation NMS 第 611 條委託保護規則及第 610 條(e)鎖定／交叉報價禁止規定，並修正相關定義。\n・券商委託處理改依最佳執行義務（FINRA 第 5310 條）；SEC 未自行發布最佳執行指引，交由 FINRA 處理。\n・生效日為聯邦公報刊登後 180 日，不設長期過渡或試行。\n・依 Sidley 分析，SEC 承認廢止可促進代幣化 NMS 股票與鏈上交易之創新與競爭，但強調屬附帶效益；依 CoinDesk 報導，發布文件提及受規範業者可較彈性地結合傳統委託簿與 AMM 等交易機制。",
+   "significance": "此為 SEC「Project Crypto」以來調整傳統市場結構規則的重要一步，移除業界所稱代幣化股票與傳統市場整合的主要障礙之一。應注意聯邦公報刊登與實際生效日、FINRA 最佳執行指引（預計 2027 年 3 月前後）、可能的司法挑戰，以及 SEC 後續就代幣化證券的正式規則制定。",
+   "editorNote": "本網頁助理 註：SEC 新聞稿本身未提及代幣化或區塊鏈；SEC 發布文件是否論及代幣化，Sidley 與 CoinDesk 稱有，Crypto Times 則稱未提及，本網頁助理未逐頁核對 578 頁發布文件。表決票數未見於所讀來源。",
+   "tags": [
+    "代幣化",
+    "代幣化股票",
+    "SEC",
+    "Regulation NMS",
+    "市場結構",
+    "美國"
+   ],
+   "related": [
+    "2026-10-05-fin-wilmerhale-sec-innovation-exemption",
+    "2026-11-23-fin-okxice-tsv-launches"
+   ],
+   "sources": [
+    {
+     "label": "SEC 最終規則發布文件全文（Release No. 34-107265，PDF）",
+     "url": "https://www.sec.gov/files/rules/final/2026/34-107265_0.pdf",
+     "official": true
+    },
+    {
+     "label": "Sidley Austin 分析",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/sec-rescinds-the-order-protection-rule-and-locked-crossed-markets-prohibition",
+     "official": false
+    },
+    {
+     "label": "Traders Magazine 轉載 SEC 新聞稿",
+     "url": "https://www.tradersmagazine.com/xtra/sec-rescinds-regulation-nms-rules-611-and-610e/",
+     "official": false
+    },
+    {
+     "label": "CoinDesk 報導",
+     "url": "https://coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-22T23:24:18+08:00"
   }
  ],
  "agenda": [
@@ -25225,6 +25372,16 @@
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm",
    "relatedId": "2026-12-21-fin-house-passes-death-bets-act",
    "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "tbd-sec-reg-nms-611-rescission-effective",
+   "date": "",
+   "court": "SEC",
+   "title": "SEC 廢止 Regulation NMS 第 611 條及第 610 條(e)生效",
+   "note": "聯邦公報刊登後 180 日生效；Sidley 推估約 2027 年 6 月 22 日，視刊登日而定",
+   "url": "https://www.sec.gov/files/rules/final/2026/34-107265_0.pdf",
+   "relatedId": "2026-12-18-fin-sec-rescinds-reg-nms-rule-611",
+   "caseId": "us-crypto-market-structure"
   }
  ],
  "cases": [
@@ -25259,7 +25416,7 @@
    "nameOriginal": "Independent Community Bankers of America v. Office of the Comptroller of the Currency (D.D.C.)",
    "caseRef": "",
    "summary": "美國獨立社區銀行家協會主張 OCC 核發不從事受託業務之全國性信託銀行執照（多為加密資產業者）逾越《國家銀行法》授權。",
-   "status": "ICBA 於 2026 年 10 月 2 日起訴，訴訟進行中；OCC 續於 10 月至 11 月最終核准 Ripple、Coinbase 之信託銀行，11 月 20 日附條件初步核准 Payoneer，Kraken 母公司 Payward 於 12 月 3 日獲附條件初步核准；Robinhood 依報導於 12 月 8 日提出申請。"
+   "status": "ICBA 於 2026 年 10 月 2 日起訴，訴訟進行中，依報導 OCC 已於 12 月 14 日聲請駁回；OCC 續最終核准 Ripple、Coinbase 之信託銀行，12 月 21 日最終核准 Stripe 旗下 Bridge 之信託銀行，並附條件初步核准 Payoneer 及 Kraken 母公司 Payward；Robinhood 已提出申請。"
   },
   {
    "id": "mica-stablecoin-supervision",
