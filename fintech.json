@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-23T23:30:11+08:00",
-  "lastRunLocal": "2026-12-23 23:30",
+  "lastRun": "2026-12-24T07:33:02+08:00",
+  "lastRunLocal": "2026-12-24 07:33",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 4 則：亞太與其他 3（立法動態 1、政策動態 1、草案諮詢 1）、美國 1（政策動態 1）"
+  "lastRunNote": "新增 5 則：美國 5（法規發布 1、監理指引 1、司法案件 3）"
  },
  "items": [
   {
@@ -1213,7 +1213,8 @@
     "2026-12-15-fin-kalshi-scotus-gvr-petitions",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
     "2026-12-17-fin-kalshi-ca4-rehearing-petition",
-    "2026-12-14-fin-huq-scotusblog-kalshi"
+    "2026-12-14-fin-huq-scotusblog-kalshi",
+    "2026-12-22-fin-scotus-jan8-prediction-market-petitions"
    ],
    "sources": [
     {
@@ -2086,7 +2087,8 @@
     "2026-12-16-fin-nebraska-sues-og-underdog",
     "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
     "2026-12-17-fin-kalshi-ca4-rehearing-petition",
-    "2026-12-14-fin-huq-scotusblog-kalshi"
+    "2026-12-14-fin-huq-scotusblog-kalshi",
+    "2026-12-22-fin-scotus-jan8-prediction-market-petitions"
    ],
    "sources": [
     {
@@ -2591,7 +2593,8 @@
     "2026-12-03-fin-california-ag-sues-kalshi",
     "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
     "2026-12-15-fin-ninth-circuit-denies-kalshi-mandate-stay",
-    "2026-12-15-fin-michigan-kalshi-contempt-settlement"
+    "2026-12-15-fin-michigan-kalshi-contempt-settlement",
+    "2026-12-22-fin-cftc-sues-california"
    ],
    "sources": [
     {
@@ -4333,7 +4336,9 @@
     "2026-11-04-fin-mayer-brown-occ-genius-final-rule",
     "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
     "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
-    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount"
+    "2026-12-02-fin-occ-2027-assessments-stablecoin-discount",
+    "2026-12-23-fin-treasury-state-similarity-final-rule",
+    "2026-12-22-fin-occ-genius-operational-backstop-review"
    ],
    "sources": [
     {
@@ -13750,7 +13755,8 @@
    ],
    "related": [
     "2026-10-21-fin-occ-genius-act-final-rule",
-    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira"
+    "2026-11-20-fin-fdic-fincen-genius-rules-to-oira",
+    "2026-12-23-fin-treasury-state-similarity-final-rule"
    ],
    "sources": [
     {
@@ -19207,7 +19213,8 @@
    "related": [
     "2026-12-03-fin-cftc-dco-customer-protection-nprm",
     "2026-12-02-fin-ca6-denies-kalshi-rehearing-ohio-tennessee",
-    "2026-12-15-fin-california-ag-kalshi-pi-motion"
+    "2026-12-15-fin-california-ag-kalshi-pi-motion",
+    "2026-12-22-fin-cftc-sues-california"
    ],
    "sources": [
     {
@@ -19535,7 +19542,8 @@
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
     "2026-12-17-fin-cftc-rsbix-matchbook-dcm",
-    "2026-12-21-fin-house-passes-death-bets-act"
+    "2026-12-21-fin-house-passes-death-bets-act",
+    "2026-12-22-fin-cftc-sues-california"
    ],
    "sources": [
     {
@@ -21765,7 +21773,8 @@
     "2026-12-11-fin-fdic-genius-final-rule-federal-register",
     "2026-12-10-fin-fsoc-2026-annual-report-digital-assets",
     "2026-12-14-fin-fdic-genius-reporting-forms",
-    "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison"
+    "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison",
+    "2026-12-23-fin-treasury-state-similarity-final-rule"
    ],
    "sources": [
     {
@@ -22948,7 +22957,8 @@
     "2026-12-11-fin-fdic-genius-final-rule-federal-register",
     "2026-12-15-fin-senate-banking-regulators-genius-wlf",
     "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison",
-    "2026-12-21-fin-occ-bridge-trust-bank-final"
+    "2026-12-21-fin-occ-bridge-trust-bank-final",
+    "2026-12-22-fin-occ-genius-operational-backstop-review"
    ],
    "sources": [
     {
@@ -24542,6 +24552,375 @@
     }
    ],
    "addedAt": "2026-12-23T23:30:11+08:00"
+  },
+  {
+   "id": "2026-12-23-fin-treasury-state-similarity-final-rule",
+   "court": "TREAS",
+   "kind": "法規發布",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "美國財政部（依 crypto.news、Crypto Times 報導）",
+   "outletCode": "TREAS",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-23",
+   "importance": 3,
+   "author": "",
+   "title": "美國財政部發布 GENIUS Act 州穩定幣監理制度「實質相似」原則最終規則，州許可發行人可享最長 12 個月安全港",
+   "shortTitle": "美財政部定案州穩定幣制度審查原則",
+   "point": "發行量 100 億美元以下得留州監理；既有州發行人享最長 12 個月安全港",
+   "titleOriginal": "GENIUS Act: Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar (final rule)",
+   "caseRef": "",
+   "tldr": "美國財政部 12 月 23 日定案規則，說明各州的穩定幣監理制度要多接近聯邦標準，州許可的小型發行人才可以繼續只受州監理。已經在州許可下發行的業者，在州制度通過審查前，最多可再營業 12 個月。",
+   "memo": "依 crypto.news 及 Crypto Times 2026 年 12 月 23 日報導，美國財政部於同日依 GENIUS Act 發布最終規則，訂定判斷州層級支付型穩定幣監理制度是否與聯邦制度「實質相似」之原則。合併流通發行量 100 億美元以下之州許可發行人，得於州制度經穩定幣認證審查委員會核可後續受州監理；準備資產、贖回及每月準備揭露等一致性要求須與聯邦規則實質相同，資本、流動性及風險管理則允許州有較大裁量但不得較寬。於 2026 年 12 月 1 日前已獲州核准並實際發行者，自 2027 年 1 月 18 日起享最長 12 個月安全港，至遲於 2028 年 1 月 18 日屆滿，期間新發行量以前一年度新發行量二倍為上限。",
+   "context": "GENIUS Act 於 2025 年 7 月 18 日簽署，2027 年 1 月 18 日生效，允許合併流通發行量不逾 100 億美元之非銀行發行人選擇州監理，惟州制度須經財政部長主持、聯準會主席及 FDIC 主席組成之穩定幣認證審查委員會認證為與聯邦制度「實質相似」。\n財政部於 2026 年 4 月提出本規則草案（91 FR，2026 年 4 月 3 日），並於 9 月 30 日以暫行最終規則訂定委員會認證程序及表格。11 月間六名參議員曾致函財政部，要求給予州許可發行人與申請聯邦執照者相同之過渡保護。\nOCC 已於 10 月 21 日、FDIC 於 12 月 10 日分別通過 GENIUS Act 施行最終規則。",
+   "facts": [
+    "依 crypto.news 報導，財政部於 2026 年 12 月 23 日宣布並公布最終規則全文。",
+    "適用對象：合併流通支付型穩定幣發行量 100 億美元以下之州許可發行人。",
+    "安全港：須於 2026 年 12 月 1 日前取得州核准並已實際發行；被保險存款機構、未投保國家銀行、外國銀行聯邦分行及其子公司不適用。",
+    "安全港期間最長 12 個月，自 2027 年 1 月 18 日起算、至遲 2028 年 1 月 18 日屆滿；委員會核可或最終否准、喪失州核准或違反條件時提前終止。",
+    "安全港期間之新發行須符合 2026 年 12 月 1 日時之通常營業範圍，且不得逾 2025 年 12 月 1 日至 2026 年 11 月 30 日新發行量之二倍。",
+    "依 crypto.news 報導，數位資產服務提供者向美國人提供未經許可發行人之穩定幣之限制，自 2028 年 7 月 18 日起適用。",
+    "依 Crypto Times 報導，委員會尚未開始受理州之認證，財政部將另行公告，並鼓勵各州依 9 月 30 日暫行最終規則所定表格預作準備。"
+   ],
+   "issues": [
+    "州制度須與聯邦規則「實質相同」與「至少同等嚴格」之兩級標準如何適用於個別州法。",
+    "安全港限於 2026 年 12 月 1 日前已發行者，是否形成既有業者與新進者之差別待遇。",
+    "認證程序尚未開放，州許可發行人能否在 12 個月內完成轉換。"
+   ],
+   "holding": "・兩級標準：準備資產支撐、核心贖回要求及每月準備組成揭露等一致性要求，須在所有實質面向維持聯邦規則內容，州得更嚴格。\n・資本、流動性及風險管理：州享較大裁量，但須至少同等嚴格並具同等保護效果。\n・門檻：僅合併流通發行量 100 億美元以下之發行人得選擇州監理；依 TheStreet 報導，超過者原則上須轉由 OCC 監理，除非取得豁免。\n・過渡安全港：符合條件之既有州發行人最長 12 個月，期間新發行受通常營業及二倍上限之限制。\n・程序：州向穩定幣認證審查委員會提出認證，受理日期由財政部另行公告。",
+   "significance": "本規則補上 GENIUS Act「州監理路徑」的最後一塊主要拼圖，使紐約、佛州等已有穩定幣許可制度之州可開始比對自身法規。後續觀察：委員會何時開放受理認證、首批州之認證結果，以及 2027 年 1 月 18 日法律生效後安全港內發行人之實際營運。",
+   "editorNote": "本網頁助理 註：財政部新聞稿（sb0721）及最終規則 PDF 頁面本次無法開啟，以上內容依 crypto.news、Crypto Times 及 TheStreet 報導整理；最終規則之聯邦公報刊登資訊及生效日期尚未見報導。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "州監理",
+    "安全港",
+    "美國財政部",
+    "美國"
+   ],
+   "related": [
+    "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
+    "2026-12-10-fin-fdic-genius-act-final-rule",
+    "2026-10-21-fin-occ-genius-act-final-rule",
+    "2026-12-22-fin-occ-genius-operational-backstop-review"
+   ],
+   "sources": [
+    {
+     "label": "美國財政部新聞稿（sb0721）",
+     "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+     "official": true
+    },
+    {
+     "label": "美國財政部最終規則全文（PDF）",
+     "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+     "official": true
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/treasury-genius-act-state-stablecoin-rules/",
+     "official": false
+    },
+    {
+     "label": "Crypto Times 報導",
+     "url": "https://www.cryptotimes.io/2026/12/24/us-treasury-sets-state-rules-for-stablecoin-issuers-under-genius-act/",
+     "official": false
+    },
+    {
+     "label": "TheStreet 報導",
+     "url": "https://www.thestreet.com/crypto/policy/treasurys-finalized-genius-act-rule-has-a-10-billion-catch",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T07:33:02+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-occ-genius-operational-backstop-review",
+   "court": "OCC",
+   "kind": "監理指引",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "美國金融監理局（OCC）（依 Cointelegraph、Crypto Times 報導）",
+   "outletCode": "OCC",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-22",
+   "importance": 2,
+   "author": "",
+   "title": "OCC 發布公告重新檢視穩定幣發行人 12 個月營運費用備援要求，申請人得個案請求調整",
+   "shortTitle": "OCC 檢討穩定幣 12 個月營運備援要求",
+   "point": "Bulletin 2026-67：擬修規則，現行要求暫不變，申請人可個案請求調整",
+   "titleOriginal": "GENIUS Act: Operational Backstop Requirement (OCC Bulletin 2026-67)",
+   "caseRef": "OCC Bulletin 2026-67；12 CFR 15.41(b)",
+   "tldr": "OCC 10 月的穩定幣規則要求發行人另外準備相當於 12 個月總費用的資金，業界反映算法可能讓部分商業模式做不下去。OCC 表示會考慮修改規則，修改前要求仍然有效，但申請人可以在申請時說明影響並請求調整。",
+   "memo": "美國金融監理局（OCC）於 2026 年 12 月 22 日發布 Bulletin 2026-67，表示將重新檢視其 GENIUS Act 施行規則（12 CFR 15.41(b)）所定支付型穩定幣發行人應維持相當於 12 個月總費用之營運備援（operational backstop）要求。依 Cointelegraph 及 Crypto Times 報導，業界於 11 月 23 日截止之申報表格意見徵詢中指出計算方法可能使部分商業模式不具可行性，OCC 認宜以修正規則而非申報表格處理；修正前現行要求繼續適用，申請人得於申請文件中說明該要求對其業務之影響並請求個案調整，OCC 未提出修正方案或時程。",
+   "context": "OCC 於 2026 年 10 月 21 日通過 GENIUS Act 施行最終規則，要求受其監理之支付型穩定幣發行人於準備資產之外，另行維持相當於 12 個月總費用之流動資產，以因應營運中斷或有序退場；該數額依擬議之季報表格 PS-02 計算。\nOCC 自 12 月 14 日起受理發行人許可申請，GENIUS Act 於 2027 年 1 月 18 日生效。",
+   "facts": [
+    "OCC 2026 年公告清單列載 Bulletin 2026-67，日期為 12 月 22 日，標題為「GENIUS Act: Operational Backstop Requirement」。",
+    "依 Cointelegraph 報導，業界意見係於申報表格修正之意見徵詢期間（11 月 23 日截止）提出；Crypto Council for Innovation 主張應排除行銷、通路及收益分享費用。",
+    "依 Crypto Times 報導，OCC 未提出新的計算公式，亦未確認是否變更 12 個月之標準，且無自動豁免。",
+    "依報導，OCC 將考量申請人關於調整備援要求之請求，惟調整後仍須足以因應暫時性營運中斷。"
+   ],
+   "issues": [
+    "營運備援以「總費用」計算是否過度涵蓋與營運持續無關之支出。",
+    "以個案調整代替規則修正，對申請人之可預期性及公平性之影響。"
+   ],
+   "holding": "・檢討範圍：12 個月總費用營運備援之計算方式。\n・OCC 立場：相關疑慮較適合透過修正規則處理，而非修改申報表格。\n・過渡處理：修正前現行要求有效；申請人得於申請文件說明影響並請求個案調整。\n・未定事項：修正內容、程序及時程均未公布。",
+   "significance": "此為 OCC 於 GENIUS Act 生效前首度表示可能放寬其最終規則之具體要求，對以收益分享或大規模通路費用為商業模式之發行人影響較大。後續觀察 OCC 是否提出規則修正草案，以及首批許可審查中是否核准個案調整。",
+   "editorNote": "本網頁助理 註：OCC 公告全文頁面本次無法開啟，公告日期依 OCC 公告清單，內容依 Cointelegraph、Crypto Times 及 Tilt 報導；Crypto Times 記載公告日為 12 月 23 日，與 OCC 清單及其他報導所載 12 月 22 日不同。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "營運備援",
+    "OCC",
+    "美國"
+   ],
+   "related": [
+    "2026-10-21-fin-occ-genius-act-final-rule",
+    "2026-12-14-fin-occ-opens-genius-applications",
+    "2026-12-23-fin-treasury-state-similarity-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "OCC 公告（Bulletin 2026-67）",
+     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+     "official": true
+    },
+    {
+     "label": "OCC 2026 年公告清單",
+     "url": "https://occ.gov/news-events/newsroom/news-issuances-by-year/bulletins/2026-bulletins.html",
+     "official": true
+    },
+    {
+     "label": "Cointelegraph 報導",
+     "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+     "official": false
+    },
+    {
+     "label": "Crypto Times 報導",
+     "url": "https://www.cryptotimes.io/2026/12/23/occ-reconsiders-genius-act-rule-requiring-12-months-of-stablecoin-costs",
+     "official": false
+    },
+    {
+     "label": "Tilt 報導",
+     "url": "https://tilt.now/news/story/2026-12-22-occ-weighs-changes-to-stablecoin-12-month-expense-3x61j8nmbee3zdjxsdpbvefi7",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T07:33:02+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-cftc-sues-california",
+   "court": "CFTC",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國加州",
+   "outlet": "美國商品期貨交易委員會（CFTC）",
+   "outletCode": "CFTC",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "CFTC 與美國政府起訴加州，主張州不得禁止 CFTC 監理交易所之事件合約交易",
+   "shortTitle": "CFTC 起訴加州 捍衛預測市場管轄",
+   "point": "12 月 21 日於加州東區聯邦地院提告，依報導為 CFTC 起訴之第 13 州",
+   "titleOriginal": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+   "caseRef": "CFTC Release No. 9339-26",
+   "tldr": "加州檢察總長 12 月初起訴 Kalshi 並聲請禁止其運動合約後，CFTC 與美國政府反過來起訴加州，主張這些合約只歸聯邦監理。",
+   "memo": "美國商品期貨交易委員會（CFTC）於 2026 年 12 月 22 日發布新聞稿（Release No. 9339-26），宣布其與美國政府於 12 月 21 日向加州東區聯邦地方法院起訴加州檢察總長 Rob Bonta 及加州博弈管理委員會暨其委員，主張商品交易法賦予 CFTC 對指定契約市場上事件合約之專屬管轄，州不得以州賭博法禁止其交易。依報導，本件為 CFTC 就預測市場起訴之第 13 個州；加州已於 12 月 2 日起訴 Kalshi 並於 12 月 11 日聲請初步禁制令，Kalshi 於 12 月 17 日將該案移轉至聯邦法院。",
+   "context": "CFTC 自 2026 年起陸續起訴亞利桑那、康乃狄克、伊利諾、威斯康辛、紐約、猶他、阿肯色、路易斯安那等州，主張事件合約屬交換、受 CFTC 專屬管轄。CFTC 12 月 4 日通過事件合約公共利益認定最終規則，2027 年 2 月 8 日生效；24 州已起訴請求撤銷該規則。\n加州檢察總長 12 月 2 日於沙加緬度郡高等法院起訴 Kalshi，指其運動合約違反加州運動博弈禁令。",
+   "facts": [
+    "CFTC 新聞稿清單列載 Release No. 9339-26，日期 2026 年 12 月 22 日。",
+    "依 CoinGabbar 報導，起訴日為 12 月 21 日（週一），法院為加州東區聯邦地方法院。",
+    "被告：加州檢察總長 Rob Bonta、加州博弈管理委員會及其委員。",
+    "依報導，CFTC 主席 Michael Selig 表示此類訴訟「與運動事件合約無關」，而在於聯邦管轄。",
+    "依報導，Kalshi 12 月 17 日將加州對其之訴訟移轉至聯邦法院。"
+   ],
+   "issues": [
+    "商品交易法對指定契約市場事件合約之專屬管轄，是否排除州賭博法之適用。",
+    "第九巡迴已於內華達州案認定運動合約不太可能屬交換，對加州（同屬第九巡迴）案件之拘束效果。"
+   ],
+   "holding": "・原告：美國政府及 CFTC。\n・主張：事件合約於 CFTC 監理之指定契約市場交易，受商品交易法及 CFTC 專屬管轄，加州以州法禁止構成聯邦法優先適用之違反。\n・請求：依報導，請求禁止加州對 CFTC 監理之交易所執行相關州法。",
+   "significance": "加州位於第九巡迴，而第九巡迴 8 月就內華達州案已作出不利 Kalshi 之判決，CFTC 在此提告面臨不利先例。最高法院將於 2027 年 1 月 8 日會議審議三件預測市場調卷聲請，結果可能左右本案走向。",
+   "editorNote": "本網頁助理 註：CFTC 新聞稿及起訴狀頁面本次無法開啟，標題與日期依 CFTC 新聞稿清單，起訴細節依 CoinGabbar 報導。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "聯邦優先適用",
+    "CFTC",
+    "Kalshi",
+    "加州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-03-fin-california-ag-sues-kalshi",
+    "2026-12-15-fin-california-ag-kalshi-pi-motion",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+    "2026-12-22-fin-scotus-jan8-prediction-market-petitions"
+   ],
+   "sources": [
+    {
+     "label": "CFTC 新聞稿（Release No. 9339-26）",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+     "official": true
+    },
+    {
+     "label": "CFTC 起訴狀（PDF）",
+     "url": "https://www.cftc.gov/media/15206/OGC_CaliforniaComplaint122126/download",
+     "official": true
+    },
+    {
+     "label": "CFTC 2026 年新聞稿清單",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/2026",
+     "official": true
+    },
+    {
+     "label": "CoinGabbar 報導",
+     "url": "https://www.coingabbar.com/en/cftc-sues-california-kalshi-prediction-market-lawsuit",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T07:33:02+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-scotus-jan8-prediction-market-petitions",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "RG（依最高法院卷宗報導）",
+   "outletCode": "RG",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-22",
+   "importance": 2,
+   "author": "",
+   "title": "美國最高法院將三件預測市場調卷聲請排入 2027 年 1 月 8 日會議，內華達州反對 Kalshi 延後審理之請求",
+   "shortTitle": "最高法院 1 月 8 日審議三件預測市場案",
+   "point": "紐澤西、Robinhood、Crypto.com 案 12 月 22 日分送會議；Kalshi 內華達案未列入",
+   "titleOriginal": "Nevada Files Early Kalshi Brief; Robinhood Joins Jan. 8",
+   "caseRef": "No. 26-299；No. 26-338；No. 26-344；No. 26-770",
+   "tldr": "美國最高法院 12 月 22 日把三件「預測市場是否受州賭博法管」的案件排進 1 月 8 日的內部會議，決定要不要受理。內華達州同時提出書狀，反對 Kalshi 要求最高法院先別審、發回下級法院的請求。",
+   "memo": "依 RG 2026 年 12 月 23 日報導，美國最高法院於 12 月 22 日將紐澤西州訴 Kalshi 案（No. 26-299，第三巡迴判決有利 Kalshi）、Robinhood Derivatives 訴 Dreitzer 案（No. 26-338）及 Crypto.com 案（No. 26-344，均為第九巡迴內華達州案）之調卷聲請分送 2027 年 1 月 8 日會議審議。內華達州博弈監理機關及內華達度假村協會於 12 月 21 日就 Kalshi 聲請撤銷發回之 No. 26-770 提出答辯，指其請求為拖延策略；該案答辯期限為 2027 年 1 月 19 日，尚未分送會議。另依報導，第九巡迴內華達州案判決之執行命令已於 12 月 22 日生效。",
+   "context": "各巡迴就商品交易法是否優先於州賭博法而排除州對運動事件合約之管制見解分歧：第三巡迴支持 Kalshi，第四、第六、第九巡迴則採不利 Kalshi 之立場。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 12 月 4 日新規則發回；紐澤西州 12 月 17 日則促最高法院立即受理。",
+   "facts": [
+    "依 RG 報導，No. 26-338、No. 26-344 及 No. 26-299 均於 12 月 22 日分送 1 月 8 日會議。",
+    "Robinhood 於 12 月 21 日提出答辯補充書狀（reply brief）。",
+    "內華達州書狀稱 Kalshi 每月交易量逾 1,200 億美元、逾 85% 為運動合約，並稱 39 件法院裁判中有 33 件認商品交易法不排除州賭博法。",
+    "No. 26-770（KalshiEX v. Assad）答辯期限為 2027 年 1 月 19 日。",
+    "依 crypto.news 報導，第九巡迴 No. 25-7516 判決之執行命令依聯邦上訴程序規則第 41 條於 12 月 22 日生效。",
+    "受理調卷須四名大法官同意，最高法院亦得延後決定。"
+   ],
+   "issues": [
+    "商品交易法是否以領域或衝突優先排除州對指定契約市場運動事件合約之管制。",
+    "CFTC 新公共利益認定規則應否先由下級法院審酌（撤銷發回）或由最高法院直接解決巡迴分歧。"
+   ],
+   "holding": "・會議審議：三件調卷聲請於 1 月 8 日會議決定是否受理。\n・內華達州主張：Kalshi 之撤銷發回請求為拖延策略，巡迴分歧已成熟。\n・未決事項：Kalshi 內華達案（No. 26-770）尚待答辯後分送。",
+   "significance": "最高法院若於 1 月 8 日會議後准予調卷，預測市場聯邦與州管轄爭議將於 2027 年度庭期獲終局解決；若延後或撤銷發回，各州執法及 CFTC 對州訴訟將持續分歧。",
+   "editorNote": "本網頁助理 註：最高法院卷宗頁面本次無法開啟，分送會議之日期依 RG 報導並經 TokenPost 報導 1 月 8 日會議印證；兩報導對涉及之 Kalshi 案件編號描述不同，本則依 RG 所載卷號。",
+   "tags": [
+    "預測市場",
+    "最高法院",
+    "聯邦優先適用",
+    "Kalshi",
+    "Robinhood",
+    "Crypto.com",
+    "內華達州",
+    "紐澤西州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-15-fin-kalshi-scotus-gvr-petitions",
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
+    "2026-12-22-fin-cftc-sues-california",
+    "2026-12-23-fin-minnesota-prediction-market-discovery-order"
+   ],
+   "sources": [
+    {
+     "label": "內華達州答辯書狀（No. 26-770，PDF）",
+     "url": "https://www.supremecourt.gov/DocketPDF/26/26-770/438199/20261221114645787_Kalshi%20-%20Response%20to%20Cert%20Petition.pdf",
+     "official": true
+    },
+    {
+     "label": "Robinhood 答辯補充書狀（No. 26-338，PDF）",
+     "url": "https://www.supremecourt.gov/DocketPDF/26/26-338/438201/20261221115830957_Robinhood%20-%20Reply%20Brief%20for%20Petitioners.pdf",
+     "official": true
+    },
+    {
+     "label": "RG 報導",
+     "url": "https://rg.org/news/prediction-markets/nevada-early-response-kalshi-26-770-robinhood-26-338-scotus-jan-8-ln",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/81377",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/kalshi-nevada-ruling-arizona-gambling-injunction/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T07:33:02+08:00"
+  },
+  {
+   "id": "2026-12-23-fin-minnesota-prediction-market-discovery-order",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國明尼蘇達州",
+   "outlet": "NextPredict",
+   "outletCode": "NP",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-23",
+   "importance": 1,
+   "author": "",
+   "title": "明尼蘇達聯邦地院准許州政府就 Kalshi、Polymarket US 合約是否屬交換進行四個月有限證據開示",
+   "shortTitle": "明州法院准查 Kalshi 等合約是否屬交換",
+   "point": "12 月 23 日裁定開示四個月、每案五次證詞，拒絕等待最高法院而暫停",
+   "titleOriginal": "Minnesota can seek Kalshi, Polymarket US contract records",
+   "caseRef": "D. Minn. 卷宗第 103 號",
+   "tldr": "明尼蘇達州把預測市場列為重罪的法律被法院暫時擋下後，州政府要求調查相關合約。法官 12 月 23 日准州政府用四個月調查 Kalshi 與 Polymarket US 的合約是否真的屬於「交換」，但不准擴大到賭博相似性等問題。",
+   "memo": "依 NextPredict 2026 年 12 月 23 日報導，明尼蘇達聯邦地方法院治安法官 David T. Schultz 於同日以 28 頁裁定，准許明尼蘇達州於美國政府暨 CFTC、Kalshi 及 Polymarket US 分別提起、挑戰該州預測市場重罪法之三件訴訟中，進行為期四個月之有限證據開示（州原請求 12 個月），每案以五次證詞為限，範圍限於系爭合約是否屬交換，包括 2024 年 5 月 1 日至 2026 年 5 月 1 日之自行認證文件、CFTC 就受關注合約之紀錄及交易所規則；就與賭博之相似性、消費者損害及 CFTC 資源等事項則不准開示，並拒絕因最高法院調卷聲請而暫停開示。",
+   "context": "明尼蘇達州州長 Walz 於 2026 年 5 月簽署法律，將特定預測市場活動列為重罪，原定 8 月 1 日生效；美國政府與 CFTC、Kalshi 及 Polymarket US 分別起訴，法院於 7 月核發初步禁制令，禁止對聯邦註冊交易所執行。",
+   "facts": [
+    "裁定日：2026 年 12 月 23 日；裁定 28 頁。",
+    "開示期間四個月，州原請求 12 個月；每案證詞五次。",
+    "開示範圍：2024 年 5 月 1 日至 2026 年 5 月 1 日之自行認證、CFTC 就受關注合約之紀錄、交易所規則。",
+    "不准開示：賭博相似性、消費者損害、CFTC 資源。",
+    "法院拒絕因最高法院之預測市場調卷聲請而暫停開示。"
+   ],
+   "issues": [
+    "事件合約是否屬商品交易法所稱「交換」，是否為須經事實調查之問題。",
+    "最高法院可能受理相關爭點時，下級法院是否應暫停程序。"
+   ],
+   "holding": "・准許：四個月有限開示，聚焦合約是否屬交換。\n・駁回：賭博相似性、消費者損害、CFTC 資源之開示請求。\n・程序：不因最高法院調卷聲請而暫停。",
+   "significance": "此為少數就「事件合約是否屬交換」進入事實調查階段之案件，所得紀錄可能影響明尼蘇達州初步禁制令之後續審理；最高法院 1 月 8 日會議結果亦可能改變程序走向。",
+   "editorNote": "本網頁助理 註：裁定 PDF 本次無法開啟，內容依 NextPredict 報導；報導未載案號。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "交換",
+    "證據開示",
+    "Kalshi",
+    "Polymarket",
+    "明尼蘇達州",
+    "美國"
+   ],
+   "related": [
+    "2026-12-22-fin-scotus-jan8-prediction-market-petitions"
+   ],
+   "sources": [
+    {
+     "label": "明尼蘇達聯邦地院裁定（CourtListener，PDF）",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.mnd.234000/gov.uscourts.mnd.234000.103.0.pdf",
+     "official": true
+    },
+    {
+     "label": "NextPredict 報導",
+     "url": "https://nextpredict.io/market-news/legal/minnesota-kalshi-polymarket-contract-records/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T07:33:02+08:00"
   }
  ],
  "agenda": [
@@ -25804,6 +26183,36 @@
    "url": "https://yyglxxbsgw.ndrc.gov.cn/htmls/article/article.html?articleId=2c97d16c-9ff00a63-01a2-a153fe06-003e",
    "relatedId": "2026-12-22-fin-china-ndrc-mining-ban-draft",
    "caseId": ""
+  },
+  {
+   "id": "2027-01-08-us-scotus-prediction-market-conference",
+   "date": "2027-01-08",
+   "court": "US",
+   "title": "美國最高法院會議審議三件預測市場調卷聲請（No. 26-299、26-338、26-344）",
+   "note": "非公開會議；最高法院得延後決定，結果通常於其後之命令清單公布",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-338.html",
+   "relatedId": "2026-12-22-fin-scotus-jan8-prediction-market-petitions",
+   "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "2027-01-19-us-scotus-kalshi-26-770-response",
+   "date": "2027-01-19",
+   "court": "US",
+   "title": "最高法院 KalshiEX 訴 Assad 案（No. 26-770）答辯期限",
+   "note": "依 RG 報導；內華達州已於 12 月 21 日提前提出答辯",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-770.html",
+   "relatedId": "2026-12-22-fin-scotus-jan8-prediction-market-petitions",
+   "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "2028-01-18-treas-state-issuer-safe-harbor-end",
+   "date": "2028-01-18",
+   "court": "TREAS",
+   "title": "GENIUS Act 州許可穩定幣發行人安全港最遲屆滿日",
+   "note": "自 2027 年 1 月 18 日起最長 12 個月；州制度經認證核可或否准時提前終止",
+   "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+   "relatedId": "2026-12-23-fin-treasury-state-similarity-final-rule",
+   "caseId": "genius-act-implementation"
   }
  ],
  "cases": [
@@ -25816,7 +26225,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；OCC 自 12 月 14 日起受理發行人許可申請及既有發行人豁免請求；NCUA 最終規則依報導 12 月 4 日送白宮審查；聯準會草案依報導恐無法於生效日前定案；財政部其他施行規則仍在訂定；2027 年 9 月 30 日首次收取穩定幣評費；依報導，Hagerty 參議員 12 月 15 日於參院聽證承諾推動技術性修正，內容與時程未定。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -25948,7 +26357,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 12 月 4 日通過預測市場公共利益認定最終規則，12 月 9 日刊登聯邦公報（91 FR 80646），2027 年 2 月 8 日生效，Kalshi 12 月 16 日聲請第四巡迴重審馬里蘭州案，尚待裁定；第六巡迴 12 月 1 日駁回 Kalshi 全院重審聲請，與第四、第九巡迴同採不利 Kalshi 立場，與第三巡迴分歧；加州、紐約州等州續對 Kalshi 執法。另依報導，猶他州聯邦地院 Shelby 法官 12 月 4 日駁回 CFTC 對猶他州官員之暫時限制令聲請。Kalshi 12 月 7 日於最高法院紐澤西州案（No. 26-299）提出答辯，以 CFTC 新規則為由主張最高法院現在介入為時過早。另依報導，Polymarket US 營運公司 QCX 12 月 8 日於猶他州聯邦地院起訴州檢察總長（No. 2:26-cv-01221），以第一修正案及商品交易法優先適用請求禁止州執法。依路透報導，麻薩諸塞州最高法院 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，為首件經州最高法院維持之同類禁令。俄亥俄、紐約等 24 州 12 月 14 日於俄亥俄南區聯邦地院起訴 CFTC，請求撤銷該最終規則並停止其生效。第九巡迴依報導於 12 月 14 日駁回 Kalshi 暫緩 Assad 案判決之聲請，內華達州得展開執法；加州檢察總長 12 月 15 日宣布聲請初步禁制令，法院尚未裁定。Kalshi 12 月 15 日聲請最高法院撤銷第六、第九巡迴判決並依 CFTC 新規則發回；另以 15 萬美元與密西根州和解藐視法庭聲請，該州初步禁制令續行。內布拉斯加州 12 月 11 日起訴 Kalshi、12 月 16 日起訴 OG.com 與 Underdog，後二者已於 12 月 14 日先向聯邦法院起訴。紐澤西州 12 月 17 日向最高法院提出補充答辯，請求立即受理（No. 26-299）。依報導，Kalshi 12 月 18 日宣布與五個原住民族部落合組預測市場聯盟。眾議員 Ocasio-Cortez 與 Moore 12 月 16 日另提案禁止臨床試驗及 FDA 核准相關合約，尚未表決。依 The Block 報導，眾議院 12 月 21 日通過參院 11 月已通過之 DEATH BETS Act，禁止戰爭、暗殺及個人死亡等事件合約，送請總統簽署。"
+   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 已經國會兩院通過，待總統簽署。"
   },
   {
    "id": "kr-tokenised-securities",
