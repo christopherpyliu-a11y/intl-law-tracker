@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-23T07:30:01+08:00",
-  "lastRunLocal": "2026-12-23 07:30",
+  "lastRun": "2026-12-23T23:30:11+08:00",
+  "lastRunLocal": "2026-12-23 23:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 2（司法案件 1、草案諮詢 1）"
+  "lastRunNote": "新增 4 則：亞太與其他 3（立法動態 1、政策動態 1、草案諮詢 1）、美國 1（政策動態 1）"
  },
  "items": [
   {
@@ -13879,7 +13879,8 @@
    ],
    "related": [
     "2026-11-19-fin-iosco-tokenisation-monitoring-2026",
-    "2026-11-19-fin-uk-cyber-resilience-ai-quantum"
+    "2026-11-19-fin-uk-cyber-resilience-ai-quantum",
+    "2026-12-22-fin-house-quantum-readiness-letter"
    ],
    "sources": [
     {
@@ -16348,7 +16349,8 @@
     "烏克蘭"
    ],
    "related": [
-    "2026-11-20-fin-ukraine-virtual-asset-bill-amendments"
+    "2026-11-20-fin-ukraine-virtual-asset-bill-amendments",
+    "2026-12-23-fin-ukraine-zelensky-signs-virtual-assets-law"
    ],
    "sources": [
     {
@@ -21077,7 +21079,8 @@
    ],
    "related": [
     "2026-12-03-fin-korea-daba-assembly-hearing",
-    "2026-12-13-fin-korea-fiu-kdac-otc-brokerage"
+    "2026-12-13-fin-korea-fiu-kdac-otc-brokerage",
+    "2026-12-22-fin-korea-2027-policy-stablecoin-fx"
    ],
    "sources": [
     {
@@ -24279,6 +24282,266 @@
     }
    ],
    "addedAt": "2026-12-23T07:30:01+08:00"
+  },
+  {
+   "id": "2026-12-23-fin-ukraine-zelensky-signs-virtual-assets-law",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "ukraine-virtual-assets-law",
+   "jurisdiction": "烏克蘭",
+   "outlet": "The Crypto Times",
+   "outletCode": "CTI",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-23",
+   "importance": 2,
+   "author": "",
+   "title": "烏克蘭總統澤倫斯基簽署《虛擬資產市場法》，預定 2027 年 7 月 1 日施行",
+   "shortTitle": "烏克蘭總統簽署虛擬資產市場法",
+   "point": "12 月 23 日簽署，依報導 2027 年 7 月 1 日施行，獲利稅率合計 23%",
+   "titleOriginal": "Ukraine Regulates Crypto as Zelenskyy Signs Long-Awaited Market Law",
+   "caseRef": "Bill No. 10225-d；Law No. 5085-IX（依 Finway 報導）",
+   "tldr": "烏克蘭國會 11 月通過的加密資產專法，總統已在 12 月 23 日簽署。依報導新法明年 7 月 1 日上路，業者須取得許可才能營業，個人出售加密資產的獲利原則上課 23% 的稅，新法上路前買進的資產在過渡期間適用較低稅率。",
+   "memo": "依 The Crypto Times、Finway 等 2026 年 12 月 23 日報導，烏克蘭總統澤倫斯基於同日簽署最高拉達 2026 年 11 月 25 日通過之第 10225-d 號《虛擬資產市場法》（依 Finway 報導法律編號為 5085-IX）。依報導，國家證券及股票市場委員會為主要監理機關，國家銀行監理電子貨幣代幣、外匯及格里夫納相關交易；虛擬資產服務業者須經許可並於所定期間內完成登記。個人虛擬資產年度淨收益課徵 18% 個人所得稅及 5% 軍事稅，施行前取得資產於 2028 年底前出售者適用優惠稅率。本法預定 2027 年 7 月 1 日施行，子法尚待訂定。",
+   "context": "本法案於 2025 年 4 月登錄、同年 9 月通過一讀，最高拉達於 2026 年 11 月 25 日以 271 票通過，12 月 9 日送請總統簽署。烏克蘭 2022 年曾公布《虛擬資產法》，惟該法以稅法修正生效為施行條件，始終未施行；本次法案同時修正稅法，建立完整發照與課稅制度。\n本法亦為烏克蘭對 IMF 承諾及與歐盟 MiCA 接軌之一環。",
+   "facts": [
+    "簽署日期：2026 年 12 月 23 日（The Crypto Times、Finway、cryptonews.net）。",
+    "國會表決：2026 年 11 月 25 日，贊成 271、反對 8、棄權 4；12 月 9 日送請總統。",
+    "施行日期：依報導為 2027 年 7 月 1 日。",
+    "監理分工：國家證券及股票市場委員會為主要監理機關；國家銀行監理電子貨幣代幣、外匯交易及格里夫納與虛擬資產間交易。",
+    "課稅：年度淨收益課 18% 個人所得稅加 5% 軍事稅；虛擬資產互換、免費取得代幣及年度收益不超過一個月最低工資者免稅；虧損得遞延扣抵。",
+    "過渡稅率：依 The Crypto Times 與 cryptonews.net，2027 年 7 月 1 日前取得、2028 年底前出售之資產合計稅率 10%（個人所得稅 5% 加軍事稅 5%）；Finway 僅述及 5% 個人所得稅。",
+    "業者須就烏克蘭居民之交易每年向稅務機關申報。"
+   ],
+   "issues": [
+    "子法（許可要件、登記期限）之訂定時程能否趕上 2027 年 7 月施行？",
+    "雙主管機關分工之實際運作。",
+    "過渡優惠稅率之適用範圍。"
+   ],
+   "holding": "・發照：虛擬資產服務業者（交易所、保管業者等）須經許可並登記後始得營業，並負客戶資產保護、洗錢防制及消費者保護義務。\n・監理：證券委員會為主要監理機關；國家銀行負責電子貨幣代幣、外匯及格里夫納相關交易。\n・課稅：年度淨收益合計 23%（18% 個人所得稅＋5% 軍事稅）；過渡期間對施行前取得資產適用優惠稅率。\n・申報：服務業者每年申報居民交易資料。",
+   "significance": "總統簽署完成立法程序，烏克蘭虛擬資產市場將自 2027 年 7 月起進入發照監理。後續留意證券委員會與國家銀行訂定子法、許可申請程序開放時間及境外交易所申請情形。",
+   "editorNote": "本網頁助理 註：本則依 The Crypto Times、Finway 及 cryptonews.net 報導，本網頁助理未取得總統府或最高拉達之簽署公告及公布條文；Finway 所稱法律編號 5085-IX 僅見於該報導；各報導對過渡稅率表述不一，宜以公布條文為準。",
+   "tags": [
+    "加密資產",
+    "虛擬資產服務商",
+    "洗錢防制",
+    "烏克蘭"
+   ],
+   "related": [
+    "2026-11-25-fin-ukraine-rada-adopts-virtual-assets-law"
+   ],
+   "sources": [
+    {
+     "label": "烏克蘭最高拉達法案資訊（10225-d）",
+     "url": "https://itd.rada.gov.ua/billinfo/Bills/Card/56271",
+     "official": true
+    },
+    {
+     "label": "The Crypto Times 報導",
+     "url": "https://www.cryptotimes.io/2026/12/23/ukraine-regulates-crypto-as-zelenskyy-signs-long-awaited-market-law/",
+     "official": false
+    },
+    {
+     "label": "Finway 報導",
+     "url": "https://finway.com.ua/en/zelenskyy-signs-law-regulating-ukraines/",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/81193",
+     "official": false
+    },
+    {
+     "label": "cryptonews.net 報導",
+     "url": "https://cryptonews.net/news/legal/33939922/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T23:30:11+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-korea-2027-policy-stablecoin-fx",
+   "court": "KR",
+   "kind": "政策動態",
+   "caseId": "kr-digital-asset-basic-act",
+   "jurisdiction": "南韓",
+   "outlet": "crypto.news",
+   "outletCode": "CN",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-22",
+   "importance": 2,
+   "author": "",
+   "title": "南韓政府公布 2027 年經濟政策方向，擬於 2027 年下半年修正外匯交易法納入穩定幣跨境支付",
+   "shortTitle": "南韓擬修外匯法開放穩定幣跨境支付",
+   "point": "2027 年經濟政策方向列為下半年目標，並配合第二階段數位資產立法",
+   "titleOriginal": "South Korea moves to legalize cross-border stablecoin payments in 2027",
+   "caseRef": "",
+   "tldr": "南韓政府公布明年經濟政策方向，計畫在 2027 年下半年修改外匯法，讓穩定幣可以用在跨境匯款和貿易付款，並配合正在國會審議的數位資產法。依報導這只是修法目標，尚未決定哪些穩定幣或業者可以參與。",
+   "memo": "依 crypto.news、TokenPost 及 The Defiant 2026 年 12 月 22 日報導，南韓政府於同日（韓國時間）以跨部會簡報公布《2027 年經濟政策方向》，擬配合第二階段數位資產立法（含穩定幣規範），於 2027 年下半年修正《外國匯兌交易法》，建立以穩定幣辦理跨境匯款及貿易結算之制度；並擬研議電子支付業者參與海外結算，及於同期提出以數位貨幣辦理國庫資金收支之方案。依報導，該方向僅設定修法目標，未定穩定幣跨境支付之開始日期及適格業者。",
+   "context": "南韓金融委員會於 2026 年 11 月 24 日公布《數位資產基本法》政府版草案，規範韓元穩定幣發行人資格與準備資產；國會 12 月定期會未完成審議，執政黨目標 2027 年 1 月 9 日完成立法。另依報導，南韓於 12 月 3 日修正外匯規範，加強跨境加密資產移轉之登記與申報。",
+   "facts": [
+    "公布日期：2026 年 12 月 22 日（韓國時間），依 The Defiant 為跨部會聯合簡報。",
+    "文件：《2027 年經濟政策方向》。",
+    "外匯交易法：目標於 2027 年下半年修正，納入穩定幣跨境支付與貿易結算（依 TokenPost、The Defiant）。",
+    "數位資產立法：依 TokenPost，政策方向要求推動包含穩定幣規範之第二階段數位資產立法。",
+    "電子支付業者：依 crypto.news，擬於 2027 年下半年研議開放參與海外結算；中小企業經境外支付業者收付進出口款項之方案仍在研議。",
+    "國庫：依報導，擬於 2027 年下半年提出以數位貨幣（存款代幣）辦理國庫資金收支之方案，參考韓國銀行 Project Hangang 實驗成果。",
+    "依 The Defiant，政策方向未改變現行支付規則，亦未指明適格代幣或業者。"
+   ],
+   "issues": [
+    "穩定幣跨境支付與外匯管理（資本流動監測）如何調和？",
+    "外國穩定幣發行人在南韓之地位。",
+    "數位資產基本法立法延宕對修法時程之影響。"
+   ],
+   "holding": "・修法目標：2027 年下半年修正《外國匯兌交易法》，建立穩定幣跨境匯款及貿易結算之法制。\n・配套：與第二階段數位資產立法（穩定幣發行規範）同步推動。\n・支付業者：研議擴大電子支付業者參與國際收付及結算。\n・公部門：研議以數位貨幣辦理國庫資金運用及相關財政執行系統修正。",
+   "significance": "南韓首度在國家經濟政策中明列穩定幣跨境支付之修法時程，顯示其韓元穩定幣制度將延伸至外匯領域。後續留意數位資產基本法國會審議進度及外匯法修正草案內容。",
+   "editorNote": "本網頁助理 註：本則依 crypto.news、TokenPost 及 The Defiant 報導；本網頁助理未能開啟南韓政府政策簡報頁面及 News1 原報導，各報導未一致指明主辦部會。韓國政策簡報連結取自 The Defiant 報導。",
+   "tags": [
+    "穩定幣",
+    "跨境支付",
+    "外匯",
+    "數位資產基本法",
+    "南韓"
+   ],
+   "related": [
+    "2026-12-09-fin-korea-daba-not-tabled-subcommittee"
+   ],
+   "sources": [
+    {
+     "label": "南韓政府政策簡報（2027 年經濟政策方向）",
+     "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978499&pWise=mSub&pWiseSub=I1",
+     "official": true
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/south-korea-cross-border-stablecoin-payments-2027/",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/80125",
+     "official": false
+    },
+    {
+     "label": "The Defiant 報導",
+     "url": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T23:30:11+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-china-ndrc-mining-ban-draft",
+   "court": "OTHER",
+   "kind": "草案諮詢",
+   "caseId": "",
+   "jurisdiction": "中國",
+   "outlet": "Cryptonews",
+   "outletCode": "CNW",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-22",
+   "importance": 1,
+   "author": "",
+   "title": "中國國家發展改革委就擴大虛擬貨幣挖礦禁令徵求意見，將礦機與礦池納入",
+   "shortTitle": "中國發改委擬將礦機礦池納入挖礦禁令",
+   "point": "12 月 22 日徵求意見，涵蓋礦機產銷維修及礦池營運，意見至 2027 年 1 月 21 日",
+   "titleOriginal": "China drafts wider crypto mining ban covering rigs and pools",
+   "caseRef": "",
+   "tldr": "中國早已禁止虛擬貨幣挖礦，發改委現在提出草案，要把製造、販售、維修礦機以及經營礦池也一併算作挖礦而禁止。民眾可在 2027 年 1 月 21 日前表示意見。",
+   "memo": "依 Cryptonews 2026 年 12 月 23 日報導，中國國家發展和改革委員會於 2026 年 12 月 22 日會同相關部門發布進一步防範處置虛擬貨幣相關風險之徵求意見稿，擬將礦機之進口、轉讓、生產、銷售、使用、儲存、維修及改裝，以及礦池之建置、營運、維護與挖礦軟體之運行，均認定為虛擬貨幣挖礦活動；「虛擬貨幣挖礦活動」已列入《產業結構調整指導目錄（2024 年本）》淘汰類。依報導草案未規定罰則及施行日期，意見期限至 2027 年 1 月 21 日。",
+   "context": "中國自 2021 年起全面禁止虛擬貨幣挖礦，並將其列入產業結構調整淘汰類。2026 年 2 月，人民銀行等八部門發布《關於進一步防範和處置虛擬貨幣等相關風險的通知》，重申虛擬貨幣相關業務屬非法金融活動並整治挖礦。依 Hashrate Index 資料，中國 2026 年第四季仍占全球比特幣算力約 11.7%。",
+   "facts": [
+    "發布日期：2026 年 12 月 22 日（依 Cryptonews）。",
+    "發布機關：國家發展和改革委員會會同相關部門。",
+    "礦機：列舉進口、轉讓、生產、銷售、使用、儲存、維修、改裝八類行為（「包括但不限於」）。",
+    "礦池：建置、營運、維護礦池及運行挖礦軟體均屬挖礦活動；礦機定義為專供工作量證明挖礦之硬體。",
+    "草案未訂罰則、未點名業者、未定施行日期。",
+    "意見期限：2027 年 1 月 21 日，經發改委網站「互動交流」欄位提出。"
+   ],
+   "issues": [
+    "將礦機產銷與維修納入禁令，對礦機製造業及出口之影響。",
+    "缺乏罰則之下如何執行。"
+   ],
+   "holding": "・擴大「虛擬貨幣挖礦活動」之範圍，涵蓋礦機全生命週期行為及礦池營運。\n・明定礦機定義為專供工作量證明挖礦之硬體。\n・以產業結構調整指導目錄淘汰類為依據。",
+   "significance": "草案若定案，將使中國礦機產銷及維修服務直接落入禁止範圍，堵塞現行灰色地帶。後續留意 1 月 21 日意見期滿後之定稿及相關部門配套。",
+   "editorNote": "本網頁助理 註：本則依 Cryptonews 報導；本網頁助理未能開啟發改委徵求意見公告原文，公告連結取自該報導，條文用語以原文為準。",
+   "tags": [
+    "加密資產",
+    "挖礦",
+    "國家發展改革委",
+    "中國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "國家發展改革委徵求意見公告",
+     "url": "https://yyglxxbsgw.ndrc.gov.cn/htmls/article/article.html?articleId=2c97d16c-9ff00a63-01a2-a153fe06-003e",
+     "official": true
+    },
+    {
+     "label": "Cryptonews 報導",
+     "url": "https://cryptonews.com/news/china-ndrc-draft-mining-ban-rigs-pools",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T23:30:11+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-house-quantum-readiness-letter",
+   "court": "US",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-22",
+   "importance": 1,
+   "author": "",
+   "title": "美眾院金融服務與情報委員會領袖致函 48 個金融與加密產業組織，促加速轉換後量子密碼",
+   "shortTitle": "美眾院兩委員會促金融業備戰量子威脅",
+   "point": "12 月 22 日致函 48 個銀行與加密產業組織，要求立即轉向後量子密碼",
+   "titleOriginal": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness",
+   "caseRef": "",
+   "tldr": "美國眾議院金融服務委員會和情報委員會的兩黨領袖聯名寫信給銀行和加密產業公會，提醒量子電腦可能破解現行加密技術，要求業界儘快改用能抵抗量子攻擊的密碼技術。",
+   "memo": "依 The Block 2026 年 12 月 23 日報導，美國眾議院金融服務委員會主席 French Hill 與首席議員 Maxine Waters、情報委員會主席 Rick Crawford 與首席議員 Jim Himes 於 2026 年 12 月 22 日聯名致函美國銀行家協會、Blockchain Association、Bank Policy Institute、Crypto Council for Innovation、The Digital Chamber 等 48 個產業組織，敦促金融及加密產業立即轉向後量子密碼，並稱其為攸關經濟與國家安全之任務。依報導該函未設回覆期限。",
+   "context": "國際間已陸續就量子運算對金融體系之風險提出警示，IOSCO 於 2026 年 11 月發布量子資安準備報告，英國監理機關亦發布 AI 與量子相關資安實務。區塊鏈之簽章機制被認為特別易受量子攻擊影響。",
+   "facts": [
+    "致函日期：2026 年 12 月 22 日。",
+    "署名：金融服務委員會 Hill、Waters；情報委員會 Crawford、Himes（兩黨）。",
+    "收件者：48 個產業組織，含銀行與加密產業公會。",
+    "依報導，函中稱 AI 加速發展使量子風險之時程超出預期。",
+    "依 The Block 另行報導，Binance、Robinhood、Coinbase 等已公布後量子升級時程（非函件內容）。"
+   ],
+   "issues": [
+    "國會是否將進一步以立法或監理要求推動後量子密碼轉換？",
+    "區塊鏈網路之密碼升級如何協調。"
+   ],
+   "holding": "・敦促金融與加密產業「緊急」採用後量子密碼。\n・將量子準備定位為經濟與國家安全之關鍵任務。",
+   "significance": "兩黨委員會領袖聯名表態，顯示量子風險已成為美國國會金融監督議題。函件本身無法律拘束力，後續留意是否舉行聽證或要求監理機關訂定指引。",
+   "editorNote": "本網頁助理 註：本則依 The Block 報導；本網頁助理未能開啟眾院金融服務委員會新聞頁及函件全文，連結取自該報導。",
+   "tags": [
+    "量子運算",
+    "資訊安全",
+    "加密資產",
+    "美國國會",
+    "美國"
+   ],
+   "related": [
+    "2026-11-19-fin-iosco-quantum-cyber-readiness"
+   ],
+   "sources": [
+    {
+     "label": "眾院金融服務委員會函件全文（PDF）",
+     "url": "https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T23:30:11+08:00"
   }
  ],
  "agenda": [
@@ -24907,9 +25170,9 @@
    "date": "2027-07-01",
    "court": "OTHER",
    "title": "烏克蘭《虛擬資產市場法》預定施行",
-   "note": "依報導；尚待總統簽署公布，日期可能變動",
+   "note": "依報導；總統已於 2026 年 12 月 23 日簽署",
    "url": "https://www.rada.gov.ua/news/razom/277050.html",
-   "relatedId": "2026-11-25-fin-ukraine-rada-adopts-virtual-assets-law",
+   "relatedId": "2026-12-23-fin-ukraine-zelensky-signs-virtual-assets-law",
    "caseId": "ukraine-virtual-assets-law"
   },
   {
@@ -25531,6 +25794,16 @@
    "url": "https://public-inspection.federalregister.gov/2026-25400.pdf",
    "relatedId": "2026-12-15-fin-cftc-strategic-plan-2026-2030",
    "caseId": "us-crypto-market-structure"
+  },
+  {
+   "id": "2027-01-21-other-china-ndrc-mining-ban-comments",
+   "date": "2027-01-21",
+   "court": "OTHER",
+   "title": "中國發改委擴大挖礦禁令徵求意見截止",
+   "note": "依 Cryptonews 報導；經發改委網站「互動交流」提出",
+   "url": "https://yyglxxbsgw.ndrc.gov.cn/htmls/article/article.html?articleId=2c97d16c-9ff00a63-01a2-a153fe06-003e",
+   "relatedId": "2026-12-22-fin-china-ndrc-mining-ban-draft",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -25741,7 +26014,7 @@
    "nameOriginal": "Digital Asset Basic Act (South Korea)",
    "caseRef": "",
    "summary": "南韓第二階段加密資產立法，規範數位資產發行、流通、交易所治理及韓元穩定幣發行人資格。",
-   "status": "國會政務委員會 12 月 3 日舉行公聽會後，法案審查小組 12 月 8 日未將其列入審議，定期會 12 月 9 日閉會前未能通過；臨時國會 12 月 10 日開議，依報導年內通過可能性低，正研議分離爭議條文；執政黨目標 2027 年 1 月 9 日完成立法。"
+   "status": "國會政務委員會 12 月 3 日舉行公聽會後，法案審查小組 12 月 8 日未將其列入審議，定期會 12 月 9 日閉會前未能通過；臨時國會 12 月 10 日開議，依報導年內通過可能性低，正研議分離爭議條文；執政黨目標 2027 年 1 月 9 日完成立法。政府 12 月 22 日公布 2027 年經濟政策方向，列明推動含穩定幣規範之第二階段數位資產立法，並擬於 2027 年下半年修正外匯交易法納入穩定幣跨境支付。"
   },
   {
    "id": "kenya-vasp-act",
@@ -25763,7 +26036,7 @@
    "nameOriginal": "Ukraine Law on Virtual Assets Markets (Bill No. 10225-d)",
    "caseRef": "Bill No. 10225-d",
    "summary": "烏克蘭制定虛擬資產專法，建立虛擬資產服務業者發照、監理分工與課稅制度。",
-   "status": "最高拉達 2026 年 11 月 25 日以 271 票通過，依報導預定 2027 年 7 月 1 日施行，尚待總統簽署公布及證券委員會訂定子法。"
+   "status": "最高拉達 2026 年 11 月 25 日通過，總統 12 月 23 日簽署；依報導預定 2027 年 7 月 1 日施行，子法尚待證券委員會及國家銀行訂定。"
   },
   {
    "id": "taiwan-rwa-tokenisation",
