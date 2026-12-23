@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-23T07:07:59+08:00",
-  "lastRunLocal": "2026-12-23 07:07",
+  "lastRun": "2026-12-23T23:13:18+08:00",
+  "lastRunLocal": "2026-12-23 23:13",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：埃及 1（研究報告 1）"
+  "lastRunNote": "新增 2 則：伊朗 1（事件 1）、俄羅斯 1（事件 1）"
  },
  "items": [
   {
@@ -232,7 +232,9 @@
     "暗殺陰謀",
     "人民聖戰者組織"
    ],
-   "related": [],
+   "related": [
+    "2026-12-21-tnr-sweden-bro-shooting-police-probe"
+   ],
    "sources": [
     {
      "label": "NCRI 報導",
@@ -15009,6 +15011,117 @@
     }
    ],
    "addedAt": "2026-12-23T07:07:59+08:00"
+  },
+  {
+   "id": "2026-12-21-tnr-sweden-bro-shooting-police-probe",
+   "court": "IR",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "瑞典",
+   "outlet": "The New Arab（引法新社）",
+   "outletCode": "",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-20",
+   "importance": 1,
+   "author": "",
+   "title": "瑞典警方證實斯德哥爾摩北郊 Bro 住宅遭開槍，以殺人未遂及加重槍砲罪偵辦；伊朗反對派稱目標為人民聖戰者組織支持者、指控伊朗策劃",
+   "shortTitle": "瑞典警方偵辦伊朗異議者遭槍擊案",
+   "point": "警方以殺人未遂立案、無人受傷，瑞典安全局稱知悉；未證實與伊朗有關",
+   "titleOriginal": "Iranian dissident targeted in shooting in Sweden: opposition group",
+   "caseRef": "",
+   "tldr": "瑞典警方證實，12 月 20 日有人朝斯德哥爾摩北邊 Bro 一處住宅的窗戶開槍，沒有人受傷，警方以殺人未遂和加重槍砲罪調查。伊朗反對派說屋主是人民聖戰者組織的長期支持者，並指控是伊朗政權想殺他；警方沒有說明被害人身分，也沒有說和伊朗有關。",
+   "memo": "依 The New Arab 2026 年 12 月 21 日引述法新社報導，瑞典警方證實有不明人士於同年 12 月 20 日朝斯德哥爾摩北郊 Bro 一處住宅窗戶開槍，無人受傷，警方以殺人未遂及加重槍砲罪偵辦，惟未透露被害人身分；瑞典安全局發言人表示知悉該事件，偵查由警方負責。伊朗全國抵抗委員會稱被害人為人民聖戰者組織長期支持者，伊朗國際台報導該組織指控係伊朗政權所為；截至報導時未見逮捕或伊朗政府回應。",
+   "context": "本站 12 月 21 日已依 NCRI 網站收錄瑞典伊朗人團體之聲明，當時僅有反對派單方說法，未見瑞典警方證實。\n瑞典近年曾發生多起被指與伊朗有關、利用當地犯罪集團針對異議人士或猶太、以色列目標之暴力事件。",
+   "facts": [
+    "瑞典警方聲明稱，不明人士於 2026 年 12 月 20 日（週日）朝 Bro 一處住宅窗戶開槍，無人受傷。",
+    "警方向法新社表示以殺人未遂及加重槍砲罪偵辦，不評論被害人身分。",
+    "瑞典安全局（Säpo）發言人 Jonathan Svensson 表示該局知悉此事，偵查由警方負責。",
+    "NCRI 稱被害人為人民聖戰者組織（MEK）長期活躍支持者，子彈穿窗擦過其頭部附近；伊朗國際台報導該組織指控伊朗策劃暗殺。",
+    "報導未提及逮捕，亦未見伊朗政府回應。"
+   ],
+   "issues": [
+    "瑞典警方是否將偵查與外國國家行為者連結，以及安全局是否介入。",
+    "伊朗是否持續透過代理人或犯罪網絡在歐洲對異議人士動武。"
+   ],
+   "holding": "・瑞典警方證實槍擊並以殺人未遂、加重槍砲罪立案，未說明被害人身分或動機。\n・瑞典安全局表示知悉，偵查由警方負責。\n・伊朗反對派指控伊朗政權策劃；未見伊朗回應或逮捕。",
+   "significance": "槍擊事件已獲瑞典警方證實並立案，不再只是反對派單方說法；但與伊朗之關聯仍屬指控。可觀察警方是否逮捕嫌犯、安全局是否接手，以及瑞典政府是否有外交回應。",
+   "editorNote": "本網頁助理 註：本站 12 月 21 日一則依 NCRI 網站記載被害人為 Youssef Kiani、地點為斯德哥爾摩郊區；警方與法新社報導未公布姓名，地點為 Bro。The Taiwan Times 12 月 22 日報導稱警方正調查是否為伊朗情報機關或外包犯罪集團所為，但未註明出處，本則不採。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "瑞典",
+    "暗殺陰謀",
+    "人民聖戰者組織"
+   ],
+   "related": [
+    "2026-12-21-tnr-sweden-kiani-shooting"
+   ],
+   "sources": [
+    {
+     "label": "The New Arab 報導（引法新社）",
+     "url": "https://www.newarab.com/news/iranian-dissident-targeted-shooting-sweden-opposition-group",
+     "official": false
+    },
+    {
+     "label": "伊朗國際台報導",
+     "url": "https://www.iranintl.com/en/202612211238",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T23:13:18+08:00"
+  },
+  {
+   "id": "2026-12-21-tnr-russia-parfyonov-undesirable-case",
+   "court": "RU",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Meduza",
+   "outletCode": "",
+   "date": "2026-12-21",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "依 Meduza 報導，莫斯科法院受理對流亡記者帕爾菲諾夫參與「不受歡迎組織」活動之行政案件，起因疑為其接受 Meduza 訪問",
+   "shortTitle": "俄對流亡記者帕爾菲諾夫立案",
+   "point": "控參與「不受歡迎組織」活動，此前親克宮檢舉人投訴其接受 Meduza 訪問",
+   "titleOriginal": "Russian journalist Leonid Parfyonov faces charges of involvement with an 'undesirable' organization after pro-Kremlin activist complained about his Meduza interview",
+   "caseRef": "",
+   "tldr": "俄羅斯知名電視記者帕爾菲諾夫在 2022 年俄國全面入侵烏克蘭後隔天離開俄國。依 Meduza 報導，莫斯科一個法院已收到控告他參與「不受歡迎組織」活動的行政案件；之前有親克宮檢舉人因他 10 月接受 Meduza 訪問而要求處罰他。",
+   "memo": "依 Meduza 2026 年 12 月 21 日報導，莫斯科法院（案件連結指向梅先斯基區法院）受理對俄羅斯記者帕爾菲諾夫（Leonid Parfyonov）參與「不受歡迎組織」活動之行政案件；帕爾菲諾夫已於 2022 年 2 月俄羅斯全面入侵烏克蘭次日出境。報導指親克宮檢舉人 Vitaly Borodin 曾因其同年 10 月接受被列為不受歡迎組織之 Meduza 播客訪問，要求將其列為外國代理人並予追究；確切立案原因、法條及開庭日期未見公布。",
+   "context": "俄羅斯將 Meduza、雨電視台等流亡媒體列為「不受歡迎組織」，接受其訪問或與之合作可能遭行政或刑事追究；行政處分累犯者可能進一步面臨刑事責任。\n依 Meduza 報導，2022 年底警方曾因帕爾菲諾夫未申報 2017 年取得之以色列國籍展開調查，結果不明；2026 年 11 月有調查計畫稱其名列金融監測局「秘密名冊」。",
+   "facts": [
+    "帕爾菲諾夫於 2022 年 2 月俄羅斯全面入侵烏克蘭次日離開俄國。",
+    "莫斯科法院受理以參與不受歡迎組織活動為由之行政案件；報導未載明法條、罰則或開庭日期。",
+    "親克宮檢舉人 Borodin 在帕爾菲諾夫 10 月接受 Meduza 播客訪問後，要求當局將其列為外國代理人並追究。",
+    "依 SotaVision 報導，12 月初莫斯科法院曾以同一罪名對與其妻同名之女性處以罰款，Meduza 未證實為同一人。",
+    "報導未載帕爾菲諾夫之回應。"
+   ],
+   "issues": [
+    "俄羅斯以「不受歡迎組織」行政處分追究境外記者接受流亡媒體訪問之言論，對流亡新聞工作之寒蟬效應。",
+    "行政處分可否作為日後刑事追訴或缺席判決之前置程序。"
+   ],
+   "holding": "・依 Meduza 報導，莫斯科法院已受理對帕爾菲諾夫之行政案件，指其參與不受歡迎組織活動。\n・立案原因未明，報導以其接受 Meduza 訪問及檢舉人投訴為背景。\n・未見帕爾菲諾夫回應。",
+   "significance": "顯示俄羅斯持續以「不受歡迎組織」與外國代理人制度追究流亡知名人士的對外發言；可觀察是否作成罰鍰、是否進一步列為外國代理人或提起刑事案件。",
+   "editorNote": "本網頁助理 註：本則唯一來源為 Meduza，而 Meduza 本身被俄羅斯列為不受歡迎組織，與本案有直接關聯。中文譯名「帕爾菲諾夫」為本網頁助理依常見音譯。以下為本網頁助理補充，非來源內容：俄羅斯行政違法法典對參與不受歡迎組織活動設有罰鍰，一年內再犯可能轉為刑事責任。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "不受歡迎組織",
+    "記者",
+    "Meduza",
+    "外國代理人",
+    "流亡人士"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Meduza 報導",
+     "url": "https://meduza.io/en/news/2026/12/21/russian-journalist-leonid-parfyonov-faces-charges-of-involvement-with-an-undesirable-organization-after-pro-kremlin-activist-complained-about-his-meduza-interview",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-23T23:13:18+08:00"
   }
  ],
  "agenda": [
