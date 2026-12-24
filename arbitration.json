@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-24T06:56:47+08:00",
-  "lastRunLocal": "2026-12-24 06:56",
+  "lastRun": "2026-12-24T23:03:02+08:00",
+  "lastRunLocal": "2026-12-24 23:03",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未發現可查證的新動態（各來源網站本次無法直接開啟，僅以搜尋查核）",
+  "lastRunNote": "新增 7 則：商務仲裁 3（評論 3）、投資仲裁 4（案件動態 1、評論 3）",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -3981,7 +3981,8 @@
     "舉證責任"
    ],
    "related": [
-    "2026-12-03-arb-kab-icc-art-37-3-sanctions-scrutiny"
+    "2026-12-03-arb-kab-icc-art-37-3-sanctions-scrutiny",
+    "2026-12-23-arb-kab-reibel-sanctions-public-policy"
    ],
    "sources": [
     {
@@ -10320,7 +10321,9 @@
     "暫時性救濟",
     "仲裁協議"
    ],
-   "related": [],
+   "related": [
+    "2026-12-23-arb-dj-eurochem-bombay-competence"
+   ],
    "sources": [
     {
      "label": "LiveLaw 報導（孟買高等法院判決）",
@@ -14673,7 +14676,9 @@
     "銀行處置",
     "管轄權"
    ],
-   "related": [],
+   "related": [
+    "2026-12-22-arb-kab-suffolk-portugal-admissibility"
+   ],
    "sources": [
     {
      "label": "IAReporter：Banking investors file for annulment of award … against Portugal",
@@ -16506,6 +16511,422 @@
     }
    ],
    "addedAt": "2026-12-22T07:00:49+08:00"
+  },
+  {
+   "caseId": "suffolk-v-portugal",
+   "jurisdiction": "葡萄牙",
+   "eventDate": "",
+   "importance": 1,
+   "author": "João Maria Falcão（SUA – Sousa Uva Arbitration）",
+   "caseRef": "ICSID Case No. ARB/22/28",
+   "facts": [
+    "仲裁庭於 2025 年 4 月 28 日第 7 號程序令中，就葡萄牙國內程序與本仲裁的衝突問題向當事人提出書面問題。",
+    "多數意見認為聲請人的請求以其在葡萄牙法院所爭執的前提為基礎，形同前後矛盾，因而宣告「無管轄權且不影響日後請求」，未就葡萄牙提出的六項先決抗辯作成決定。",
+    "Schill 仲裁人不同意見認為，此一問題屬可受理性或實體問題，至多應中止仲裁程序。"
+   ],
+   "issues": [
+    "分階段審理階段，仲裁庭得否就未列入分階段範圍的事由作成決定（ICSID 仲裁規則第 43(3)、44(3) 條；ICSID 公約第 41(1) 條）。",
+    "聲請人在國內程序中的立場衝突，屬管轄權問題或可受理性問題。",
+    "仲裁庭得否依職權提出可受理性問題。"
+   ],
+   "related": [
+    "2026-10-20-arb-suffolk-portugal-annulment"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-22-arb-kab-suffolk-portugal-admissibility",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-22",
+   "title": "評 Suffolk 訴葡萄牙案：仲裁庭以「前後矛盾」駁回管轄權，作者認為實屬可受理性問題，應以中止程序處理",
+   "shortTitle": "Suffolk 案該駁回管轄權，還是中止程序？",
+   "point": "作者認為投資人在葡國訴訟中的立場衝突屬可受理性問題，中止程序較為妥當",
+   "titleOriginal": "Blowing Hot and Cold Before ICSID: Jurisdiction or Admissibility in Suffolk v. Portugal?",
+   "tldr": "ICSID 仲裁庭今年 6 月以投資人一方面在葡萄牙法院爭執、一方面在仲裁中主張相反前提為由，宣告「無管轄權但不影響日後再提」。作者認為這其實是請求能否受理的問題，仲裁庭也沒有處理葡萄牙原本提出的六項先決抗辯，暫停仲裁程序會是更好的做法。",
+   "memo": "João Maria Falcão 於 Kluwer Arbitration Blog 撰文指出，ICSID 仲裁庭於 2026 年 6 月 12 日就 Suffolk 等訴葡萄牙案（ARB/22/28）以聲請人在葡萄牙國內程序與本仲裁所持前提相互矛盾為由，宣告無管轄權且不影響日後請求，而未審理葡萄牙之六項先決抗辯；作者認為該問題涉及聲請人如何行使其權益，性質較近於可受理性而非管轄權，仲裁庭依職權提出並於分階段審理中逕為認定，程序上有疑義，以中止程序處理較為妥適，並贊同 Schill 仲裁人之不同意見。",
+   "context": "Suffolk (Mauritius) Limited 等投資人就葡萄牙央行 2014 年處置聖靈銀行（Banco Espírito Santo）及相關債券移轉措施，依投資協定向 ICSID 提起仲裁。仲裁庭由 Jeremy K. Sharpe（主任仲裁人）、Stephan Schill 與 Brigitte Stern 組成，曾以第 3 號程序令決定分階段審理先決抗辯。\n2026 年 6 月 12 日，多數意見以聲請人在葡萄牙法院的程序與本仲裁請求所據前提互相衝突為由，宣告無管轄權且不影響日後請求；Schill 提出不同意見。投資人據報已聲請撤銷該判斷（見本站 2026-10-20 一則）。",
+   "holding": "・作者質疑分階段審理是否應限於已分階段的抗辯，仲裁庭以其他事由結案、不處理六項先決抗辯，未必符合程序經濟。\n・作者認為爭點在於聲請人能否及如何行使其權益，並非其是否擁有投資，因此較接近可受理性，傾向贊同不同意見。\n・作者並質疑仲裁庭依職權提出可受理性問題的妥當性。\n・作者結論：中止程序是較合適的工具；「不影響日後請求」的駁回實質上近於不受理，只是把先決抗辯延後處理。",
+   "significance": "本案撤銷程序繫屬中，撤銷委員會可能須面對仲裁庭是否逾越權限或未附理由等爭點；本文所提管轄權與可受理性的區分，可能成為撤銷程序的論辯重點。",
+   "tags": [
+    "ICSID",
+    "葡萄牙",
+    "管轄權",
+    "可受理性",
+    "分階段審理",
+    "撤銷（annulment）",
+    "銀行處置",
+    "不同意見"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/blowing-hot-and-cold-before-icsid-jurisdiction-or-admissibility-in-suffolk-v-portugal/",
+     "official": false
+    },
+    {
+     "label": "ICSID 案件資料頁",
+     "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB%2F22%2F28",
+     "official": true
+    },
+    {
+     "label": "Schill 仲裁人不同意見書（italaw，PDF）",
+     "url": "https://www.italaw.com/sites/default/files/case-documents/ca/N10053/italaw19600537%20-%20Suffolk%20and%20others%20v.%20Portugal%2C%20Dissenting%20Opinion%20of%20Stephan%20W.%20Schill%2C%20June%2010%2C%202026.pdf",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Vansh Tayal",
+   "caseRef": "CJEU Case C-802/24",
+   "facts": [
+    "佐審官建議：涉及制裁的請求可以仲裁，但第 833/2014 號規則第 11 條所禁止的救濟不得給予。",
+    "佐審官認為第 11 條屬歐盟公共政策，法院審查仲裁判斷時須依職權適用。",
+    "佐審官認為本案返還預付款屬受禁止的請求，並援引 Royal Football Club Seraing 案（C-600/23）提出針對性實體審查。"
+   ],
+   "issues": [
+    "歐盟第 833/2014 號規則第 11 條（禁止滿足與受制裁契約相關之請求）是否屬歐盟公共政策。",
+    "撤銷或執行法院對涉及制裁的仲裁判斷應審查到何種程度。",
+    "紐約公約第 5 條第 2 項第 b 款公共政策審查。"
+   ],
+   "related": [
+    "2026-12-09-arb-cjeu-dno-yemen-sanctions-award",
+    "2026-12-22-arb-dj-wintershall-arbitrator-injunction-exposure"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：作者未標示所屬機構。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-23-arb-kab-reibel-sanctions-public-policy",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-23",
+   "title": "歐盟法院 Reibel 案佐審官意見若被採納，法院將可就涉及制裁的仲裁判斷進行「針對性實體審查」",
+   "shortTitle": "制裁會讓法院重審仲裁判斷實體嗎？",
+   "point": "作者指出佐審官將制裁規定定位為歐盟公共政策，法院須依職權審查判斷是否違反",
+   "titleOriginal": "Can Sanctions Reopen the Merits? The Reibel Opinion and EU Public Policy Review",
+   "tldr": "比利時公司與俄國公司的設備買賣因出口許可被拒而無法履行，斯德哥爾摩仲裁庭判比利時公司返還預付款。瑞典法院請歐盟法院解釋制裁規定。佐審官認為這類爭議可以仲裁，但法院必須主動檢查判斷是否給了制裁禁止的救濟。作者認為這等於讓法院有限度地重審實體。",
+   "memo": "Vansh Tayal 於 Kluwer Arbitration Blog 撰文指出，歐盟法院佐審官 Biondi 於 2026 年 2 月 26 日就 NV Reibel 訴 Stankoimport 案（C-802/24）提出意見，認為涉及歐盟對俄制裁之請求具可仲裁性，惟仲裁庭不得給予第 833/2014 號規則第 11 條所禁止之救濟，該條屬歐盟公共政策，國內法院應依職權審查判斷是否違反，並參照 Seraing 案提出「針對性實體審查」；作者認為此舉逾越傳統公共政策審查，將 Seraing 案法理由強制性運動仲裁延伸至商務仲裁，若經採納將限縮判斷終局性，且選擇歐盟以外仲裁地亦無法迴避紐約公約第 5 條第 2 項第 b 款之審查。",
+   "context": "比利時 NV Reibel 與俄羅斯 JSC VO Stankoimport 於 2015 年簽訂供貨契約，比利時當局拒發兩用物項出口許可，契約無法履行。斯德哥爾摩仲裁庭於 2021 年 12 月 5 日判命 Reibel 返還預付款及利息，認為返還請求不在制裁禁止之列。\nReibel 向瑞典 Svea 上訴法院聲請撤銷，該院依歐盟運作條約第 267 條提出三項先決問題；佐審官於 2026 年 2 月 26 日提出意見，歐盟法院判決尚未作成。",
+   "holding": "・作者整理佐審官意見的三項結論：可仲裁、屬公共政策並須依職權審查、本案返還請求受禁止。\n・作者認為「針對性實體審查」超出傳統公共政策審查範圍，並把 Seraing 案從強制性運動仲裁擴及一般商務仲裁。\n・作者提醒：仲裁地設於歐盟以外，仍會在歐盟執行時受公共政策審查；自願給付違反制裁的判斷，也可能構成規避而受罰。\n・作者並對仲裁庭、當事人及契約起草者提出實務建議。\n・作者結論：佐審官意見具說服力但無拘束力；若歐盟法院採納，將在不承認一般實體上訴的前提下限縮判斷終局性。",
+   "significance": "歐盟法院對 Reibel 案的判決將決定歐盟成員國法院審查涉俄制裁仲裁判斷的深度，對以歐盟為仲裁地或執行地的涉俄商務仲裁影響重大。",
+   "tags": [
+    "歐盟制裁",
+    "俄羅斯",
+    "公共政策",
+    "撤銷仲裁判斷",
+    "紐約公約",
+    "歐盟法院",
+    "可仲裁性",
+    "瑞典",
+    "SCC"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/can-sanctions-reopen-the-merits-the-reibel-opinion-and-eu-public-policy-review/",
+     "official": false
+    },
+    {
+     "label": "Linklaters 評析：佐審官確認涉制裁爭議可仲裁",
+     "url": "https://www.linklaters.com/en/insights/blogs/arbitrationlinks/2026/march/cjeu-advocate-general-confirms-arbitrability-of-claims-impacted-by-eu-sanctions",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "中國大陸",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Ke Hu（競天公誠律師事務所）",
+   "caseRef": "",
+   "facts": [
+    "作者以中國大陸股權回購（對賭）爭議為例，說明資助者對特定法律見解具有既得利益，並引用最高人民法院（2020）最高法民申 1191 號等裁判。",
+    "作者並以美國 National Arbitration Forum 醜聞說明產業可能遭濫用的風險。"
+   ],
+   "issues": [
+    "仲裁人兼任資助機構經營者時的利益衝突與揭露義務。",
+    "交互選任情形下律師兼仲裁人的獨立性。",
+    "第三方資助的規範與仲裁人倫理規則。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-24-arb-kab-arbitrator-managed-tpf-ethics",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-24",
+   "title": "仲裁人設立並經營第三方資助機構，引發利益衝突與獨立性疑慮，作者認為終究難以持續",
+   "shortTitle": "仲裁人經營第三方資助，行得通嗎？",
+   "point": "作者指出資助者對爭議法律問題有利害關係，形成「議題衝突」並損及仲裁公信力",
+   "titleOriginal": "Ethical Risks of Third-Party Funding Institutions Managed by Arbitrators",
+   "tldr": "有些仲裁人自己開設或經營第三方資助機構，出錢支持別人打仲裁。作者承認這可能帶來專業與治理上的好處，但認為資助者的財務利益比律師更大，容易與仲裁人身分衝突，也會加深外界對仲裁圈封閉的批評。",
+   "memo": "Ke Hu（競天公誠律師事務所）於 Kluwer Arbitration Blog 撰文指出，仲裁人設立並經營第三方資助機構，雖可能帶來專業權威與治理經驗，惟資助者之財務利益高於代理律師，小型基金之單案利害更大，易生對爭議法律問題之「議題衝突」及交互選任下之獨立性疑慮，並可能遭濫用、加深仲裁為封閉圈子及正義商品化之批評；作者認為此模式終究難以持續，呼籲完善第三方資助規範與仲裁人倫理規則，惟由境外機構管理之案件風險較低。",
+   "context": "第三方資助在國際仲裁日益普遍，各主要機構規則多要求揭露資助者身分，以利審查仲裁人利益衝突。作者討論的是中國大陸實務上出現由現任仲裁人設立或管理資助機構的情形。",
+   "holding": "・作者先承認可能的好處：專業權威、引進境外模式、強化治理。\n・結構風險：資助者的財務利害大於律師，小型基金單案利害更集中。\n・個案層面：資助者對爭議法律問題有利害關係，形成「議題衝突」；交互選任也可能影響律師兼仲裁人的獨立性。\n・產業層面：此一空間可能被濫用。\n・社會層面：加深外界對仲裁圈封閉與正義商品化的批評。\n・境外機構管理的案件風險較低。作者引用 2016 年 ASIL-ICCA 第三方資助工作小組報告，呼籲改進資助規範與仲裁人倫理規則。",
+   "significance": "作者結論是此模式終究難以持續；對仲裁機構而言，可能需要在揭露規則或仲裁人行為守則中明確處理仲裁人與資助機構的關係。",
+   "tags": [
+    "第三方資助",
+    "仲裁人獨立性",
+    "利益衝突",
+    "仲裁倫理",
+    "中國大陸"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/ethical-risks-of-third-party-funding-institutions-managed-by-arbitrators/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "wintershall-v-russia",
+   "jurisdiction": "俄羅斯",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Anastasiya Cheredova（獨立仲裁人，莫斯科）",
+   "caseRef": "PCA Case No. 2024-42",
+   "facts": [
+    "莫斯科仲裁法院於 2025 年 4 月 29 日核發暫時禁令停止仲裁，2025 年 9 月作成附罰款的終局禁令；俄方選任的仲裁人 Hamid Gharavi 於 2025 年 5 月辭任。",
+    "2025 年 11 月 21 日，法院命仲裁人 Poncet、Adekoya、聲請人 Wintershall Dea 及代理人 Aurelius Cotta 連帶給付俄羅斯 75 億歐元，相當於請求金額及法定上限。",
+    "2026 年 3 月，俄國副總檢察長訴請宣告 Poncet 不適任並終身禁止其參與涉俄程序；法院於 2026 年 4 月 23 日追加瑞士仲裁協會、ICSID、AAA、北京仲裁委員會、ICC、CRCICA 及 PCA 為第三人，並延期至 2027 年 1 月 18 日審理。",
+    "俄國最高法院 2026 年 6 月 17 日通過的第 8 號專題綜述，推定來自「不友好國家」的仲裁人有偏頗之虞。"
+   ],
+   "issues": [
+    "俄國仲裁訴訟法第 248.1 條、第 248.2 條的禁令與罰款可否及於仲裁人。",
+    "歐盟第 833/2014 號規則第 11c 條、第 11ca 條及瑞士烏克蘭制裁命令第 29d 條等反制措施對仲裁人的保護範圍。",
+    "英國法院反執行禁令的適用。"
+   ],
+   "related": [
+    "2026-12-23-arb-dj-eurochem-bombay-competence",
+    "2026-12-23-arb-kab-reibel-sanctions-public-policy"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本文為系列第一篇，第二篇尚未刊出。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-22-arb-dj-wintershall-arbitrator-injunction-exposure",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-22",
+   "title": "俄國法院對 Wintershall Dea 案仲裁人科處 75 億歐元罰款並訴請終身禁任，作者分析仲裁人在涉俄爭議中的個人風險",
+   "shortTitle": "涉俄仲裁，仲裁人自己也會被罰",
+   "point": "作者指出莫斯科法院將禁止仲裁令對象擴及仲裁人，罰款 75 億歐元並訴請終身禁任",
+   "titleOriginal": "Caught Between Two Injunctions: Arbitrator's Personal Exposure in Disputes with a Russian Element",
+   "tldr": "德國能源公司 Wintershall Dea 對俄羅斯提起仲裁後，莫斯科法院不但禁止仲裁進行，還命兩位仲裁人、聲請人與其律師連帶支付 75 億歐元給俄國，檢方更訴請終身禁止其中一位仲裁人參與涉俄案件。作者分析俄國與西方規定之間的拉扯，認為仲裁人最終只能自行承擔風險。",
+   "memo": "Anastasiya Cheredova 於 Daily Jus 撰文指出，莫斯科仲裁法院於 2025 年 11 月 21 日依俄國仲裁訴訟法第 248.1 條及第 248.2 條，命 Wintershall Dea 案 PCA 仲裁人 Charles Poncet 與 Olufunke Adekoya 連同聲請人及其代理人連帶給付俄羅斯 75 億歐元罰款，俄國副總檢察長另於 2026 年 3 月訴請宣告 Poncet 終身不得參與涉俄程序，該案定於 2027 年 1 月 18 日審理；作者認為俄國法院已將禁令對象由當事人擴及仲裁人，並以 2026 年第 8 號專題綜述推定「不友好國家」仲裁人偏頗，而歐盟、瑞士與英國的反制措施多保護判斷而非仲裁人，仲裁人須自行承擔俄國罰款、西方執行風險與聲譽三重風險。",
+   "context": "Wintershall Dea 對俄羅斯提起由常設仲裁法院（PCA）管理的仲裁（PCA Case No. 2024-42），求償額約 75 億歐元。俄羅斯 2020 年第 171-FZ 號聯邦法（俗稱 Lugovoy 法）增訂仲裁訴訟法第 248.1 條及第 248.2 條，使受制裁者得將爭議拉回俄國法院，並得聲請禁止外國程序，違反者須支付以請求金額為上限的罰款。\n本文為兩篇系列的第一篇，第二篇將討論仲裁人豁免、仲裁地法院保護、機構支援與實務作法。",
+   "holding": "・作者指出第 248.2 條本身未提及仲裁人，但 Wintershall 案把仲裁人視為支持外國程序之人，並以仲裁人隱匿與不友好國家關聯為由，排除仲裁人豁免。\n・第 8 號專題綜述整合 Thywissen 案（最高法院，2024 年 7 月），並已在 Rousselot 訴 Soyuzsnab 案中適用；憲法法院第 999-O/2025 號裁定亦未將 HKIAC 條款排除於第 248.1 條之外。\n・西方方面，歐盟第 11c 條拒絕承認依第 248 條作成的裁判，第 11ca 條使歐盟當事人可對俄方聲請反制命令，瑞士亦有類似規定；英國以反執行禁令因應（Google 訴 Tsargrad 案、JP Morgan 訴 VTB 案），但均由公司依契約權利提起。\n・作者結論：仲裁人面臨俄國罰款、西方以判斷為對象的風險（如 Reibel 案佐審官意見），以及辭任或續任的聲譽風險；來自非「不友好國家」的仲裁人並非安全港。",
+   "significance": "莫斯科法院將於 2027 年 1 月 18 日審理檢方請求終身禁任 Poncet 一案，並追加多個國際仲裁機構為第三人，結果將影響各機構與仲裁人在涉俄案件中的選任與風險評估。",
+   "tags": [
+    "俄羅斯",
+    "禁止仲裁令",
+    "PCA",
+    "仲裁人豁免",
+    "歐盟制裁",
+    "Lugovoy 法",
+    "第248.1條",
+    "德國"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 評論文章",
+     "url": "https://dailyjus.com/world/2026/12/caught-between-two-injunctions-arbitrators-personal-exposure-in-disputes-with-a-russian-element",
+     "official": false
+    },
+    {
+     "label": "Daily Jus 前文：Wintershall Dea (II)",
+     "url": "https://dailyjus.com/world/2026/05/wintershall-dea-ii-jurisdictional-conflict-in-the-age-of-counter-injunctions",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "eurochem-v-tecnimont",
+   "jurisdiction": "印度",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Viraj Aditya（印度 Patna 及 Delhi 高等法院律師）",
+   "caseRef": "2026/BHC-OS/23757",
+   "facts": [
+    "英國商事法院曾於 2025 年 11 月 21 日執行仲裁庭的強制命令，上訴法院於 2026 年維持。",
+    "孟買高等法院合議庭（Bharati Dangre 及 Manjusha Deshpande 法官）於 2026 年 10 月 29 日駁回 EuroChem 上訴。",
+    "作者另提及倫敦仲裁庭於 2026 年 8 月 26 日作成部分終局判斷，金額約 2.6 億歐元（依 MAIRE 公告）。"
+   ],
+   "issues": [
+    "印度民事訴訟法第 13 條、第 14 條關於外國判決終局效力的推定與舉證責任。",
+    "外國法院的「國際意義上的管轄權」與被告未接受管轄、已約定仲裁的關係。",
+    "以自然正義（第 13 條第 d 款）拒絕承認外國判決。"
+   ],
+   "related": [
+    "2026-11-04-arb-bomhc-eurochem-tecnimont-no-freeze",
+    "2026-12-22-arb-dj-wintershall-arbitrator-injunction-exposure"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：部分終局判斷之日期與金額僅依作者引述 MAIRE 公告，本網頁助理尚未查得公告原文。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-23-arb-dj-eurochem-bombay-competence",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-23",
+   "title": "評孟買高等法院 EuroChem 訴 Tecnimont 案：拒絕承認莫斯科判決，應以「國際意義上的管轄權」為據",
+   "shortTitle": "孟買法院不必解釋俄國法，就能拒認判決",
+   "point": "作者認為 Tecnimont 已約定倫敦仲裁，莫斯科法院在國際意義上欠缺管轄權即足",
+   "titleOriginal": "Competent in Whose Eyes? How the Bombay High Court Met a Moscow Judgment in EuroChem v. Tecnimont",
+   "tldr": "俄國 EuroChem 在莫斯科取得對義大利 Tecnimont 約 1,711 億盧布的判決，再到印度請求凍結資產，孟買高等法院合議庭 10 月維持駁回。作者同意結果，但認為法院不必判斷俄國法怎麼解釋，只要指出 Tecnimont 早已同意倫敦仲裁、從未接受莫斯科法院管轄即可。",
+   "memo": "Viraj Aditya 於 Daily Jus 撰文評析孟買高等法院合議庭 2026 年 10 月 29 日就 EuroChem 訴 Tecnimont 案維持拒絕凍結資產之判決；合議庭認為民事訴訟法第 14 條之推定僅適用於第 13 條第 a 款，非互惠地區判決之原告須證明判決具終局效力，莫斯科法院依俄國仲裁訴訟法第 248.1 條之管轄權有疑義，且其程序初步有違自然正義；作者贊同結論，惟主張應以第 13 條第 a 款所稱國際意義上之管轄權為據，即被告既已約定倫敦 ICC 仲裁並未接受俄國法院管轄，印度法院無須解釋第 248.1 條即得拒絕承認。",
+   "context": "EuroChem North-West-2 與 Tecnimont 及其俄國子公司於 2020 年簽訂三份建廠契約，約定倫敦為仲裁地之 ICC 仲裁。2022 年 EuroChem 實質受益人遭歐盟及英國制裁後，承包商停工，EuroChem 於 2022 年 8 月 4 日終止契約。\nEuroChem 於 2025 年 9 月 1 日依俄國仲裁訴訟法第 248.1 條在莫斯科起訴，莫斯科仲裁法院 2025 年 12 月 5 日判命連帶給付約 1,711 億盧布，上訴於 2026 年 3 月 4 日遭駁回。俄羅斯並非印度民事訴訟法第 44A 條的互惠地區，EuroChem 遂在孟買就該判決起訴並聲請凍結資產；獨任法官於 2026 年 6 月 8 日駁回，合議庭於 10 月 29 日維持。",
+   "holding": "・作者整理合議庭四項見解：第 14 條推定只及於第 13 條第 a 款；推定可在暫時救濟階段被推翻；非互惠地區判決的原告負舉證責任；莫斯科法院依第 248.1 條第 1、4 項的管轄權有疑義。\n・合議庭並認為莫斯科程序初步違反自然正義，包括遲延增加約兩萬頁資料及拒絕延期與專家聲請。\n・作者同意結果，但主張關鍵應是國際意義上的管轄權：被告未接受莫斯科法院管轄，且已約定倫敦仲裁並放棄其他法院，參照 Messer Griesheim 案（2026 INSC 401）及 Sankaran Govindan 案。\n・作者指出合議庭未處理俄國最高法院 Uraltransmash 案及 Messer Griesheim 案，並以英國 1982 年民事管轄及判決法第 32 條、香港 Bank A 訴 Bank B 案為佐證。",
+   "significance": "作者建議本案進入審理時，應以國際意義上的管轄權為核心，而非比較雙方俄國法專家意見；倫敦部分終局判斷日後亦可能在印度請求執行。",
+   "tags": [
+    "俄羅斯",
+    "印度",
+    "外國判決承認",
+    "Lugovoy 法",
+    "第248.1條",
+    "ICC",
+    "倫敦",
+    "歐盟制裁",
+    "義大利"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 評論文章",
+     "url": "https://dailyjus.com/world/2026/12/competent-in-whose-eyes-how-the-bombay-high-court-met-a-moscow-judgment-in-eurochem-v-tecnimont",
+     "official": false
+    },
+    {
+     "label": "Bar & Bench 報導：孟買高等法院駁回 EuroChem 上訴",
+     "url": "https://www.barandbench.com/news/bombay-high-court-dismisses-eurochem-appeal-in-19500-crore-tecnimont-dispute",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Abdullah Javed（Legalgram）",
+   "caseRef": "",
+   "facts": [
+    "新規則允許成員國對未申報投資於至少 15 個月、最長 5 年內主動調查（第 4(4) 條），對強制申報產業未申報者至少 24 個月（第 4(5) 條）；其他成員國或執委會得於 15 個月內表示意見（第 13 條）。",
+    "作者舉例：義大利於 2023 年 6 月以黃金權力限制中化集團在 Pirelli 的權利；德國於 2022 年 4 月禁止收購 Heyer Medical；英國於 2022 年 11 月命 Nexperia 出售 Newport 晶圓廠。",
+    "柏林行政法院於 2023 年 11 月 15 日撤銷 Heyer Medical 禁止令，理由是主管機關逾越三個月期限且未適當聽取投資人意見。"
+   ],
+   "issues": [
+    "外資審查回溯適用是否違反公平公正待遇與正當期待。",
+    "附條件許可或強制出售是否構成間接徵收。",
+    "國民待遇與最惠國待遇。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則未參閱系列第一篇。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-21-arb-dj-eu-fdi-screening-post-establishment",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-21",
+   "title": "歐盟新外資審查規則允許對已完成投資事後回溯審查，作者認為可能牴觸公平公正待遇與徵收保護",
+   "shortTitle": "外資審查事後翻案，可能違反投資協定",
+   "point": "作者指出新規則可在交割後數年調查投資，「安全」與「公共秩序」標準卻未明確界定",
+   "titleOriginal": "Reopening the Bargain: Investor Rights and the European Union Foreign Direct Investment Screening Regime after Establishment",
+   "tldr": "歐盟 2026 年通過新的外資審查規則，各國可以在投資完成後一段時間內重新調查，甚至附加條件或命令出售。作者以義大利 Pirelli、德國 Heyer Medical、英國 Newport 晶圓廠為例，認為這種事後翻案可能違反投資協定中的公平公正待遇、徵收與國民待遇保護，建議訂明標準、期限與救濟。",
+   "memo": "Abdullah Javed 於 Daily Jus 撰文指出，歐盟第 2026/1386 號外資審查規則（自 2028 年 1 月 17 日適用）允許成員國對未申報投資於交割後 15 個月至 5 年內主動調查，並容許其他成員國或執委會於 15 個月內表示意見，使已完成之投資得被重新審查；作者認為「安全」與「公共秩序」標準未經界定，回溯審查可能違反投資協定之公平公正待遇，附條件許可或強制出售亦可能構成間接徵收或違反國民待遇及最惠國待遇，建議明定審查標準、確定期限與有效救濟。",
+   "context": "歐盟第 2026/1386 號外資審查規則設定成員國審查外國直接投資的最低標準，自 2028 年 1 月 17 日起適用。本文為系列第二篇，處理投資設立後的審查；第一篇討論設立時的審查。",
+   "holding": "・作者歸納五種重新審查途徑：主動調查免申報交易、未申報、投資人日後增持、上游股權變動、其他成員國或執委會施壓。\n・公平公正待遇：引用 Cairn 訴印度、RREEF 訴西班牙、Charanne 訴西班牙、Thunderbird 訴墨西哥等案，認為已核准投資被重新開啟有損法律安定性。\n・徵收：引用 Metalclad、Ampal-American 訴埃及、Saluka、CC/Devas 訴印度等案，認為附條件許可或強制出售可能構成間接徵收。\n・國民待遇與最惠國待遇：以 Newport 晶圓廠為例，指出同一資產改由他國買方取得即獲准。\n・作者承認國家得修正真正的安全疏失，未申報情形亦較難主張保護，但認為審查範圍沒有明確終點；建議訂明標準、確定期限與實質救濟（參照新規則第 4(7) 條及歐盟基本權利憲章第 47 條）。",
+   "significance": "新規則 2028 年起適用後，若成員國對已完成投資附加條件或命令出售，外國投資人可能依仍有效的投資協定（包括舊世代雙邊投資協定）提起仲裁。",
+   "tags": [
+    "外資審查",
+    "歐盟",
+    "公平公正待遇",
+    "徵收",
+    "國民待遇",
+    "最惠國待遇",
+    "國家安全"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 評論文章",
+     "url": "https://dailyjus.com/world/2026/12/reopening-the-bargain-investor-rights-and-the-european-union-foreign-direct-investment-screening-regime-after-establishment",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "atome-v-paraguay",
+   "jurisdiction": "巴拉圭",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "caseRef": "",
+   "facts": [
+    "ATOME 表示將依英國－巴拉圭雙邊投資協定，向 ICSID 提起仲裁並請求實質損害賠償，金額未公開；6.65 億美元為計畫投資額，並非求償額。",
+    "爭執的措施為 2026 年 6 月廢止兩項電價總統令，及巴拉圭撤回簽訂新購電契約的承諾。",
+    "ANDE 董事長 Félix Sosa 表示，依 2022 年 5 月 3 日簽訂的契約（第 21 號電價表），約每百萬瓦時 33 美元的電價效力至 2032 年 12 月 31 日，請求並無依據，且契約爭議應由巴拉圭法院處理。",
+    "ABC Color 並報導 ATOME 已通知於 2026 年底終止該契約。"
+   ],
+   "issues": [
+    "廢止優惠電價法令是否違反雙邊投資協定（如公平公正待遇、徵收）。",
+    "契約爭議與條約請求的區分及國內法院管轄約定的影響。"
+   ],
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 ABC Color 與 EFE（swissinfo 轉載）報導撰寫，尚未取得爭端通知或仲裁請求書。EFE 報導稱協商期於「2025 年 9 月」開始，與 ABC Color 所稱 2026 年 9 月 17 日發出通知不一致，依時間序列應以 2026 年為是，但仍待官方資料確認。仲裁尚未提起，ICSID 尚無案號。",
+   "addedAt": "2026-12-24T23:03:02+08:00",
+   "id": "2026-12-21-arb-atome-paraguay-icsid-notice",
+   "court": "NEWS",
+   "field": "investment",
+   "kind": "案件動態",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-21",
+   "title": "英國 ATOME 宣布將於 2027 年 1 月中旬依英國－巴拉圭投資協定向 ICSID 對巴拉圭提起仲裁，爭執廢止綠色肥料計畫電價法令",
+   "shortTitle": "ATOME 擬在 ICSID 對巴拉圭提告",
+   "point": "巴拉圭廢止綠色肥料計畫的優惠電價法令，協商期已過，公司求償額未公開",
+   "titleOriginal": "Atome demandará al Paraguay por derogar decretos de energía a mediados de enero",
+   "tldr": "英國公司 ATOME 在巴拉圭 Villeta 規劃約 6.65 億美元的綠色肥料廠，政府今年 6 月廢止兩項給予低電價的總統令。公司說協商期已滿，將在 2027 年 1 月中旬向 ICSID 提告求償；巴拉圭國營電力公司則認為電價合約仍有效，爭議應由國內法院處理。",
+   "memo": "據巴拉圭 ABC Color 及 EFE 於 2026 年 12 月 21 日報導，英國 ATOME PLC 宣布將於 2027 年 1 月中旬依英國與巴拉圭雙邊投資協定，向 ICSID 對巴拉圭共和國提起仲裁，爭執巴拉圭於 2026 年 6 月廢止兩項為其 Villeta 綠色肥料計畫設定電價之總統令，並撤回簽訂新購電契約之承諾；公司表示將請求實質損害賠償，金額未公開。巴拉圭國家電力公司（ANDE）則主張 2022 年 5 月 3 日簽訂、效期至 2032 年之電力契約仍屬有效，爭議應由巴拉圭法院管轄。",
+   "context": "ATOME 在巴拉圭 Central 省 Villeta 規劃以水力電力生產綠色氮肥，計畫投資約 6.65 億美元，2026 年 5 月宣布最終投資決定。巴拉圭政府於 2026 年 6 月廢止兩項為「匯流產業」設定低電價、適用於該計畫的總統令。\n依 ABC Color 報導，ATOME 於 2026 年 9 月 17 日向巴拉圭發出爭端通知，代理律師為 White & Case；三個月協商期已屆滿。",
+   "holding": "",
+   "significance": "若 ATOME 依計畫提出，ICSID 將於 2027 年初登錄本案；巴拉圭方面主張屬契約爭議，未來管轄權抗辯可能集中於條約請求與契約請求的區分。",
+   "tags": [
+    "ICSID",
+    "巴拉圭",
+    "英國",
+    "雙邊投資協定",
+    "電價",
+    "再生能源",
+    "綠色氫能"
+   ],
+   "sources": [
+    {
+     "label": "ABC Color 報導（西班牙文）",
+     "url": "https://www.abc.com.py/economia/2026/12/21/atome-demandara-al-paraguay-por-derogar-decretos-de-energia-a-mediados-de-enero-anuncia/",
+     "official": false
+    },
+    {
+     "label": "EFE 報導（swissinfo 轉載，西班牙文）",
+     "url": "https://www.swissinfo.ch/spa/atome-anuncia-que-solicitar%c3%a1-en-enero-arbitraje-contra-paraguay-si-no-llega-a-una-soluci%c3%b3n/92581130",
+     "official": false
+    }
+   ]
   }
  ],
  "agenda": [
@@ -16747,6 +17168,26 @@
    "url": "https://www.nationthailand.com/business/corporate/40074819",
    "relatedId": "2026-12-21-arb-nestle-mahagitsiri-thai-claim-dismissed",
    "caseId": "mahagitsiri-v-nestle"
+  },
+  {
+   "id": "2027-01-18-court-moscow-poncet-disqualification",
+   "date": "2027-01-18",
+   "court": "COURT",
+   "title": "莫斯科仲裁法院審理俄國檢方請求終身禁任仲裁人 Poncet 案",
+   "note": "Wintershall Dea 案相關程序；ICSID、ICC、PCA 等七機構已被追加為第三人（莫斯科）",
+   "url": "https://dailyjus.com/world/2026/12/caught-between-two-injunctions-arbitrators-personal-exposure-in-disputes-with-a-russian-element",
+   "relatedId": "2026-12-22-arb-dj-wintershall-arbitrator-injunction-exposure",
+   "caseId": "wintershall-v-russia"
+  },
+  {
+   "id": "tbd-news-atome-paraguay-icsid-filing",
+   "date": "",
+   "court": "NEWS",
+   "title": "ATOME 預定向 ICSID 對巴拉圭提出仲裁請求",
+   "note": "公司稱將於 2027 年 1 月中旬提出",
+   "url": "https://www.abc.com.py/economia/2026/12/21/atome-demandara-al-paraguay-por-derogar-decretos-de-energia-a-mediados-de-enero-anuncia/",
+   "relatedId": "2026-12-21-arb-atome-paraguay-icsid-notice",
+   "caseId": "atome-v-paraguay"
   }
  ],
  "archives": [],
@@ -17962,6 +18403,30 @@
    "caseRef": "PCA Case No. 2023-34",
    "summary": "Brookfield 旗下特許公司與利馬市政府就三條收費公路的 30 年特許契約多次仲裁，第三次仲裁涉及市政府以公益為由終止契約；Brookfield 另依加拿大－秘魯自由貿易協定向 ICSID 對秘魯求償。",
    "status": "第三次仲裁於 2026 年 6 月 12 日作成部分判斷，多數意見認定市政府終止契約違約且不生效力，其餘程序仍在進行。"
+  },
+  {
+   "id": "wintershall-v-russia",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "常設仲裁法院（PCA）；莫斯科仲裁法院",
+   "name": "Wintershall Dea 訴俄羅斯（PCA 投資仲裁與俄國禁令）",
+   "nameOriginal": "Wintershall Dea v. Russian Federation",
+   "caseRef": "PCA Case No. 2024-42",
+   "summary": "Wintershall Dea 對俄羅斯提起的 PCA 投資仲裁，求償約 75 億歐元；俄國法院核發禁止仲裁令，並對仲裁人、聲請人及代理人科處罰款。",
+   "status": "莫斯科法院已命仲裁人等連帶給付 75 億歐元；檢方請求終身禁任仲裁人 Poncet 一案定於 2027 年 1 月 18 日審理。"
+  },
+  {
+   "id": "atome-v-paraguay",
+   "type": "案件",
+   "court": "NEWS",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "ATOME 訴巴拉圭（Villeta 綠色肥料計畫）",
+   "nameOriginal": "ATOME PLC v. Republic of Paraguay",
+   "caseRef": "",
+   "summary": "英國 ATOME 就巴拉圭廢止其 Villeta 綠色肥料計畫優惠電價法令，擬依英國－巴拉圭投資協定提起 ICSID 仲裁。",
+   "status": "公司宣布將於 2027 年 1 月中旬提出仲裁請求，尚未登錄。"
   }
  ]
 }
