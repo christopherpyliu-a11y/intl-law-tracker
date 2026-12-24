@@ -1,13 +1,207 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-24T07:12:22+08:00",
-  "lastRunLocal": "2026-12-24 07:12",
+  "lastRun": "2026-12-24T23:14:22+08:00",
+  "lastRunLocal": "2026-12-24 23:14",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 3 則：伊朗 2（倡議 1、事件 1）、沙烏地阿拉伯 1（國際組織 1）"
  },
  "items": [
+  {
+   "id": "2026-12-23-tnr-turkey-ahvazi-refugee-deportation-iran",
+   "court": "IR",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "土耳其",
+   "outlet": "Shabtab News（轉載 IranWire）",
+   "outletCode": "",
+   "date": "2026-12-23",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "報導稱土耳其拘留具聯合國難民身分之阿瓦士阿拉伯裔運動者一家，警方告知將遣返伊朗",
+   "shortTitle": "阿瓦士運動者一家在土耳其待遣返伊朗",
+   "point": "自 2017 年具難民身分，人權團體稱移民法院已裁定遣返，返伊恐遭死刑",
+   "titleOriginal": "Iranian UN-Recognized Refugee in Turkey Faces Deportation and Possible Execution in Iran",
+   "caseRef": "",
+   "tldr": "依 IranWire 報導，伊朗阿瓦士阿拉伯裔政治運動者 Hamid Sawaedi Moudzadeh 自 12 月初起與妻兒被關在安卡拉的遣返中心，土耳其警方告訴他將被送回伊朗。他自 2017 年起在土耳其具聯合國難民身分，人權團體擔心他回國後會遭重判甚至死刑。",
+   "memo": "依 Shabtab News 2026 年 12 月 23 日轉載 IranWire 報導，伊朗阿瓦士阿拉伯裔政治運動者 Hamid Sawaedi Moudzadeh（又名 Hamid Mutashar）自 2017 年起於土耳其具聯合國難民署難民身分，自同年 12 月初起與妻兒遭拘留於安卡拉遣返中心，土耳其警方告知將遣返伊朗。依 Karun 人權組織同年 12 月 14 日報告，土耳其移民法院已裁定遣返。報導未載土耳其或伊朗政府回應。",
+   "context": "Sawaedi 於 2013 年在伊朗境外參與創立主張世俗及阿瓦士獨立之「阿瓦士自由黨」（Ahvazi Liberal Party），該黨倡議伊朗阿拉伯人與以色列猶太人友好。\n報導舉出前例：2023 年 8 月自土耳其遣返伊朗之 Shahriar Baratinia 遭德黑蘭革命法院判刑 8 年；2026 年 5 月自德國遣返之 Ali Zarei 於同年 9 月遭判死刑。",
+   "facts": [
+    "依報導，Sawaedi 一家自 2026 年 12 月初被拘於安卡拉遣返營，土耳其警方告知其將被遣返伊朗。",
+    "依 Karun 人權組織 12 月 14 日報告，土耳其移民法院已裁定遣返，一家將於「近日」被送回伊朗。",
+    "依 Karun，Sawaedi 在此之前三、四個月曾遭居家拘禁；社群媒體曾報導其於 2026 年 9 月初被捕。",
+    "依《耶路撒冷郵報》（經 IranWire 轉述），該黨駐土耳其發言人 Amneh Mahmoud 及其家人亦遭拘留，IranWire 未能獨立證實。",
+    "以色列學者 Mordechai Kedar 呼籲以色列給予兩家庭庇護。"
+   ],
+   "issues": [
+    "土耳其將具聯合國難民身分者遣返伊朗，是否違反不遣返原則及《禁止酷刑公約》。",
+    "收容國遣返程序是否成為伊朗跨國鎮壓之管道。"
+   ],
+   "holding": "・Karun 人權組織及阿瓦士運動者：警告 Sawaedi 返伊恐遭重刑甚至死刑，呼籲停止遣返。\n・土耳其：報導未引述土耳其政府聲明，唯一提及之法律依據為移民法院之遣返裁定。\n・伊朗：報導未載伊朗回應。",
+   "significance": "若遣返執行，將是土耳其將具難民身分之伊朗少數民族運動者送回伊朗的又一案例。後續可觀察是否有人提出歐洲人權法院暫時措施聲請、聯合國難民署是否介入，以及是否有第三國提供庇護。",
+   "editorNote": "本網頁助理 註：本則僅依 Shabtab News 轉載之 IranWire 報導，Karun 報告及《耶路撒冷郵報》報導未能直接取得；遣返是否已執行未獲證實。拘留起始日報導僅稱「12 月初」，故 eventDate 留空。報導未指伊朗在土耳其直接採取行動，本則依本站收錄範圍（遣返異議者至迫害國）列入。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "土耳其",
+    "阿瓦士阿拉伯人",
+    "遣返",
+    "不遣返原則",
+    "難民",
+    "聯合國難民署"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Shabtab News 轉載 IranWire 報導",
+     "url": "https://english.shabtabnews.com/2026/12/23/iranian-un-recognized-refugee-in-turkey-faces-deportation-and-possible-execution-in-iran/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T23:14:22+08:00"
+  },
+  {
+   "id": "2026-12-22-tnr-un-experts-bulgaria-al-khalidi",
+   "court": "SA",
+   "kind": "國際組織",
+   "caseId": "",
+   "jurisdiction": "保加利亞",
+   "outlet": "聯合國人權事務高級專員辦事處（OHCHR）",
+   "outletCode": "UN",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-22",
+   "importance": 2,
+   "author": "",
+   "title": "聯合國專家促保加利亞停止將沙烏地人權捍衛者 Abdulrahman al-Khalidi 遣返沙烏地，警告恐涉跨國鎮壓",
+   "shortTitle": "聯合國專家促保加利亞勿遣返沙烏地異議者",
+   "point": "專家稱長期拘留與拒絕庇護恐為濫用移民程序之跨國鎮壓，歐洲人權法院已發暫時措施",
+   "titleOriginal": "Bulgaria must halt deportation of Saudi human rights defender at risk of persecution, warn UN experts",
+   "caseRef": "",
+   "tldr": "聯合國人權專家 12 月 22 日呼籲保加利亞不要把沙烏地異議人士 Abdulrahman al-Khalidi 遣返沙烏地，認為他回國恐遭酷刑或迫害。他在保加利亞移民拘留近五年、庇護申請一再被拒；歐洲人權法院已於 12 月 10 日要求保加利亞在審理期間不得遣返。",
+   "memo": "依聯合國人權事務高級專員辦事處 2026 年 12 月 22 日新聞稿（經 National Tribune 等轉載），聯合國人權專家呼籲保加利亞停止將沙烏地人權捍衛者 Abdulrahman al-Khalidi 遣返沙烏地，指其返國有遭酷刑及迫害之真實風險，遣返將違反不遣返原則；專家並指其長期移民拘留及庇護遭拒，恐係透過濫用移民程序及模糊之國家安全指控所為之跨國鎮壓。歐洲人權法院已於同年 12 月 10 日指示暫時措施，禁止於程序進行中遣返；保加利亞最高行政法院則於同年 11 月終局駁回其庇護申請。",
+   "context": "Al-Khalidi 於 2011 至 2013 年間在社群媒體倡議民主改革及政治犯權利，2013 年沙烏地鎮壓人權捍衛者期間出走，2021 年 11 月 21 日自土耳其進入保加利亞申請政治庇護。\n他在索菲亞 Busmantsi 移民拘留中心被拘留近五年，2024 年 2 月收到驅逐令及 10 年歐盟入境禁令，2026 年 8 月獲釋。人權觀察、國際人權服務社等團體自 2024 年起多次呼籲勿將其遣返。",
+   "facts": [
+    "聯合國專家稱沙烏地對人權捍衛者及異議者絕非安全國家，批評者曾遭任意逮捕、酷刑，部分依反恐法遭判長刑。",
+    "保加利亞最高行政法院於 2026 年 11 月終局駁回其庇護申請；依 byteseu 轉述法新社報導，法院認其構成國家安全威脅、迫害疑慮無據，並部分依據含機密資訊之情報報告。",
+    "依新聞稿，拒絕庇護多基於保加利亞國家安全局之機密評估，當事人無法閱覽，部分法院曾認證據有重大缺漏。",
+    "歐洲人權法院於 2026 年 12 月 10 日指示暫時措施，要求保加利亞在程序進行期間不得將其遣返沙烏地。",
+    "專家要求保加利亞完全遵守暫時措施，至少應容許其安全出境並協助安置至安全第三國，並表示已與保加利亞政府聯繫。"
+   ],
+   "issues": [
+    "以機密國家安全評估拒絕庇護、當事人無從答辯，是否符合正當程序及不遣返原則。",
+    "收容國將異議者送回迫害國，是否使收容國成為跨國鎮壓之共犯。",
+    "歐洲人權法院暫時措施之拘束力及遵守。"
+   ],
+   "holding": "・聯合國專家：al-Khalidi 若遭遣返面臨嚴重人權侵害風險，遣返違反不遣返原則；其長期拘留與庇護遭拒顯示可能透過移民程序及國家安全指控遂行跨國鎮壓，保加利亞若遣返恐成共犯。\n・要求：不得遣返、確保其健康與就醫，至少容許其安全前往第三國安置。\n・保加利亞與沙烏地：所見報導未載兩國政府回應。",
+   "significance": "本案顯示跨國鎮壓不僅來自加害國，也可能經由收容國的移民及國安程序實現。後續可觀察歐洲人權法院本案審理、保加利亞是否遵守暫時措施，以及是否有第三國願意接收。",
+   "editorNote": "本網頁助理 註：本則依 National Tribune 及 Mirage News 轉載之聯合國新聞稿文字；轉載頁列出之聯合國原始網址未經本網頁助理直接開啟。轉載頁未列出發表聲明之專家姓名；byteseu 引法新社稱為五位特別報告員（人權捍衛者、移民、酷刑、表意自由、結社自由）。轉載頁拼為 Abdelrahman，本則採較常見之 Abdulrahman。",
+   "tags": [
+    "跨國鎮壓",
+    "沙烏地阿拉伯",
+    "保加利亞",
+    "人權捍衛者",
+    "遣返",
+    "不遣返原則",
+    "庇護",
+    "移民拘留",
+    "歐洲人權法院",
+    "暫時措施",
+    "聯合國特別程序"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "聯合國人權事務高級專員辦事處新聞稿",
+     "url": "https://www.ohchr.org/en/press-releases/2026/12/bulgaria-must-halt-deportation-saudi-human-rights-defender-risk-persecution",
+     "official": true
+    },
+    {
+     "label": "National Tribune 轉載聯合國聲明全文",
+     "url": "https://www.nationaltribune.com.au/bulgaria-must-halt-deportation-of-saudi-human-rights-defender-at-risk-of-persecution-warn-un-experts/",
+     "official": false
+    },
+    {
+     "label": "Mirage News 轉載",
+     "url": "https://www.miragenews.com/un-experts-urge-bulgaria-to-halt-saudi-1799230/",
+     "official": false
+    },
+    {
+     "label": "byteseu 轉述法新社報導",
+     "url": "https://www.byteseu.com/2607020/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T23:14:22+08:00"
+  },
+  {
+   "id": "2026-12-24-tnr-bbc-un-appeal-iran-persian-staff",
+   "court": "IR",
+   "kind": "倡議",
+   "caseId": "",
+   "jurisdiction": "英國",
+   "outlet": "Indian Television、TRT World",
+   "outletCode": "",
+   "date": "2026-12-24",
+   "eventDate": "2026-12-23",
+   "importance": 2,
+   "author": "",
+   "title": "BBC 就伊朗威脅 BBC 波斯語台員工及家屬向聯合國特別報告員提出申訴，並稱伊朗官員曾稱 BBC 可為「軍事目標」",
+   "shortTitle": "BBC 就伊朗威脅波斯語台向聯合國申訴",
+   "point": "BBC 稱伊朗官員曾稱其可為合法軍事目標，並指員工遭凍結資產、誘返及駭客攻擊",
+   "titleOriginal": "BBC appeals to UN over threats against Persian service journalists",
+   "caseRef": "",
+   "tldr": "英國廣播公司（BBC）12 月 23 日表示，已向聯合國特別報告員提出申訴，並向聯合國伊朗問題實況調查團補充資料，指伊朗對 BBC 波斯語台在倫敦的記者及其在伊朗的家屬威脅升高，且有伊朗軍方人士曾稱 BBC 可成為「合法軍事目標」。伊朗過去一向否認相關指控。",
+   "memo": "依 Indian Television 及 TRT World 2026 年 12 月報導，英國廣播公司（BBC）於同年 12 月 23 日宣布向聯合國特別報告員提出申訴，並向聯合國伊朗問題實況調查團提交補充資料，指稱伊朗對 BBC 波斯語台駐倫敦記者及其在伊朗之家屬施以威脅、資產凍結、誘返及網路攻擊，且伊朗軍方人士曾稱 BBC 可為合法軍事目標。伊朗曾於 2025 年向聯合國專家表示類似指控毫無根據。",
+   "context": "BBC 波斯語台總部設於倫敦，多年來指其員工及在伊朗的家屬遭伊朗當局騷擾，曾多次向聯合國人權特別程序提出申訴；聯合國專家亦曾於 2024 年公開表達關切。\n2026 年 12 月 17 日，英國法院就兩名男子替伊朗監視倫敦伊朗國際台記者案量刑（見本站相關則），倫敦波斯語媒體人員所受威脅持續受到關注。",
+   "facts": [
+    "依 TRT World，BBC 於週三（12 月 23 日）發表聲明，表示已向聯合國特別報告員提出申訴，並向聯合國伊朗問題實況調查團提交更新資料；報導未列出特別報告員名稱。",
+    "依 TRT World，伊朗一名軍方人士今年稍早曾稱 BBC 可成為「合法軍事目標」；報導未載其姓名及發言時地。",
+    "依 TRT World，伊朗依 2025 年 9 月施行之間諜相關法律將 BBC 列為「敵對媒體網絡」，並將一名 BBC 波斯語台員工列入「敵對媒體人員」名單；BBC 稱倫敦員工所受安全威脅及駭客攻擊增加。",
+    "依 Indian Television，BBC 指稱的行為包括騷擾在伊朗家屬、凍結流亡記者資產並揚言擴及 BBC 員工、網路死亡威脅、在倫敦遭監視、試圖誘使記者返伊或前往第三國，以及釣魚與社交工程攻擊。",
+    "依 Indian Television，BBC 新聞部副總監 Jonathan Munro 呼籲伊朗停止威脅言論及對記者之迫害；BBC 世界服務代理律師 Jennifer Robinson 稱「軍事目標」說法為危險升級，需要聯合國及國際社會回應。"
+   ],
+   "issues": [
+    "一國官員將外國媒體稱為「軍事目標」，及對記者在母國家屬施壓，是否構成對表意自由及生命權之威脅，聯合國特別程序得如何回應。",
+    "收容國（英國）對境內受外國威脅之記者負有何種保護義務。"
+   ],
+   "holding": "・BBC：向聯合國特別報告員申訴，並向聯合國伊朗問題實況調查團補充資料，指伊朗對波斯語台員工及其家屬之威脅全面升高。\n・BBC 主管及律師：要求伊朗停止威脅與迫害，並呼籲聯合國與國際社會回應。\n・伊朗：依 TRT World，伊朗曾於 2025 年 9 月回覆聯合國專家時稱類似指控「完全沒有根據」，並主張相關司法程序針對危害公共秩序及國家安全之個人；報導未載伊朗對本次申訴之回應。",
+   "significance": "BBC 公開援引「軍事目標」說法並向聯合國申訴，顯示倫敦波斯語媒體所受威脅已由家屬施壓擴及人身安全與資產凍結。後續可觀察聯合國特別報告員是否致函伊朗或發表公開聲明，以及實況調查團是否在報告中納入。",
+   "editorNote": "本網頁助理 註：本則依 Indian Television（2026 年 12 月 24 日）及 TRT World 報導；Indian Television 內容未能逐字核對，Munro、Robinson 之發言係依其摘要轉述。BBC 新聞稿原文及聯合國文件未能取得。eventDate 係依 TRT「週三」之描述推定為 12 月 23 日。Deadline 及 Advanced Television 同題報導無法開啟。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "英國",
+    "BBC 波斯語台",
+    "記者",
+    "家屬施壓",
+    "資產凍結",
+    "聯合國特別程序",
+    "實況調查團"
+   ],
+   "related": [
+    "2026-12-17-tnr-iran-intl-trial-sentencing"
+   ],
+   "sources": [
+    {
+     "label": "Indian Television 報導",
+     "url": "https://indiantelevision.com/television/bbc-appeals-to-un-over-threats-against-persian-service-journalists/",
+     "official": false
+    },
+    {
+     "label": "TRT World 報導",
+     "url": "https://www.trtworld.com/article/18349e9aed6d",
+     "official": false
+    },
+    {
+     "label": "Deadline 報導",
+     "url": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T23:14:22+08:00"
+  },
   {
    "id": "2026-12-21-tnr-haarlem-tahmasbi-verdict",
    "court": "IR",
@@ -14204,7 +14398,8 @@
    ],
    "related": [
     "2026-11-12-tnr-iran-intl-trial-verdict",
-    "2026-10-06-tnr-london-iran-international-trial"
+    "2026-10-06-tnr-london-iran-international-trial",
+    "2026-12-24-tnr-bbc-un-appeal-iran-persian-staff"
    ],
    "sources": [
     {
