@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-24T23:23:06+08:00",
-  "lastRunLocal": "2026-12-24 23:23",
+  "lastRun": "2026-12-25T07:29:30+08:00",
+  "lastRunLocal": "2026-12-25 07:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 1 則：美國 1（政策動態 1）"
  },
  "items": [
   {
@@ -21332,7 +21332,9 @@
     "CFTC",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-22-fin-cftc-selig-first-year-existing-authority"
+   ],
    "sources": [
     {
      "label": "The Cryptonomist 報導",
@@ -24273,7 +24275,9 @@
     "監理調和",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-22-fin-cftc-selig-first-year-existing-authority"
+   ],
    "sources": [
     {
      "label": "聯邦公報公開檢閱文件（FR Doc. 2026-25400，PDF）",
@@ -24921,6 +24925,78 @@
     }
    ],
    "addedAt": "2026-12-24T07:33:02+08:00"
+  },
+  {
+   "id": "2026-12-22-fin-cftc-selig-first-year-existing-authority",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "TokenPost",
+   "outletCode": "TP",
+   "date": "2026-12-22",
+   "eventDate": "2026-12-22",
+   "importance": 1,
+   "author": "",
+   "title": "CFTC 主席 Selig 於任職一週年發文表示，CFTC 正以現行商品交易法授權建立加密資產市場之聯邦監理途徑，涵蓋散戶槓桿、保證金及融資交易平台",
+   "shortTitle": "Selig：CFTC 以現行授權建構加密監理",
+   "point": "一週年發文，鎖定散戶槓桿與保證金交易；Regulation CTX／CAM 仍待提出草案",
+   "titleOriginal": "CFTC Chair Says Agency Is Using Existing Powers to Regulate Crypto",
+   "caseRef": "",
+   "tldr": "美國商品期貨交易委員會（CFTC）主席 Selig 在上任滿一年時發文說，國會雖未通過加密市場結構法，CFTC 仍會用現有法律授權，為提供槓桿、保證金或融資的加密交易平台訂出聯邦規則。依報導，一般用現金直接買幣的交易大多不在 CFTC 管轄內，具體規則草案也還沒公布。",
+   "memo": "依 TokenPost 2026 年 12 月 22 日及 FinancialMarkets 同年 12 月 23 日報導，美國商品期貨交易委員會（CFTC）主席 Michael Selig 於 12 月 22 日就任職一週年發表文章，表示 CFTC 正運用現行授權建立加密資產市場之聯邦監理途徑，就提供散戶槓桿、保證金或融資交易之平台訂定登記、客戶保護及市場監督標準，並回顧比特幣永續期貨核准、個股永續期貨及事件合約規則 40.11 修正（2027 年 2 月 8 日生效）等措施。相關 Regulation CTX 及 Regulation CAM 目前仍屬預先規則制定通知階段，意見期已於 2026 年 12 月 14 日屆滿，尚未提出規則草案。",
+   "context": "CLARITY Act 雖於 2025 年 7 月經眾議院通過，參議院 2026 年 9 月 15 日終結辯論表決以 49 比 50 未通過，並將隨第 119 屆國會結束而失效。\nCFTC 於 2026 年 10 月發布 Regulation CTX（加密資產交易）及 Regulation CAM（加密資產市場）預先規則制定通知，以《商品交易法》第 2(c)(2)(D) 條散戶槓桿商品交易規定為基礎，意見期至 12 月 14 日；CFTC 12 月 15 日另公布 2026–2030 年策略計畫草案，承諾與 SEC 建立加密資產分類。",
+   "facts": [
+    "依 FinancialMarkets 報導，Selig 之文章由 CFTC 於 2026 年 12 月 22 日（週二）發布，係其就任主席一週年之回顧。",
+    "依 TokenPost 報導，Selig 稱 CFTC 正以現行權限為加密市場建立聯邦途徑，包括槓桿及保證金交易平台之登記、客戶保護與市場監督標準。",
+    "依報導，文中回顧 CFTC 於 2026 年 5 月 29 日核准指定契約市場上市比特幣永續期貨，11 月 3 日起個股永續期貨得於 CFTC 監理之交易所交易，以及 12 月 4 日定案事件合約規則 40.11 修正（2027 年 2 月 8 日生效）。",
+    "依 FinancialMarkets 報導，一般以現金購買代幣之交易大致不在 CFTC 上述權限範圍內，規則文字（含可容許之槓桿倍數）尚未公布。",
+    "依 Latham & Watkins 2026 年 12 月 16 日分析，Regulation CTX／CAM 目前仍為預先規則制定通知，尚未進入規則草案階段。"
+   ],
+   "issues": [
+    "在無國會立法授權下，CFTC 以《商品交易法》第 2(c)(2)(D) 條規範散戶槓桿加密交易，其權限可延伸至何種程度？",
+    "「實際交付」之認定（如是否須由客戶持有私鑰）將如何決定境內加密平台之業務範圍？",
+    "CFTC 擴張加密與永續期貨監理，與州政府及證券市場參與者之法律爭議將如何發展？"
+   ],
+   "holding": "・CFTC 主席表示將以現行授權建立加密資產市場之聯邦監理途徑，不待國會立法。\n・規範重點為向散戶提供槓桿、保證金或融資之加密交易平台，涵蓋登記、客戶保護及市場監督。\n・文中以比特幣永續期貨核准、個股永續期貨及事件合約規則 40.11 修正，作為過去一年之成果。\n・Regulation CTX／CAM 尚待提出規則草案，具體槓桿上限等內容未公布。",
+   "significance": "此文為 CFTC 主席對 2027 年加密監理方向之政策宣示，顯示 CFTC 在 CLARITY Act 失效後將續以行政規則推進。後續應注意 Regulation CTX／CAM 規則草案之提出時程與內容、個股永續期貨訴訟之發展，以及 2027 年 1 月起民主黨主導國會後之監督壓力。",
+   "editorNote": "本網頁助理 註：CFTC 網站之 Selig 聲明頁面及 2026 年度回顧新聞稿（9341-26）未能開啟，內容依 TokenPost、FinancialMarkets 報導及 Latham & Watkins 分析整理。各報導對規則階段之描述不一：TokenPost 稱「擬議規則」，Latham & Watkins 指出仍屬預先規則制定通知，本則採後者。另有一則轉載 CryptoBriefing 之快訊稱 Selig 同日指示幕僚研擬加密資產永續合約及代幣化擔保品規則，因未見其他來源證實，未列入正文。",
+   "tags": [
+    "加密資產",
+    "永續期貨",
+    "預測市場",
+    "Regulation CTX",
+    "Regulation CAM",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-15-fin-cftc-strategic-plan-2026-2030",
+    "2026-12-09-fin-cftc-selig-developer-framework"
+   ],
+   "sources": [
+    {
+     "label": "CFTC 主席 Selig 聲明頁面（2026 年 12 月 22 日）",
+     "url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement122226",
+     "official": true
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/80884",
+     "official": false
+    },
+    {
+     "label": "FinancialMarkets 分析",
+     "url": "https://www.financialmarkets.com/article/the-cftc-is-writing-crypto-rules-without-waiting-for-congress-its-reach-stops-sh",
+     "official": false
+    },
+    {
+     "label": "Latham & Watkins 分析（Regulation CTX／CAM）",
+     "url": "https://www.globalfinregblog.com/2026/12/market-awaits-cftc-proposed-framework-for-crypto-retail-as-comment-period-draws-to-a-close/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-25T07:29:30+08:00"
   }
  ],
  "agenda": [
@@ -26236,7 +26312,7 @@
    "nameOriginal": "US crypto market structure (CLARITY Act; SEC and CFTC rulemaking)",
    "caseRef": "H.R. 3633",
    "summary": "眾議院 2025 年 7 月通過 CLARITY Act，參議院 2026 年 9 月 15 日未能終結辯論；SEC 與 CFTC 改以各自的規則制定與豁免推進加密資產市場監理。",
-   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。 SEC 公司財務部依報導於 12 月 18 日就 Equiniti 與 Bullish 股票代幣化計畫發布不行動函；CFTC 12 月 15 日公布 2026–2030 策略計畫草案徵求意見（至 12 月 29 日），承諾與 SEC 建立加密資產分類。"
+   "status": "CFTC 10 月 5 日發布 Regulation CTX／CAM 預先通知（意見至 12 月 14 日）；SEC 10 月 1 日提出加密資產保管規則草案（意見至 12 月 7 日）；創新豁免下首個平台 OKXICE 依報導訂於 11 月 23 日上線，已有 67 家發行公司行使反對權。CFTC 主席 10 月 30 日以幣安遭駭為例，表示盼讓相關交易所向 CFTC 註冊。11 月 3 日期中選舉後民主黨取得參眾兩院多數（依報導），CLARITY Act 前景轉淡。SEC 公司財務部 11 月 3 日依 3 月解釋就 Canton Coin 發出無異議函，認其屬數位商品。依 11 月 5 日報導，SEC 券商加密資產財務責任規則修正草案（RIN 3235-AN48）已送 OIRA 審查。依 11 月 9 日報導，Warren 將於 2027 年 1 月任參院銀行委員會主席並以預測市場與川普家族加密事業為監督重點，眾院民主黨擬另提強化 SEC 角色之市場結構法案。白宮 11 月 12 日提名 SEC 與 CFTC 各兩名委員（含 CLARITY Act 談判幕僚），待參院審查。 11 月 19 日眾院金融服務委員會主席 Hill 與參議員 Moreno 均表示 CLARITY Act 已錯失本屆立法窗口（依報導）。 SEC 公司財務部 11 月 24 日就 Molecule 科研專案代幣發出無異議函。 依報導，參院民主黨議員 11 月 25 日致函要求 SEC 撤回 Regulation Crypto Assets 草案及代幣化股票創新豁免。 依報導參院農業委員會 11 月 30 日一致通過 CFTC 委員被提名人 Rowland、Anonick，待院會確認。 參院銀行委員會 12 月 1 日依報導以 24 比 0 通過 SEC 委員被提名人 Johnson、Levine，待院會確認。；SEC 主席 Atkins 12 月 3 日表示數月內將考慮代幣化證券通知評論規則訂定；參議院 12 月 7 日確認 SEC 委員 Johnson、Levine 及 CFTC 委員 Anonick、Rowland，待宣誓就職；SEC 12 月 8 日提出券商加密資產財務責任規則草案（意見期為刊登聯邦公報後 60 日）。；CFTC 主席 12 月 8 日依報導表示將提出保護軟體開發者之規則，並盼 2027 年完成 Regulation CTX／CAM。 CFTC 預先通知意見期 12 月 14 日截止，州銀行監理官協會等依報導要求撤回。 SEC 投資管理部 12 月 15 日就 WisdomTree 代幣化 ETF 發布不行動函。 NantX 12 月 15 日宣布獲 FINRA 核准營運鏈上交割之 NMS 股票另類交易系統，待 Form ATS-N 生效始得上線。 SEC 公司財務部 12 月 16 日聲明，符合條件之無需許可鏈上借貸池活動不涉及證券要約或銷售。 前述 SEC 券商加密資產財務責任規則草案 12 月 17 日刊登聯邦公報，意見期至 2027 年 2 月 16 日。 SEC 公司財務部依報導於 12 月 18 日就 Equiniti 與 Bullish 股票代幣化計畫發布不行動函；CFTC 12 月 15 日公布 2026–2030 策略計畫草案徵求意見（至 12 月 29 日），承諾與 SEC 建立加密資產分類。 CFTC 主席 Selig 12 月 22 日發文表示將以現行授權建立加密市場聯邦途徑，Regulation CTX／CAM 仍待提出規則草案。"
   },
   {
    "id": "icba-v-occ-trust-charters",
