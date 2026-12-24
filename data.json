@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-24T06:56:28+08:00",
-  "lastRunLocal": "2026-12-24 06:56",
+  "lastRun": "2026-12-24T22:59:06+08:00",
+  "lastRunLocal": "2026-12-24 22:59",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態（法院官網與部落格網頁本次均無法讀取，僅以新聞搜尋檢查）"
+  "lastRunNote": "新增 3 則：ICC 1、Opinio Juris 評論 2（多數法院官網與 EJIL:Talk! 本次無法讀取，以新聞搜尋補充檢查）"
  },
  "items": [
   {
@@ -11034,7 +11034,8 @@
    "addedAt": "2026-12-04T22:57:48+08:00",
    "related": [
     "2026-11-30-icc-asp25-opens",
-    "2026-11-29-icc-judicial-vetting-ap-investigation"
+    "2026-11-29-icc-judicial-vetting-ap-investigation",
+    "2026-12-23-oj-kenya-ndungu-icc-judge"
    ]
   },
   {
@@ -13817,7 +13818,8 @@
    "related": [
     "2026-10-22-other-sakharov-icc-awarded",
     "2026-12-07-icc-asp25-concludes-contact-group",
-    "2026-12-22-icc-abn-amro-registrar-euro-funding"
+    "2026-12-22-icc-abn-amro-registrar-euro-funding",
+    "2026-12-24-icc-central-bank-eurosystem"
    ]
   },
   {
@@ -16131,7 +16133,8 @@
    ],
    "addedAt": "2026-12-23T06:58:47+08:00",
    "related": [
-    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute",
+    "2026-12-24-icc-central-bank-eurosystem"
    ]
   },
   {
@@ -16250,6 +16253,209 @@
    "addedAt": "2026-12-23T06:58:47+08:00",
    "related": [
     "2026-11-28-itlos-argentina-uk-pm-rejected"
+   ]
+  },
+  {
+   "id": "2026-12-24-icc-central-bank-eurosystem",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-24",
+   "eventDate": "",
+   "importance": 1,
+   "title": "國際刑事法院書記官長表示，法院正尋求改由歐元體系內的中央銀行提供金融服務，以因應 ABN Amro 撤離與美國制裁",
+   "shortTitle": "ICC 尋求改由歐元區央行提供服務",
+   "point": "書記官長稱唯一解方是找到歐元體系內的中央銀行，並已請各國政府處理",
+   "titleOriginal": "International Criminal Court seeks to move accounts to Central Bank amid U.S. sanctions (NL Times, citing NOS)",
+   "caseRef": "",
+   "tldr": "荷蘭銀行 ABN Amro 傳出要停止為國際刑事法院服務後，法院書記官長接受荷蘭公共廣播 NOS 訪問時說，法院不能再仰賴商業銀行，唯一的辦法是由歐元區某個國家的中央銀行為法院開戶，並已請各國政府想辦法。",
+   "memo": "據 NL Times 2026 年 12 月 24 日引述荷蘭公共廣播 NOS 專訪報導，國際刑事法院書記官長 Osvaldo Zavala Giler 表示，鑑於主要往來銀行 ABN Amro 據報擬終止服務，法院之存續不應繫於商業銀行之意願，唯一解決途徑為由歐元體系內之中央銀行提供金融服務，並已請求各締約國政府提出解決方案。報導未指明擬洽詢之中央銀行。美國對該院整體之制裁措施預定於 2027 年 4 月 7 日全面生效。",
+   "context": "美國於 2026 年 10 月將對國際刑事法院的制裁由個別官員擴及法院整體，禁止在美營運的企業與個人向法院提供資金、服務或貨物，過渡期至 2027 年 4 月 7 日。\n12 月 22 日路透社報導法院主要往來銀行 ABN Amro 擬自 2 月起逐步終止服務，書記官長當時即要求締約國建立歐元集中資金機制（本站已收錄）。本則為書記官長在荷蘭國內媒體進一步具體提出由中央銀行承接的構想。",
+   "facts": [
+    "NL Times 於 12 月 24 日報導，國際刑事法院在 ABN Amro 據報將逐步停止提供銀行服務後，正尋求取得歐盟境內中央銀行的服務。",
+    "書記官長 Osvaldo Zavala Giler 接受 NOS 專訪表示，法院的未來不能取決於商業銀行是否願意提供服務，唯一解方是在歐元體系內找到一家中央銀行。",
+    "Zavala 表示法院已請各國政府尋求解決方案，並指出法院由各國設立，各國應設法讓法院繼續運作。",
+    "報導指出，由中央銀行為國際司法機構提供金融服務並不尋常，因央行主要職責為貨幣穩定與金融監理；報導未指明是哪一家中央銀行。",
+    "報導並提及，先前受制裁的檢察官曾失去 Microsoft 電子郵件帳號，一名法官無法使用其荷蘭及加拿大信用卡。"
+   ],
+   "issues": [
+    "締約國依羅馬規約第 86 條以下合作義務及地主國協定，是否及於為法院提供替代金融管道",
+    "中央銀行為國際組織提供帳戶服務的法律依據與央行職權範圍",
+    "美國次級制裁對歐盟金融機構的域外效力及歐盟反制手段（阻斷法規）"
+   ],
+   "holding": "・法院方面：書記官長由要求「歐元集中資金機制」進一步具體化為由歐元體系中央銀行承接帳戶。\n・各國政府：報導未提及任何政府或中央銀行的回應。\n・ABN Amro：報導未載其新的表態。",
+   "significance": "若歐元區中央銀行願意承接，將是國際組織因第三國制裁而轉向公部門金融服務的少見安排，也可能成為歐盟與荷蘭在啟動阻斷法規之外的實際支援方式。接下來可觀察荷蘭中央銀行或其他歐元區央行、歐洲央行與歐盟執委會的回應，以及 2027 年 4 月 7 日前法院帳戶能否移轉。",
+   "editorNote": "本網頁助理 註：本則依 NL Times 對 NOS 專訪的轉述撰寫，未能取得 NOS 原訪問或法院官方聲明；NL Times 未載明訪問日期，故 eventDate 留空。報導未載「4 月 7 日」的年份，依先前報導應為 2027 年。Washington Post 同日亦有美國對法院施壓的報導，但頁面無法讀取，未納入本則。",
+   "tags": [
+    "國際刑事法院",
+    "美國制裁",
+    "制裁",
+    "美國",
+    "荷蘭",
+    "歐盟",
+    "銀行",
+    "書記官長",
+    "中央銀行"
+   ],
+   "sources": [
+    {
+     "label": "NL Times 報導（引述 NOS 專訪）",
+     "url": "https://nltimes.nl/2026/12/24/international-criminal-court-seeks-move-accounts-central-bank-amid-us-sanctions",
+     "official": false
+    },
+    {
+     "label": "NL Times 報導（ABN Amro 計畫）",
+     "url": "https://nltimes.nl/2026/12/22/abn-amro-plans-cut-banking-ties-icc-amid-us-sanctions-fears",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-24T22:59:06+08:00",
+   "related": [
+    "2026-12-22-icc-abn-amro-registrar-euro-funding",
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
+   ]
+  },
+  {
+   "id": "2026-12-22-oj-makkah-alliance-self-defense",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-22",
+   "eventDate": "",
+   "importance": 2,
+   "title": "作者主張麥加聯盟只是集體自衛的常設合作架構，不能擴張《聯合國憲章》第 51 條；土耳其、巴基斯坦援助沙烏地是否合法，仍取決於武力攻擊、歸屬與必要比例",
+   "shortTitle": "麥加聯盟不能擴張集體自衛權",
+   "point": "作者認為胡塞攻擊難歸屬於葉門或伊朗，進入葉門境內打擊須援引仍有爭議的「不願或不能」理論",
+   "titleOriginal": "The Makkah Alliance's First Test: Collective Self-defense Against the Houthis",
+   "caseRef": "",
+   "tldr": "沙烏地、巴基斯坦、土耳其今年 8 月簽了「一國被攻擊等於全體被攻擊」的共同防禦協定，10 月因胡塞武裝飛彈攻擊沙烏地而首度啟動。作者認為，這份協定沒有創造新的動武權利，各國能做的仍只限於憲章第 51 條的自衛權；幫沙烏地攔截飛彈問題不大，但要打進葉門境內，法律上就困難得多。",
+   "memo": "Nora Salem（維也納大學）於 Opinio Juris 撰文指出，沙烏地阿拉伯、巴基斯坦及土耳其 2026 年 8 月締結之麥加共同防禦協定，僅為集體自衛之常設協調架構，未創設《聯合國憲章》第 51 條以外之動武權利。胡塞武裝對沙國之連續飛彈及無人機攻擊或可累積達武力攻擊門檻，且沙國之請求要件已具備；惟依有效控制標準，該等攻擊難以歸屬於葉門或伊朗，於葉門境內採取軍事行動須援引尚未成為習慣法之「不願或不能」理論，並仍受必要性、比例原則及向安理會報告義務之拘束。",
+   "context": "沙烏地阿拉伯、巴基斯坦與土耳其於 2026 年 8 月 7 日簽署麥加共同防禦協定，約定對一方之武力攻擊視為對全體之攻擊。9 月起沙國陸續指控胡塞武裝以飛彈及無人機攻擊麥加、塔伊夫、麥地那、利雅德等地，10 月 5 日三國決定進入「實際執行」階段並向沙國快速部署兵力。\n胡塞武裝自 2014 年起控制沙那及葉門北部大部分地區，但國際承認的政府為總統領導委員會；伊朗長期向胡塞提供武器。",
+   "facts": [
+    "2026 年 8 月 7 日：沙烏地、巴基斯坦、土耳其簽署麥加共同防禦協定。",
+    "9 月 15 日至 29 日：沙國指稱有無人機飛向麥加、六枚彈道飛彈遭攔截、麥地那供電先知清真寺的電廠遭擊中；胡塞否認部分事件。",
+    "10 月 3 日：胡塞宣稱以飛彈及無人機攻擊利雅德的阿美石油設施，作為對沙國在葉門軍事行動的報復。",
+    "10 月 5 日：吉贊與奈季蘭機場遭擊中、三人受傷；同日三國召開緊急會議，決定實際執行協定並快速部署兵力。",
+    "10 月 10 日：胡塞飛彈擊中利雅德哈立德國王國際機場，至少 13 人死亡、逾 300 人受傷。",
+    "10 月下旬：非聯盟成員的埃及亦授權對沙國提供軍事支援。"
+   ],
+   "issues": [
+    "《聯合國憲章》第 51 條集體自衛的要件：武力攻擊、受害國請求、必要性與比例原則、向安理會報告",
+    "非國家行為者的攻擊能否累積構成「武力攻擊」",
+    "國家責任條款第 8 條「有效控制」標準下，胡塞行為能否歸屬於葉門或伊朗（尼加拉瓜案、波士尼亞種族滅絕案）",
+    "對非國家行為者在他國領土動武的「不願或不能」理論是否已為習慣國際法"
+   ],
+   "holding": "・麥加協定條款類似北約第 5 條，與憲章第 51 條連結，且未要求必然以軍事回應。\n・協定不創設獨立的動武權利，任何武力仍須符合第 51 條及習慣法；其附加價值在於制度化的協商與部署架構，埃及的支援也顯示集體自衛不以締約為前提。\n・沙國參與啟動決定並同意外國部署，受害國請求要件已具備；巴基斯坦與土耳其的權利不會大於沙國本身。\n・針對城市、機場與經濟設施的連續飛彈與無人機攻擊，可能累積達到武力攻擊門檻，但個別事件的責任仍有爭議。\n・歸屬是較難的問題：胡塞控制領土不使其行為歸屬於葉門，伊朗的援助也不足以證明對個別攻擊具有效控制。\n・協助沙國防衛領空相對單純；若要打擊葉門境內目標，涉及葉門主權，須依賴尚未確立為習慣法的「不願或不能」理論。",
+   "significance": "作者結論為麥加聯盟不改變實體法，但其彈性留下「由誰判斷法律要件是否具備」的問題，重疊的同盟體系可能對同一事件作出不同法律評價；土耳其與巴基斯坦援助的合法性，須逐一檢驗武力攻擊、歸屬及每次回應的必要性與比例。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。",
+   "tags": [
+    "武力使用",
+    "自衛權",
+    "集體自衛",
+    "第51條",
+    "國家責任",
+    "歸屬",
+    "沙烏地阿拉伯",
+    "巴基斯坦",
+    "土耳其",
+    "葉門",
+    "伊朗",
+    "胡塞武裝",
+    "非國家行為者"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/22/the-makkah-alliances-first-test-collective-self-defense-against-the-houthis/",
+     "official": false
+    },
+    {
+     "label": "巴基斯坦外交部：麥加共同防禦峰會新聞稿",
+     "url": "https://mofa.gov.pk/press-releases/makkah-al-mukarramah-summit-for-joint-defence",
+     "official": true
+    },
+    {
+     "label": "巴基斯坦外交部：麥加聯盟利雅德緊急會議聯合聲明",
+     "url": "https://mofa.gov.pk/press-releases/joint-statementemergency-meeting-of-the-strategic-political-and-defense-committee-of-the-makkah-alliance-for-defense-riyadh-5-october-2026",
+     "official": true
+    },
+    {
+     "label": "聯合國憲章全文",
+     "url": "https://www.un.org/en/about-us/un-charter/full-text",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-24T22:59:06+08:00",
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Nora Salem（維也納大學）"
+  },
+  {
+   "id": "2026-12-23-oj-kenya-ndungu-icc-judge",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "icc-governance",
+   "date": "2026-12-23",
+   "eventDate": "",
+   "importance": 1,
+   "title": "作者主張肯亞籍法官 Ndung'u 當選國際刑事法院法官後，肯亞應明確承認羅馬規約第 27 條不容元首豁免、妥善安排其卸任國內職務並公開提名程序",
+   "shortTitle": "肯亞法官當選 ICC 後肯亞的責任",
+   "point": "作者認為肯亞憲法與法院早已否定豁免，落後的是外交立場，並應及早安排法官卸任國內職務",
+   "titleOriginal": "Electing a Judge is the Easy Part: What Justice Ndung'u's Election Asks of Kenya",
+   "caseRef": "",
+   "tldr": "肯亞最高法院法官 Njoki Ndung'u 12 月 1 日當選國際刑事法院法官，2027 年 3 月就任。作者認為，這不是肯亞的獎賞而是責任：肯亞過去反對追訴現任元首，但其憲法與法院早已不承認豁免，現在外交上應公開表明遵守羅馬規約第 27 條、配合法院請求，並安排法官及早離開國內職務、公開提名程序。",
+   "memo": "Joshua Kimani（奈洛比執業律師）於 Opinio Juris 撰文主張，肯亞籍法官 Njoki Ndung'u 於 2026 年 12 月 1 日經締約國大會第四輪投票當選國際刑事法院法官後，肯亞應由批評者轉為負責任之利害關係國：肯亞憲法第 143 條第 4 項及其法院實務已否定官方豁免得對抗羅馬規約罪行，肯亞應明確宣示受規約第 27 條拘束並依第 9 編履行合作；另應公布當選人辭去最高法院及司法人事委員會職務之時程，以符第 40 條及第 35 條，並公開依第 36 條第 4 項 a 款之國內提名程序。",
+   "context": "國際刑事法院締約國大會第 25 屆會議於 2026 年 12 月改選六名法官，五席於首輪產生，第六席由肯亞籍 Njoki Ndung'u 於 12 月 1 日第四輪投票當選（本站已收錄）。\n肯亞曾於 2013 年起支持非洲聯盟反對追訴現任元首的立場，並在馬拉博議定書納入元首豁免條款；肯亞於 ICC 的案件於 2016 年 4 月終止。",
+   "facts": [
+    "Ndung'u 於 2026 年 12 月 1 日第四輪投票以 82 票對 22 票勝過塞內加爾候選人，取得六席中最後一席，任期九年，自 2027 年 3 月開始；她是繼 Joyce Aluoch 後第二位肯亞籍 ICC 法官。",
+    "首輪當選的五名法官分別來自丹麥、西班牙、日本、瑞士與甘比亞。",
+    "作者提及的背景：美國制裁已擴及法院整體；塔吉克在接待普丁後宣布退出羅馬規約，尼日、布吉納法索、馬利、查德亦已退出；美、俄、中領袖於 11 月 19 日強調豁免至上。",
+    "肯亞高等法院曾於 2011 年對巴希爾核發暫時逮捕令，上訴法院 2018 年以程序理由撤銷但確認肯亞違反義務。",
+    "Ndung'u 目前仍任肯亞最高法院法官及司法人事委員會委員；作者未找到肯亞提名程序的公開紀錄。"
+   ],
+   "issues": [
+    "羅馬規約第 27 條第 2 項與第 98 條第 1 項：官方豁免與締約國合作義務",
+    "羅馬規約第 40 條、第 35 條第 1 項：法官獨立、不相容職務與全職就任",
+    "羅馬規約第 36 條第 3 項 a 款、第 4 項 a 款：法官資格與國內提名程序",
+    "肯亞憲法第 2 條第 6 項、第 143 條第 4 項：條約的國內效力與總統豁免的界限"
+   ],
+   "holding": "・法官席位是肯亞義務的開始而非獎賞；文章檢視的對象是提名國而非法官本人資格。\n・肯亞已由批評者轉為利害關係國，其在豁免與合作問題上的表現將受最嚴格檢視。\n・肯亞國內法已走在外交之前：規約第 27 條、第 86 條，憲法第 2 條第 6 項、第 143 條第 4 項與國內判決，均不容官方豁免對抗規約罪行。\n・落差在外交：肯亞應明白表示受第 27 條拘束，並依第 9 編及其國際犯罪法執行法院請求。\n・作者回應質疑：習慣法上豁免雖有爭議，但肯亞的承諾範圍較窄；改革與合作可以並行；中等國家也能領導，並以甘比亞在國際法院的種族滅絕判決為例。\n・司法獨立：肯亞應在 2027 年 3 月前公布當選人卸任國內職務的時程，並以透明程序遞補最高法院空缺，避免兼任爭議。\n・應公開依第 36 條第 4 項 a 款的提名程序、標準及不交換選票承諾。",
+   "significance": "作者結論是，這次當選的意義取決於肯亞在豁免問題上的表態、就任過渡的處理，以及是否說明其提名選擇；肯亞的憲法與法院已完成較難的部分，外交立場需要跟上。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。",
+   "tags": [
+    "國際刑事法院",
+    "法官選舉",
+    "肯亞",
+    "羅馬規約",
+    "第27條",
+    "豁免",
+    "國際合作",
+    "司法獨立",
+    "締約國大會"
+   ],
+   "sources": [
+    {
+     "label": "Opinio Juris 原文",
+     "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
+     "official": false
+    },
+    {
+     "label": "國際刑事法院新聞稿：巴希爾案上訴分庭確認約旦未履行合作",
+     "url": "https://www.icc-cpi.int/news/al-bashir-case-icc-appeals-chamber-confirms-jordans-non-cooperation-reverses-decision",
+     "official": true
+    },
+    {
+     "label": "國際刑事法院新聞稿：Ruto 與 Sang 案終止",
+     "url": "https://www.icc-cpi.int/news/ruto-and-sang-case-icc-trial-chamber-va-terminates-case-without-prejudice-re-prosecution",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-24T22:59:06+08:00",
+   "outlet": "Opinio Juris",
+   "outletCode": "OJ",
+   "author": "Joshua Kimani（Munyeri Advocates，奈洛比）",
+   "related": [
+    "2026-12-01-icc-asp25-judicial-election"
    ]
   }
  ],
@@ -16791,7 +16997,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "據路透社 12 月 22 日報導，法院主要往來銀行 ABN Amro 擬自 2 月起終止服務，書記官長要求締約國立即建立歐元資金機制；歐盟尚未啟動阻斷法規，美方豁免將於 2027 年 4 月 7 日屆滿。"
+   "status": "ABN Amro 據報擬自 2 月起終止服務；書記官長 12 月 24 日表示法院正尋求由歐元體系中央銀行承接帳戶，歐盟尚未啟動阻斷法規，美方豁免將於 2027 年 4 月 7 日屆滿。"
   },
   {
    "id": "icc-governance",
