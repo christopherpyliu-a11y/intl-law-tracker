@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-25T23:31:48+08:00",
-  "lastRunLocal": "2026-12-25 23:31",
+  "lastRun": "2026-12-26T07:29:39+08:00",
+  "lastRunLocal": "2026-12-26 07:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 6 則：美國 2（草案諮詢 1、實務評論 1）、南韓 1（政策動態 1）、香港 1（監理指引 1）、日本 1（草案諮詢 1）、國際 1（研究報告 1）"
+  "lastRunNote": "新增 3 則：美國 1（司法案件 1）、南韓 1（研究報告 1）、日本 1（政策動態 1）"
  },
  "items": [
   {
@@ -53,7 +53,9 @@
     "Tether",
     "美國"
    ],
-   "related": [],
+   "related": [
+    "2026-12-24-fin-drift-v-circle-mtd-denied"
+   ],
    "sources": [
     {
      "label": "crypto.news 報導",
@@ -1952,7 +1954,8 @@
    ],
    "related": [
     "2026-11-02-fin-japan-fsa-stablecoin-review",
-    "2026-12-18-fin-japan-tax-outline-trust-stablecoin"
+    "2026-12-18-fin-japan-tax-outline-trust-stablecoin",
+    "2026-12-25-fin-japan-fsa-crypto-monitoring-office-budget"
    ],
    "sources": [
     {
@@ -7560,7 +7563,8 @@
     "歐盟"
    ],
    "related": [
-    "2026-10-31-fin-fbi-binance-tradertraitor-blocklist"
+    "2026-10-31-fin-fbi-binance-tradertraitor-blocklist",
+    "2026-12-24-fin-drift-v-circle-mtd-denied"
    ],
    "sources": [
     {
@@ -25394,6 +25398,194 @@
     }
    ],
    "addedAt": "2026-12-25T23:29:41+08:00"
+  },
+  {
+   "id": "2026-12-24-fin-drift-v-circle-mtd-denied",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "drift-users-v-circle",
+   "jurisdiction": "美國麻薩諸塞州",
+   "outlet": "FinancialMarkets.com",
+   "outletCode": "FM",
+   "date": "2026-12-24",
+   "eventDate": "2026-12-21",
+   "importance": 2,
+   "author": "",
+   "title": "麻州聯邦地院駁回 Circle 對 Drift 駭案受害人集體訴訟之駁回聲請，並將穩定幣發行人凍結義務等三項州法問題移請麻州最高法院解答",
+   "shortTitle": "美法院准 Drift 駭案受害人續訴 Circle",
+   "point": "12 月 21 日駁回駁回聲請，三項州法問題移請麻州最高法院解答",
+   "titleOriginal": "A Judge Let Drift Hack Victims Pursue Circle and Asked Massachusetts' Top Court Whether a Stablecoin Issuer Owes Them a Duty",
+   "caseRef": "",
+   "tldr": "今年 4 月 Drift 協議遭駭後，駭客透過 Circle 的跨鏈轉換服務把逾 2.3 億美元 USDC 移走，受害用戶主張 Circle 明知卻沒有凍結而提告。麻州聯邦法官認為案件可以繼續審理，但 Circle 是否負有凍結或注意義務屬州法未決問題，因此先請麻州最高法院表示意見。",
+   "memo": "依 FinancialMarkets.com 及 The Defiant 2026 年 12 月 24 日報導，美國麻薩諸塞州聯邦地方法院 William G. Young 法官於 2026 年 12 月 21 日以書面裁定駁回 Circle 就 Drift 協議遭駭受害人所提集體訴訟之駁回聲請，過失及幫助侵占（conversion）請求均得續行；法院並將麻州普通法是否適用於加密資產交易、加密業者明知而實質協助使用者侵占他人財產是否對第三人負責，以及以跨鏈橋移轉被盜資產而未凍結時是否對第三人負注意義務等三項問題，移請麻州最高法院解答，並命案件於 2027 年 7 月前備妥審理，於該院答覆前不為終局判決。",
+   "context": "Drift 協議（Solana 鏈上之去中心化永續合約交易所）於 2026 年 4 月 1 日遭駭。依修正後起訴狀，駭客於約八小時內透過 Circle 的跨鏈轉移協定（CCTP）將逾 2.3 億美元 USDC 由 Solana 移至以太坊；原告主張 Circle 在此期間已知悉竊案，且依 USDC 條款保有黑名單凍結權限，卻未凍結或阻擋。\nCircle 一貫立場為僅依有效法院命令或執法機關要求凍結 USDC。穩定幣發行人凍結權限之法律定性，亦為幣安駭案後各方討論之議題；GENIUS Act 已要求發行人具備依法令凍結之技術能力，但未規定其對被害人之民事義務。",
+   "facts": [
+    "Drift 協議 2026 年 4 月 1 日遭駭，依修正後起訴狀逾 2.3 億美元 USDC 經 Circle 的 CCTP 由 Solana 移至以太坊（The Defiant 報導）。",
+    "原告為 Drift 用戶，以集體訴訟起訴 Circle，主張過失及幫助侵占。",
+    "依報導，法院 10 月 29 日言詞辯論時已表示傾向駁回聲請；12 月 21 日作成書面裁定。",
+    "法院駁回 Circle 有關管轄權（涉及母公司）之抗辯。",
+    "法院將三項問題移請麻州最高法院（SJC）解答，並命案件於 2027 年 7 月前備妥審理。"
+   ],
+   "issues": [
+    "麻州普通法是否適用於加密資產交易？",
+    "加密業者明知使用者正在侵占他人財產而實質協助其使用跨鏈橋，是否須對第三人負幫助侵占責任？",
+    "穩定幣發行人以其跨鏈服務移轉被盜資產而未凍結時，是否對非客戶之第三人負注意義務？",
+    "發行人「有權凍結」與「有義務凍結」之區別。"
+   ],
+   "holding": "・駁回聲請遭駁回；依起訴狀所載事實，過失及幫助侵占請求均足以續行，法院亦認定對 Circle 有管轄權。\n・依報導，法官基於 Circle 對轉移服務之控制、對竊案之知悉及損害之可預見性，認注意義務之主張具可信性，但強調其見解僅屬初步，有待進一步調查。\n・依 FinancialMarkets.com 報導，法官並區別紐約州法院先前駁回類似請求之案件，理由為本案係使用 Circle 自身之跨鏈橋。\n・三項州法問題移請麻州最高法院；若該院認麻州普通法不適用於加密資產交易，法院將不附既判力駁回訴訟。\n・本裁定未認定責任、損害或集體訴訟之成立。",
+   "significance": "本案為美國法院首度正面處理穩定幣發行人對駭案被害人是否負凍結或注意義務之案件之一；麻州最高法院之答覆可能影響穩定幣發行人「僅依法院命令凍結」政策之法律風險，值得關注其受理與答覆時程，以及 2027 年 7 月之審理準備期限。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟法院裁定原文（govinfo 所載文件，案號依其網址推測為 1:26-cv-11733，未經確認，故未列於文號欄），內容依 FinancialMarkets.com、The Defiant（經 cryptonews.net 轉載）及 CoinMarketCap 報導整理；有關言詞辯論日期僅見於 KuCoin 快訊，有關兩項請求均續行及管轄權抗辯僅見於 The Defiant 報導。",
+   "tags": [
+    "穩定幣",
+    "USDC",
+    "Circle",
+    "凍結",
+    "駭客",
+    "集體訴訟",
+    "美國",
+    "麻州"
+   ],
+   "related": [
+    "2026-10-31-fin-efri-binance-stablecoin-freeze-analysis",
+    "2026-12-17-fin-tether-colorado-freeze-vacated"
+   ],
+   "sources": [
+    {
+     "label": "法院裁定全文（govinfo，PDF）",
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_26-cv-11733/pdf/USCOURTS-mad-1_26-cv-11733-0.pdf",
+     "official": true
+    },
+    {
+     "label": "FinancialMarkets.com 分析報導",
+     "url": "https://www.financialmarkets.com/article/a-judge-let-drift-hack-victims-pursue-circle-and-asked-massachusetts-top-court-w",
+     "official": false
+    },
+    {
+     "label": "The Defiant 報導（cryptonews.net 轉載）",
+     "url": "https://cryptonews.net/news/security/33942765/",
+     "official": false
+    },
+    {
+     "label": "CoinMarketCap 報導",
+     "url": "https://coinmarketcap.com/academy/article/circle-drift-hack-lawsuit-motion-to-dismiss-denied",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T07:29:39+08:00"
+  },
+  {
+   "id": "2026-12-23-fin-bok-fsr-stablecoin-survey",
+   "court": "KR",
+   "kind": "研究報告",
+   "caseId": "kr-digital-asset-basic-act",
+   "jurisdiction": "南韓",
+   "outlet": "CoinReporter",
+   "outletCode": "CR",
+   "date": "2026-12-24",
+   "eventDate": "2026-12-23",
+   "importance": 1,
+   "author": "",
+   "title": "南韓央行金融穩定報告調查：七成一銀行及券商計畫投入穩定幣業務，但多數未將駭客與系統中斷納入應變計畫",
+   "shortTitle": "韓國央行：七成金融機構擬進軍穩定幣",
+   "point": "調查 31 家銀行券商，71% 計畫投入、現僅 16.1%；應變計畫明顯落後",
+   "titleOriginal": "South Korea Banks and Brokers Eye Stablecoin Deals, Bank of Korea Survey Finds",
+   "caseRef": "",
+   "tldr": "南韓央行在 12 月 23 日的金融穩定報告中公布調查：受訪的 31 家銀行與證券商中，有七成一打算透過合作或入股進入穩定幣市場，四成想增加對加密貨幣交易所的持股；但多數機構雖然認為駭客和系統當機是重大風險，卻很少把它寫進正式的應變計畫。",
+   "memo": "依 CoinReporter 2026 年 12 月 24 日報導，韓國銀行於 2026 年 12 月 23 日發布之金融穩定報告，載有其同年 11 月對 18 家銀行及 13 家證券商之調查結果：71% 受訪機構計畫以合作或股權投資方式投入穩定幣市場（目前參與比例為 16.1%），約 40% 計畫增加加密資產交易所持股；69.6% 機構認駭客及系統中斷屬重大風險，惟僅 14.3% 將相關情境納入正式應變計畫。",
+   "context": "南韓金融委員會 11 月公布之《數位資產基本法》政府草案，擬以銀行持股過半之聯盟為韓元穩定幣初期發行主體，並限制交易所股東持股；韓國銀行一向主張穩定幣應由銀行主導。國會預計 2027 年初審議相關法案。",
+   "facts": [
+    "調查於 2026 年 11 月進行，對象為 18 家商業及政策性銀行與 13 家主要證券商。",
+    "71% 計畫以合作或股權投資方式投入穩定幣市場，目前參與比例為 16.1%。",
+    "約 40% 計畫增加加密資產交易所持股；依報導，國內金融機構 6 月持有交易所股權約 2.1 兆韓元，2026 年新增交易所股權投資 96.3% 集中於 Upbit 營運商 Dunamu。",
+    "約九成以搶先布局新金融基礎設施為主要動機；金融集團多規劃以聯盟或銀行主導之方式發行穩定幣。",
+    "69.6% 認駭客及系統中斷屬重大風險，僅 14.3% 已納入正式應變計畫。"
+   ],
+   "issues": [
+    "金融機構大舉投入穩定幣及交易所股權，對金融穩定與風險傳染之影響。",
+    "作業韌性及應變計畫是否應成為穩定幣發行或交易所持股之監理要件？"
+   ],
+   "holding": "・調查顯示南韓金融機構投入穩定幣及代幣化業務意願高，多以合作或聯盟方式進行。\n・依報導，韓國銀行警示作業風險之防護未能跟上金融機構之擴張計畫。",
+   "significance": "調查結果將成為國會審議《數位資產基本法》及銀行主導穩定幣發行架構時之參考，亦顯示監理機關可能要求更嚴格之作業韌性與應變規劃。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟韓國銀行金融穩定報告原文，內容依 CoinReporter 及 COINOTAG 報導整理，數字以原報告為準。",
+   "tags": [
+    "穩定幣",
+    "加密資產",
+    "韓國銀行",
+    "金融穩定",
+    "數位資產基本法",
+    "南韓"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "CoinReporter 報導",
+     "url": "https://www.coinreporter.io/2026/12/south-korea-banks-brokers-stablecoin-deals-bank-of-korea-survey/",
+     "official": false
+    },
+    {
+     "label": "COINOTAG 報導（交易所持股）",
+     "url": "https://en.coinotag.com/bank-of-korea-report-40-percent-plan-larger-exchange-stakes",
+     "official": false
+    },
+    {
+     "label": "COINOTAG 報導（穩定幣合作）",
+     "url": "https://en.coinotag.com/bank-of-korea-survey-71-korean-banks-brokers-stablecoin-tie-ups",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T07:29:39+08:00"
+  },
+  {
+   "id": "2026-12-25-fin-japan-fsa-crypto-monitoring-office-budget",
+   "court": "JP",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "日本",
+   "outlet": "JinaCoin",
+   "outletCode": "JINA",
+   "date": "2026-12-25",
+   "eventDate": "2026-12-25",
+   "importance": 1,
+   "author": "",
+   "title": "日本金融廳 2027 年度預算及組織案獲准新設「暗號資產交易業等監測室」，並增員強化新型金融服務監理",
+   "shortTitle": "日本金融廳擬新設加密交易業監測室",
+   "point": "列入 12 月 25 日閣議決定之 2027 年度預算案，設置時期未定",
+   "titleOriginal": "金融庁、暗号資産業者のモニタリング室を新設へ──来年度予算案に盛り込む",
+   "caseRef": "",
+   "tldr": "日本政府 12 月 25 日通過的明年度預算案中，金融廳獲准新設專門監測加密資產交易業者的單位，並把部分新增人力用在加密交易所、AI 風險、支付技術和穩定幣業者的監理上。預算仍須國會通過。",
+   "memo": "依 JinaCoin 2026 年 12 月 25 日報導，日本金融廳於同日公布 2027 年度（令和 9 年度）預算及機構、定員案，於同日閣議決定之政府預算案中獲准新設「暗號資產交易業等監測室」，設置時期未定；金融廳整體增員 26 人、合理化減員 21 人，淨增 5 人，其中 11 人用於強化對應新型金融服務之體制，涵蓋加密資產交易業監測、先進 AI 風險、支付技術及電子支付手段（穩定幣）交易業者監理。預算尚須經國會議決。",
+   "context": "日本正推動將加密資產由《資金結算法》移入《金融商品交易法》規範，並研議修正穩定幣制度及開放銀行參與。依報導，金融廳 2026 年 8 月組織調整已將既有之暗號資產監測室移入新設之「暗號資產・穩定幣課」。",
+   "facts": [
+    "2026 年 12 月 25 日金融廳公布 2027 年度預算及機構、定員案。",
+    "新設「暗號資產交易業等監測室」，設置時期及與既有暗號資產監測室之關係未說明。",
+    "增員 26 人（8 月要求為 32 人），合理化減員 21 人，淨增 5 人。",
+    "11 人用於新型金融服務體制強化，涵蓋加密交易業監測、先進 AI 風險、支付技術及穩定幣交易業者監理。",
+    "依報導，預算案總額 364 億日圓，較前一年增加 95 億日圓；須經國會議決。"
+   ],
+   "issues": [
+    "加密資產移入金商法後，金融廳監理資源與組織配置是否足以因應？"
+   ],
+   "holding": "・金融廳獲准新設專責加密資產交易業者之監測單位。\n・新增人力集中於加密資產、AI 及穩定幣等新型金融服務監理。",
+   "significance": "組織與人力之調整顯示日本將在金商法修正施行前強化對加密交易業者之監理；須觀察 2027 年通常國會之預算審議及監測室實際設置時程。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟金融廳預算資料原文，內容依 JinaCoin 報導整理；監測室中文名稱為本網頁助理就日文原名之直譯。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "人工智慧",
+    "日本金融廳",
+    "日本"
+   ],
+   "related": [
+    "2026-12-17-fin-japan-fsa-megabank-stablecoin-registration"
+   ],
+   "sources": [
+    {
+     "label": "JinaCoin 報導",
+     "url": "https://jinacoin.ne.jp/fsa-crypto-monitoring-20261225/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T07:29:39+08:00"
   }
  ],
  "agenda": [
@@ -27038,6 +27230,17 @@
    "caseRef": "",
    "summary": "投資人主張 Kalshi 平台之指數合約與發行人合約屬未註冊證券，對其結算機構 Kalshi Klear 提起集體訴訟，請求解除契約。",
    "status": "2026 年 12 月 15 日起訴，尚在初期，法院未為裁判。"
+  },
+  {
+   "id": "drift-users-v-circle",
+   "type": "案件",
+   "court": "US",
+   "forum": "麻薩諸塞州聯邦地方法院；麻薩諸塞州最高法院（移請解答問題）",
+   "name": "Drift 駭案受害人訴 Circle",
+   "nameOriginal": "Drift Protocol users v. Circle (D. Mass.)",
+   "caseRef": "",
+   "summary": "Drift 協議 2026 年 4 月遭駭後，受害用戶主張 Circle 未凍結經其跨鏈協定移轉之逾 2.3 億美元 USDC，以過失及幫助侵占提起集體訴訟。",
+   "status": "法院 2026 年 12 月 21 日駁回 Circle 之駁回聲請，並將三項州法問題移請麻州最高法院解答；案件應於 2027 年 7 月前備妥審理。"
   }
  ],
  "archives": []
