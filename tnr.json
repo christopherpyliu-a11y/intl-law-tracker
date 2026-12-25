@@ -1,13 +1,147 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-25T07:14:12+08:00",
-  "lastRunLocal": "2026-12-25 07:14",
+  "lastRun": "2026-12-25T23:14:39+08:00",
+  "lastRunLocal": "2026-12-25 23:14",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 2 則：其他 2（事件 1、司法案件 1）"
  },
  "items": [
+  {
+   "id": "2026-12-25-tnr-sadigov-azerbaijan-sentenced",
+   "court": "OTHER",
+   "kind": "事件",
+   "caseId": "sadigov-georgia-azerbaijan-deportation",
+   "jurisdiction": "喬治亞、亞塞拜然",
+   "outlet": "OC Media；高加索結（Caucasian Knot）；InterPressNews",
+   "outletCode": "",
+   "date": "2026-12-25",
+   "eventDate": "2026-12-25",
+   "importance": 2,
+   "author": "Rafig Shahbazov（OC Media）",
+   "title": "遭喬治亞驅逐出境的亞塞拜然記者 Afgan Sadigov 遭本國法院以勒索罪判處 8 年；家屬稱係政治報復",
+   "shortTitle": "遭喬治亞遣返記者 Sadigov 判 8 年",
+   "point": "亞塞拜然以勒索罪判刑；喬治亞 4 月以行政驅逐繞過歐洲人權法院禁止引渡的暫時措施",
+   "titleOriginal": "Azerbaijani journalist Afgan Sadigov sentenced to 8 years in prison after deportation from Georgia",
+   "caseRef": "",
+   "tldr": "亞塞拜然網路媒體 Azel TV 創辦人 Sadigov 流亡喬治亞時，亞塞拜然要求引渡，歐洲人權法院下令不得引渡。2026 年 4 月亞塞拜然先撤案，喬治亞隨即以行政違規將他驅逐回國；6 月案件重啟，12 月 25 日他被判 8 年。妻子說這是兩國聯手的政治報復，律師將上訴。",
+   "memo": "依 OC Media 及高加索結 2026 年 12 月 25 日報導，亞塞拜然 Lankaran 重罪法院於同日以集團、反覆及鉅額勒索等罪判處 Azel TV 創辦人 Afgan Sadigov 有期徒刑 8 年（檢方求刑 9 年），辯護律師表示將上訴。Sadigov 2023 年移居喬治亞，2024 年因亞塞拜然引渡請求遭拘押，歐洲人權法院 2025 年 2 月 28 日以暫時措施禁止引渡；亞塞拜然檢方 2026 年 4 月 1 日撤案後，喬治亞法院 4 月 5 日以辱罵警察等行政違規命將其驅逐回國，案件嗣於 6 月重啟。",
+   "context": "Afgan Sadigov 為亞塞拜然網路媒體 Azel TV 創辦人兼總編輯，報導南部地方官員貪腐。依 OC Media 報導，他曾於 2017 年以傷害罪、2020 年以勒索罪入獄，後一案絕食 242 日，2022 年 5 月獲總統特赦。\n他 2023 年 12 月移居喬治亞。2024 年 8 月亞塞拜然以勒索案請求引渡，喬治亞法院准予引渡，他在押期間絕食 161 日；歐洲人權法院 2025 年 2 月 28 日發布暫時措施禁止引渡至實體裁判，Tbilisi 市法院 2025 年 4 月 16 日准其交保。此後他參與反政府示威，多次遭行政處分。",
+   "facts": [
+    "依 OC Media 報導，亞塞拜然檢察總長辦公室 2026 年 4 月 1 日終止引渡所據之刑事案件，喬治亞隨即解除其交保與限制。",
+    "4 月 4 日深夜喬治亞警方至其 Tbilisi 住處逮捕；4 月 5 日 Tbilisi 市法院以在社群媒體辱罵警察之行政違規裁罰 2,000 拉里，並命驅逐出境回亞塞拜然、3 年內不得入境，同日移交亞塞拜然。喬治亞內政部主張歐洲人權法院暫時措施僅及於引渡。",
+    "人權觀察 2026 年 4 月 10 日稱該驅逐未經適當風險評估，並對是否遵守歐洲人權法院暫時措施表示嚴重關切。",
+    "依 OC Media 報導，他返國後短暫拘留即獲釋並被告知案件已終止；6 月因被害人對終止處分提出異議而重啟，6 月 8 日遭逮捕羈押。",
+    "12 月 25 日 Lankaran 重罪法院以勒索罪判處 8 年；檢方 12 月 17 日求刑 9 年，辯方主張無罪，律師 Nemat Karimli 表示將上訴。",
+    "依高加索結報導，其妻 Sevinj Sadigova 稱並無勒索或金錢往來的證據，判決是亞塞拜然與喬治亞當局「政治計畫的完成」；亞塞拜然檢方未回應置評。"
+   ],
+   "issues": [
+    "以行政驅逐取代引渡、送返有遭政治追訴之虞的國家，是否違反不遣返原則及歐洲人權法院暫時措施的拘束力？",
+    "請求國先撤案、待當事人被遣返後再重啟追訴，是否構成規避國際人權保障的濫用程序？"
+   ],
+   "holding": "・亞塞拜然法院以勒索罪判處 Sadigov 8 年，辯方將上訴。\n・依家屬與人權團體說法，案件係對其新聞工作的報復；亞塞拜然當局未公開回應。\n・依 OC Media 及高加索結報導，喬治亞先前以行政驅逐方式移交，被批評為規避歐洲人權法院禁止引渡的暫時措施。",
+   "significance": "本案顯示請求國與所在國可先撤案、再以行政驅逐移交、最後重啟追訴，使歐洲人權法院的暫時措施落空。後續可觀察上訴結果，以及歐洲人權法院是否就喬治亞遵守暫時措施的問題作成判斷。",
+   "editorNote": "本網頁助理 註：判決法院依 OC Media 及高加索結報導為 Lankaran 重罪法院，InterPressNews 則稱在巴庫宣判；6 月 8 日被捕地點 OC Media 稱巴庫、InterPressNews 稱 Jalilabad。人權觀察 4 月 10 日之評論轉引自 OC Media，本次未另行開啟；未取得判決原文。",
+   "tags": [
+    "跨國鎮壓",
+    "亞塞拜然",
+    "喬治亞",
+    "記者",
+    "遣返",
+    "引渡",
+    "歐洲人權法院",
+    "暫時措施",
+    "不遣返原則"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "OC Media 報導",
+     "url": "https://oc-media.org/azerbaijani-journalist-afgan-sadigov-sentenced-to-8-years-in-prison-after-deportation-from-georgia/",
+     "official": false
+    },
+    {
+     "label": "高加索結報導",
+     "url": "https://www.eng.kavkaz-uzel.eu/articles/81284",
+     "official": false
+    },
+    {
+     "label": "InterPressNews 報導（喬治亞文）",
+     "url": "https://www.interpressnews.ge/ka/article/888499-apgan-sadigovs-azerbaijanshi-8-clit-tavisuplebis-agkveta-miesaja/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-25T23:14:39+08:00"
+  },
+  {
+   "id": "2026-12-23-tnr-mwaipaya-amin-cross-examination",
+   "court": "OTHER",
+   "kind": "司法案件",
+   "caseId": "mwaipaya-kenya-abduction",
+   "jurisdiction": "肯亞",
+   "outlet": "The Star；Citizen Digital；People Daily",
+   "outletCode": "",
+   "date": "2026-12-23",
+   "eventDate": "2026-12-23",
+   "importance": 2,
+   "author": "",
+   "title": "肯亞高等法院准許聲請人對刑事調查局局長 Amin 交互詰問，追查坦尚尼亞運動者 Mwaipaya 失蹤案",
+   "shortTitle": "肯亞法院准詰問調查局長 Amin",
+   "point": "法官稱 Amin 非受審被告而係參與查明事實，2027 年 1 月 18 日再開庭排定詰問日期",
+   "titleOriginal": "Missing TZ Activist: Court allows cross-examination of DCI boss Amin; High Court allows cross-examination of DCI in missing Tanzanian activist case",
+   "caseRef": "",
+   "tldr": "肯亞高等法院 12 月 23 日裁定，聲請人的律師可以當庭質問刑事調查局局長 Amin，追問坦尚尼亞運動者 Mwaipaya 在肯亞失蹤的調查情形。法官說，局長不是被告，而是協助法院查明真相的國家機關首長，不能因官階高就不作證。下次開庭在 2027 年 1 月 18 日，屆時排定詰問的日子。",
+   "memo": "依肯亞 The Star、Citizen Digital 及 People Daily 2026 年 12 月 23 日報導，肯亞高等法院法官 Alexander Muteti 於同日就坦尚尼亞運動者 Twaha Mwaipaya 人身保護令案，駁回刑事調查局局長 Mohamed Amin 一方之異議，准許聲請人對其交互詰問，惟詰問應限於相關範圍並維持法庭秩序，且應予 Amin 說明機會。法院以人身保護令屬不得限制之憲法權利、Amin 為負有憲法義務之國家機關首長而非受審被告為由；依 People Daily 報導，本案訂於 2027 年 1 月 18 日再開庭以排定詰問日期。",
+   "context": "Twaha Mwaipaya 為坦尚尼亞反對黨 Chadema 前青年幹部，據報導 2026 年 10 月 25 日在肯亞 Kamulu 一帶遭武裝人士帶走，至今下落不明。人權團體 Vocal Africa 聲請人身保護令，法院先後傳喚警察總長 Kanja 及刑事調查局局長 Amin 到庭，兩人均否認警方拘禁 Mwaipaya。\n12 月 15 日 Amin 到庭作證後，聲請人律師 Martha Karua 要求交互詰問，Amin 的律師 Paul Nyamodi 反對，主張不應使相對人成為對己不利之證人，法院訂 12 月 23 日裁定。",
+   "facts": [
+    "依三家媒體報導，法官 Alexander Muteti 12 月 23 日於奈洛比 Milimani 高等法院宣示裁定，准許聲請人對 Amin 交互詰問。",
+    "依 Citizen Digital 報導，法官認人身保護令為絕對的憲法權利，法院負有主動查明真相之責，不限於當事人自行提出的證據；Amin 身為本案相對人，不妨礙法院傳喚其作證，官員亦不因職位而免於作證。",
+    "依 People Daily 報導，法官要求詰問須遵守相關性、節制與法庭禮儀，並稱 Amin 並非受審，而是參與事實調查，應給予其說明答覆的機會。",
+    "三家報導均未載法官就 Amin 能否援用憲法第 50 條第 2 項刑事被告保障明確表示意見；此一論點係 Karua 於 12 月 15 日提出。",
+    "Amin 先前證稱 Mwaipaya 不在警方羈押中、調查仍在進行。",
+    "依 People Daily 報導，本案訂於 2027 年 1 月 18 日再開庭，以排定 Amin 可到庭接受詰問的日期。"
+   ],
+   "issues": [
+    "人身保護令程序中，法院依職權傳喚的執法機關首長可否由聲請人交互詰問，其界限為何？",
+    "國家否認拘禁時，法院如何透過質問調查作為履行查明強迫失蹤的義務？"
+   ],
+   "holding": "・駁回 Amin 一方對交互詰問的異議，准許聲請人詰問。\n・詰問以相關事項為限，須維持法庭秩序，並應容許 Amin 說明。\n・理由：人身保護令為不得限制之憲法權利；Amin 為負憲法義務之國家機關首長，係協助查明事實而非受審。\n・2027 年 1 月 18 日再開庭，排定詰問日期。",
+   "significance": "肯亞法院首度允許在本案中直接質問刑事調查局局長的調查作為，聲請人可藉此追問監視器影像等線索是否查盡。後續須觀察 1 月 18 日排定的詰問日期，以及國家能否交代 Mwaipaya 下落。",
+   "editorNote": "本網頁助理 註：裁定內容依 The Star、Citizen Digital 及 People Daily 報導，下次開庭日期僅見於 People Daily；未取得法院裁定原文。",
+   "tags": [
+    "跨國鎮壓",
+    "坦尚尼亞",
+    "肯亞",
+    "Chadema",
+    "強迫失蹤",
+    "擄人",
+    "人身保護令",
+    "交互詰問",
+    "東非"
+   ],
+   "related": [
+    "2026-12-15-tnr-mwaipaya-amin-contempt-dismissed"
+   ],
+   "sources": [
+    {
+     "label": "The Star 報導",
+     "url": "https://www.the-star.co.ke/news/2026-12-23-missing-tz-activist-court-allows-cross-examination-of-dci-boss-amin",
+     "official": false
+    },
+    {
+     "label": "Citizen Digital 報導",
+     "url": "https://citizen.digital/article/high-court-allows-cross-examination-of-dci-in-missing-tanzanian-activist-case-n396055",
+     "official": false
+    },
+    {
+     "label": "People Daily 報導",
+     "url": "https://peopledaily.digital/news/court-allows-cross-examination-of-dci-boss-amin-over-missing-tanzanian-activist",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-25T23:14:39+08:00"
+  },
   {
    "id": "2026-12-23-tnr-turkey-ahvazi-refugee-deportation-iran",
    "court": "IR",
@@ -1049,7 +1183,8 @@
     "東非"
    ],
    "related": [
-    "2026-12-01-tnr-mwaipaya-amin-show-cause"
+    "2026-12-01-tnr-mwaipaya-amin-show-cause",
+    "2026-12-23-tnr-mwaipaya-amin-cross-examination"
    ],
    "sources": [
     {
@@ -15529,6 +15664,16 @@
    "url": "https://gsmglobalnews.com/article/d20261218-ghirmay1.html",
    "relatedId": "2026-12-18-tnr-us-court-tro-ghirmay",
    "caseId": "ghirmay-eritrea-return"
+  },
+  {
+   "id": "2027-01-18-other-mwaipaya-cross-exam-mention",
+   "date": "2027-01-18",
+   "court": "OTHER",
+   "title": "Mwaipaya 案再開庭，排定刑事調查局局長 Amin 接受交互詰問日期（肯亞高等法院）",
+   "note": "奈洛比 Milimani 高等法院；日期依 People Daily 報導，可能變動。",
+   "url": "https://peopledaily.digital/news/court-allows-cross-examination-of-dci-boss-amin-over-missing-tanzanian-activist",
+   "relatedId": "2026-12-23-tnr-mwaipaya-amin-cross-examination",
+   "caseId": "mwaipaya-kenya-abduction"
   }
  ],
  "archives": [],
@@ -15641,7 +15786,7 @@
    "nameOriginal": "Abduction of Twaha Mwaipaya in Kenya",
    "caseRef": "",
    "summary": "坦尚尼亞反對黨 Chadema 前青年幹部 Mwaipaya 於 2026 年 10 月 25 日在肯亞 Machakos 郡遭不明人士擄走，人權團體擔憂屬跨國鎮壓。",
-   "status": "高等法院 2026 年 12 月 15 日駁回對刑事調查局局長 Amin 的藐視法庭聲請；Amin 到庭否認警方涉案，法院訂 12 月 23 日裁定，人身保護令本案續行，Mwaipaya 仍下落不明。"
+   "status": "肯亞高等法院 2026 年 12 月 23 日准許聲請人對刑事調查局局長 Amin 交互詰問，2027 年 1 月 18 日再開庭排定詰問日期；Mwaipaya 仍下落不明。"
   },
   {
    "id": "bai-zhaodong-thailand-extradition",
@@ -15950,6 +16095,17 @@
    "caseRef": "",
    "summary": "巴林異議人士 Ahmed Jaafar 因巴林聲請的紅色通緝在塞爾維亞被捕並遭引渡，於法國對國際刑警組織請求損害賠償；該組織主張訴訟豁免。",
    "status": "里昂司法法院 2026 年 10 月 13 日就豁免之先決問題開庭，據 BIRD 稱訂於 12 月 31 日宣示裁判，實體責任尚未審理。"
+  },
+  {
+   "id": "sadigov-georgia-azerbaijan-deportation",
+   "type": "案件",
+   "court": "OTHER",
+   "forum": "亞塞拜然 Lankaran 重罪法院；喬治亞 Tbilisi 市法院；歐洲人權法院",
+   "name": "亞塞拜然記者 Sadigov 遭喬治亞驅逐案",
+   "nameOriginal": "Afgan Sadigov (Georgia–Azerbaijan deportation)",
+   "caseRef": "",
+   "summary": "流亡喬治亞的亞塞拜然記者 Afgan Sadigov 在歐洲人權法院禁止引渡後，於 2026 年 4 月遭喬治亞以行政違規驅逐回國，其後在亞塞拜然被以勒索罪追訴。",
+   "status": "2026 年 12 月 25 日一審判處有期徒刑 8 年，辯護律師表示將上訴。"
   }
  ]
 }
