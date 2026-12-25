@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-25T22:56:26+08:00",
-  "lastRunLocal": "2026-12-25 22:56",
+  "lastRun": "2026-12-26T06:58:00+08:00",
+  "lastRunLocal": "2026-12-26 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現可查證的新動態（本次仍無法讀取任何法院官網與兩部落格頁面，僅以新聞搜尋檢查；12 月 24 日 Washington Post 對美國施壓國際刑事法院的報導因無法讀取仍未收錄）"
+  "lastRunNote": "新增 1 則：ICC 1（杜特蒂案辯方增聘協同律師）；多數法院官網與 EJIL:Talk! 本次仍無法讀取，以新聞搜尋補充檢查"
  },
  "items": [
   {
@@ -15544,7 +15544,8 @@
    "related": [
     "2026-12-10-icc-duterte-go-recess",
     "2026-12-15-icc-duterte-p0019-p0025-admitted",
-    "2026-12-20-icc-duterte-march-break-opposed"
+    "2026-12-20-icc-duterte-march-break-opposed",
+    "2026-12-25-icc-duterte-gosnell-associate-counsel"
    ],
    "addedAt": "2026-12-19T07:01:53+08:00"
   },
@@ -16064,7 +16065,8 @@
    ],
    "addedAt": "2026-12-21T22:56:38+08:00",
    "related": [
-    "2026-12-18-icc-duterte-sitting-schedule"
+    "2026-12-18-icc-duterte-sitting-schedule",
+    "2026-12-25-icc-duterte-gosnell-associate-counsel"
    ]
   },
   {
@@ -16457,6 +16459,61 @@
    "related": [
     "2026-12-01-icc-asp25-judicial-election"
    ]
+  },
+  {
+   "id": "2026-12-25-icc-duterte-gosnell-associate-counsel",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-25",
+   "eventDate": "",
+   "importance": 1,
+   "title": "杜特蒂案：辯護團隊增聘加拿大籍律師 Christopher Gosnell 為協同律師，書記處已通知第三審判分庭自 1 月 1 日生效",
+   "shortTitle": "杜特蒂案：辯方增聘加籍協同律師",
+   "point": "Gosnell 曾任緬甸獨立調查機制資深法務官，具挑戰檢方證人準備的經驗",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – appointment of Christopher Michael Gosnell as associate counsel",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "杜特蒂在國際刑事法院的辯護團隊新增一名加拿大籍律師 Christopher Gosnell 擔任協同律師，法院書記處已正式通知審判分庭，自 1 月 1 日起生效。他曾在多個國際刑事法庭代理案件，處理過證人問題，而辯方正主張檢方證人收受好處。",
+   "memo": "據報導，國際刑事法院書記處已通知第三審判分庭，杜特蒂案辯護方增聘加拿大籍律師 Christopher Michael Gosnell 為協同律師，自 1 月 1 日生效。Gosnell 曾於國際刑事法院及前南斯拉夫、盧安達問題國際刑事法庭擔任律師，並曾任緬甸獨立調查機制資深法務官。該案審判預定於 2027 年 1 月 12 日續行。",
+   "context": "杜特蒂被控就「反毒戰爭」中的殺害行為犯危害人類罪，審判於 2026 年 11 月 30 日開始，檢方已傳喚第一批證人；第三審判分庭並已決定自 2027 年 1 月 12 日續行審判起，原則上每週開庭四天（見相關條目）。\n辯護團隊由英國籍首席律師 Peter Haynes 領導。據報導，Haynes 於 12 月 1 日的開審陳述中主張，檢方多名證人以作證換取承諾、赦免、升遷或金錢。",
+   "facts": [
+    "據《菲律賓星報》2026 年 12 月 25 日報導，國際刑事法院書記處已正式通知第三審判分庭，辯護方任命 Christopher Michael Gosnell 為協同律師，自 1 月 1 日生效。",
+    "Gosnell 為加拿大籍，曾在國際刑事法院、前南斯拉夫問題國際刑事法庭及盧安達問題國際刑事法庭擔任律師，現任科索沃特別分庭法官，2021 至 2024 年曾任聯合國刑事調查機構（特別是緬甸獨立調查機制）資深法務官。",
+    "他曾在國際刑事法院代理 Bemba 等人妨害司法案的被告 Mangenda，並在 Ntaganda 案就檢方於審判前準備證人一事提出挑戰。",
+    "首席律師 Haynes 與助理 Kate Gibson 亦曾參與 Bemba 案；檢察官辦公室對辯方的證人指控表示將在書狀及法庭上回應，不經由媒體回應。"
+   ],
+   "issues": [
+    "被告選任辯護人之權利與辯護團隊組成（羅馬規約第 67 條第 1 項 d 款）",
+    "檢方證人可信性與證人準備的界限"
+   ],
+   "holding": "本則為辯護團隊人事異動，無裁判結果。報導認為 Gosnell 處理證人問題的經驗可能是辯方增聘他的原因之一。",
+   "significance": "審判將於 2027 年 1 月 12 日續行並繼續訊問檢方證人；辯方對證人可信性的攻擊預料將是後續交互詰問的重點。",
+   "editorNote": "本網頁助理 註：本則僅依《菲律賓星報》報導撰寫，未能取得書記處通知文件；報導所稱「1 月 1 日生效」未載年份，依上下文應為 2027 年 1 月 1 日，惟未經查證。另 Gosnell 現任科索沃特別分庭法官一節亦依報導，其兼任情形未能查證。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "辯護團隊",
+    "證人"
+   ],
+   "sources": [
+    {
+     "label": "Philippine Star 報導",
+     "url": "https://www.philstar.com/headlines/2026/12/25/2579044/duterte-taps-canadian-lawyer-associate-counsel",
+     "official": false
+    },
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/Duterte",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-26T06:58:00+08:00",
+   "related": [
+    "2026-12-20-icc-duterte-march-break-opposed",
+    "2026-12-18-icc-duterte-sitting-schedule"
+   ]
   }
  ],
  "agenda": [
@@ -16505,15 +16562,6 @@
    "title": "非洲人權法院第 83 屆常會開議（至 12 月 4 日）",
    "note": "11 月 9 日至 12 月 4 日",
    "url": "https://www.african-court.org/afchpr/09-november-04-december-83rd-ordinary-session-of-the-african-court/",
-   "relatedId": ""
-  },
-  {
-   "id": "2026-10-26-other-sixth-committee-ilc",
-   "date": "2026-10-26",
-   "court": "OTHER",
-   "title": "聯大第六委員會審議國際法委員會（ILC）年度報告（至 11 月 5 日）",
-   "note": "10 月 26–30 日及 11 月 3–5 日；決議草案預定 11 月 20 日通過",
-   "url": "https://www.un.org/en/ga/sixth/81/ilc.shtml",
    "relatedId": ""
   },
   {
