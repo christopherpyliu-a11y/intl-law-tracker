@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-26T22:56:22+08:00",
-  "lastRunLocal": "2026-12-26 22:56",
+  "lastRun": "2026-12-27T06:56:18+08:00",
+  "lastRunLocal": "2026-12-27 06:56",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未新增：網頁讀取工具連續第三次遭封鎖（權限請求無人回應），無法開啟來源查證，候選動態留待下次執行",
+  "lastRunNote": "本次未新增：網頁讀取工具連續第四次遭封鎖（權限請求無人回應），無法開啟來源查證，候選動態留待下次執行",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -16930,15 +16930,6 @@
   }
  ],
  "agenda": [
-  {
-   "id": "2026-10-27-law-hk-arbitration-reform-consultation",
-   "date": "2026-10-27",
-   "court": "LAW",
-   "title": "香港仲裁法改革諮詢截止",
-   "note": "律政司公布專家工作小組建議，包括仲裁協議準據法預設為仲裁地法、仲裁庭簡易處分權、撤銷期限延長等。",
-   "url": "https://www.info.gov.hk/gia/general/202609/28/P2026092800357.htm",
-   "relatedId": ""
-  },
   {
    "id": "2026-12-14-law-uncitral-wg2-supplementary-provisions",
    "date": "2026-12-14",
