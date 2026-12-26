@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-26T23:23:25+08:00",
-  "lastRunLocal": "2026-12-26 23:23",
+  "lastRun": "2026-12-27T07:28:30+08:00",
+  "lastRunLocal": "2026-12-27 07:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：南韓 1（司法案件 1）"
+  "lastRunNote": "新增 3 則：美國 2（政策動態 1、監理指引 1）、印尼 1（法規發布 1）"
  },
  "items": [
   {
@@ -6804,7 +6804,8 @@
     "美國"
    ],
    "related": [
-    "2026-10-21-fin-occ-genius-act-final-rule"
+    "2026-10-21-fin-occ-genius-act-final-rule",
+    "2026-12-18-fin-occ-ark-bank-stablecoin-subsidiary"
    ],
    "sources": [
     {
@@ -22969,7 +22970,8 @@
     "2026-12-15-fin-senate-banking-regulators-genius-wlf",
     "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison",
     "2026-12-21-fin-occ-bridge-trust-bank-final",
-    "2026-12-22-fin-occ-genius-operational-backstop-review"
+    "2026-12-22-fin-occ-genius-operational-backstop-review",
+    "2026-12-18-fin-occ-ark-bank-stablecoin-subsidiary"
    ],
    "sources": [
     {
@@ -25656,6 +25658,185 @@
     }
    ],
    "addedAt": "2026-12-26T23:23:25+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-occ-ark-bank-stablecoin-subsidiary",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "美國金融監理局（OCC）",
+   "outletCode": "OCC",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "OCC 附條件核准德州社區銀行設立穩定幣發行子公司 Ark Fintech，併核准控股公司收購及更名為 Ark Bank",
+   "shortTitle": "OCC 准社區銀行設穩定幣子公司",
+   "point": "Corporate Decision #1401：Ark Fintech 擬發行銀行品牌穩定幣，獎勵計畫須事前無異議",
+   "titleOriginal": "Conditional Approval: The First National Bank of Cooper, Cooper, Texas (Corporate Decision #1401)",
+   "caseRef": "OCC Corporate Decision #1401；Charter No. 13046",
+   "tldr": "OCC 同意德州一家小型國家銀行設立子公司，專門發行與贖回支付型穩定幣、管理準備資產並提供託管錢包服務；同時核准新控股公司收購該行並改名為 Ark Bank。OCC 強調這不等於 GENIUS Act 下的另一項許可，業務仍須符合該法，若推出穩定幣獎勵方案也要先經 OCC 同意。",
+   "memo": "美國金融監理局（OCC）於 2026 年 12 月 18 日以 Corporate Decision #1401 附條件核准德州 The First National Bank of Cooper 依 12 CFR 5.34 設立營運子公司 Ark Fintech LLC，從事支付型穩定幣（含銀行品牌穩定幣）之發行與贖回、準備資產管理及託管錢包服務，並依 12 CFR 5.53 及 5.42 核准 Ark Financial Holding, Inc. 經合併取得該行及更名為 Ark Bank, N.A.。OCC 載明該子公司核准非屬 GENIUS Act 之獨立核准；附款包括聯準會核准控股交易前不得執行營運計畫、OCC 得要求調整或停止不符 GENIUS Act 之穩定幣業務、推出穩定幣獎勵計畫前須取得書面無異議，三年內重大營運計畫變更須事前通知 60 日，附款得依 12 USC 1818 執行。",
+   "context": "GENIUS Act 允許受保存款機構透過子公司發行支付型穩定幣，OCC 已於 2026 年 10 月 21 日通過施行最終規則，並自 12 月 14 日起受理許可申請；該法於 2027 年 1 月 18 日生效。\n2026 年下半年 OCC 已陸續附條件或最終核准多家加密業者之全國信託銀行執照，本案則係既有社區銀行以營運子公司方式從事穩定幣業務。",
+   "facts": [
+    "申請於 2026 年 7 月 8 日提出，核准函日期為 12 月 18 日，由 OCC 執照業務副署長簽發。",
+    "申請人為德州 Cooper 之 The First National Bank of Cooper（Charter No. 13046）。",
+    "核准事項：依 12 CFR 5.34 設立營運子公司 Ark Fintech LLC；依 12 CFR 5.53 之重大資產變動（Ark Financial Holding, Inc. 透過併入 Cooper Lake Financial Corporation 取得該行）；依 12 CFR 5.42 更名為 Ark Bank, N.A.；依 12 USC 72 豁免董事國籍及居住要件。",
+    "子公司擬從事支付型穩定幣（含銀行品牌穩定幣）發行與贖回、準備資產管理及以託管錢包提供保管服務。",
+    "控股交易須於六個月內完成，子公司須於交易完成後 12 個月內設立，否則核准失效。"
+   ],
+   "issues": [
+    "以營運子公司形式從事穩定幣業務，與 GENIUS Act 子公司發行人許可之關係。",
+    "穩定幣獎勵（rewards）計畫之監理界線與 GENIUS Act 禁止支付利息規定之關係。"
+   ],
+   "holding": "・核准範圍：營運子公司設立、控股公司收購、銀行更名及董事要件豁免。\n・OCC 載明：子公司核准不構成 GENIUS Act 下之獨立核准。\n・附款一：聯準會核准且控股交易完成前，不得執行營運計畫。\n・附款二：OCC 得依其裁量要求調整或停止穩定幣業務，以符合 GENIUS Act。\n・附款三：推出任何穩定幣獎勵計畫（含「ArkUSD」）前須取得 OCC 書面無異議。\n・附款四：三年內重大偏離營運計畫須提前 60 日通知並取得無異議；董事及高階經理人任用須事前無異議。\n・附款得依 12 USC 1818 執行。",
+   "significance": "本案顯示 OCC 願意讓既有社區銀行以子公司方式進入穩定幣發行業務，並將獎勵計畫列為事前審查事項，可作為銀行業者規劃穩定幣業務之參考。後續觀察聯準會對控股交易之核准，以及 GENIUS Act 生效後該子公司是否另行取得許可。",
+   "editorNote": "本網頁助理 註：本則依 OCC 核准函全文（PDF）整理；核准函本身未稱本案為首例。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "OCC",
+    "銀行執照",
+    "美國"
+   ],
+   "related": [
+    "2026-12-14-fin-occ-opens-genius-applications",
+    "2026-10-27-fin-occ-community-banks-stablecoin-issuers"
+   ],
+   "sources": [
+    {
+     "label": "OCC 核准函全文（Corporate Decision #1401，PDF）",
+     "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1401.pdf",
+     "official": true
+    },
+    {
+     "label": "VASP Tracker 週報",
+     "url": "https://vasptracker.substack.com/p/washington-hands-out-a-964m-penalty",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T07:28:30+08:00"
+  },
+  {
+   "id": "2026-12-18-fin-irs-notice-2027-4-staking-withholding",
+   "court": "TREAS",
+   "kind": "監理指引",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "美國國稅局（IRS）",
+   "outletCode": "IRS",
+   "date": "2026-12-18",
+   "eventDate": "2026-12-18",
+   "importance": 2,
+   "author": "",
+   "title": "美國國稅局發布 Notice 2027-4，准外國人取得之權益證明質押獎勵視為境外來源，免予扣繳",
+   "shortTitle": "IRS 免除外國人質押獎勵扣繳",
+   "point": "Notice 2027-4：質押獎勵得視為境外來源所得，免扣繳及 1042-S 申報，至修法為止",
+   "titleOriginal": "Notice 2027-4: Administrative Relief With Respect to the Application of Sections 871(a), 881(a), 1441, 1442, 1471, and 1472 to Staking Rewards",
+   "caseRef": "IRS Notice 2027-4",
+   "tldr": "外國人或外國公司參與區塊鏈驗證取得的質押獎勵，過去是否算美國來源所得、要不要扣 30% 稅並不清楚。國稅局這次給予行政寬免：在國會立法釐清前，可以當作境外來源所得處理，付款或經手的業者不必扣繳，也不必開立相關扣繳憑單。",
+   "memo": "美國國稅局（IRS）於 2026 年 12 月 18 日發布 Notice 2027-4，就外國公司及非居住外國人因參與無需許可之權益證明（proof-of-stake）網路驗證所取得之質押獎勵（不論為新鑄代幣或交易手續費），給予行政寬免：扣繳義務人於適用內地稅法第 1441 條、第 1442 條及第 4 章時，得將該等獎勵視為境外來源所得而免予扣繳及免填報 Form 1042-S；外國受領人於適用第 871 條(a)及第 881 條(a)時亦得為相同處理。該寬免得持續援用至就質押獎勵所得來源另行立法或法令變更生效時為止，嗣後如課予扣繳義務，將給予適當過渡期間。",
+   "context": "美國對外國人取得之美國來源固定或可確定之年度或定期所得（FDAP）原則課徵 30% 扣繳稅，惟質押獎勵之所得來源認定迄無明文，造成託管機構、交易所及質押服務業者扣繳實務之不確定性。\n國會先前已有關於數位資產課稅之立法提案，尚未完成立法。",
+   "facts": [
+    "Notice 2027-4 於 2026 年 12 月 18 日發布（依 EY 稅務新聞）。",
+    "適用對象為外國公司及非居住外國人，就無需許可之權益證明網路驗證活動取得之質押獎勵。",
+    "涵蓋新鑄代幣形式及交易手續費形式之獎勵。",
+    "寬免期間至就質押獎勵所得來源立法或其他相關法令變更生效時為止。"
+   ],
+   "issues": [
+    "質押獎勵之所得來源應如何認定（勞務所得或其他類型）。",
+    "以行政寬免取代明文規範之法律安定性。"
+   ],
+   "holding": "・扣繳義務人：適用第 1441 條、第 1442 條及第 4 章（FATCA）時，得將質押獎勵視為境外來源，無須扣繳及填報 Form 1042-S。\n・外國受領人：適用第 871 條(a)、第 881 條(a)時，得將質押獎勵視為境外來源。\n・期間：援用至相關立法或法令變更生效為止；嗣後課予扣繳義務時將給予適當過渡期。",
+   "significance": "此舉消除美國託管及質押服務業者對外國客戶質押獎勵扣繳之即時風險，有利以美國平台提供質押服務。後續觀察國會是否就數位資產所得來源規則立法，以及財政部是否另發布規章。",
+   "editorNote": "本網頁助理 註：本則依 IRS 公告全文整理，發布日期依 EY 稅務新聞；擷取之公告文字未見意見徵詢期限。",
+   "tags": [
+    "加密資產",
+    "質押",
+    "課稅",
+    "IRS",
+    "美國"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "IRS Notice 2027-4 全文（PDF）",
+     "url": "https://www.irs.gov/pub/irs-drop/n-27-04.pdf",
+     "official": true
+    },
+    {
+     "label": "EY 稅務新聞分析",
+     "url": "https://taxnews.ey.com/news/2026-2718-irs-provides-withholding-tax-relief-for-digital-asset-staking-rewards-earned-by-foreign-investors",
+     "official": false
+    },
+    {
+     "label": "Current Federal Tax Developments 分析",
+     "url": "https://www.currentfederaltaxdevelopments.com/blog/2026/12/18/administrative-relief-granted-on-the-sourcing-of-staking-rewards-an-analysis-of-notice-2027-4",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T07:28:30+08:00"
+  },
+  {
+   "id": "2026-12-21-fin-indonesia-ojk-pojk-24-2026-reporting",
+   "court": "OTHER",
+   "kind": "法規發布",
+   "caseId": "",
+   "jurisdiction": "印尼",
+   "outlet": "Bisnis.com",
+   "outletCode": "BISNIS",
+   "date": "2026-12-21",
+   "eventDate": "2026-12-02",
+   "importance": 1,
+   "author": "",
+   "title": "印尼金融服務管理局發布 POJK 24/2026，要求加密資產等數位金融業者確保財務報告完整性，違者最高罰款 250 億印尼盾",
+   "shortTitle": "印尼 OJK 規範加密業者財報完整性",
+   "point": "POJK 24/2026 已施行，內控義務 2027 年 12 月起適用，罰款最高 250 億印尼盾",
+   "titleOriginal": "POJK 24 Tahun 2026 tentang Integritas Pelaporan Keuangan Penyelenggara IAKD",
+   "caseRef": "POJK 24/2026",
+   "tldr": "印尼金融監理機關發布新規，要求金融科技創新業者與加密資產等數位金融資產業者建立可靠的財報流程和內部控制，禁止經營者操縱財務資訊，並設防詐機制。規則已生效，但內控義務和罰款分別給一年及兩年緩衝。",
+   "memo": "印尼金融服務管理局（OJK）訂定之 POJK 24/2026（關於金融科技創新與數位金融資產業者財務報告完整性）於 2026 年 11 月 20 日訂定、12 月 2 日公布施行。依 Bisnis.com 2026 年 12 月 21 日報導，該規則要求業者建立可靠之財務報告程序及內部控制，禁止董事、監察人、控制股東及員工操縱財務資訊，許可業者應設立防詐功能、登記業者應指派專責人員；違反者得處書面警告、罰鍰或廢止許可，許可業者罰鍰每次最高 250 億印尼盾、登記業者最高 5 億印尼盾。內控及防詐義務自 2027 年 12 月 2 日起適用，罰鍰自 2028 年 12 月 2 日起適用。",
+   "context": "印尼自 2025 年 1 月起將加密資產交易監理由商品期貨交易監理局（Bappebti）移轉至 OJK，並依 POJK 27/2024 等規則管理數位金融資產交易業者。\n本規則屬 OJK 對金融科技創新（ITSK）及數位金融資產業者（IAKD）之治理配套。",
+   "facts": [
+    "POJK 24/2026 於 2026 年 11 月 20 日訂定、12 月 2 日公布並施行（依 OJK 法規頁面）。",
+    "法源包括經 2026 年第 4 號法律修正之 2011 年第 21 號法律及 2023 年第 4 號法律（依 OJK 法規頁面）。",
+    "依 Bisnis.com 報導，適用對象包括 ITSK 業者、加密資產及其他數位金融資產業者；截至 2026 年 11 月，許可之 ITSK 業者 6 家、數位資產業者 34 家。",
+    "罰鍰上限：許可業者每次違規 250 億印尼盾，登記業者 5 億印尼盾（依報導）。"
+   ],
+   "issues": [
+    "財務報告不實之責任範圍擴及控制股東及員工之妥當性。",
+    "中小型登記業者建置內控與防詐功能之成本。"
+   ],
+   "holding": "・業者應建立可靠之財務報告程序並維持內部控制。\n・禁止董事、監察人、控制股東及員工操縱財務資訊。\n・許可業者應設立防詐功能；登記業者應指派專責人員。\n・制裁：業者為書面警告、罰鍰或廢止許可；個人為警告、列為不適任人員或罰鍰。\n・時程：2026 年 12 月 2 日施行；內控及防詐義務 2027 年 12 月 2 日起；罰鍰 2028 年 12 月 2 日起。",
+   "significance": "印尼將加密資產業者財報治理納入金融業標準，配合交易所與保管業者之許可制度強化市場信任。後續觀察 OJK 是否發布施行細則或通函，以及業者於 2027 年 12 月前之內控建置進度。",
+   "editorNote": "本網頁助理 註：OJK 法規頁面僅擷取部分內容，訂定及公布日期依該頁面摘要；規範內容、罰鍰金額及適用時程依 Bisnis.com 報導。",
+   "tags": [
+    "加密資產",
+    "財務報告",
+    "OJK",
+    "印尼",
+    "亞太"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "OJK 法規頁面（POJK 24/2026）",
+     "url": "https://ojk.go.id/id/regulasi/Pages/POJK-24-Tahun-2026-Integritas-Pelaporan-Keuangan-Penyelenggara-IAKD.aspx",
+     "official": true
+    },
+    {
+     "label": "OJK 新聞稿（SP 259，PDF）",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Documents/Pages/POJK-24-Tahun-2026-Integritas-Pelaporan-Keuangan-Penyelenggara-IAKD/SP%20259%20OJK%20Terbitkan%20Aturan%20Perkuat%20Integritas%20Pelaporan%20Keuangan%20Penyelenggara%20IAKD.pdf",
+     "official": true
+    },
+    {
+     "label": "Bisnis.com 報導",
+     "url": "https://market.bisnis.com/read/20261221/94/2031294/ojk-terbitkan-peraturan-perusahaan-kripto-ada-denda-rp25-miliar-bagi-pelanggar",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T07:28:30+08:00"
   }
  ],
  "agenda": [
@@ -26968,6 +27149,16 @@
    "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
    "relatedId": "2026-12-03-fin-nydfs-agentic-ai-rfi",
    "caseId": ""
+  },
+  {
+   "id": "2027-12-02-other-indonesia-pojk24-internal-control",
+   "date": "2027-12-02",
+   "court": "OTHER",
+   "title": "印尼 POJK 24/2026：數位金融資產業者內控及防詐義務開始適用",
+   "note": "依 Bisnis.com 報導；罰鍰自 2028 年 12 月 2 日起適用",
+   "url": "https://ojk.go.id/id/regulasi/Pages/POJK-24-Tahun-2026-Integritas-Pelaporan-Keuangan-Penyelenggara-IAKD.aspx",
+   "relatedId": "2026-12-21-fin-indonesia-ojk-pojk-24-2026-reporting",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -26980,7 +27171,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 18 日附條件核准社區銀行設立穩定幣發行子公司（CD #1401），12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費。"
   },
   {
    "id": "us-crypto-market-structure",
