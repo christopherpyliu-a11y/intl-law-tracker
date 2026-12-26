@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-26T06:58:00+08:00",
-  "lastRunLocal": "2026-12-26 06:58",
+  "lastRun": "2026-12-26T22:57:10+08:00",
+  "lastRunLocal": "2026-12-26 22:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：ICC 1（杜特蒂案辯方增聘協同律師）；多數法院官網與 EJIL:Talk! 本次仍無法讀取，以新聞搜尋補充檢查"
+  "lastRunNote": "新增 1 則：ICC 1（法院稱未獲 ABN Amro 正式通知）；多數法院官網及 EJIL:Talk!、Opinio Juris 本次仍無法讀取，以新聞搜尋補充檢查"
  },
  "items": [
   {
@@ -16136,7 +16136,8 @@
    "addedAt": "2026-12-23T06:58:47+08:00",
    "related": [
     "2026-12-15-icc-sakharov-ceremony-blocking-statute",
-    "2026-12-24-icc-central-bank-eurosystem"
+    "2026-12-24-icc-central-bank-eurosystem",
+    "2026-12-25-icc-spokesperson-abn-amro-not-notified"
    ]
   },
   {
@@ -16314,7 +16315,8 @@
    "addedAt": "2026-12-24T22:59:06+08:00",
    "related": [
     "2026-12-22-icc-abn-amro-registrar-euro-funding",
-    "2026-12-15-icc-sakharov-ceremony-blocking-statute"
+    "2026-12-15-icc-sakharov-ceremony-blocking-statute",
+    "2026-12-25-icc-spokesperson-abn-amro-not-notified"
    ]
   },
   {
@@ -16513,6 +16515,59 @@
    "related": [
     "2026-12-20-icc-duterte-march-break-opposed",
     "2026-12-18-icc-duterte-sitting-schedule"
+   ]
+  },
+  {
+   "id": "2026-12-25-icc-spokesperson-abn-amro-not-notified",
+   "court": "ICC",
+   "kind": "機構動態",
+   "caseId": "us-sanctions-icc",
+   "date": "2026-12-25",
+   "eventDate": "",
+   "importance": 1,
+   "title": "國際刑事法院發言人表示尚未接獲 ABN Amro 正式通知終止銀行服務，並稱制裁不會影響杜特蒂案等司法程序",
+   "shortTitle": "ICC 稱未獲 ABN Amro 正式通知",
+   "point": "發言人強調不讓制裁影響偵查與審判，長期解方仍是歐元體系中央銀行",
+   "titleOriginal": "ICC says Duterte trial will not be affected by US sanctions amid banking uncertainty",
+   "caseRef": "",
+   "tldr": "路透社報導荷蘭銀行 ABN Amro 打算停止為國際刑事法院服務後，法院發言人回覆菲律賓媒體 GMA 說，銀行還沒有正式通知法院要改變往來或何時停止服務。她強調法院不會讓美國制裁影響偵查和審判（包括正在進行的杜特蒂案），並重申要靠歐元區中央銀行的安排才能長久解決。",
+   "memo": "國際刑事法院發言人 Oriane Maillet 於 2026 年 12 月 25 日前以書面聲明回覆 GMA News，表示法院尚未接獲 ABN Amro 就變更銀行往來安排或終止服務日期之正式通知，並稱法院不容美國制裁影響其偵查及司法程序；發言人重申法院未來不能取決於商業銀行承擔地緣政治風險之意願，可持續之解決方案須由歐元體系內之中央銀行提供主權性金融安排，法院已就此與締約國接洽。",
+   "context": "美國於 2026 年 10 月將制裁擴及國際刑事法院整體，美國財政部另給予與法院相關之特定交易豁免至 2027 年 4 月 7 日。\n12 月 22 日路透社引述消息人士報導，法院主要往來銀行 ABN Amro 擬最早自 2027 年 2 月起逐步終止服務；書記官長隨後公開呼籲締約國建立以歐元計價的資金機制，並於 12 月 24 日向荷蘭公共廣播 NOS 表示唯一解方是由歐元體系中央銀行承接（見本站相關條目）。\n杜特蒂案審判已於 2026 年 11 月 30 日開始，年終休庭後預定 2027 年 1 月 12 日續審。",
+   "facts": [
+    "2026 年 12 月 22 日路透社報導 ABN Amro 擬最早自 2027 年 2 月起逐步終止對國際刑事法院的服務。",
+    "法院發言人 Oriane Maillet 以聲明回覆 GMA News，稱法院尚未接獲 ABN Amro 就變更銀行安排或終止服務日期的正式通知。",
+    "發言人表示法院不會讓制裁影響其偵查與司法程序。",
+    "發言人稱可持續的方案須為涉及歐元體系內中央銀行的主權性金融安排，法院已與締約國接洽。",
+    "GMA 報導另引述國際律師協會人權研究所 Stephen Rapp 等人，呼籲締約國明確承諾維持法院運作。"
+   ],
+   "issues": [
+    "美國制裁下國際刑事法院的財務與銀行往來如何維持",
+    "締約國依羅馬規約第 86 條等合作義務，是否及如何協助法院取得金融服務"
+   ],
+   "holding": "本則非司法裁判。法院的立場為：尚未接獲銀行正式通知；司法程序（包括杜特蒂案）不受影響；長期解方須由歐元體系中央銀行提供，已請締約國處理。",
+   "significance": "法院對外一再強調程序不受影響，但美國財政部豁免於 2027 年 4 月 7 日屆滿前，是否能找到願意承接的歐元區中央銀行，仍是法院能否正常支付薪資與運作的關鍵。",
+   "editorNote": "本網頁助理 註：本則依 GMA News Online 2026 年 12 月 25 日報導撰寫，未取得法院官方新聞稿或聲明原文；報導未載明聲明發出日期，故 eventDate 留空。第 86 條之議題為本網頁助理補充，非來源內容。",
+   "tags": [
+    "國際刑事法院",
+    "美國制裁",
+    "ABN Amro",
+    "歐元體系",
+    "杜特蒂",
+    "菲律賓",
+    "荷蘭",
+    "美國"
+   ],
+   "sources": [
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1013661/icc-says-duterte-trial-will-not-be-affected-by-us-sanctions-amid-banking-uncertainty/story/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T22:57:10+08:00",
+   "related": [
+    "2026-12-22-icc-abn-amro-registrar-euro-funding",
+    "2026-12-24-icc-central-bank-eurosystem"
    ]
   }
  ],
@@ -17045,7 +17100,7 @@
    "nameOriginal": "U.S. sanctions against the International Criminal Court",
    "caseRef": "",
    "summary": "美國陸續制裁 ICC 官員，2026 年 10 月 9 日擴及法院整體；美國法院訴訟、歐盟保護措施與各國表態同步進行。",
-   "status": "ABN Amro 據報擬自 2 月起終止服務；書記官長 12 月 24 日表示法院正尋求由歐元體系中央銀行承接帳戶，歐盟尚未啟動阻斷法規，美方豁免將於 2027 年 4 月 7 日屆滿。"
+   "status": "ABN Amro 據報擬自 2 月起終止服務，法院稱尚未獲正式通知；書記官長表示正尋求由歐元體系中央銀行承接帳戶，歐盟尚未啟動阻斷法規，美方豁免將於 2027 年 4 月 7 日屆滿。"
   },
   {
    "id": "icc-governance",
