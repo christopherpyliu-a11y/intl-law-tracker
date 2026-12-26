@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-26T07:13:57+08:00",
-  "lastRunLocal": "2026-12-26 07:13",
+  "lastRun": "2026-12-26T23:13:28+08:00",
+  "lastRunLocal": "2026-12-26 23:13",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 4 則：中國 3（倡議 1、調查報導 1、政府措施 1）、土耳其 1（政府措施 1）"
  },
  "items": [
   {
@@ -897,7 +897,8 @@
     "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
     "2026-12-10-tnr-fh-g20-miami-tnr",
     "2026-12-18-tnr-bureau-miami-attack-fujian-associations",
-    "2026-12-21-tnr-g20-cdp-relatives-police-visits"
+    "2026-12-21-tnr-g20-cdp-relatives-police-visits",
+    "2026-12-26-tnr-cta-choedup-miami-coordinated-response"
    ],
    "sources": [
     {
@@ -978,7 +979,8 @@
    "related": [
     "2026-11-17-tnr-taiwan-pi-firm-bajiong-minnan-wolf",
     "2026-12-04-tnr-taiwan-pi-industry-regulation",
-    "2026-11-18-tnr-taiwan-moj-tnr-crime-draft-ey"
+    "2026-11-18-tnr-taiwan-moj-tnr-crime-draft-ey",
+    "2026-12-14-tnr-taiwan-sppo-national-security-meeting"
    ],
    "sources": [
     {
@@ -4169,7 +4171,9 @@
     "歐洲理事會",
     "流亡人士"
    ],
-   "related": [],
+   "related": [
+    "2026-12-26-tnr-turkey-freezes-11-european-gulen-orgs"
+   ],
    "sources": [
     {
      "label": "Turkish Minute 報導原文",
@@ -15130,7 +15134,8 @@
    "related": [
     "2026-12-17-tnr-miami-sonam-phuntsok-assault",
     "2026-12-14-tnr-miami-g20-tibetan-protesters-harassed",
-    "2026-12-21-tnr-g20-cdp-relatives-police-visits"
+    "2026-12-21-tnr-g20-cdp-relatives-police-visits",
+    "2026-12-26-tnr-cta-choedup-miami-coordinated-response"
    ],
    "sources": [
     {
@@ -15452,6 +15457,234 @@
     }
    ],
    "addedAt": "2026-12-23T23:13:18+08:00"
+  },
+  {
+   "id": "2026-12-26-tnr-turkey-freezes-11-european-gulen-orgs",
+   "court": "TR",
+   "kind": "政府措施",
+   "caseId": "",
+   "jurisdiction": "德國、比利時、丹麥、法國",
+   "outlet": "Turkish Minute",
+   "outletCode": "",
+   "date": "2026-12-26",
+   "eventDate": "2026-12-26",
+   "importance": 2,
+   "author": "",
+   "title": "依 Turkish Minute 報導，土耳其以涉恐怖主義融資為由凍結德、比、丹、法 11 個被指與居倫運動有關之教育團體資產",
+   "shortTitle": "土耳其凍結歐洲 11 個居倫團體資產",
+   "point": "德國 6、比利時 3、丹麥與法國各 1，決定未列任何具體交易或在土資產",
+   "titleOriginal": "Turkey freezes assets of 11 European organizations over alleged Gülen links",
+   "caseRef": "",
+   "tldr": "土耳其政府 12 月 26 日在官方公報公布，凍結 11 個設在歐洲、被指與居倫運動有關的學校與教育團體的資產，理由是涉嫌資助恐怖主義。報導指出，決定沒有說明這些團體做了什麼，也沒有指出它們在土耳其有什麼資產。",
+   "memo": "依 Turkish Minute 2026 年 12 月 26 日報導，土耳其內政部長 Mustafa Çiftçi 與財政部長 Mehmet Şimşek 簽署之決定於同日刊登官方公報生效，以有合理理由認定涉及恐怖主義融資法所定行為為由，凍結德國 6 個、比利時 3 個、丹麥及法國各 1 個被指與居倫運動有關之教育團體資產；依該報導，決定未載明任何具體交易或行為，亦未指出相關團體在土耳其之資產。",
+   "context": "土耳其政府將居倫運動列為恐怖組織（FETÖ），2016 年未遂政變後對其境內外成員廣泛追訴。\n依 Turkish Minute 報導，土耳其曾於 2026 年 7 月 14 日以同一機制將設於法蘭克福、經營該報之國際記者協會（IJA）等 3 個團體列入凍結名單；歐洲理事會議會大會 2023 年報告曾將此類措施認定為跨國鎮壓。",
+   "facts": [
+    "決定由內政部長 Çiftçi 與財政部長 Şimşek 簽署，2026 年 12 月 26 日（週六）刊登官方公報生效。",
+    "被凍結團體：德國 6 個（含 Tüdesb Bildungsinstitut Berlin-Brandenburg、Türkisch-Deutscher-Akademischer Bund 等）、比利時 3 個（École des Étoiles、Inrichtende Macht Lucerna、Het Hart voor Lucerna）、丹麥 1 個（Københavns Private Gymnasium）、法國 1 個（Association Educactive）。",
+    "決定援引恐怖主義融資法之「合理理由」標準，報導稱未列具體條號、交易或在土資產。",
+    "報導未載相關團體或所在國政府回應。"
+   ],
+   "issues": [
+    "以國內反恐融資凍結機制針對設於他國、依當地法律合法設立之教育團體，是否構成跨國鎮壓。",
+    "凍結名單對相關團體在國際銀行體系中之連帶效應（去風險化、帳戶關閉）及所在國之保護義務。"
+   ],
+   "holding": "・土耳其官方公報公布凍結 11 個歐洲教育團體資產，理由為涉及恐怖主義融資。\n・依報導，決定未列舉具體行為或資產，僅以合理理由認定。\n・此為繼 2026 年 7 月將 IJA 等團體列名後之同類措施。",
+   "significance": "顯示土耳其持續以金融制裁工具針對海外居倫運動相關團體；可觀察德、比、丹、法等所在國政府及銀行之反應，以及歐洲理事會是否就此類金融跨國鎮壓提出回應。",
+   "editorNote": "本網頁助理 註：Turkish Minute 由國際記者協會（IJA）經營，而 IJA 本身於 2026 年 7 月遭土耳其以同一機制列名凍結，與本議題有直接利害關係；報導未提供官方公報期號，本網頁助理未能直接核對公報原文。",
+   "tags": [
+    "跨國鎮壓",
+    "土耳其",
+    "德國",
+    "比利時",
+    "丹麥",
+    "法國",
+    "資產凍結",
+    "居倫運動",
+    "恐怖主義融資",
+    "流亡人士"
+   ],
+   "related": [
+    "2026-11-13-tnr-turkey-financial-repression-brussels"
+   ],
+   "sources": [
+    {
+     "label": "Turkish Minute 報導",
+     "url": "https://turkishminute.com/2026/12/26/turkey-freezes-assets-of-11-european-organizations-over-alleged-gulen-links/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T23:13:28+08:00"
+  },
+  {
+   "id": "2026-12-26-tnr-cta-choedup-miami-coordinated-response",
+   "court": "CN",
+   "kind": "倡議",
+   "caseId": "miami-g20-protester-attacks",
+   "jurisdiction": "美國",
+   "outlet": "Phayul",
+   "outletCode": "",
+   "date": "2026-12-26",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "依 Phayul 報導，藏人行政中央駐北美代表 Namgyal Choedup 呼籲就邁阿密藏人青年遭襲事件採取協調回應，包括辨識涉案者與研究法律途徑",
+   "shortTitle": "藏人駐北美代表籲協調回應邁阿密襲擊",
+   "point": "稱辦事處追蹤藏人青年遭襲與恫嚇，主張辨識涉案者並檢視法律選項",
+   "titleOriginal": "NA Rep. Dr Namgyal Choedup calls for coordinated response against assaults on Tibetan youth activists",
+   "caseRef": "",
+   "tldr": "習近平 12 月中旬到邁阿密參加 G20 期間，藏人青年抗議者指稱遭親中共人士毆打。藏人流亡政府駐北美代表表示，辦事處正在追蹤這些事件，呼籲各方協調應對、找出動手的人並研究可採取的法律行動。",
+   "memo": "依 Phayul 2026 年 12 月 26 日報導，達賴喇嘛暨藏人行政中央駐北美代表 Namgyal Choedup 向 Tibetan American Network 表示，其辦事處正追蹤習近平出席邁阿密 G20 峰會期間藏人青年運動者遭毆打及恫嚇之事件，呼籲建立機構性協調、辨識涉案者並檢視法律途徑，同時強調示威應依法進行；西藏自由學生運動稱已提出兩份警方報案並尋求刑事追訴。",
+   "context": "2026 年 12 月 13 日至 16 日 G20 峰會期間，藏人與維吾爾人在多拉爾（Doral）沿車隊路線舉行七場抗議；西藏自由學生運動（SFT）指稱 12 月 16 日運動者 Sonam Phuntsok 在邁阿密國際機場附近遭隔離並以旗桿毆打。",
+   "facts": [
+    "Choedup 稱藏人行政中央駐北美辦事處正追蹤 G20 期間藏人青年運動者遭襲與恫嚇事件。",
+    "其呼籲機構性參與、辨識涉案者及檢視法律選項，並提醒示威應合法進行，亦示警中共海外影響力。",
+    "SFT 稱已提出兩份警方報案，並將事件定性為跨國鎮壓、尋求刑事追訴。",
+    "報導未載美國政府回應，亦未見有人被捕。"
+   ],
+   "issues": [
+    "流亡藏人社群如何促使地主國執法機關將親中團體暴力事件作為跨國鎮壓偵辦。",
+    "襲擊者與中國官方之關聯如何證明。"
+   ],
+   "holding": "・Choedup 呼籲協調回應、辨識涉案者並研究法律途徑。\n・SFT 稱已報案兩次並追求刑事責任。\n・報導未載美國官方或中國方面回應。",
+   "significance": "藏人流亡政府正式表態介入，可觀察邁阿密戴德郡警方是否立案、是否有人遭起訴，以及美國聯邦層級是否調查與中國官方之關聯。",
+   "editorNote": "",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "美國",
+    "西藏",
+    "G20",
+    "抗議者遭襲",
+    "西藏自由學生運動",
+    "藏人行政中央"
+   ],
+   "related": [
+    "2026-12-17-tnr-miami-sonam-phuntsok-assault",
+    "2026-12-18-tnr-bureau-miami-attack-fujian-associations"
+   ],
+   "sources": [
+    {
+     "label": "Phayul 報導",
+     "url": "https://phayul.com/2026/12/na-rep-dr-namgyal-choedup-calls-for-coordinated-response-against-assaults-on-tibetan-youth-activists/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T23:13:28+08:00"
+  },
+  {
+   "id": "2026-12-26-tnr-ginger-duan-ai-sexual-harassment",
+   "court": "CN",
+   "kind": "調查報導",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "The Independent（經 Newswav 轉載）",
+   "outletCode": "",
+   "date": "2026-12-26",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "依《獨立報》報導，旅美運動者 Ginger Duan 為在中國被捕友人張亞迪發起聲援後，指稱遭 AI 生成色情貼文與騷擾電話攻擊，友人在中國遭警方短暫拘留問話",
+   "shortTitle": "聲援張亞迪運動者稱遭 AI 性騷擾",
+   "point": "AI 生成的「性服務」貼文洩其電話，國內兩名友人遭短暫拘留問話；報 FBI 未獲回覆",
+   "titleOriginal": "Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started",
+   "caseRef": "",
+   "tldr": "22 歲的張亞迪 2025 年夏天在中國被捕，據報被控「煽動分裂國家」。她在美國的朋友 Ginger Duan 發起聲援後，網路上出現用 AI 做的假色情廣告附上她的電話，陌生人不斷來電；她說在中國的兩位朋友也被警察帶走問她的事。人權觀察研究員認為這符合跨國鎮壓的模式，而且特別針對女性。",
+   "memo": "依《獨立報》報導（Newswav 2026 年 12 月 26 日轉載），旅美運動者 Ginger Duan 自 2025 年起為遭中國以煽動分裂國家罪羈押之友人張亞迪（Tara）發起聲援並創立 Chinese Youth Stand for Tibet 後，指稱遭 AI 生成之性服務貼文公開其電話號碼，致接獲數十通騷擾電話，並稱其在中國之兩名友人遭警方短暫拘留詢問其事；其已於 2025 年 8 月向美國聯邦調查局報案而未獲回覆。人權觀察研究員 Yalkun Uluyol 稱此符合跨國鎮壓模式；中國駐英大使館未即時回應。",
+   "context": "張亞迪（22 歲）2025 年夏天在預定赴倫敦亞非學院（SOAS）就讀碩士前數週被捕，據報因支持藏人權利而被控「煽動分裂國家」，最重可處 15 年，下落不明，疑羈押於湖南長沙。\n人權觀察曾記錄流亡中國運動者遭性騷擾式網路攻擊增加的情形；美國等 13 國 2026 年 12 月 5 日在聯合國發表聯合聲明關注跨國鎮壓惡化。",
+   "facts": [
+    "Duan 30 歲，旅居美國，創立 Chinese Youth Stand for Tibet 聲援張亞迪。",
+    "其稱網路出現 AI 生成、提供性服務之貼文並附其電話，致陌生人來電數十通，另有機器人帳號散布謠言；張亞迪被捕週年（7 月底）前後加劇。",
+    "其稱中國警方短暫拘留兩名友人並詢問有關她的事。",
+    "其於 2025 年 8 月向 FBI 報案，至報導時未獲回覆。",
+    "人權觀察 Yalkun Uluyol 稱女性因性別而被特別鎖定；中國駐英大使館未即時回應。"
+   ],
+   "issues": [
+    "以 AI 生成之性化內容與人肉搜索騷擾海外女性運動者，是否及如何被地主國執法機關認定為跨國鎮壓。",
+    "對境內親友施壓作為跨國鎮壓手段的舉證困難。"
+   ],
+   "holding": "・Duan 指稱聲援張亞迪後遭 AI 性騷擾與謠言攻擊，責於「中國代理人」。\n・其稱中國境內友人遭警方短暫拘留問話。\n・人權觀察研究員認為符合跨國鎮壓模式；中方未回應。",
+   "significance": "反映數位跨國鎮壓結合生成式 AI 與性別化攻擊的趨勢；可觀察 FBI 是否回應，以及張亞迪案審理進度。",
+   "editorNote": "本網頁助理 註：本網頁助理未能開啟《獨立報》原文，僅讀取 Newswav 轉載版；原文發布日期與作者未能確認，日期以轉載日為準。所稱中國官方指使係當事人指控，報導未提出直接證據。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "美國",
+    "西藏",
+    "張亞迪",
+    "網路騷擾",
+    "人工智慧",
+    "家屬施壓",
+    "性別化攻擊"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "《獨立報》報導（Newswav 轉載）",
+     "url": "https://newswav.com/article/activist-launched-a-campaign-after-her-friend-was-jailed-in-china-then-the-A2612_GU946m",
+     "official": false
+    },
+    {
+     "label": "《獨立報》原始報導",
+     "url": "https://www.independent.co.uk/asia/china/zhang-yadi-arrest-china-activist-online-sexual-harassment-b3100453.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T23:13:28+08:00"
+  },
+  {
+   "id": "2026-12-14-tnr-taiwan-sppo-national-security-meeting",
+   "court": "CN",
+   "kind": "政府措施",
+   "caseId": "taiwan-tnr-response",
+   "jurisdiction": "台灣",
+   "outlet": "太報（Yahoo 新聞轉載）",
+   "outletCode": "",
+   "date": "2026-12-14",
+   "eventDate": "2026-12-14",
+   "importance": 1,
+   "author": "",
+   "title": "依太報報導，最高檢察署召開國安案件聯繫會議，稱 2026 年 1 至 11 月國安法、反滲透法新收 139 件 286 人，境外勢力利用在地協力者恐嚇台灣人民案件增加",
+   "shortTitle": "最高檢：國安滲透案今年新收 139 件",
+   "point": "已超過 2025 年全年 107 件，檢調軍警建立軍司法協調機制查在地協力者",
+   "titleOriginal": "跨國鎮壓恐嚇台人案件暴增　檢調軍警打破藩籬嚴查在地協力者",
+   "caseRef": "",
+   "tldr": "最高檢察署 12 月 14 日找來國安局、國防部、調查局等單位開會，說今年 1 到 11 月新收國安法與反滲透法案件 139 件、286 人，比去年全年 107 件還多，境外勢力越來越常找台灣本地人去恐嚇、騷擾甚至傷害台灣人。會中並建立軍方協助檢察官查案的窗口。",
+   "memo": "依太報 2026 年 12 月 14 日報導，最高檢察署代理檢察總長徐錫祥於同日主持偵辦國家安全案件業務聯繫會議，國安局、國防部政戰局與軍事安全總隊、憲兵指揮部、法務部調查局及各級檢察署與會；徐錫祥稱 2026 年 1 月至 11 月下旬依國家安全法及反滲透法新收 139 件、286 人，已逾 2025 年全年 107 件，並指境外勢力利用在地協力者對國人恐嚇、騷擾乃至傷害之情形增加；會中建立檢察官得經軍方聯繫窗口查詢涉案軍人資料、搜索羈押時請求國防部協助之軍司法協調機制。",
+   "context": "台灣近月發生多起被指受中國指使之跨境鎮壓案件（如黃逸豪遭撞案、徵信業者受託跟監八炯與閩南狼案），政府正研議增訂跨國鎮壓罪及相關修法。",
+   "facts": [
+    "會議於 2026 年 12 月 14 日在臺灣高等檢察署博愛講堂舉行，由代理檢察總長徐錫祥主持。",
+    "2026 年 1 月至 11 月下旬國安法、反滲透法新收 139 件、286 人；2025 年全年為 107 件。",
+    "徐錫祥稱境外敵對勢力日益利用在地協力者威脅、騷擾甚至傷害國人。",
+    "高檢署、橋頭地檢署、調查局及政戰局就案例、金流追查與機密資料處理報告。",
+    "與會機關同意建立軍司法協調模式：檢察官可經軍方聯繫窗口查詢涉案軍人紀錄，搜索、羈押時可請國防部協助。"
+   ],
+   "issues": [
+    "現行國安法與反滲透法是否足以處理以在地協力者實施之跨境恐嚇與暴力。",
+    "跨機關（含軍方）協調在偵辦國安案件之分工與界限。"
+   ],
+   "holding": "・最高檢公布國安法、反滲透法案件數大幅增加。\n・指境外勢力透過在地協力者恐嚇、騷擾、傷害國人。\n・建立軍司法協調機制，並將持續召開聯繫會議。",
+   "significance": "為檢察體系首度以統計說明國安滲透案件之增幅並將在地協力者列為偵辦重點；可觀察跨國鎮壓罪修法進度與後續起訴案件。",
+   "editorNote": "本網頁助理 註：報導僅稱「境外勢力」，未點名國家；本則依本網站分類列為涉中國。報導中 139 件為國安法與反滲透法全部新收案件，並非全屬跨國鎮壓。本則為前次執行時漏收之 12 月 14 日動態，於本次補收。",
+   "tags": [
+    "跨國鎮壓",
+    "中國",
+    "台灣",
+    "在地協力者",
+    "國家安全法",
+    "反滲透法",
+    "最高檢察署"
+   ],
+   "related": [
+    "2026-12-18-tnr-bajiong-surveillance-guilty-pleas"
+   ],
+   "sources": [
+    {
+     "label": "太報報導（Yahoo 新聞轉載）",
+     "url": "https://tw.news.yahoo.com/%E8%B7%A8%E5%9C%8B%E9%8E%AE%E5%A3%93%E6%81%90%E5%9A%87%E5%8F%B0%E4%BA%BA%E6%A1%88%E4%BB%B6%E6%9A%B4%E5%A2%9E-%E6%AA%A2%E8%AA%BF%E8%BB%8D%E8%AD%A6%E6%89%93%E7%A0%B4%E8%97%A9%E7%B1%AC%E5%9A%B4%E6%9F%A5%E5%9C%A8%E5%9C%B0%E5%8D%94%E5%8A%9B%E8%80%85-000528541.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-26T23:13:28+08:00"
   }
  ],
  "agenda": [
@@ -15698,7 +15931,7 @@
    "nameOriginal": "Taiwan's response to China-linked transnational repression",
    "caseRef": "",
    "summary": "台灣政府對受中國指使的跟監、恐嚇與暴力事件的偵辦、警示與修法動向。",
-   "status": "《反滲透法》修正草案（增訂跨國鎮壓罪）已送行政院審查、委員版已付委；民團 12 月 2 日籲儘速送院，檢察官林達 12 月 6 日主張增訂獨立跨國迫害罪並明定域外管轄；經濟部長稱年底前提出徵信業管理修法草案。政院原則認同外國代理人登記制，陸委會主委邱垂正 12 月 6 日稱不能使中共代理人合法化，12 月 8 日再稱登記制時機尚不成熟，並主張提高《反滲透法》對雇用在地協力者跨境攻擊之刑責。陸委會 12 月 7 日稱已完成含 10 項保護措施的「跨境鎮壓因應方案」，將擇期公布諮詢專線。"
+   "status": "《反滲透法》修正草案（增訂跨國鎮壓罪）已送行政院審查、委員版已付委；民團 12 月 2 日籲儘速送院，檢察官林達 12 月 6 日主張增訂獨立跨國迫害罪並明定域外管轄；經濟部長稱年底前提出徵信業管理修法草案。政院原則認同外國代理人登記制，陸委會主委邱垂正 12 月 6 日稱不能使中共代理人合法化，12 月 8 日再稱登記制時機尚不成熟，並主張提高《反滲透法》對雇用在地協力者跨境攻擊之刑責。陸委會 12 月 7 日稱已完成含 10 項保護措施的「跨境鎮壓因應方案」，將擇期公布諮詢專線。最高檢 12 月 14 日稱今年 1 至 11 月國安法、反滲透法新收 139 件，已建立軍司法協調機制追查在地協力者。"
   },
   {
    "id": "viet-tan-cambodia-abduction",
@@ -16061,7 +16294,7 @@
    "nameOriginal": "Attacks on Tibetan and Uyghur protesters during the G20 Summit in Miami",
    "caseRef": "",
    "summary": "2026 年 12 月 13 日至 16 日習近平赴美國邁阿密出席 G20 峰會期間，西藏與維吾爾抗議者指稱遭親中共人士騷擾與毆打。",
-   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；The Bureau 12 月 18 日稱比對照片後發現一人與紐約福建僑團有關，未經官方證實；迄未見有人被捕的報導；自由亞洲電台 12 月 21 日報導中國民主黨成員指稱，抗議參與者在中國的親屬遭警方聯繫，未經證實。"
+   "status": "邁阿密戴德郡稅務官與中國人權（HRIC）12 月 17 日要求調查攻擊是否受中國官方協調；The Bureau 12 月 18 日稱比對照片後發現一人與紐約福建僑團有關，未經官方證實；迄未見有人被捕的報導；自由亞洲電台 12 月 21 日報導中國民主黨成員指稱，抗議參與者在中國的親屬遭警方聯繫，未經證實。藏人行政中央駐北美代表 12 月 26 日呼籲協調回應、辨識涉案者並研究法律途徑，西藏自由學生運動稱已報案兩次。"
   },
   {
    "id": "council-of-europe-tnr-convention",
