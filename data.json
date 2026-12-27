@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-27T22:58:48+08:00",
-  "lastRunLocal": "2026-12-27 22:58",
+  "lastRun": "2026-12-28T06:56:51+08:00",
+  "lastRunLocal": "2026-12-28 06:56",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 2 則：EJIL 評論 2（補收 12 月 19、23 日貼文）；多數法院官網仍無法讀取，以新聞搜尋補充檢查，未發現新的法院動態"
+  "lastRunNote": "本次未發現新動態（各法院官網與部落格本次無法直接讀取，以新聞搜尋檢查；EJIL:Talk! 僅有年終問候與雙週回顧）"
  },
  "items": [
   {
@@ -16794,16 +16794,6 @@
    "url": "https://www.manilatimes.net/2026/11/02/news/icc-urges-prosecution-to-limit-nearly-20000-evidence-items-in-duterte-case/2459439",
    "relatedId": "2026-11-02-icc-duterte-fifth-status-conference",
    "caseId": "icc-duterte"
-  },
-  {
-   "id": "2026-10-28-other-ep-juri-icc-visit",
-   "date": "2026-10-28",
-   "court": "OTHER",
-   "title": "歐洲議會法律事務委員會代表團訪問國際刑事法院",
-   "note": "海牙，一日訪問；由委員會主席 Ilhan Kyuchyuk 率團，討論美國制裁對法院的威脅",
-   "url": "https://news.europawire.eu/european-parliament-legal-affairs-delegation-to-visit-icc-and-justice-institutions-in-the-hague-on-28-october/eu-press-release/2026/10/26/15/52/04/184404/",
-   "relatedId": "2026-10-26-other-icc-us-tech-license",
-   "caseId": "us-sanctions-icc"
   },
   {
    "id": "2026-11-30-icc-asp25",
