@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-27T07:28:30+08:00",
-  "lastRunLocal": "2026-12-27 07:28",
+  "lastRun": "2026-12-27T23:25:07+08:00",
+  "lastRunLocal": "2026-12-27 23:25",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（政策動態 1、監理指引 1）、印尼 1（法規發布 1）"
+  "lastRunNote": "新增 3 則：亞太與其他 3（立法動態 2、政策動態 1）"
  },
  "items": [
   {
@@ -1414,7 +1414,8 @@
    ],
    "related": [
     "2026-12-01-fin-russia-putin-crypto-tax-rules",
-    "2026-12-01-fin-russia-exchanges-start-crypto-trading"
+    "2026-12-01-fin-russia-exchanges-start-crypto-trading",
+    "2026-12-25-fin-russia-federation-council-usdt-vat"
    ],
    "sources": [
     {
@@ -23822,7 +23823,8 @@
     "泰國"
    ],
    "related": [
-    "2026-11-12-fin-thai-sec-stablecoin-transaction-draft"
+    "2026-11-12-fin-thai-sec-stablecoin-transaction-draft",
+    "2026-12-26-fin-thai-sec-stablecoin-same-name-rule-review"
    ],
    "sources": [
     {
@@ -25837,6 +25839,191 @@
     }
    ],
    "addedAt": "2026-12-27T07:28:30+08:00"
+  },
+  {
+   "id": "2026-12-25-fin-russia-federation-council-usdt-vat",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "ru-crypto-market-regime",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Interfax",
+   "outletCode": "INTERFAX",
+   "date": "2026-12-25",
+   "eventDate": "2026-12-25",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯聯邦委員會通過加密資產課稅法，溯及自 9 月 1 日起免除 USDT 等外國數位工具交易之增值稅，送請總統簽署",
+   "shortTitle": "俄上院通過 USDT 交易免增值稅",
+   "point": "12 月 25 日通過，溯及 9 月 1 日；待總統簽署，公布日生效",
+   "titleOriginal": "Law exempting USDT transactions from VAT with retroactive effect from Sept 1 approved by Russia's Federation Council",
+   "caseRef": "依 Vedomosti 為第 1222105-8 號法案",
+   "tldr": "俄羅斯國會上院 12 月 25 日通過下院 12 月 17 日通過的稅法修正：在交易所買賣 USDT 等外國數位工具不必再繳 22% 增值稅，而且回溯到 9 月 1 日。現在只差總統簽署。同一天上院也通過了處罰非法挖礦的刑事規定。",
+   "memo": "依 Interfax 及 Vedomosti 2026 年 12 月 25 日報導，俄羅斯聯邦委員會於同日通過數位貨幣及數位權利課稅之稅法修正案，免除經交易所揭露僅表彰金錢請求權之非交割型外國數位工具（如 USDT）銷售之增值稅，並溯及適用於 2026 年 9 月 1 日以後發生之法律關係。依 TechFlow 轉述報導，自 2027 年 1 月 1 日起免稅範圍並擴及數位存管機構及數位貨幣兌換業者之服務，且由經紀商、數位存管機構等負扣繳義務。該法尚待總統簽署，原則上自正式公布日起生效。",
+   "context": "國家杜馬已於 2026 年 12 月 17 日二讀及三讀通過本法（見相關條目）。俄羅斯《數位貨幣與數位權利法》修正自 2026 年 9 月 1 日施行，央行 9 月 11 日指令將 USDT 列為得於交易所交易之外國數位工具；交易所 12 月 1 日開辦交易後，依 Interfax 報導，國家清算中心就 USDT 交易加計 22% 增值稅。\n普丁於 2026 年 12 月 1 日要求政府與國會完成加密資產課稅及市場參與者責任之立法。",
+   "facts": [
+    "聯邦委員會於 2026 年 12 月 25 日通過本法。",
+    "依 Vedomosti 報導，政府於 2026 年 4 月 30 日提出法案，國家杜馬 6 月 9 日一讀、12 月 17 日二讀及三讀通過。",
+    "免稅溯及 2026 年 9 月 1 日以後之法律關係，自正式公布日起生效（另定生效日之條文除外）。",
+    "依 Interfax 報導，一讀版本使用「非交割型外國數位權利」用語，致 USDT 未明確涵蓋，最終版本改為「非交割型外國數位工具」。",
+    "依 TechFlow 轉述 Sputnik 報導，自 2027 年 1 月 1 日起，數位存管機構及數位貨幣兌換業者之服務亦免增值稅，並明定個人所得稅稅基計算及扣繳義務人。",
+    "依 Vedomosti 報導，聯邦委員會同日另通過非法挖礦刑責法案，最重可處 5 年有期徒刑或 150 萬盧布罰金。"
+   ],
+   "issues": [
+    "溯及免稅期間已由清算機構收取之增值稅如何退還？",
+    "以交易所揭露「僅表彰金錢請求權」為免稅要件，是否影響其他穩定幣上市？"
+   ],
+   "holding": "・增值稅：經交易所揭露僅表彰金錢請求權之非交割型外國數位工具銷售免稅，溯及 2026 年 9 月 1 日。\n・服務免稅（依 TechFlow）：2027 年 1 月 1 日起擴及數位存管機構及數位貨幣兌換業者之服務。\n・所得稅（依 TechFlow）：明定數位貨幣交易及外國數位工具價款之個人所得稅稅基，並由經紀商、受託人、數位存管機構及兌換業者擔任扣繳義務人。\n・另案（依 Vedomosti）：非法挖礦增訂刑事責任。",
+   "significance": "國會兩院均已通過，俄羅斯受監理交易所之 USDT 交易稅務障礙即將排除。後續應留意總統簽署及正式公布日期，以及溯及期間稅款處理方式。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理，未能核對國會官方文本；2027 年 1 月 1 日起之服務免稅及扣繳規定僅見於 TechFlow 轉述 Sputnik 之報導。",
+   "tags": [
+    "穩定幣",
+    "稅制",
+    "加密資產",
+    "USDT",
+    "挖礦",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-12-17-fin-russia-duma-usdt-vat-exemption"
+   ],
+   "sources": [
+    {
+     "label": "Interfax 報導",
+     "url": "https://interfax.com/newsroom/top-stories/120477/",
+     "official": false
+    },
+    {
+     "label": "Vedomosti 報導（俄文）",
+     "url": "https://www.vedomosti.ru/investments/news/2026/12/25/1424012-sovet-federatsii-odobril-zakon",
+     "official": false
+    },
+    {
+     "label": "TechFlow 報導",
+     "url": "https://techflowpost.com/en-US/newsletter/151205/russia-federation-council-approves-stablecoin-vat-exemption",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T23:25:07+08:00"
+  },
+  {
+   "id": "2026-12-26-fin-colombia-law-2646-crypto-tax-normalisation",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "哥倫比亞",
+   "outlet": "Infobae",
+   "outletCode": "INFOBAE",
+   "date": "2026-12-26",
+   "eventDate": "2026-12-24",
+   "importance": 1,
+   "author": "",
+   "title": "哥倫比亞總統簽署《經濟紓困法》（第 2646 號法律），未申報之加密資產得以市值 5% 一次性稅額補申報",
+   "shortTitle": "哥倫比亞立法以 5% 稅額補報加密資產",
+   "point": "12 月 24 日簽署；以 2027 年 1 月 1 日持有為準，6 月 30 日前向 DIAN 申報",
+   "titleOriginal": "Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas?",
+   "caseRef": "Ley 2646 de 2026",
+   "tldr": "哥倫比亞 12 月 24 日公布新稅法。過去該申報卻沒申報的加密貨幣、穩定幣、NFT 和 DeFi 部位，可以在 2027 年 6 月 30 日前主動向稅務機關申報，只繳市值 5% 的稅（一般漏報資產是 15%）。法律也明文禁止稅務機關要求交出私鑰或助記詞。",
+   "memo": "依 Infobae 2026 年 12 月 25 日及 CriptoNoticias 2026 年 12 月 26 日報導，哥倫比亞總統於 2026 年 12 月 24 日簽署國會 12 月 21 日通過之第 2646 號法律（《經濟紓困法》），設一次性稅務正常化機制，所得稅納稅義務人得就應申報而未申報之加密資產、穩定幣、具經濟價值之 NFT 及去中心化協議部位，以 2027 年 1 月 1 日持有之市值 5% 繳納單一稅額，並於 2027 年 6 月 30 日前向國家稅務及海關總署（DIAN）申報；一般漏報資產則適用 15%。依報導，該機制不及於過去未申報之交易利得，稅務機關不得要求提供私鑰或回復短語。",
+   "context": "哥倫比亞財政部於 2026 年 10 月 29 日向眾議院提出《經濟紓困法》草案（第 477 號法案），以穩定公共財政；DIAN 已於 2026 年 1 月以第 000240 號決議落實 OECD 加密資產申報框架（CARF），由交易所等中介機構申報客戶資料。\n本機制針對自託管錢包及 DeFi 部位等中介機構資料難以連結至納稅人之資產。",
+   "facts": [
+    "依 Infobae 報導，國會兩院於 2026 年 12 月 21 日通過，總統於 12 月 24 日簽署，全法 166 條。",
+    "稅率為申報資產市值之 5%，非就利得課稅；一般漏報資產正常化稅率為 15%。",
+    "依 CriptoNoticias 及 Criptoinforme 報導，以 2027 年 1 月 1 日仍持有之資產為準，價格下跌時得以較低價值申報。",
+    "申報及繳納期限為 2027 年 6 月 30 日。",
+    "涵蓋加密貨幣、穩定幣、具經濟價值之 NFT 及去中心化協議部位；過去未申報之利得、收益不因繳納 5% 而免責。",
+    "依 CriptoNoticias 報導，納稅人須申報資產數量、價值、所在平台、帳戶及錢包，DIAN 不得要求私鑰或回復短語；申報表格尚未公布。"
+   ],
+   "issues": [
+    "以市值而非利得課稅之正常化機制，對已實現利得之漏稅責任如何區隔？",
+    "DIAN 如何核實自託管錢包及 DeFi 部位之申報真實性？"
+   ],
+   "holding": "・一次性正常化：未申報加密資產得以市值 5% 繳納單一稅額補申報。\n・基準日與期限：以 2027 年 1 月 1 日持有者為準，2027 年 6 月 30 日前申報及繳納。\n・範圍：加密貨幣、穩定幣、NFT 及 DeFi 部位；不含過去未申報之利得及收益。\n・保障：稅務機關不得要求私鑰或回復短語（依報導）。\n・效果：申報價值自 2027 課稅年度起作為新稅基成本（依 CriptoNoticias）。",
+   "significance": "本法係在 CARF 資訊交換上路之際，提供加密資產持有人以低稅率自行揭露之管道。後續應留意 DIAN 公布申報表格及技術規格。",
+   "editorNote": "本網頁助理 註：本則依媒體報導整理，未能開啟官方法律全文；創設 5% 機制之條次各報導說法不一（CriptoNoticias 及 Criptoinforme 提及第 92 條），故未列出。",
+   "tags": [
+    "加密資產",
+    "稅制",
+    "穩定幣",
+    "DeFi",
+    "CARF",
+    "哥倫比亞"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Infobae 報導（西班牙文）",
+     "url": "https://www.infobae.com/colombia/2026/12/25/el-calendario-de-la-ley-de-rescate-fiscal-sancionada-por-el-presidente-abelardo-de-la-espriella-asi-quedaron-las-fechas-de-los-cambios-tributarios/",
+     "official": false
+    },
+    {
+     "label": "CriptoNoticias 報導（西班牙文）",
+     "url": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
+     "official": false
+    },
+    {
+     "label": "Criptoinforme 報導（西班牙文）",
+     "url": "https://criptoinforme.com/legal/ley-2646-rescate-economico-firmada-5-cripto-colombia/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T23:25:07+08:00"
+  },
+  {
+   "id": "2026-12-26-fin-thai-sec-stablecoin-same-name-rule-review",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "泰國",
+   "outlet": "PANews",
+   "outletCode": "PANEWS",
+   "date": "2026-12-26",
+   "eventDate": "2026-12-24",
+   "importance": 1,
+   "author": "",
+   "title": "泰國眾議院財政委員會邀集央行、證交會與 Tether、Circle 會商穩定幣規則，依報導證交會表示同名錢包轉帳限制可放寬",
+   "shortTitle": "泰國證交會擬放寬穩定幣同名錢包限制",
+   "point": "12 月 24 日國會會商；依議員說法正式規則預計 2027 年元旦後公布",
+   "titleOriginal": "Tether and Circle Discuss Stablecoin Regulation With Thailand's Central Bank and SEC",
+   "caseRef": "Or Nor Dor 82/2569",
+   "tldr": "泰國證交會 11 月提出的穩定幣規則草案，只准在同一人名下的錢包之間轉帳，而且有每日 500 萬泰銖上限。報導說，國會財政委員會 12 月 24 日找來央行、證交會和 Tether、Circle 開會，證交會表示同名錢包的限制可以放寬，正式規則可能在 2027 年元旦後公布。",
+   "memo": "依 PANews 2026 年 12 月 26 日轉述 Siam Blockchain 報導，泰國眾議院財政委員會於 2026 年 12 月 24 日邀集泰國銀行、證券交易委員會及 Tether、Circle 等業者，就美元穩定幣監理框架會商；民主黨副黨魁 Korn Chatikavanij 表示，證交會已表明穩定幣僅得於同名錢包間轉帳之草案限制可予放寬，並預期證交會將於 2027 年元旦後公布正式規則。每日轉帳上限等其他條文是否修正，報導未見確認。",
+   "context": "泰國證交會於 2026 年 11 月 12 日提出穩定幣交易監理公告草案（公聽案號 Or Nor Dor 82/2569），內容包括每人每日於每一業者轉入、轉出各 500 萬泰銖之上限及禁止第三人錢包轉帳，意見徵詢至 11 月 26 日；12 月 14 日主管機關與業者會商後仍未定案（見相關條目）。",
+   "facts": [
+    "依 PANews 及 Hokanews 報導，會議於 2026 年 12 月 24 日由眾議院財政委員會主持，泰國銀行、證交會、Tether、Circle 及業者代表出席。",
+    "依 Korn Chatikavanij 說法，證交會表示同名錢包轉帳限制可予放寬。",
+    "Korn 指出監理權限分散於數個機關，影響打擊犯罪效率。",
+    "依同說法，正式規則預計於 2027 年元旦後公布；依 Hokanews 報導，最終條文及每日上限仍未確定。"
+   ],
+   "issues": [
+    "放寬同名錢包限制後，如何兼顧洗錢防制與跨境資金管理？",
+    "美元穩定幣用於商家支付之空間是否擴大？"
+   ],
+   "holding": "・同名錢包規則：草案原限穩定幣僅得於同一人名下之驗證錢包間移轉，依報導證交會表示可放寬。\n・每日上限：外幣穩定幣每日 500 萬泰銖進出上限之去留未見說明。\n・時程：依議員說法，正式規則預計 2027 年元旦後公布。",
+   "significance": "同名錢包限制係阻礙 USDT、USDC 用於商家支付及第三人轉帳之主要條文，放寬與否將決定泰國穩定幣規則之開放程度。後續應留意證交會公布之正式公告內容。",
+   "editorNote": "本網頁助理 註：本則依媒體轉述國會議員說法整理，證交會未見正式聲明，Siam Blockchain 原始報導未能開啟。",
+   "tags": [
+    "穩定幣",
+    "支付服務",
+    "洗錢防制",
+    "泰國證交會",
+    "泰國"
+   ],
+   "related": [
+    "2026-12-16-fin-thai-stablecoin-cap-pending"
+   ],
+   "sources": [
+    {
+     "label": "PANews 報導",
+     "url": "https://panews.io/articles/01a2b068-ec47-761d-9138-e2ac497076ec",
+     "official": false
+    },
+    {
+     "label": "Hokanews 報導",
+     "url": "https://www.hokanews.com/2026/12/thailand-may-ease-stablecoin-wallet.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T23:25:07+08:00"
   }
  ],
  "agenda": [
@@ -27159,6 +27346,26 @@
    "url": "https://ojk.go.id/id/regulasi/Pages/POJK-24-Tahun-2026-Integritas-Pelaporan-Keuangan-Penyelenggara-IAKD.aspx",
    "relatedId": "2026-12-21-fin-indonesia-ojk-pojk-24-2026-reporting",
    "caseId": ""
+  },
+  {
+   "id": "tbd-other-thai-sec-stablecoin-final-rules",
+   "date": "",
+   "court": "OTHER",
+   "title": "泰國證交會公布穩定幣交易監理正式公告",
+   "note": "依國會議員說法預計 2027 年元旦後，日期未定",
+   "url": "",
+   "relatedId": "2026-12-26-fin-thai-sec-stablecoin-same-name-rule-review",
+   "caseId": ""
+  },
+  {
+   "id": "2027-06-30-other-colombia-crypto-normalisation-deadline",
+   "date": "2027-06-30",
+   "court": "OTHER",
+   "title": "哥倫比亞未申報加密資產 5% 正常化申報及繳納期限",
+   "note": "向 DIAN 申報；依媒體報導，申報表格尚未公布",
+   "url": "",
+   "relatedId": "2026-12-26-fin-colombia-law-2646-crypto-tax-normalisation",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -27435,7 +27642,7 @@
    "nameOriginal": "Russia crypto-asset trading and tax regime",
    "caseRef": "",
    "summary": "俄羅斯於 2026 年開放受監理之加密資產交易，並由央行及國會陸續訂定投資人限制、交易所規則與課稅規定。",
-   "status": "交易所已於 2026 年 12 月 1 日開辦交易；國家杜馬 12 月 17 日依報導三讀通過 USDT 等交易免增值稅，待聯邦委員會通過及總統簽署。數位存管機構最低資本規則依報導自 12 月 12 日起適用，作業規章（第 892-P 號）依報導 12 月 25 日生效。"
+   "status": "交易所已於 2026 年 12 月 1 日開辦交易；USDT 等交易免增值稅之稅法修正經國家杜馬 12 月 17 日通過、聯邦委員會 12 月 25 日通過，待總統簽署。數位存管機構作業規章（第 892-P 號）依報導 12 月 25 日生效。"
   },
   {
    "id": "vn-crypto-asset-pilot",
