@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-27T23:25:07+08:00",
-  "lastRunLocal": "2026-12-27 23:25",
+  "lastRun": "2026-12-28T07:29:15+08:00",
+  "lastRunLocal": "2026-12-28 07:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：亞太與其他 3（立法動態 2、政策動態 1）"
+  "lastRunNote": "新增 1 則：亞太與其他 1（立法動態 1）"
  },
  "items": [
   {
@@ -25884,7 +25884,8 @@
     "俄羅斯"
    ],
    "related": [
-    "2026-12-17-fin-russia-duma-usdt-vat-exemption"
+    "2026-12-17-fin-russia-duma-usdt-vat-exemption",
+    "2026-12-25-fin-russia-illegal-mining-criminal-liability"
    ],
    "sources": [
     {
@@ -26024,29 +26025,74 @@
     }
    ],
    "addedAt": "2026-12-27T23:25:07+08:00"
+  },
+  {
+   "id": "2026-12-25-fin-russia-illegal-mining-criminal-liability",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "俄羅斯",
+   "outlet": "塔斯社（TASS）",
+   "outletCode": "TASS",
+   "date": "2026-12-25",
+   "eventDate": "2026-12-25",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯聯邦委員會通過刑法增訂第 171.6 條，未登記從事加密資產挖礦或提供挖礦基礎設施致生重大損害或獲取鉅額所得者，最重處 5 年有期徒刑，送請總統簽署",
+   "shortTitle": "俄上院通過非法挖礦刑責",
+   "point": "12 月 25 日通過刑法第 171.6 條，加重情形最重 5 年徒刑；待總統簽署",
+   "titleOriginal": "Federation Council approves law on fines and penalties for illegal crypto mining",
+   "caseRef": "俄羅斯刑法第 171.6 條（依 CryptoBriefing 報導）",
+   "tldr": "俄羅斯國會上院 12 月 25 日通過法律，沒有登記就挖礦、或替他人提供挖礦設備與場地，只要造成損害或賺得超過 350 萬盧布，就要負刑事責任；集團犯罪或金額特別大，最重可關 5 年。法律還要總統簽署才會公布施行。",
+   "memo": "依塔斯社及 CryptoBriefing 2026 年 12 月 25 日報導，俄羅斯聯邦委員會於同日通過國家杜馬 12 月 22 日三讀之刑法修正案，增訂第 171.6 條，就未列入登記名冊而從事數位貨幣挖礦或提供挖礦基礎設施服務，致生逾 350 萬盧布之損害或所得者，處最高 150 萬盧布罰金、480 小時以下社會勞動或 2 年以下強制勞動；組織犯罪或損害、所得逾 1,300 萬盧布者，最重處 5 年有期徒刑並得併科罰金。初犯且賠償損害者得免除刑責。依報導，該法尚待總統簽署，並於正式公布後 10 日生效。",
+   "context": "俄羅斯於 2024 年 11 月使加密資產挖礦合法化，並以登記制管理挖礦業者及挖礦基礎設施營運者；依報導，截至 2026 年 12 月約有 1,500 個登記主體。政府於 2026 年 3 月 31 日提出本刑法修正案，國家杜馬 5 月 27 日一讀、12 月 22 日二讀及三讀通過。\n另依政府第 936 號決議，莫斯科及其周邊地區與庫斯克州部分地區至 2032 年 12 月 31 日禁止挖礦及礦池營運。同日聯邦委員會亦通過 USDT 交易免增值稅之稅法修正（見相關條目）。",
+   "facts": [
+    "國家杜馬於 2026 年 12 月 22 日二讀及三讀通過，聯邦委員會於 12 月 25 日全會通過。",
+    "構成要件：未列入相關登記名冊而從事挖礦或提供挖礦基礎設施服務，致生重大損害或獲取鉅額所得（逾 350 萬盧布）。",
+    "基本刑：罰金最高 150 萬盧布或相當於 2 年所得、480 小時以下社會勞動或 2 年以下強制勞動。",
+    "加重刑（組織犯罪或特別重大，逾 1,300 萬盧布）：罰金最高 250 萬盧布或相當於 3 年所得、5 年以下強制勞動或 5 年以下有期徒刑，徒刑得併科 40 萬盧布以下罰金。",
+    "初犯非加重情形且賠償損害者，得免除刑事責任。",
+    "依 CryptoBriefing 報導，該法經總統簽署後於正式公布 10 日後生效。"
+   ],
+   "issues": [
+    "以「登記名冊」作為刑事責任界線，是否將行政登記義務過度刑罰化？",
+    "「特別重大」門檻各報導記載為 1,300 萬或 1,350 萬盧布，以正式公布文本為準。"
+   ],
+   "holding": "・增訂刑法第 171.6 條，處罰未登記之挖礦及挖礦基礎設施服務。\n・門檻：損害或所得逾 350 萬盧布始成罪；逾 1,300 萬盧布或組織犯罪為加重。\n・刑度：基本刑以罰金、社會勞動或強制勞動為主；加重刑最重 5 年有期徒刑並得併科罰金，報導並提及沒收財產。\n・賠償損害之初犯得免除刑責；由內務機關負責偵查。",
+   "significance": "俄羅斯在建立交易所加密資產交易與課稅制度的同時，以刑罰強化挖礦登記制。後續應留意總統簽署與正式公布日期（生效日將由此起算），以及執法機關對地下礦場的查緝情形。",
+   "editorNote": "本網頁助理 註：本則依塔斯社、CryptoBriefing 及 BitcoinWorld 報導整理，未能取得國會官方文本；法條編號第 171.6 條見於 CryptoBriefing 與 BitcoinWorld，塔斯社未載明；「特別重大」門檻各報導記載不一（1,300 萬或 1,350 萬盧布）；生效日「公布後 10 日」僅見於 CryptoBriefing。",
+   "tags": [
+    "挖礦",
+    "加密資產",
+    "刑事責任",
+    "國家杜馬",
+    "聯邦委員會",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-12-25-fin-russia-federation-council-usdt-vat"
+   ],
+   "sources": [
+    {
+     "label": "塔斯社報導",
+     "url": "https://tass.com/economy/2241263/amp",
+     "official": false
+    },
+    {
+     "label": "CryptoBriefing 報導",
+     "url": "https://cryptobriefing.com/russia-prison-terms-unregistered-bitcoin-miners/",
+     "official": false
+    },
+    {
+     "label": "BitcoinWorld 報導（國家杜馬三讀）",
+     "url": "https://bitcoinworld.co.in/russias-duma-backs-up-to-5-years-prison-for-illegal-crypto-mining/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-28T07:29:15+08:00"
   }
  ],
  "agenda": [
-  {
-   "id": "2026-10-28-esma-tokenisation-workshop",
-   "date": "2026-10-28",
-   "court": "ESMA",
-   "title": "ESMA 代幣化研討會：從實驗走向規模化",
-   "note": "主題為建構歐洲代幣化資本市場。",
-   "url": "https://www.esma.europa.eu/press-news/hearings/tokenisation-workshop-experimentation-scale-building-tokenised-capital-markets",
-   "relatedId": "",
-   "caseId": ""
-  },
-  {
-   "id": "2026-10-28-fatf-plenary",
-   "date": "2026-10-28",
-   "court": "FATF",
-   "title": "FATF 全體會議（巴黎，10 月 28 日至 30 日）",
-   "note": "英國擔任主席後的首次全會；會後公布成果。",
-   "url": "",
-   "relatedId": "",
-   "caseId": ""
-  },
   {
    "id": "2026-11-06-other-brazil-vasp-counterparty-restriction",
    "date": "2026-11-06",
@@ -27365,6 +27411,16 @@
    "note": "向 DIAN 申報；依媒體報導，申報表格尚未公布",
    "url": "",
    "relatedId": "2026-12-26-fin-colombia-law-2646-crypto-tax-normalisation",
+   "caseId": ""
+  },
+  {
+   "id": "tbd-other-russia-mining-criminal-law-signing",
+   "date": "",
+   "court": "OTHER",
+   "title": "俄羅斯非法挖礦刑責（刑法第 171.6 條）總統簽署及公布",
+   "note": "依報導公布後 10 日生效；日期未定",
+   "url": "",
+   "relatedId": "2026-12-25-fin-russia-illegal-mining-criminal-liability",
    "caseId": ""
   }
  ],
