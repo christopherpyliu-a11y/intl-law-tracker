@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-27T06:56:39+08:00",
-  "lastRunLocal": "2026-12-27 06:56",
+  "lastRun": "2026-12-27T22:58:48+08:00",
+  "lastRunLocal": "2026-12-27 22:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態；多數法院官網及 EJIL:Talk!、Opinio Juris 本次仍無法讀取，以新聞搜尋補充檢查"
+  "lastRunNote": "新增 2 則：EJIL 評論 2（補收 12 月 19、23 日貼文）；多數法院官網仍無法讀取，以新聞搜尋補充檢查，未發現新的法院動態"
  },
  "items": [
   {
@@ -1524,7 +1524,9 @@
     "烏克蘭特別法庭",
     "武力使用"
    ],
-   "related": [],
+   "related": [
+    "2026-12-23-ejil-strasbourg-aggression-tribunal"
+   ],
    "sources": [
     {
      "label": "EJIL:Talk! 原文",
@@ -2062,7 +2064,9 @@
     "習慣國際法",
     "AI"
    ],
-   "related": [],
+   "related": [
+    "2026-12-19-ejil-uk-cyber-sovereignty-russia"
+   ],
    "sources": [
     {
      "label": "EJIL:Talk! 原文",
@@ -14771,7 +14775,8 @@
     }
    ],
    "related": [
-    "2026-12-15-oj-propaganda-for-war"
+    "2026-12-15-oj-propaganda-for-war",
+    "2026-12-23-ejil-strasbourg-aggression-tribunal"
    ],
    "addedAt": "2026-12-17T07:00:37+08:00"
   },
@@ -16568,6 +16573,157 @@
    "related": [
     "2026-12-22-icc-abn-amro-registrar-euro-funding",
     "2026-12-24-icc-central-bank-eurosystem"
+   ]
+  },
+  {
+   "id": "2026-12-19-ejil-uk-cyber-sovereignty-russia",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-19",
+   "eventDate": "",
+   "importance": 2,
+   "title": "作者主張英國遭俄羅斯網路攻擊後，應放棄「主權不是網路行動獨立規則」的立場，承認侵犯主權本身即構成國際不法行為",
+   "shortTitle": "英國應承認網路主權是獨立規則",
+   "point": "作者認為否認主權規則使英國無法以反制措施回應未達干涉門檻的俄方網路攻擊",
+   "titleOriginal": "In Response to Russian Cyber Attacks, the UK Needs to Revisit its Position on Sovereignty in Cyberspace",
+   "caseRef": "",
+   "tldr": "英國政府 12 月 14 日指俄羅斯聯邦安全局「幾乎可以確定」在 6 月對英國能源業目標發動網路攻擊，並制裁相關單位。兩位作者指出，英國長期主張「主權」不是可單獨被違反的規則，結果這類規模有限、未達武力或干涉門檻的攻擊在英國眼中不算違法，英國也就不能採取反制措施；他們呼籲英國改變立場。",
+   "memo": "Michael Schmitt 與 Marko Milanovic（雷丁大學）於 EJIL:Talk! 撰文主張，英國政府於 2026 年 12 月 14 日將同年 6 月針對英國能源部門之網路攻擊歸屬於俄羅斯聯邦安全局並予制裁後，應修正其自 2018 年以來否認主權為網路行動獨立初級規則之立場：該次攻擊依多數國家所採之領土完整標準已構成侵犯主權，惟單一且影響有限之行動難以滿足不干涉原則之脅迫要件；英國若堅持現行立場，即無國際不法行為可資援引，僅能採取反報或主張危急情況，而喪失採取反制措施之法律依據，與其自身利益相悖。",
+   "context": "網路行動是否違反國際法，常取決於「主權」本身是否為可被違反的初級規則：多數敵對網路行動未達武力使用或禁止干涉的門檻。英國自 2018 年總檢察長演說起即主張，主權是國際秩序的基本原則，但並非網路行動中可單獨違反的規則，其後在 2020 年北約網路空間作戰準則的保留、2021 年向聯合國政府專家小組提出的聲明及 2022 年演說中重申。\n《塔林手冊 2.0》規則 4 則以侵害領土完整（依損害程度）或干擾、篡奪國家固有政府職能為侵犯主權的兩種態樣；各國對損害門檻寬嚴不一。",
+   "facts": [
+    "英國政府於 2026 年 12 月 14 日宣布，俄羅斯聯邦安全局「幾乎可以確定」於同年 6 月對英國能源部門目標發動攻擊性網路行動；據報執行單位為 FSB 第 16 中心，同一單位亦被指於 2025 年 12 月攻擊波蘭能源設施。",
+    "據英國政府說明，該次攻擊影響有限，未造成停電風險。",
+    "英國依《2020 年網路（制裁）（脫歐）條例》制裁 FSB 第 16 中心。",
+    "作者指出，在已表態的國家中只有英國否認主權為獨立規則；加拿大、紐西蘭承認該規則，澳洲與美國未明確表態。"
+   ],
+   "issues": [
+    "主權是否為網路行動中可單獨違反的國際法初級規則",
+    "侵犯領土完整的損害門檻：非洲聯盟、法國的寬鬆標準與加拿大、捷克、紐西蘭的「重大損害」標準",
+    "不干涉原則的脅迫要件能否涵蓋單一、影響有限的網路行動，以及能否累計多次行動判斷",
+    "國家責任條款下反制措施須以先行國際不法行為為前提；反報與危急情況的替代功能"
+   ],
+   "holding": "・網路行動多數未達武力使用或禁止干涉門檻，其合法性因此取決於是否侵犯目標國主權。\n・英國否認主權為獨立規則的立場，在已表態國家中屬孤例。\n・依《塔林手冊 2.0》，發電並非國家固有政府職能，故「干擾政府職能」態樣難以適用；但領土完整態樣可適用，6 月攻擊依多數國家標準已構成侵犯主權，依較嚴格標準亦至少可以爭論；惟英國公開的事實有限，難以精確判斷。\n・改走不干涉原則路線並不可行：單一且影響有限的行動難以構成脅迫，累計多次行動的主張尚未獲國家實踐支持。\n・不承認主權規則，英國只剩反報（如本次制裁）與危急情況可用；反制措施須以國際不法行為為前提，英國因此失去夥伴國可用的反制選項，以及「反擊駭入」的法律依據。\n・此立場違反英國自身利益，因為俄羅斯較常是違法的一方；英國可自行選擇符合其利益的損害門檻，真正待解的問題是門檻設在哪裡。\n・作者呼籲英國新政府接受主權為初級規則，並以波蘭的聲明及法國將網路攻擊歸屬伊朗為例。",
+   "significance": "作者結論是英國現行立場難以維持且自我設限，應藉本次歸屬與制裁的時機修正；爭點將轉向侵犯主權的損害門檻。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：文末讀者 Ori Pomson 留言質疑作者高估此立場的實際代價，理由是集體反制措施的困難及反制措施的嚴格要件；本則依原文撰寫，未另行查證英國政府聲明全文。本則發布於上次更新之前，因當時無法讀取 EJIL:Talk! 而補收。",
+   "tags": [
+    "國家主權",
+    "網路空間",
+    "不干涉原則",
+    "塔林手冊",
+    "反制措施",
+    "國家責任",
+    "反報",
+    "英國",
+    "俄羅斯"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/in-response-to-russian-cyber-attacks-the-uk-needs-to-revisit-its-position-on-sovereignty-in-cyberspace/",
+     "official": false
+    },
+    {
+     "label": "英國政府公告：制裁對英國發動網路攻擊的俄羅斯情報人員",
+     "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+     "official": false
+    },
+    {
+     "label": "英國總檢察長 2018 年演說〈網路與 21 世紀國際法〉",
+     "url": "https://www.gov.uk/government/speeches/cyber-and-international-law-in-the-21st-century",
+     "official": false
+    },
+    {
+     "label": "英國向聯合國政府專家小組提出之網路國際法立場聲明",
+     "url": "https://www.gov.uk/government/publications/application-of-international-law-to-states-conduct-in-cyberspace-uk-statement/application-of-international-law-to-states-conduct-in-cyberspace-uk-statement",
+     "official": false
+    },
+    {
+     "label": "聯合國國際法委員會國家責任條款（PDF）",
+     "url": "https://legal.un.org/ilc/texts/instruments/english/draft_articles/9_6_2001.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-27T22:58:48+08:00",
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Michael Schmitt（雷丁大學）、Marko Milanovic（雷丁大學）",
+   "related": [
+    "2026-10-02-ejil-ai-sovereignty"
+   ]
+  },
+  {
+   "id": "2026-12-23-ejil-strasbourg-aggression-tribunal",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "",
+   "date": "2026-12-23",
+   "eventDate": "",
+   "importance": 1,
+   "title": "作者主張歐洲人權法院「烏克蘭與荷蘭訴俄羅斯」判決可為烏克蘭侵略罪特別法庭提供經司法檢驗的事實紀錄、支持追溯至 2014 年的時間管轄，並在缺席審判上提供人權標準",
+   "shortTitle": "歐洲人權法院判決對侵略罪特別法庭的作用",
+   "point": "作者認為判決雖無拘束力，可作為事實紀錄與時間管轄依據，缺席審判則應以 Sejdovic 案為標準",
+   "titleOriginal": "The Strasbourg Court’s Relevance for the Special Tribunal for the Crime of Aggression against Ukraine",
+   "caseRef": "",
+   "tldr": "歐洲理事會與烏克蘭 2025 年 6 月簽約設立追訴俄羅斯侵略罪的特別法庭。作者認為，歐洲人權法院 2025 年 7 月在「烏克蘭與荷蘭訴俄羅斯」大法庭判決中整理的 2014 年以來事實與歸屬認定，可供特別法庭參考；反過來，人權法院關於缺席審判公平性的判例，也會成為特別法庭的標準。",
+   "memo": "Enikő Krajnyák（匈牙利米什科爾茨大學）於 EJIL:Talk! 撰文主張，歐洲人權法院大法庭 2025 年 7 月 9 日「烏克蘭與荷蘭訴俄羅斯」判決雖不拘束烏克蘭侵略罪特別法庭，但其就 2014 年以來事實之認定、俄羅斯自 2014 年 5 月 11 日起對分離勢力控制區行使域外管轄及行為歸屬之判斷，可作為特別法庭認定事實及支持追溯至 2014 年之時間管轄之參考，並有助於論證侵略行為構成對聯合國憲章之明顯違反；另特別法庭規約第 28 條缺席審判之合法性，應以歐洲人權公約第 6 條及 Sejdovic 訴義大利案為判斷基準。",
+   "context": "歐洲理事會與烏克蘭於 2025 年 6 月 25 日簽訂協定，設立烏克蘭侵略罪特別法庭。烏克蘭自 1995 年起為歐洲理事會會員國；俄羅斯於 2022 年 3 月 16 日喪失會籍，歐洲人權法院對此後的行為無屬時管轄。\n歐洲人權法院大法庭於 2025 年 7 月 9 日就「烏克蘭與荷蘭訴俄羅斯」作成判決，合併審理烏克蘭 2014 年以來的聲請、荷蘭就 MH17 遭擊落的聲請及烏克蘭 2022 年的聲請。",
+   "facts": [
+    "判決分別敘明 2014 年以來（第 35–79 段）與 2022 年以後（第 80–125 段）的事件，並把衝突描述為自 2013 年烏克蘭與歐盟關係開始演變的過程。",
+    "判決大量採用聯合國人權理事會調查委員會及歐安組織莫斯科機制的報告，認定俄羅斯自 2014 年 5 月 11 日起對分離勢力控制地區行使域外管轄，並將俄軍與頓內茨克、盧甘斯克分離勢力的行為歸屬於俄羅斯。",
+    "判決多次使用「侵略」一詞並引用歐洲理事會、聯合國、歐安組織與歐盟文件，但人權法院本身無權依一般國際法認定侵略。",
+    "特別法庭規約未設時間限制；規約第 28 條容許缺席審判。"
+   ],
+   "issues": [
+    "區域人權法院的判決對侵略罪特別法庭事實認定的作用",
+    "特別法庭的時間管轄能否追溯至 2014 年",
+    "特別法庭規約第 2 條：侵略行為須構成對聯合國憲章的「明顯違反」",
+    "規約第 28 條缺席審判與歐洲人權公約第 6 條公平審判權"
+   ],
+   "holding": "・人權法院判決可在三方面協助特別法庭：作為經司法檢驗的事實紀錄、支持追溯至 2014 年的時間管轄、銜接國家責任與個人刑事責任。\n・作者比較「喬治亞訴俄羅斯（二）」案：該案以「混亂情境」排除域外管轄，本案則因俄方意圖證據較明確而認定存在足夠的秩序與控制。\n・判決雖不拘束特別法庭，但特別法庭在認定證據時應予考慮；判決稱該情勢在歐洲理事會歷史上前所未見（第 177 段），可助於論證侵略屬對憲章的明顯違反。\n・對話是雙向的：Sejdovic 訴義大利案可作為評估缺席審判的基準，黎巴嫩特別法庭已有援用先例；Galić 訴荷蘭案則顯示人權法院不會審查國際刑事法庭的判決。\n・追究侵略罪責任與尊重人權是歐洲理事會內相輔相成的承諾。",
+   "significance": "作者認為人權法院累積的判例與特別法庭將形成互相影響的關係，特別法庭在事實認定與程序保障上都應參考史特拉斯堡的成果。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：本則依原文撰寫；作者單位依網頁作者介紹。本則發布於上次更新之前，因當時無法讀取 EJIL:Talk! 而補收。",
+   "tags": [
+    "侵略罪",
+    "烏克蘭侵略罪特別法庭",
+    "歐洲人權法院",
+    "歐洲人權公約",
+    "缺席判決",
+    "時間管轄",
+    "域外管轄",
+    "烏克蘭",
+    "俄羅斯",
+    "荷蘭"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-strasbourg-courts-relevance-for-the-special-tribunal-for-the-crime-of-aggression-against-ukraine/",
+     "official": false
+    },
+    {
+     "label": "歐洲人權法院大法庭判決：烏克蘭與荷蘭訴俄羅斯（HUDOC）",
+     "url": "https://hudoc.echr.coe.int/eng?i=001-244292",
+     "official": true
+    },
+    {
+     "label": "歐洲理事會與烏克蘭設立特別法庭協定及規約（PDF）",
+     "url": "https://rm.coe.int/agreement-and-statut-english/1680b66127",
+     "official": false
+    },
+    {
+     "label": "歐洲理事會烏克蘭特別法庭專頁",
+     "url": "https://www.coe.int/en/web/special-tribunal-ukraine",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-27T22:58:48+08:00",
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Enikő Krajnyák（米什科爾茨大學）",
+   "related": [
+    "2026-12-16-oj-propaganda-aggression-evidence",
+    "2026-10-08-ejil-kress-aggression"
    ]
   }
  ],
