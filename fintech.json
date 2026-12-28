@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-28T23:29:02+08:00",
-  "lastRunLocal": "2026-12-28 23:29",
+  "lastRun": "2026-12-29T07:29:20+08:00",
+  "lastRunLocal": "2026-12-29 07:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：亞太與其他 2（政策動態 2）"
+  "lastRunNote": "新增 3 則：亞太與其他 2（立法動態 2）、台灣 1（執法案件 1）"
  },
  "items": [
   {
@@ -23697,7 +23697,8 @@
     "台灣"
    ],
    "related": [
-    "2026-12-18-fin-tw-cheng-vasp-act-q1-2027"
+    "2026-12-18-fin-tw-cheng-vasp-act-q1-2027",
+    "2026-12-28-fin-tw-crosschain-vasp-registration-revoked"
    ],
    "sources": [
     {
@@ -25889,7 +25890,8 @@
    ],
    "related": [
     "2026-12-17-fin-russia-duma-usdt-vat-exemption",
-    "2026-12-25-fin-russia-illegal-mining-criminal-liability"
+    "2026-12-25-fin-russia-illegal-mining-criminal-liability",
+    "2026-12-28-fin-russia-putin-signs-usdt-vat-law"
    ],
    "sources": [
     {
@@ -26034,7 +26036,7 @@
    "id": "2026-12-25-fin-russia-illegal-mining-criminal-liability",
    "court": "OTHER",
    "kind": "立法動態",
-   "caseId": "",
+   "caseId": "ru-crypto-market-regime",
    "jurisdiction": "俄羅斯",
    "outlet": "塔斯社（TASS）",
    "outletCode": "TASS",
@@ -26074,7 +26076,8 @@
     "俄羅斯"
    ],
    "related": [
-    "2026-12-25-fin-russia-federation-council-usdt-vat"
+    "2026-12-25-fin-russia-federation-council-usdt-vat",
+    "2026-12-28-fin-russia-putin-signs-mining-criminal-law"
    ],
    "sources": [
     {
@@ -26222,6 +26225,200 @@
     }
    ],
    "addedAt": "2026-12-28T23:29:02+08:00"
+  },
+  {
+   "id": "2026-12-28-fin-russia-putin-signs-usdt-vat-law",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "ru-crypto-market-regime",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Interfax",
+   "outletCode": "INTERFAX",
+   "date": "2026-12-28",
+   "eventDate": "2026-12-28",
+   "importance": 2,
+   "author": "",
+   "title": "俄羅斯總統普丁簽署加密資產課稅法，USDT 等外國數位工具交易免徵增值稅並溯及 2026 年 9 月 1 日",
+   "shortTitle": "普丁簽署 USDT 交易免增值稅法",
+   "point": "12 月 28 日簽署公布，免稅溯及 9 月 1 日；國家清算中心原課 22%",
+   "titleOriginal": "Президент подписал закон об освобождении сделок с USDT от НДС с обратной силой с 1 сентября",
+   "caseRef": "",
+   "tldr": "俄羅斯總統簽署稅法修正，買賣 USDT 這類只代表金錢請求權的外國數位工具不再課增值稅，而且往回適用到 2026 年 9 月 1 日。在此之前，莫斯科交易所集團的清算機構自 12 月起對 USDT 交易收 22% 增值稅。",
+   "memo": "依 Interfax 及 Kommersant 2026 年 12 月 28 日報導，俄羅斯總統普丁於同日簽署數位貨幣及數位權利課稅之稅法修正案，並於法規官方公布入口網站公布。該法免除經交易所揭露僅表彰金錢請求權之非交割型外國數位工具（如 USDT）銷售之增值稅，自公布日起生效並溯及適用於 2026 年 9 月 1 日以後發生之法律關係。依 Oreanda-News 報導，該法另自 2027 年 1 月 1 日起免除數位存管機構及數位貨幣兌換業者之增值稅，並就數位貨幣所得之個人所得稅基、扣繳義務人及損益互抵設有規定。",
+   "context": "俄羅斯 2026 年起開放受監理之加密資產交易，莫斯科交易所及聖彼得堡交易所自 12 月 1 日開辦比特幣、以太幣及 USDT 交易。\n依 Interfax 報導，莫斯科交易所集團之國家清算中心自 2026 年 12 月 1 日起對 USDT 交易課徵 22% 增值稅，引發市場要求修法。本法案經國家杜馬 12 月 17 日三讀、聯邦委員會 12 月 25 日通過。",
+   "facts": [
+    "2026 年 12 月 28 日總統簽署，並於法規官方公布入口網站公布",
+    "USDT 等經交易所揭露僅表彰金錢請求權之非交割型外國數位工具，其銷售免徵增值稅",
+    "免稅自公布日生效，溯及 2026 年 9 月 1 日以後發生之法律關係",
+    "依 Kommersant 報導，原草案用語為「外國數位權利」，未能涵蓋穩定幣，定稿改為「工具」",
+    "依 Oreanda-News 報導，2027 年 1 月 1 日起數位存管機構及數位貨幣兌換業者亦免增值稅",
+    "依 Oreanda-News 報導，經紀商、數位存管機構及加密兌換業者等負扣繳義務；數位貨幣交易損失得於同期互抵但不得遞延"
+   ],
+   "issues": [
+    "以外國發行之穩定幣作為交易標的，在稅法上如何定性",
+    "溯及既往免稅對已收取增值稅之退還處理"
+   ],
+   "holding": "・USDT 等非交割型外國數位工具銷售免徵增值稅，溯及 2026 年 9 月 1 日\n・依 Oreanda-News 報導：2027 年 1 月 1 日起數位存管機構及數位貨幣兌換業者免增值稅\n・依 Oreanda-News 報導：訂定數位貨幣所得及數位金融資產給付之個人所得稅基與扣繳義務人\n・依 Oreanda-News 報導：數位貨幣及外國數位工具交易損失僅得於同一課稅期間互抵；在交易所交易之債權型數位金融資產得遞延並與證券及衍生性商品損益互抵",
+   "significance": "此法排除俄羅斯境內有組織加密交易市場上 USDT 交易之增值稅成本，有利交易所 USDT 交易發展。後續應注意國家清算中心退還已收增值稅之作法，以及 2027 年 1 月 1 日起之其他稅制規定施行。",
+   "editorNote": "本網頁助理 註：未能開啟俄羅斯法規官方公布入口網站之法律全文，法律編號未見於所讀報導；2027 年起之免稅、所得稅及扣繳規定僅見於 Oreanda-News 報導，Interfax 報導未提及。",
+   "tags": [
+    "穩定幣",
+    "稅制",
+    "加密資產",
+    "USDT",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-12-25-fin-russia-federation-council-usdt-vat",
+    "2026-12-28-fin-russia-putin-signs-mining-criminal-law"
+   ],
+   "sources": [
+    {
+     "label": "Interfax 報導（俄文）",
+     "url": "https://www.interfax.ru/business/1139475",
+     "official": false
+    },
+    {
+     "label": "Kommersant 報導（俄文）",
+     "url": "https://www.kommersant.ru/doc/9225982",
+     "official": false
+    },
+    {
+     "label": "Oreanda-News 報導（英文）",
+     "url": "https://www.oreanda-news.com/en/finansy/putin-has-signed-a-law-on-the-taxation-of-cryptocurrency-transactions/article1608456/",
+     "official": false
+    },
+    {
+     "label": "Vedomosti 報導（俄文）",
+     "url": "https://www.vedomosti.ru/economics/news/2026/12/28/1424654-putin-podpisal-zakon",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-29T07:29:20+08:00"
+  },
+  {
+   "id": "2026-12-28-fin-russia-putin-signs-mining-criminal-law",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "ru-crypto-market-regime",
+   "jurisdiction": "俄羅斯",
+   "outlet": "Interfax",
+   "outletCode": "INTERFAX",
+   "date": "2026-12-28",
+   "eventDate": "2026-12-28",
+   "importance": 1,
+   "author": "",
+   "title": "俄羅斯總統普丁簽署刑法第 171.6 條，未登記從事加密資產挖礦或挖礦基礎設施服務最重處 5 年有期徒刑",
+   "shortTitle": "普丁簽署非法挖礦刑責法",
+   "point": "12 月 28 日簽署，公布後 10 日生效；所得或損害逾 350 萬盧布即入罪",
+   "titleOriginal": "Путин подписал закон об уголовной ответственности за незаконный майнинг криптовалют",
+   "caseRef": "刑法第 171.6 條",
+   "tldr": "俄羅斯總統簽署法律，沒有登記就挖礦、或替礦工提供基礎設施，只要造成或賺得超過 350 萬盧布，就可能被判刑；情節重大者最重關 5 年。",
+   "memo": "依 Interfax 及 Bits.media 2026 年 12 月 28 日報導，俄羅斯總統普丁於同日簽署刑法修正案，增訂第 171.6 條，就應登記而未列入名冊從事數位貨幣挖礦，或未列入營運者名冊而提供挖礦基礎設施服務，致生或獲取逾 350 萬盧布之損害或所得者，處 150 萬盧布以下罰金、480 小時以下社會勞動或 2 年以下強制勞動；組織犯罪或屬特別鉅額者，處最高 5 年強制勞動或有期徒刑並得併科罰金，犯罪所得得沒收。非組織犯罪且非特別鉅額者，賠償損害後得免除刑責。該法於正式公布後 10 日生效。",
+   "context": "俄羅斯自 2024 年起將加密資產挖礦合法化並實施登記制，個人用電量低於一定門檻者免登記，另於部分地區季節性或全面禁止挖礦。\n本法經國家杜馬 2026 年 12 月 22 日三讀、聯邦委員會 12 月 25 日通過。",
+   "facts": [
+    "2026 年 12 月 28 日總統簽署並公布",
+    "構成要件：應登記而未列入名冊從事數位貨幣挖礦；或未列入名冊提供挖礦基礎設施營運服務",
+    "入罪門檻：損害或所得逾 350 萬盧布；特別鉅額門檻依 Interfax 為 1,300 萬盧布（Bits.media 報導為 1,350 萬盧布）",
+    "基本刑：150 萬盧布以下罰金或 2 年以下所得、480 小時以下社會勞動或 2 年以下強制勞動",
+    "加重刑：50 萬至 250 萬盧布罰金、5 年以下強制勞動或有期徒刑，得併科 40 萬盧布以下罰金",
+    "公布後 10 日生效，Bits.media 稱為 2027 年 1 月 8 日",
+    "依 Bits.media 報導，個人每月用電 6,000 度以下之挖礦無須登記"
+   ],
+   "issues": [
+    "以刑罰強化挖礦登記制之比例性",
+    "挖礦基礎設施營運者之刑事責任範圍"
+   ],
+   "holding": "・增訂刑法第 171.6 條，處罰未登記挖礦及未登記提供挖礦基礎設施服務\n・以損害或所得逾 350 萬盧布為入罪門檻，組織犯罪或特別鉅額者加重\n・犯罪所得得沒收；非組織犯罪且非特別鉅額者賠償損害後得免責\n・公布後 10 日生效",
+   "significance": "俄羅斯以刑事責任補強挖礦登記制度，與加密資產交易及課稅立法同日完成簽署。依 Bits.media 報導，另有對禁止地區及資料中心挖礦處最高 1,000 萬盧布罰鍰之行政罰法案待審，可持續觀察。",
+   "editorNote": "本網頁助理 註：未能開啟俄羅斯法規官方公布入口網站之法律全文，法律編號未見於所讀報導；特別鉅額門檻兩報導不一（1,300 萬或 1,350 萬盧布）；生效日 2027 年 1 月 8 日係 Bits.media 所稱，依公布後 10 日之計算或有一日差異。",
+   "tags": [
+    "挖礦",
+    "加密資產",
+    "刑事責任",
+    "俄羅斯"
+   ],
+   "related": [
+    "2026-12-25-fin-russia-illegal-mining-criminal-liability",
+    "2026-12-28-fin-russia-putin-signs-usdt-vat-law"
+   ],
+   "sources": [
+    {
+     "label": "Interfax 報導（俄文）",
+     "url": "https://www.interfax.ru/russia/1139478",
+     "official": false
+    },
+    {
+     "label": "Bits.media 報導（生效日）",
+     "url": "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/",
+     "official": false
+    },
+    {
+     "label": "Kommersant 報導（俄文）",
+     "url": "https://www.kommersant.ru/doc/9226002",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/83213",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-29T07:29:20+08:00"
+  },
+  {
+   "id": "2026-12-28-fin-tw-crosschain-vasp-registration-revoked",
+   "court": "TW",
+   "kind": "執法案件",
+   "caseId": "taiwan-vasp-act",
+   "jurisdiction": "台灣",
+   "outlet": "加密城市 CryptoCity",
+   "outletCode": "CRYPTOCITY",
+   "date": "2026-12-28",
+   "eventDate": "2026-12-28",
+   "importance": 1,
+   "author": "",
+   "title": "金管會以管理人員長期懸缺、內控無法有效執行為由，廢止跨鏈科技之虛擬資產服務商洗錢防制登記",
+   "shortTitle": "金管會廢止跨鏈科技 VASP 登記",
+   "point": "12 月 28 日廢止，逾期未改善；登記業者減為 10 家、正常營業 9 家",
+   "titleOriginal": "台灣加密業者再少一家！跨鏈科技遭金管會廢止登記，僅剩9家正常營業",
+   "caseRef": "",
+   "tldr": "金管會認為跨鏈科技管理人員長期空缺、內部控制無法落實，限期改善未完成，因此廢止它的洗錢防制登記。之後它不能再在台灣經營虛擬資產服務。",
+   "memo": "依加密城市 2026 年 12 月 28 日引述經濟日報及中央社之報導，金融監督管理委員會於同日以跨鏈科技股份有限公司管理人員長期懸缺、恐無法健全經營虛擬資產服務且內部控制制度無法有效執行，經限期改善仍未完成為由，依《提供虛擬資產服務之事業或人員洗錢防制登記辦法》第 7 條第 3 款、第 7 款及第 8 條第 6 款廢止其洗錢防制登記。依《洗錢防制法》，登記經廢止仍繼續營業者，得處 2 年以下有期徒刑、拘役或科或併科新臺幣 500 萬元以下罰金。國內登記業者減為 10 家。",
+   "context": "《虛擬資產服務法》2026 年 7 月公布，金管會表示該法及子法預計 2027 年第一季施行；施行前，虛擬資產服務商依《洗錢防制法》及洗錢防制登記辦法辦理登記。\n2026 年 12 月 14 日拓荒數碼科技（ZONE Wallet）宣布停止營運，國內登記業者原已減為 10 家（含暫停營業者）。",
+   "facts": [
+    "2026 年 12 月 28 日金管會廢止跨鏈科技股份有限公司之洗錢防制登記",
+    "理由：管理人員長期懸缺、內部控制制度無法有效執行，經限期改善未完成",
+    "依據：洗錢防制登記辦法第 7 條第 3 款、第 7 款及第 8 條第 6 款",
+    "登記經廢止仍營業者，依洗錢防制法得處 2 年以下有期徒刑、拘役或科或併科 500 萬元以下罰金",
+    "依報導，登記業者由 11 家減為 10 家，其中 ZONE Wallet 暫停營業，正常營業者 9 家",
+    "報導未提及客戶資產處理期限"
+   ],
+   "issues": [
+    "專法施行前之登記制下，金管會對業者治理與內控缺失之處分標準",
+    "業者退出時客戶資產之保護"
+   ],
+   "holding": "・以管理人員長期懸缺、內控無法有效執行且逾期未改善為由廢止登記\n・廢止後繼續營業將涉洗錢防制法刑責",
+   "significance": "此為《虛擬資產服務法》施行前金管會對登記業者治理缺失之處分，顯示過渡期間持續汰除體質不佳業者；專法施行後業者須另申請許可，後續可觀察許可申請之資本與治理門檻。",
+   "editorNote": "本網頁助理 註：本則依加密城市報導，該報導引述經濟日報及中央社；未能開啟中央社原報導及證期局登記名單頁面，亦未見金管會新聞稿。",
+   "tags": [
+    "虛擬資產服務商",
+    "洗錢防制登記",
+    "虛擬資產服務法",
+    "金管會",
+    "台灣"
+   ],
+   "related": [
+    "2026-12-14-fin-tw-zone-wallet-vasp-exit"
+   ],
+   "sources": [
+    {
+     "label": "加密城市報導（引述經濟日報、中央社）",
+     "url": "https://www.cryptocity.tw/news/taiwan-vasp-list-crosschain-registration-revoked",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-29T07:29:20+08:00"
   }
  ],
  "agenda": [
@@ -27546,14 +27743,14 @@
    "caseId": ""
   },
   {
-   "id": "tbd-other-russia-mining-criminal-law-signing",
-   "date": "",
+   "id": "2027-01-08-other-russia-mining-criminal-law-effective",
+   "date": "2027-01-08",
    "court": "OTHER",
-   "title": "俄羅斯非法挖礦刑責（刑法第 171.6 條）總統簽署及公布",
-   "note": "依報導公布後 10 日生效；日期未定",
+   "title": "俄羅斯非法挖礦刑責（刑法第 171.6 條）生效",
+   "note": "依 Bits.media 報導；法定為公布後 10 日，日期或有一日差異",
    "url": "",
-   "relatedId": "2026-12-25-fin-russia-illegal-mining-criminal-liability",
-   "caseId": ""
+   "relatedId": "2026-12-28-fin-russia-putin-signs-mining-criminal-law",
+   "caseId": "ru-crypto-market-regime"
   }
  ],
  "cases": [
@@ -27665,7 +27862,7 @@
    "nameOriginal": "Taiwan Virtual Asset Service Act and subsidiary regulations",
    "caseRef": "",
    "summary": "《虛擬資產服務法》2026 年 6 月 30 日三讀、7 月 22 日公布，金管會研訂九項子法，包括穩定幣發行許可與管理。",
-   "status": "金管會 11 月預告虛擬資產服務商子法及穩定幣發行許可管理辦法草案並於 11 月 24 日召開公聽會；12 月 3 日再預告將許可業者及穩定幣發行人納入《金融消費者保護法》，配合專法施行生效；行政院副院長 12 月 18 日表示子法大致備妥，預計 2027 年第一季上路，確切施行日待公告。"
+   "status": "金管會 11 月預告虛擬資產服務商子法及穩定幣發行許可管理辦法草案並於 11 月 24 日召開公聽會；12 月 3 日再預告將許可業者及穩定幣發行人納入《金融消費者保護法》，配合專法施行生效；行政院副院長 12 月 18 日表示子法大致備妥，預計 2027 年第一季上路，確切施行日待公告；金管會 12 月 28 日廢止跨鏈科技洗錢防制登記，登記業者減為 10 家。"
   },
   {
    "id": "au-digital-assets-framework",
@@ -27830,7 +28027,7 @@
    "nameOriginal": "Russia crypto-asset trading and tax regime",
    "caseRef": "",
    "summary": "俄羅斯於 2026 年開放受監理之加密資產交易，並由央行及國會陸續訂定投資人限制、交易所規則與課稅規定。",
-   "status": "交易所已於 2026 年 12 月 1 日開辦交易；USDT 等交易免增值稅之稅法修正經國家杜馬 12 月 17 日通過、聯邦委員會 12 月 25 日通過，待總統簽署。數位存管機構作業規章（第 892-P 號）依報導 12 月 25 日生效。"
+   "status": "交易所已於 2026 年 12 月 1 日開辦交易；總統已於 12 月 28 日簽署 USDT 等交易免增值稅（溯及 9 月 1 日）之稅法修正及非法挖礦刑責（刑法第 171.6 條）兩法，後者依報導於 2027 年 1 月 8 日生效。數位存管機構作業規章（第 892-P 號）依報導 12 月 25 日生效。"
   },
   {
    "id": "vn-crypto-asset-pilot",
