@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-28T07:29:15+08:00",
-  "lastRunLocal": "2026-12-28 07:29",
+  "lastRun": "2026-12-28T23:29:02+08:00",
+  "lastRunLocal": "2026-12-28 23:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：亞太與其他 1（立法動態 1）"
+  "lastRunNote": "新增 2 則：亞太與其他 2（政策動態 2）"
  },
  "items": [
   {
@@ -1537,7 +1537,9 @@
     "申報義務",
     "越南"
    ],
-   "related": [],
+   "related": [
+    "2026-12-28-fin-vietnam-scex-first-licence"
+   ],
    "sources": [
     {
      "label": "越南證券研究培訓中心公告（通知簽發及生效日）",
@@ -13893,7 +13895,8 @@
    "related": [
     "2026-11-19-fin-iosco-tokenisation-monitoring-2026",
     "2026-11-19-fin-uk-cyber-resilience-ai-quantum",
-    "2026-12-22-fin-house-quantum-readiness-letter"
+    "2026-12-22-fin-house-quantum-readiness-letter",
+    "2026-12-28-fin-korea-fsc-pqc-transition-crypto"
    ],
    "sources": [
     {
@@ -24557,7 +24560,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-19-fin-iosco-quantum-cyber-readiness"
+    "2026-11-19-fin-iosco-quantum-cyber-readiness",
+    "2026-12-28-fin-korea-fsc-pqc-transition-crypto"
    ],
    "sources": [
     {
@@ -26090,6 +26094,134 @@
     }
    ],
    "addedAt": "2026-12-28T07:29:15+08:00"
+  },
+  {
+   "id": "2026-12-28-fin-vietnam-scex-first-licence",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "vn-crypto-asset-pilot",
+   "jurisdiction": "越南",
+   "outlet": "Báo Đầu tư",
+   "outletCode": "BDT",
+   "date": "2026-12-28",
+   "eventDate": "2026-12-24",
+   "importance": 3,
+   "author": "",
+   "title": "越南加密資產市場試點核發首張交易平台執照，SCEX 取得第 01/GP-BTC 號許可",
+   "shortTitle": "越南核發首張加密交易平台執照",
+   "point": "SCEX 獲 12 月 24 日第 01/GP-BTC 號執照；開業日與上架幣種另行公布",
+   "titleOriginal": "SCEX: Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên được cấp phép tại Việt Nam",
+   "caseRef": "Giấy phép số 01/GP-BTC；Nghị quyết 05/2025/NQ-CP",
+   "tldr": "越南開放加密貨幣交易試點一年多後，首家合法交易平台 SCEX 拿到執照。依報導，越南境內投資人有約半年過渡期，之後只能在持牌平台交易。",
+   "memo": "依越南《投資報》2026 年 12 月 28 日報導，Sacom 加密資產交易所（SCEX）於同年 12 月 24 日取得第 01/GP-BTC 號加密資產交易市場組織服務執照，為依第 05/2025/NQ-CP 號決議試點核發之首張執照，正式營運日及上架資產清單另行公布。依 crypto.news 報導，試點至多核准五家業者，境內投資人享六個月過渡期，屆期於非持牌業者交易者可能受罰；其餘四家申請人須於 2027 年 5 月前補足要件。",
+   "context": "越南政府以第 05/2025/NQ-CP 號決議（2025 年 9 月 9 日生效）建立為期五年之加密資產市場試點，由財政部及國家證券委員會監理，至多核准五家交易服務提供者，交易、發行及結算均以越南盾為之。\n財政部第 165/2026/TT-BTC 號申報及揭露通知已於 2026 年 12 月 18 日施行。依報導，財政部於 2026 年 5 月認定七件申請中五件文件完備，SCEX 為其中之一。",
+   "facts": [
+    "依《投資報》報導，SCEX 於 2026 年 12 月 24 日取得第 01/GP-BTC 號執照，並於授證儀式中公布。",
+    "SCEX 前身為 LPEX，2025 年 9 月設立，2026 年 4 月更名；依報導實收資本已增至 10 兆越南盾。",
+    "依《投資報》2026 年 10 月 23 日報導，SCEX 於 10 月 22 日通過公安部網路安全局第 4 級資訊系統安全審定。",
+    "依 crypto.news 報導，其餘申請人為 TCEX、CAEX、VIXEX 及 Moonbase，須於 2027 年 5 月前完成要件。",
+    "依 crypto.news 報導，境內投資人有六個月過渡期，約至 2027 年 6 月底。"
+   ],
+   "issues": [
+    "過渡期屆滿後，境內投資人使用境外未持牌平台之處罰如何執行？",
+    "新發行加密資產須以實體資產為基礎、僅得向外國投資人發行之限制，對市場發展之影響。"
+   ],
+   "holding": "・核發首張加密資產交易市場組織服務執照（第 01/GP-BTC 號），持照人為 SCEX。\n・正式開業日及上架資產清單另行公布。\n・依 crypto.news 報導，依決議第 7 條，過渡期後境內投資人於非持牌業者交易可能受行政處罰或刑事追訴。\n・依 crypto.news 報導，依決議第 5、6 條，新發行加密資產須以實體資產（不含證券及法定貨幣）為基礎，且僅得經持牌業者向外國投資人發行及交易。",
+   "significance": "此為越南試點制度下首張交易平台執照，象徵試點自規則建構進入實際營運階段。後續應留意 SCEX 開業日、其餘四家申請人之審查結果，以及過渡期屆滿後對境外平台之執法。",
+   "editorNote": "本網頁助理 註：執照字號及核發日依《投資報》報導（似源自業者公告），本次未能於越南財政部或國家證券委員會網站找到公告，故未列官方來源；報導未明確指出發照機關，「BTC」通常指財政部。過渡期、決議條文及其餘申請人資訊依 crypto.news 報導。",
+   "tags": [
+    "加密資產",
+    "虛擬資產服務商",
+    "執照",
+    "交易平台",
+    "越南"
+   ],
+   "related": [
+    "2026-12-15-fin-vietnam-circular-165-crypto-disclosure"
+   ],
+   "sources": [
+    {
+     "label": "《投資報》報導（越南文）",
+     "url": "https://baodautu.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-duoc-cap-phep-tai-viet-nam-d767985.html",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/vietnam-first-licensed-crypto-exchange-scex",
+     "official": false
+    },
+    {
+     "label": "《投資報》第 4 級資安審定報導（越南文）",
+     "url": "https://baodautu.vn/scex-hoan-tat-tham-dinh-an-toan-he-thong-thong-tin-cap-do-4-d729428.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-28T23:29:02+08:00"
+  },
+  {
+   "id": "2026-12-28-fin-korea-fsc-pqc-transition-crypto",
+   "court": "KR",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "南韓",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-28",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "南韓金融委員會公布金融業後量子密碼轉換計畫，虛擬資產交易所自 2027 年下半年起將量子風險納入上架審查",
+   "shortTitle": "南韓金融委員會推後量子密碼轉換計畫",
+   "point": "2027 年 1 月成立官民協議會；交易所自下半年起上架審查納入量子風險",
+   "titleOriginal": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+   "caseRef": "",
+   "tldr": "南韓金融主管機關擔心未來量子電腦能破解現行加密技術，要求銀行、保險和加密貨幣業者逐步換用抗量子的密碼技術；交易所之後審查新幣上架時，也要看該項目有沒有量子防護規劃。",
+   "memo": "依 The Block 及 TokenPost 2026 年 12 月 28 日報導，南韓金融委員會公布金融業後量子密碼（PQC）轉換計畫，擬於 2027 年 1 月成立官民協議會並訂定業界路線圖及指引，要求大型金融機構提出轉換計畫並申報進度；虛擬資產服務提供者應強化錢包安全標準以減少公鑰暴露，並自 2027 年第四季起優先轉換保護客戶資產之系統；交易所自 2027 年下半年起於上架審查納入量子風險評估。",
+   "context": "量子電腦若具備足夠運算能力，可能破解現行公鑰密碼，威脅金融系統及區塊鏈錢包安全。IOSCO 於 2026 年 11 月 19 日發布量子資安準備報告；美國眾議院兩委員會於 12 月 22 日致函金融及加密產業組織，促其轉向後量子密碼。",
+   "facts": [
+    "依 The Block 報導，金融委員會於 12 月 28 日（週一）召開會議並發布新聞稿。",
+    "依報導，計畫涵蓋銀行、保險及數位資產業。",
+    "依報導，官民協議會預定 2027 年 1 月成立。",
+    "依 TokenPost 報導，錢包管理等指引預定 2027 年第二季修正。",
+    "依報導，虛擬資產服務提供者自 2027 年第四季起優先轉換保護客戶資產之系統；依 TokenPost 報導，2028 年至 2030 年逐步擴及其他系統。"
+   ],
+   "issues": [
+    "將量子風險納入代幣上架審查，對既有公鏈資產及項目方之負擔與標準為何？",
+    "相關安全要求如何納入未來數位資產發行、上架及穩定幣發行許可之法規？"
+   ],
+   "holding": "・2027 年 1 月成立後量子密碼轉換官民協議會，訂定密碼安全標準、轉換原則及規劃之路線圖與指引。\n・先自共用核心基礎設施著手，再逐步擴大。\n・大型金融機構應訂定轉換計畫並申報進度；中小型機構提供研習及訓練。\n・虛擬資產服務提供者：強化錢包安全標準以減少公鑰暴露，檢視現用密碼系統。\n・依 TokenPost 報導，將修正數位資產交易所協會（DAXA）交易支援指引，自 2027 年下半年起評估項目私鑰保護、路線圖及後量子密碼進度。\n・依 TokenPost 報導，相關安全要求將納入未來代幣發行、上架、流通及穩定幣發行許可之規範。",
+   "significance": "南韓為少數將後量子密碼要求明確延伸至加密資產上架審查之法域，與 IOSCO 報告及美國國會之關注相呼應。後續應留意 2027 年 1 月協議會成立、路線圖內容及 DAXA 指引修正。",
+   "editorNote": "本網頁助理 註：金融委員會新聞稿（The Block 引用）本次無法開啟，內容依 The Block 及 TokenPost 報導；事件日報導僅稱「週一」，故未填。The Block 稱交易所上架審查自 2027 年下半年起；TokenPost 所稱「第四季」起轉換系統未載明年份，The Block 則明載 2027 年第四季。",
+   "tags": [
+    "加密資產",
+    "後量子密碼",
+    "資訊安全",
+    "上架審查",
+    "金融委員會",
+    "南韓"
+   ],
+   "related": [
+    "2026-11-19-fin-iosco-quantum-cyber-readiness",
+    "2026-12-22-fin-house-quantum-readiness-letter"
+   ],
+   "sources": [
+    {
+     "label": "南韓金融委員會新聞稿頁面",
+     "url": "https://www.fsc.go.kr/no010101/88474",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導",
+     "url": "https://www.tokenpost.com/news/regulation/82869",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-28T23:29:02+08:00"
   }
  ],
  "agenda": [
@@ -27709,7 +27841,7 @@
    "nameOriginal": "Vietnam crypto-asset market pilot (Resolution 05/2025/NQ-CP)",
    "caseRef": "",
    "summary": "越南依第 05/2025/NQ-CP 號決議試辦加密資產市場五年，由財政部及國家證券委員會監理。",
-   "status": "第 165/2026/TT-BTC 號申報及揭露通知於 2026 年 12 月 18 日施行；依報導截至 12 月初尚未核發執照。"
+   "status": "第 165/2026/TT-BTC 號申報及揭露通知於 2026 年 12 月 18 日施行；依報導，SCEX 於 12 月 24 日取得首張交易平台執照（第 01/GP-BTC 號），其餘四家申請人須於 2027 年 5 月前補足要件。"
   },
   {
    "id": "jp-stablecoin-regime",
