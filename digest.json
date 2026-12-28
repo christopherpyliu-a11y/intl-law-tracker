@@ -1,11 +1,212 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-21T08:12:26+08:00",
-  "lastRunLocal": "2026-12-21 08:12",
-  "lastRunNote": "新增每週重點（12 月 14 日至 20 日）：國際公法 34 則、國際仲裁法 47 則、跨國鎮壓 38 則、Fintech Law 57 則"
+  "lastRun": "2026-12-28T08:11:39+08:00",
+  "lastRunLocal": "2026-12-28 08:11",
+  "lastRunNote": "新增每週重點（12 月 21 日至 27 日）：國際公法 9 則、國際仲裁法 9 則、跨國鎮壓 16 則、Fintech Law 29 則"
  },
  "issues": [
+  {
+   "id": "2026-12-21",
+   "from": "2026-12-21",
+   "to": "2026-12-27",
+   "published": "2026-12-28",
+   "title": "本週重點｜12 月 21 日至 27 日",
+   "lead": "本週為年終假期，各區收錄較少。國際公法以國際刑事法院主要往來銀行傳將撤離、法院尋求歐元區央行承接為主；國際仲裁法方面，泰國法院駁回對雀巢的千億泰銖求償，涉俄仲裁人個人風險受到關注。跨國鎮壓方面，荷蘭法院就哈倫刺殺伊朗作家未遂案宣判，肯亞法院准詰問調查局長；Fintech Law 方面，美國財政部定案州穩定幣制度審查原則，眾議院通過 DEATH BETS Act，CFTC 起訴加州。",
+   "sections": [
+    {
+     "section": "pil",
+     "count": 9,
+     "summary": "本週為年終假期，收錄較少。國際公法以國際刑事法院的金融服務危機為主：據報主要往來銀行 ABN Amro 擬撤離，書記官長要求以歐元資金機制及歐元區央行承接，法院則強調司法程序不受影響；杜特蒂案辯方另增聘協同律師。其餘為學術評論，涉及 ITLOS 西南大西洋裁定、麥加共同防禦協定、緬甸案判決及侵略罪特別法庭。",
+     "highlights": [
+      {
+       "itemId": "2026-12-22-icc-abn-amro-registrar-euro-funding",
+       "note": "據報主要往來銀行擬 2 月起撤離；書記官長隨後稱唯一解方是由歐元區央行承接，法院發言人則稱尚未獲正式通知。"
+      },
+      {
+       "itemId": "2026-12-25-icc-duterte-gosnell-associate-counsel",
+       "note": "辯方正主張檢方證人收受好處，增聘具證人問題經驗的律師；審判 1 月 12 日續行，將續訊檢方證人。"
+      },
+      {
+       "itemId": "2026-12-22-ejil-itlos-coastal-state-rule",
+       "note": "回應 11 月 ITLOS 駁回阿根廷臨時措施聲請；作者主張只排除非先決定主權不能解決的請求，供附件七仲裁庭參考。"
+      },
+      {
+       "itemId": "2026-12-22-oj-makkah-alliance-self-defense",
+       "note": "協定不創設獨立動武權利；作者認為協助沙國攔截飛彈問題不大，進入葉門境內用武則須另符合自衛要件。"
+      }
+     ]
+    },
+    {
+     "section": "arb",
+     "count": 9,
+     "summary": "本週國際仲裁法案件動態不多：泰國法院駁回 Mahagitsiri 家族對雀巢的侵權求償，英國 ATOME 宣布將對巴拉圭提起 ICSID 仲裁。評論方面，涉俄仲裁的仲裁人個人風險、歐盟法院 Reibel 案佐審官意見與孟買高等法院 EuroChem 案，延續制裁與仲裁交錯的議題；另有評論涉及利馬公路特許第三次仲裁、歐盟外資審查與仲裁人經營第三方資助。",
+     "highlights": [
+      {
+       "itemId": "2026-12-21-arb-nestle-mahagitsiri-thai-claim-dismissed",
+       "note": "ICC 仲裁庭與新加坡法院先已維持終止效力，家族改在泰國以侵權起訴；法院認定終止合法、無侵權。"
+      },
+      {
+       "itemId": "2026-12-21-arb-atome-paraguay-icsid-notice",
+       "note": "巴拉圭廢止綠色肥料計畫的低電價總統令，公司稱協商期已滿；國營電力公司則主張屬契約爭議、歸國內法院。"
+      },
+      {
+       "itemId": "2026-12-21-arb-kab-rutas-de-lima-third-award",
+       "note": "雙方第三次仲裁；部分判斷多數意見認定市政府終止理由不符比例原則而不生效力，部分請求遭一致駁回。"
+      },
+      {
+       "itemId": "2026-12-22-arb-dj-wintershall-arbitrator-injunction-exposure",
+       "note": "莫斯科法院命仲裁人連帶支付 75 億歐元；檢方訴請禁任仲裁人一案將於 1 月 18 日在莫斯科審理。"
+      }
+     ]
+    },
+    {
+     "section": "tnr",
+     "count": 16,
+     "summary": "本週跨國鎮壓以司法程序為主：荷蘭法院就哈倫刺殺伊朗作家未遂案宣判，肯亞法院准詰問刑事調查局局長追查坦尚尼亞運動者失蹤，遭喬治亞驅逐的亞塞拜然記者遭本國判刑 8 年。伊朗相關另有瑞典兩起槍擊與 BBC 向聯合國申訴；土耳其凍結歐洲 11 個居倫團體資產，聯合國專家促保加利亞勿遣返沙烏地異議者。中國方面有 G20 抗議者親屬遭警方約談、旅美運動者遭 AI 騷擾等報導，台灣據報擬修《反滲透法》處罰在地協力者。",
+     "highlights": [
+      {
+       "itemId": "2026-12-21-tnr-haarlem-tahmasbi-verdict",
+       "note": "法院僅認定指令來自國際性受僱殺人組織、未認定伊朗；荷蘭情報機關則認為伊朗可能是幕後主使。"
+      },
+      {
+       "itemId": "2026-12-23-tnr-mwaipaya-amin-cross-examination",
+       "note": "坦尚尼亞運動者在肯亞失蹤後之人身保護令程序；法院稱局長係協助查明事實，1 月 18 日排定詰問日期。"
+      },
+      {
+       "itemId": "2026-12-25-tnr-sadigov-azerbaijan-sentenced",
+       "note": "歐洲人權法院曾禁止引渡，喬治亞後以行政驅逐移交；家屬稱係政治報復，辯方將上訴。"
+      },
+      {
+       "itemId": "2026-12-26-tnr-turkey-freezes-11-european-gulen-orgs",
+       "note": "依 Turkish Minute 報導，決定未列具體行為或資產，為 7 月凍結 IJA 等團體後之同類措施。"
+      },
+      {
+       "itemId": "2026-12-22-tnr-un-experts-bulgaria-al-khalidi",
+       "note": "專家指長期移民拘留與庇護遭拒可能成為跨國鎮壓管道；歐洲人權法院已要求審理期間不得遣返。"
+      },
+      {
+       "itemId": "2026-12-22-tnr-ldsf-egypt-women-gendered-tnr",
+       "note": "報告列出褫奪國籍、拒發子女證件等 17 種模式，並促歐盟將對埃及財政援助與停止跨國鎮壓掛鉤。"
+      }
+     ]
+    },
+    {
+     "section": "fin",
+     "count": 29,
+     "summary": "本週 Fintech Law 以美國穩定幣與預測市場為主：財政部定案州穩定幣制度「實質相似」原則，OCC 核准 Bridge 信託銀行並檢討備援要求；眾議院通過 DEATH BETS Act，CFTC 起訴加州，最高法院排定 1 月 8 日審議調卷聲請。司法方面另有 Drift 案受害人續訴 Circle、BitGo 勝訴 Galaxy 併購案；其他法域有烏克蘭簽署虛擬資產市場法、南韓首認炒作幣價構成詐欺並擬修洗錢防制法、香港證監會強化虛擬資產監理、俄羅斯通過挖礦刑責與課稅法。",
+     "highlights": [
+      {
+       "itemId": "2026-12-23-fin-treasury-state-similarity-final-rule",
+       "note": "百億美元以下發行人可選州監理，但州制度須經認證；GENIUS Act 1 月 18 日生效，OCC 同週另檢討備援要求。"
+      },
+      {
+       "itemId": "2026-12-21-fin-house-passes-death-bets-act",
+       "note": "參眾兩院均已通過、待總統簽署；若簽署，將是美國第一部專門規範預測市場的聯邦法律。"
+      },
+      {
+       "itemId": "2026-12-22-fin-cftc-sues-california",
+       "note": "加州先起訴 Kalshi，CFTC 反訴主張專屬管轄；最高法院 1 月 8 日會議審議三件預測市場調卷聲請。"
+      },
+      {
+       "itemId": "2026-12-24-fin-drift-v-circle-mtd-denied",
+       "note": "駭客經 Circle 跨鏈服務移走逾 2.3 億美元 USDC；發行人有無凍結義務等州法問題先送麻州最高法院。"
+      },
+      {
+       "itemId": "2026-12-23-fin-ukraine-zelensky-signs-virtual-assets-law",
+       "note": "依報導 2027 年 7 月 1 日施行，業者須經許可，個人獲利原則課 23% 稅；尚待證券委員會等訂定子法。"
+      },
+      {
+       "itemId": "2026-12-24-fin-kr-queenbee-manipulation-fraud",
+       "note": "行為發生在專法施行前，法院改以刑法詐欺論處，認定炒作營造買盤假象即屬施用詐術。"
+      }
+     ]
+    }
+   ],
+   "ahead": [
+    {
+     "date": "2027-01-01",
+     "section": "arb",
+     "court": "LAW",
+     "title": "法國第 2026-741 號仲裁法修正命令施行",
+     "note": "修正民事訴訟法仲裁編，包括管轄權自決消極效力之排除約定、暫時性措施假執行、強制金結算及判斷承認等",
+     "url": "https://www.justice.gouv.fr/sites/default/files/2026-08/JUSC2621034C_0.pdf"
+    },
+    {
+     "date": "2027-01-08",
+     "section": "fin",
+     "court": "US",
+     "title": "美國最高法院會議審議三件預測市場調卷聲請（No. 26-299、26-338、26-344）",
+     "note": "非公開會議；最高法院得延後決定，結果通常於其後之命令清單公布",
+     "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-338.html"
+    },
+    {
+     "date": "2027-01-11",
+     "section": "arb",
+     "court": "LAW",
+     "title": "UNCITRAL 第三工作組（ISDS 改革）第 56 屆會議",
+     "note": "2027 年 1 月 11 日至 15 日，維也納；第 57 屆會議預定 2027 年 3 月 1 日至 5 日於紐約舉行",
+     "url": "https://uncitral.un.org/en/working_groups/3/investor-state"
+    },
+    {
+     "date": "2027-01-12",
+     "section": "pil",
+     "court": "ICC",
+     "title": "杜特蒂案審判休庭後續行",
+     "note": "海牙國際刑事法院第三審判分庭；當地時間 11:00–12:30、14:00–15:30。本期至 2 月 19 日，原則上每週四天；檢方下一批證人。",
+     "url": "https://www.icc-cpi.int/philippines/duterte"
+    },
+    {
+     "date": "2027-01-18",
+     "section": "arb",
+     "court": "COURT",
+     "title": "莫斯科仲裁法院審理俄國檢方請求終身禁任仲裁人 Poncet 案",
+     "note": "Wintershall Dea 案相關程序；ICSID、ICC、PCA 等七機構已被追加為第三人（莫斯科）",
+     "url": "https://dailyjus.com/world/2026/12/caught-between-two-injunctions-arbitrators-personal-exposure-in-disputes-with-a-russian-element"
+    },
+    {
+     "date": "2027-01-18",
+     "section": "tnr",
+     "court": "OTHER",
+     "title": "Mwaipaya 案再開庭，排定刑事調查局局長 Amin 接受交互詰問日期（肯亞高等法院）",
+     "note": "奈洛比 Milimani 高等法院；日期依 People Daily 報導，可能變動。",
+     "url": "https://peopledaily.digital/news/court-allows-cross-examination-of-dci-boss-amin-over-missing-tanzanian-activist"
+    },
+    {
+     "date": "2027-01-18",
+     "section": "fin",
+     "court": "OCC",
+     "title": "GENIUS Act 與 OCC 施行規則生效",
+     "note": "OCC 與 FDIC（91 FR 82356）施行規則同日生效；洗錢防制與制裁規則另訂。",
+     "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    },
+    {
+     "date": "2027-01-20",
+     "section": "pil",
+     "court": "ICC",
+     "title": "賽義德案：第六審判分庭宣告刑度",
+     "note": "海牙國際刑事法院；檢方請求至少 20 年有期徒刑。宣告時間尚未查得。",
+     "url": "https://www.icc-cpi.int/news/said-case-trial-chamber-vi-deliver-sentence-20-january-2027"
+    },
+    {
+     "date": "2027-01-26",
+     "section": "tnr",
+     "court": "CN",
+     "title": "徵信業者受託跟監八炯、閩南狼案一審宣判（新北地方法院）",
+     "note": "新北地方法院；日期依中央社、自由時報報導，可能變動",
+     "url": "https://www.cna.com.tw/news/asoc/202612180330.aspx"
+    },
+    {
+     "date": "2027-02-08",
+     "section": "fin",
+     "court": "CFTC",
+     "title": "CFTC 事件合約公共利益認定最終規則生效",
+     "note": "規則 12 月 9 日刊登聯邦公報（91 FR 80646）；24 州已起訴請求停止生效，日期可能變動",
+     "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations"
+    }
+   ],
+   "note": "本期由本網頁助理依本站 2026 年 12 月 21 日至 27 日收錄的動態整理；各則下方的短評是本網頁助理的觀察，非來源內容。完整內容與出處請點入各則。"
+  },
   {
    "id": "2026-12-14",
    "from": "2026-12-14",
