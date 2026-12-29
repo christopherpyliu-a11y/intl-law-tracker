@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-29T07:29:20+08:00",
-  "lastRunLocal": "2026-12-29 07:29",
+  "lastRun": "2026-12-29T23:28:39+08:00",
+  "lastRunLocal": "2026-12-29 23:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：亞太與其他 2（立法動態 2）、台灣 1（執法案件 1）"
+  "lastRunNote": "新增 3 則：亞太與其他 3（執法案件 1、政策動態 1、立法動態 1）"
  },
  "items": [
   {
@@ -26419,6 +26419,194 @@
     }
    ],
    "addedAt": "2026-12-29T07:29:20+08:00"
+  },
+  {
+   "id": "2026-12-29-fin-hkma-rd-wallet-svf-aml-penalty",
+   "court": "HKMA",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "香港",
+   "outlet": "CoinLaw",
+   "outletCode": "CL",
+   "date": "2026-12-29",
+   "eventDate": "2026-12-29",
+   "importance": 1,
+   "author": "",
+   "title": "香港金管局以洗錢防制缺失對儲值支付工具持牌人 RD Wallet Technologies 處以 140 萬港元罰款",
+   "shortTitle": "金管局罰 RD Wallet 140 萬港元",
+   "point": "儲值支付工具業者 2023 年 11 月至 2025 年 3 月盡職審查與交易監控失靈",
+   "titleOriginal": "HKMA Fines RD Wallet HK$1.4 Million Over AML Failures（金管局新聞稿標題援引《支付系統及儲值支付工具條例》）",
+   "caseRef": "",
+   "tldr": "香港金管局認定電子錢包業者 RD Wallet 在 2023 年底到 2025 年初，對客戶身分審查、高風險客戶加強審查和可疑交易監控做得不夠，管理層也沒有從制度面改善，因此罰款 140 萬港元。這家公司本來就已在退出儲值支付業務。",
+   "memo": "依 CoinLaw 2026 年 12 月 29 日報導，香港金融管理局於同日依《支付系統及儲值支付工具條例》對儲值支付工具持牌人 RD Wallet Technologies 處以 140 萬港元罰款，所涉期間為 2023 年 11 月 16 日至 2025 年 3 月 31 日，缺失涵蓋客戶盡職審查、加強盡職審查、交易監控與可疑交易申報及高階管理層監督四項，包括接納以偽造文件開戶之非銀行金融機構客戶並給予高交易限額、風險評等失準及未對 38 名非銀行金融機構客戶執行加強審查。該公司已停止新註冊並預計於 2027 年上半年完成退出儲值支付業務。",
+   "context": "香港儲值支付工具（SVF）持牌人受《支付系統及儲值支付工具條例》規範，並須遵守金管局之洗錢防制及打擊資助恐怖主義指引；金管局得依該條例命令持牌人繳納罰款。\n金管局前曾於 2024 年 8 月以類似缺失處罰 WeChat Pay Hong Kong（87.5 萬港元），2025 年 7 月亦處罰另一 SVF 持牌人。",
+   "facts": [
+    "處分日期：2026 年 12 月 29 日（依報導）。",
+    "罰款：140 萬港元。",
+    "違規期間：2023 年 11 月 16 日至 2025 年 3 月 31 日。",
+    "依報導，兩名以偽造文件開戶之非銀行金融機構客戶獲給予高額交易限額；抽查 90 名客戶中 26 名具高風險特徵卻被評為低風險；38 名非銀行金融機構客戶（約占該類 40%）未執行加強盡職審查。",
+    "依報導，高階管理層自 2024 年 5 月起已知悉風險評等問題，僅逐案修補而未修正制度。",
+    "依報導，另有金融機構拒絕 19 名客戶之 33 筆交易，其中 5 名客戶經向聯合財富情報組申報並關戶。",
+    "RD Wallet 自 2026 年 7 月 31 日停止新註冊及轉入，要求用戶於 8 月 31 日前提領，預計 2027 年上半年完成退出。"
+   ],
+   "issues": [
+    "儲值支付工具業者對非銀行金融機構客戶之風險分級及加強盡職審查義務。",
+    "高階管理層對系統性洗錢防制缺失之監督責任。"
+   ],
+   "holding": "・違規事項：客戶盡職審查、加強盡職審查、交易監控與可疑交易申報、高階管理層監督四方面控制不足。\n・處分：罰款 140 萬港元。\n・金管局立場（依報導引述執行董事陳景宏）：控制措施應與升高之洗錢及資恐風險相稱。",
+   "significance": "本案顯示金管局對儲值支付工具業者之洗錢防制執法持續，重點落在跨境及非銀行金融機構客戶之風險分級。對在香港申請穩定幣或支付牌照之業者，可作為客戶風險評等與管理層監督之參考。",
+   "editorNote": "本網頁助理 註：金管局新聞稿頁面及紀律處分聲明 PDF 本次未能開啟，處分內容均取自 CoinLaw 報導；官方連結為該報導所附。",
+   "tags": [
+    "支付服務",
+    "儲值支付工具",
+    "洗錢防制",
+    "香港金管局",
+    "香港"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "香港金管局新聞稿",
+     "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/",
+     "official": true
+    },
+    {
+     "label": "香港金管局紀律處分聲明全文（PDF）",
+     "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261229e4a1.pdf",
+     "official": true
+    },
+    {
+     "label": "CoinLaw 報導",
+     "url": "https://coinlaw.io/hkma-fines-rd-wallet-aml-failures",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-29T23:28:39+08:00"
+  },
+  {
+   "id": "2026-12-29-fin-india-scf-vda-report",
+   "court": "OTHER",
+   "kind": "政策動態",
+   "caseId": "",
+   "jurisdiction": "印度",
+   "outlet": "Business Recorder（路透社）",
+   "outletCode": "BR",
+   "date": "2026-12-29",
+   "eventDate": "2026-12-29",
+   "importance": 2,
+   "author": "",
+   "title": "印度國會財政常設委員會提出虛擬數位資產報告：認為尚不宜全面立法監理，建議強化客戶資產保護並禁止未成年人開戶",
+   "shortTitle": "印度國會委員會：暫不宜全面監理加密",
+   "point": "第 46 號報告 12 月 29 日提出，建議資產分離、儲備證明並禁止未滿 18 歲開戶",
+   "titleOriginal": "India not ready to regulate cryptocurrencies, lawmakers' panel says; Standing Committee on Finance, 46th Report: A Study on Virtual Digital Assets (VDAs) and Way Forward",
+   "caseRef": "Standing Committee on Finance (18th Lok Sabha), 46th Report",
+   "tldr": "印度國會財政委員會發表虛擬資產研究報告，認為印度還沒準備好對加密資產做全面監理，但點出 9 家已登記業者已停業、用戶資金欠缺保護，建議研究客戶資產分離、獨立驗證的儲備證明、業者出資的保護基金，並禁止未成年人開戶。報告不具拘束力。",
+   "memo": "依路透社 2026 年 12 月 29 日報導，印度國會財政常設委員會於同日向國會提出第 46 號報告「虛擬數位資產研究及未來方向」，認為印度尚未準備就加密及其他虛擬資產進行全面監理，現行向金融情報單位登記僅屬洗錢防制目的，並非執照或政府背書。依 Crypto Times 報導，報告指出 54 家登記業者中已有 9 家停業，建議研議客戶資產信託及分離與破產順位、由印度特許會計師協會訂定獨立驗證之儲備證明標準、限制熱錢包比例、設立業者出資之保護基金，並禁止未滿 18 歲者開立或使用交易所帳戶；相關建議不具拘束力。",
+   "context": "印度目前未就虛擬數位資產（VDA）制定專法，僅以課稅、洗錢防制及申報規範加密業者，業者須向財政部金融情報單位（FIU-IND）登記。最高法院於 2020 年 3 月撤銷印度儲備銀行 2018 年之銀行往來禁令；2021 年之禁令法案未曾提出。\n財政常設委員會於 2026 年 7 月審查《證券市場法典》草案時，已建議將 VDA 納入證券法制前應先進行更廣泛之政策協商。",
+   "facts": [
+    "報告：財政常設委員會第 46 號報告，2026 年 12 月 16 日通過，12 月 29 日向下議院提出並送上議院（依 Crypto Times 報導）。",
+    "主席：Bhartruhari Mahtab（依 Crypto Times 報導）。",
+    "依路透社報導，截至 2026 年 10 月約 4,420 萬名用戶、55 家交易所，持有金額約 2,470 億盧比（約 26.4 億美元）。",
+    "依 Crypto Times 報導，經濟事務局 2026 年 3 月 30 日向委員會表示有 54 家登記業者，其中 9 家已停業或清算。",
+    "報告提及 2024 年 7 月約 2.349 億美元、2025 年 7 月約 4,400 萬美元之兩起交易所資安事件。"
+   ],
+   "issues": [
+    "在欠缺全面監理架構下，加密交易所客戶資產於業者停業或破產時之保護與求償順位。",
+    "以年齡限制及儲備證明等個別措施補強現行僅以洗錢防制登記為主之制度是否足夠。"
+   ],
+   "holding": "・總體判斷：印度尚未準備就加密及虛擬資產進行全面監理；FIU 登記不等於執照或背書。\n・客戶資產：建議由公司事務部及破產委員會研議信託與分離安排及破產順位。\n・儲備證明：由印度特許會計師協會訂定獨立驗證標準。\n・風險控管：限制熱錢包比例，並設立業者出資、非政府擔保之保護基金。\n・未成年人：禁止未滿 18 歲者開立或使用交易所帳戶，以 PAN 或 KYC 出生日期查核。",
+   "significance": "報告不具拘束力，但為印度國會首份以虛擬資產為主題之研究報告，顯示短期內不會推出全面專法，而可能以個別保護措施先行。後續留意政府之「處理情形報告」（action taken）回應及財政部討論文件之動向。",
+   "editorNote": "本網頁助理 註：報告全文 PDF 本次未能開啟，內容取自路透社（經 Business Recorder 轉載）及 Crypto Times 報導；報告全文連結為 Crypto Times 所附。Crypto Times 文中另稱 WazirX 及 CoinDCX 停業，與其列出之 9 家名單不一致，本則未採。",
+   "tags": [
+    "加密資產",
+    "客戶資產保護",
+    "儲備證明",
+    "印度國會",
+    "印度"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "印度國會財政常設委員會第 46 號報告全文（PDF）",
+     "url": "https://sansad.in/getFile/app/lsscommittee/Finance/18_Finance_46.pdf",
+     "official": true
+    },
+    {
+     "label": "Business Recorder 轉載路透社報導",
+     "url": "https://brecorder.com/news/40455861/india-not-ready-to-regulate-cryptocurrencies-lawmakers-panel-says",
+     "official": false
+    },
+    {
+     "label": "Crypto Times 報導",
+     "url": "https://cryptotimes.io/2026/12/29/crypto-user-funds-unprotected-in-india-as-9-exchanges-shut-parliament-panel-finds",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-29T23:28:39+08:00"
+  },
+  {
+   "id": "2026-12-28-fin-azerbaijan-crypto-asset-market-law",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "azerbaijan-crypto-asset-law",
+   "jurisdiction": "亞塞拜然",
+   "outlet": "ForkLog",
+   "outletCode": "FL",
+   "date": "2026-12-29",
+   "eventDate": "2026-12-28",
+   "importance": 2,
+   "author": "",
+   "title": "亞塞拜然國會三讀通過《加密資產市場法》，由中央銀行主管加密資產服務商執照及代幣發行登記",
+   "shortTitle": "亞塞拜然國會三讀通過加密資產市場法",
+   "point": "12 月 28 日三讀，公布後 6 個月施行，既有業者另有 6 個月取得執照",
+   "titleOriginal": "Azerbaijan's Parliament Passes Law on Crypto Asset Market; Azerbaijan parliament adopts crypto law with token issuance rules",
+   "caseRef": "",
+   "tldr": "亞塞拜然國會通過加密資產專法，由中央銀行發給加密服務業者執照、登記代幣發行，要求客戶資產分開保管，並明定加密資產不是法定貨幣、不能拿來付款。法律公布半年後施行，現有業者再多半年緩衝。",
+   "memo": "依 ForkLog 及 Defiprime 2026 年 12 月 29 日報導，亞塞拜然國會（Milli Majlis）於 2026 年 12 月 28 日三讀通過《加密資產市場法》（八章 44 條），由亞塞拜然中央銀行主管：專營業者及外國業者在地分支機構須取得執照，銀行、投資公司、證券交易所及支付機構等得以特許方式經營；代幣發行須經中央銀行登記並核准發行文件，中央銀行應於文件齊備後 10 個工作日內決定；業者應分離保管客戶資產並對資安事件之損害負責；加密資產非法定貨幣，不得作為支付工具。該法於公布後 6 個月施行，既有業者另有 6 個月取得執照或特許；尚待總統簽署公布。",
+   "context": "亞塞拜然中央銀行自 2025 年起研擬加密資產市場法草案，國會於 2026 年稍早一讀通過，中央銀行曾表示預期年底前完成立法。\n另依 ForkLog 報導，Alat 自由經濟區之加密活動將另以專法規範，國會並同時通過稅法修正。",
+   "facts": [
+    "三讀日期：2026 年 12 月 28 日。",
+    "架構：八章 44 條（依 ForkLog 報導）。",
+    "主管機關：亞塞拜然中央銀行，並建立公開登記名冊、訂定最低資本。",
+    "規費：執照 3,000 馬納特、特許 2,000 馬納特、代幣發行文件核准 300 馬納特（依 ForkLog 報導）。",
+    "代幣發行：須經中央銀行登記，決定期限為文件齊備後 10 個工作日；認購款項透過發行人於銀行開立之暫時帳戶支付；發行人須委任監督代理人查核基礎資產（依 Defiprime 報導）。",
+    "投訴應於 7 個工作日內回覆（依 ForkLog 報導）。",
+    "稅法修正：業者擔任扣繳義務人，扣繳 14%（依 ForkLog 報導）。",
+    "施行：公布後 6 個月；既有業者另有 6 個月過渡期。"
+   ],
+   "issues": [
+    "以執照與特許雙軌納管專營業者及既有金融機構之制度設計。",
+    "代幣發行登記與監督代理人制度對實體資產代幣化之影響。"
+   ],
+   "holding": "・執照：專營業者及外國業者在地分支機構須取得中央銀行執照；銀行、投資公司、證交所、支付機構、電子貨幣機構及國家郵政業者得取得特許。\n・代幣發行：中央銀行登記並核准發行文件，登記後始得募集；發現違規得以附理由決定暫停募集。\n・客戶保護：客戶資產分離保管，未經同意不得使用；業者對資安事件造成之損害負責；禁止市場操縱及內線交易。\n・支付：加密資產非法定貨幣，不得作為支付工具。\n・施行：公布後 6 個月施行，既有業者另有 6 個月過渡期。",
+   "significance": "亞塞拜然成為又一個以中央銀行為主管機關、兼採執照與代幣發行登記之前蘇聯國家，與烏克蘭、俄羅斯近期立法可相比較。後續留意總統簽署公布日期（決定施行日）及中央銀行五項配套規則。",
+   "editorNote": "本網頁助理 註：國會官網新聞及法案文本本次未能直接開啟，內容取自 ForkLog 及 Defiprime 報導，兩者均援引國會官網；兩報導均表示尚未見總統簽署。",
+   "tags": [
+    "加密資產",
+    "代幣化",
+    "執照制度",
+    "亞塞拜然中央銀行",
+    "亞塞拜然"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "ForkLog 報導",
+     "url": "https://forklog.com/en/azerbaijans-parliament-passes-law-on-crypto-asset-market/",
+     "official": false
+    },
+    {
+     "label": "Defiprime 分析",
+     "url": "https://defiprime.com/azerbaijan-crypto-law-token-issuance",
+     "official": false
+    },
+    {
+     "label": "Trend 報導（一讀）",
+     "url": "https://trend.az/azerbaijan/4257986.html",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-29T23:28:39+08:00"
   }
  ],
  "agenda": [
@@ -27751,6 +27939,16 @@
    "url": "",
    "relatedId": "2026-12-28-fin-russia-putin-signs-mining-criminal-law",
    "caseId": "ru-crypto-market-regime"
+  },
+  {
+   "id": "tbd-other-azerbaijan-crypto-law-signature",
+   "date": "",
+   "court": "OTHER",
+   "title": "亞塞拜然總統簽署公布《加密資產市場法》",
+   "note": "公布後 6 個月施行；日期未定",
+   "url": "",
+   "relatedId": "2026-12-28-fin-azerbaijan-crypto-asset-market-law",
+   "caseId": "azerbaijan-crypto-asset-law"
   }
  ],
  "cases": [
@@ -28094,6 +28292,17 @@
    "caseRef": "",
    "summary": "Drift 協議 2026 年 4 月遭駭後，受害用戶主張 Circle 未凍結經其跨鏈協定移轉之逾 2.3 億美元 USDC，以過失及幫助侵占提起集體訴訟。",
    "status": "法院 2026 年 12 月 21 日駁回 Circle 之駁回聲請，並將三項州法問題移請麻州最高法院解答；案件應於 2027 年 7 月前備妥審理。"
+  },
+  {
+   "id": "azerbaijan-crypto-asset-law",
+   "type": "議題",
+   "court": "OTHER",
+   "forum": "亞塞拜然國會；亞塞拜然中央銀行",
+   "name": "亞塞拜然《加密資產市場法》",
+   "nameOriginal": "Azerbaijan Law on Crypto Asset Market",
+   "caseRef": "",
+   "summary": "亞塞拜然以中央銀行為主管機關，建立加密資產服務商執照、特許及代幣發行登記制度之專法。",
+   "status": "國會 2026 年 12 月 28 日三讀通過，待總統簽署公布；公布後 6 個月施行，既有業者另有 6 個月過渡期。"
   }
  ],
  "archives": []
