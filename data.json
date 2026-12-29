@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-29T22:56:39+08:00",
-  "lastRunLocal": "2026-12-29 22:56",
+  "lastRun": "2026-12-30T06:58:21+08:00",
+  "lastRunLocal": "2026-12-30 06:58",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態（本次網頁讀取工具遭權限阻擋，各法院官網與部落格僅以新聞搜尋檢查）"
+  "lastRunNote": "新增 1 則：EJIL 評論 1（ICJ、ICC 與美洲人權法院官網本次無法讀取，以新聞搜尋檢查）"
  },
  "items": [
   {
@@ -8676,7 +8676,8 @@
     "2026-12-15-ejil-gambia-myanmar-nvc-restitution",
     "2026-12-12-oj-gambia-myanmar-fact-finding",
     "2026-12-18-ejil-gambia-myanmar-nationality-law",
-    "2026-12-21-ejil-gambia-myanmar-incitement"
+    "2026-12-21-ejil-gambia-myanmar-incitement",
+    "2026-12-28-ejil-gambia-myanmar-sgbv-genocide"
    ]
   },
   {
@@ -16203,7 +16204,8 @@
    ],
    "addedAt": "2026-12-23T06:58:47+08:00",
    "related": [
-    "2026-11-19-icj-gambia-myanmar-merits-judgment"
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-28-ejil-gambia-myanmar-sgbv-genocide"
    ]
   },
   {
@@ -16778,6 +16780,67 @@
    "addedAt": "2026-12-29T06:57:29+08:00",
    "related": [
     "2026-12-25-icc-spokesperson-abn-amro-not-notified"
+   ]
+  },
+  {
+   "id": "2026-12-28-ejil-gambia-myanmar-sgbv-genocide",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-28",
+   "eventDate": "",
+   "importance": 1,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Milena Sterio（克里夫蘭州立大學法學院教授、Public International Law and Policy Group 執行董事）",
+   "title": "作者認為：國際法院在緬甸案中把性暴力與性別暴力同時當作種族滅絕的客觀行為與意圖證據，較過去判例更進一步",
+   "shortTitle": "緬甸案：性暴力構成種族滅絕",
+   "point": "作者指出法院同時以性暴力認定客觀行為與意圖，並論及女性法官在席的影響",
+   "titleOriginal": "The Gambia v. Myanmar: Sexual and Gender-based Violence as an Integral Part of Genocide",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院判決緬甸對羅興亞人犯下種族滅絕時，把緬甸軍警的大規模強暴等性暴力，認定為造成嚴重身心傷害和防止生育的種族滅絕行為，也用來證明種族滅絕的意圖。作者認為這比過去的國際判例走得更遠，並討論法官席上有女性法官是否影響了結果。",
+   "memo": "Milena Sterio 於 EJIL:Talk! 撰文指出，國際法院甘比亞訴緬甸案實體判決認定緬甸安全部隊廣泛實施之強暴等性暴力及性別暴力，構成種族滅絕公約第 2 條 b 款之嚴重身體及精神傷害，並與拒絕出生登記等歧視措施共同構成同條 d 款之防止生育措施，且據以推論種族滅絕意圖；作者認為法院將性暴力同時作為客觀行為及意圖證據，較盧安達及前南斯拉夫國際刑事法庭與 2007 年波士尼亞訴塞爾維亞案更為全面，對南非訴以色列案亦具參考價值。",
+   "context": "國際法院於 2026 年 11 月作成甘比亞訴緬甸案實體判決，認定緬甸對羅興亞人實施種族滅絕（本站已收錄）。EJIL:Talk! 與 Opinio Juris 已陸續刊出多篇評論，分別討論煽動、國籍法、回復原狀等問題。\n本文聚焦判決如何處理性暴力與性別暴力（SGBV），並與國際刑事法庭及國際法院過去的判例比較。",
+   "facts": [
+    "依作者引述，判決認定緬甸安全部隊廣泛實施強暴，包括輪暴與集體強暴，造成受害者嚴重身體傷害（第 329 段），並對倖存者及目擊者造成持久的精神傷害（第 331 段）。",
+    "作者引述判決第 334 段：安全部隊在明知可能造成嚴重精神傷害的情況下實施性暴力，法院據此認定具備第 2 條 b 款所需的意圖。",
+    "作者引述判決第 365 至 370 段：長期拒發出生登記與出生證明等行政及法律歧視，以及針對育齡婦女與女童的廣泛性暴力，結合政府有關人口增長的訊息，被認定為意圖防止群體內生育的措施。"
+   ],
+   "issues": [
+    "性暴力及性別暴力是否構成種族滅絕公約第 2 條 b 款「致使群體成員在身體上或精神上遭受嚴重傷害」",
+    "性暴力能否作為推論種族滅絕特定意圖（dolus specialis）的依據",
+    "歧視性行政措施與性暴力是否構成第 2 條 d 款「強制施行辦法，意圖防止該群體內的生育」"
+   ],
+   "holding": "・客觀行為：作者指出法院認定強暴造成嚴重身體與精神傷害，這與 2007 年波士尼亞訴塞爾維亞案（第 326 段）承認強暴可構成種族滅絕的立場一致。\n・主觀意圖：作者認為較具創新性的是法院以性暴力本身支持種族滅絕意圖的認定，過去的國際刑事法庭並未把性暴力同時當作客觀行為與意圖的依據。\n・防止生育：法院把拒絕出生登記等歧視措施與針對育齡女性的性暴力合併觀察，並指出性暴力可能損害兩性的生育能力，進而認定第 2 條 d 款的行為。\n・判例比較：作者回顧盧安達國際刑事法庭 Akayesu 案首次以強暴論處種族滅絕罪，前南斯拉夫國際刑事法庭主要以危害人類罪與戰爭罪處理性暴力，獅子山特別法庭以危害人類罪處理強迫婚姻與性奴役但無種族滅絕罪名，國際法院在波士尼亞案也未深入處理性暴力。\n・法官組成：作者認為 Navi Pillay 法官（曾參與 Akayesu 案）在席具有意義，並援引消除對婦女歧視委員會第 40 號一般性建議談女性代表性，但也承認女性法官是否判決不同難以證明。",
+   "significance": "作者認為此一判決擴大了性暴力在種族滅絕法上的角色，可能降低日後追訴的門檻，並將影響南非訴以色列案等仍在審理中的種族滅絕公約案件。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。本網頁助理 註：判決段次均依作者引述，未逐一核對判決原文。作者文中所載判決日期與國際法院判決檔案日期（2026 年 11 月 19 日）不一致，本站以國際法院檔案為準。本則依網頁讀取工具取得之原文頁面撰寫。",
+   "tags": [
+    "種族滅絕公約",
+    "性暴力",
+    "性別暴力",
+    "種族滅絕意圖",
+    "防止生育",
+    "國際法院",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-sexual-and-gender-based-violence-as-an-integral-part-of-genocide/",
+     "official": false
+    },
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    }
+   ],
+   "addedAt": "2026-12-30T06:58:21+08:00",
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-12-21-ejil-gambia-myanmar-incitement"
    ]
   }
  ],
