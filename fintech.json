@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-30T23:25:07+08:00",
-  "lastRunLocal": "2026-12-30 23:25",
+  "lastRun": "2026-12-31T07:25:54+08:00",
+  "lastRunLocal": "2026-12-31 07:25",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 2（法規發布 1、司法案件 1）"
+  "lastRunNote": "新增 3 則：美國 2（司法案件 1、立法動態 1）、亞太與其他 1（南韓執法案件 1）"
  },
  "items": [
   {
@@ -5319,7 +5319,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-15-fin-austrac-cryptolink-registration-cancelled"
+    "2026-12-15-fin-austrac-cryptolink-registration-cancelled",
+    "2026-12-30-fin-minnesota-crypto-kiosk-removal-deadline"
    ],
    "sources": [
     {
@@ -22774,7 +22775,8 @@
     "2026-12-09-fin-cftc-prediction-rule-federal-register",
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
     "2026-12-15-fin-california-ag-kalshi-pi-motion",
-    "2026-12-18-fin-new-jersey-scotus-kalshi-reply"
+    "2026-12-18-fin-new-jersey-scotus-kalshi-reply",
+    "2026-12-30-fin-mass-superior-court-denies-kalshi-dismissal"
    ],
    "sources": [
     {
@@ -26847,6 +26849,188 @@
     }
    ],
    "addedAt": "2026-12-30T23:25:07+08:00"
+  },
+  {
+   "id": "2026-12-30-fin-kftc-blocks-naver-dunamu",
+   "court": "KR",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "南韓",
+   "outlet": "The Korea Times",
+   "outletCode": "KT",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-30",
+   "importance": 2,
+   "author": "",
+   "title": "南韓公平交易委員會禁止 Naver Financial 以股份交換方式取得 Upbit 營運商 Dunamu，理由包括韓元穩定幣市場之競爭疑慮",
+   "shortTitle": "南韓公平會禁止 Naver 併購 Dunamu",
+   "point": "12 月 30 日否決，認行為矯正不足以防止自我優待；韓元穩定幣市場為主要疑慮",
+   "titleOriginal": "Antitrust agency blocks Naver Financial-Dunamu merger",
+   "caseRef": "",
+   "tldr": "南韓最大入口網站 Naver 的金融子公司原計畫以換股方式買下南韓最大加密貨幣交易所 Upbit 的營運商 Dunamu。公平交易委員會審查約 13 個月後，於 12 月 30 日決定禁止這項結合，擔心兩家公司合併後會在支付、加密交易及未來的韓元穩定幣市場偏袒自家服務、排擠對手。",
+   "memo": "依 The Korea Times 及首爾經濟日報 2026 年 12 月 30 日報導，南韓公平交易委員會於同日決定禁止 Naver Financial 以全面股份交換（每股 Dunamu 換發 2.54 股 Naver Financial 股份）取得 Dunamu 全部股份。公平會認定，Naver 在線上支付等市場及 Dunamu 在數位資產交易所市場均居支配地位，結合後恐生自我優待及差別待遇，尤其影響新興韓元穩定幣市場，且僅以行為矯正措施無法及時防止，效率利益亦未證明大於限制競爭之損害。當事人表示遺憾，將檢討決定理由。",
+   "context": "Naver Financial（Naver Pay 營運者）與 Dunamu（Upbit 營運者）於 2025 年 11 月宣布以全面股份交換方式合併，依報導於 2025 年 11 月 28 日向公平交易委員會申報企業結合。\n南韓正推動《數位資產基本法》及韓元穩定幣立法（本站「南韓《數位資產基本法》與韓元穩定幣立法」議題），穩定幣發行主體與交易所持股上限為立法爭點，大型平台與交易所之結合因而受到關注。",
+   "facts": [
+    "依首爾經濟日報報導，公平交易委員會於 2026 年 12 月 30 日決定禁止 Naver Financial 取得 Dunamu 股份，審查期間約 13 個月。",
+    "依京鄉新聞報導，公平會就兩公司相關業務之八個市場、十種結合類型進行評估；秘書處曾兩度收受當事人提出之矯正方案，並於前月建議附條件核准，惟委員會未採納。",
+    "依報導，Naver Pay 去年線上支付交易額市占約 59%，Upbit 在數位資產交易所市場市占約 70%。",
+    "依報導，公平會關切之情形包括：Upbit 拒絕上架競爭者之穩定幣、Upbit 錢包與 Naver Pay 綁定、Naver 搜尋偏袒 Upbit、以 Naver Pay 點數回饋 Upbit 交易等。",
+    "依京鄉新聞報導，此為公平會自 2000 年以來第十件禁止之企業結合；首爾經濟日報稱為首件禁止國內大型線上平台間結合之案例。",
+    "依首爾經濟日報報導，Naver 於同日公告將考量市場情況重新協商股份交換契約；三家公司發表聯合聲明表示深感遺憾。"
+   ],
+   "issues": [
+    "大型線上支付平台與支配性加密資產交易所之結合，對尚未成形之法幣穩定幣市場可能產生之封鎖效果，應如何評估？",
+    "競爭主管機關於數位平台結合案中，何時應認行為矯正措施不足而採結構性禁止？"
+   ],
+   "holding": "・依報導，公平會決定禁止 Naver Financial 以全面股份交換方式取得 Dunamu 全部股份。\n・依報導，公平會認為僅以行為矯正措施無法及時偵測並防止自我優待及對競爭者之差別待遇。\n・依報導，公平會認為結合之效率利益未經證明大於其限制競爭之損害。\n・依報導，主要競爭疑慮在於新興韓元穩定幣市場，以及支付、搜尋與加密交易服務間之綁定。",
+   "significance": "本案顯示競爭法已成為穩定幣與加密資產市場結構之監理工具之一，與南韓《數位資產基本法》有關交易所持股上限及穩定幣發行主體之立法辯論相互呼應。應留意當事人是否提起行政救濟、改以業務合作方式推進，以及公平會正式決定書公布後之法律依據與市場界定。",
+   "editorNote": "本網頁助理 註：本則依 The Korea Times、首爾經濟日報及京鄉新聞（英文版）報導撰寫，未取得公平交易委員會新聞稿或決定書；各報導均未載明所適用之法條及救濟程序。部分網站所稱 113.4 億美元交易規模未經本網頁助理核實，故未列入。",
+   "tags": [
+    "加密資產",
+    "韓元穩定幣",
+    "競爭法",
+    "企業結合",
+    "Upbit",
+    "南韓"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "The Korea Times 報導",
+     "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger",
+     "official": false
+    },
+    {
+     "label": "首爾經濟日報（英文版）報導",
+     "url": "https://en.sedaily.com/market/2026/12/30/antitrust-regulator-blocks-naver-dunamu-merger",
+     "official": false
+    },
+    {
+     "label": "京鄉新聞（英文版）報導",
+     "url": "https://www.khan.co.kr/en/article/202612302040057/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T07:25:54+08:00"
+  },
+  {
+   "id": "2026-12-30-fin-mass-superior-court-denies-kalshi-dismissal",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國麻薩諸塞州",
+   "outlet": "Betting News",
+   "outletCode": "BN",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-22",
+   "importance": 1,
+   "author": "",
+   "title": "麻薩諸塞州高等法院駁回 Kalshi 之駁回起訴聲請，州檢察總長八項請求均得續行",
+   "shortTitle": "麻州法院駁回 Kalshi 駁回起訴聲請",
+   "point": "12 月 22 日裁定、29 日公開，援引州最高法院判決，八項請求全部續行",
+   "titleOriginal": "Massachusetts Judge Rejects Kalshi Dismissal Bid",
+   "caseRef": "",
+   "tldr": "麻州檢察總長控告 Kalshi 未取得執照就提供運動賽事合約，並有不當行銷等問題。Kalshi 請求法院直接駁回訴訟，但州高等法院以州最高法院 12 月 14 日的判決為依據，拒絕駁回，八項請求都會繼續審理。這只是程序裁定，還沒有認定 Kalshi 違法。",
+   "memo": "依 Betting News 2026 年 12 月 30 日報導，美國麻薩諸塞州 Suffolk 郡高等法院法官 Christopher K. Barry-Smith 於 2026 年 12 月 22 日裁定駁回 KalshiEX LLC 對州檢察總長訴訟之駁回起訴聲請，該裁定於 12 月 29 日公開。法院援引州最高法院 12 月 14 日維持初步禁制令之判決，准許檢察總長依州運動博彩法（G.L. c. 23N）及消費者保護法（G.L. c. 93A）等所提八項請求全部續行。本裁定未認定 Kalshi 違法。",
+   "context": "麻州檢察總長 Andrea Joy Campbell 於 2025 年 9 月起訴 Kalshi，主張其未取得州執照提供運動事件合約，2026 年 6 月 30 日擴張為八項請求。州最高法院於 2026 年 12 月 14 日維持禁止 Kalshi 在州內提供運動事件合約之初步禁制令，並駁回聯邦商品期貨法優先適用之主張（本站 2026-12-14 則）。\n聯邦層級，美國最高法院將於 2027 年 1 月 8 日會議審議三件預測市場調卷聲請。",
+   "facts": [
+    "依報導，裁定日期為 2026 年 12 月 22 日，共三頁，於 12 月 29 日公開。",
+    "依報導，八項請求中前六項涉及未經許可之運動博彩（G.L. c. 23N）及不公平或欺罔行為（G.L. c. 93A），另兩項涉及行銷；內容包括向 21 歲以下者及自我排除者廣告、責任博彩保護、涉及麻州學校之大學賽事合約，以及將產品稱為金融交易等。",
+    "依報導，法院於裁定中援引州最高法院 12 月 14 日判決，表示州最高法院已確認 Kalshi 經其「預測市場」提供運動博彩於麻州屬違法。",
+    "依報導，Kalshi 已表示將就州最高法院判決尋求救濟，可能向美國最高法院提出。"
+   ],
+   "issues": [
+    "州最高法院就初步禁制令所為之優先適用判斷，對同案本案審理之拘束程度？",
+    "預測市場業者之行銷與年齡管控，是否另受州消費者保護法規範？"
+   ],
+   "holding": "・依報導，法院駁回 Kalshi 之駁回起訴聲請，檢察總長八項請求均得續行。\n・依報導，法院以州最高法院 12 月 14 日判決為據，認 Kalshi 關於聯邦法優先適用之抗辯已遭否定。\n・依報導，本裁定並未認定 Kalshi 違反任何法律。",
+   "significance": "本裁定使麻州案件進入本案審理階段，州層級訴訟持續推進；後續應留意 Kalshi 是否就州最高法院判決向美國最高法院聲請調卷，以及美國最高法院 2027 年 1 月 8 日會議對其他預測市場案之處理。",
+   "editorNote": "本網頁助理 註：本網頁助理未取得裁定全文，內容取自 Betting News 報導（Jonathan Rodriguez 撰）；報導未載案號。依 The Block 相關報導標題，該裁定於 12 月 29 日即已見報。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "Kalshi",
+    "麻薩諸塞州",
+    "州博彩法",
+    "優先適用",
+    "美國"
+   ],
+   "related": [
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
+   ],
+   "sources": [
+    {
+     "label": "Betting News 報導",
+     "url": "https://www.bettingnews.com/articles/industry/massachusetts-judge-rejects-kalshi-dismissal-bid/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T07:25:54+08:00"
+  },
+  {
+   "id": "2026-12-30-fin-minnesota-crypto-kiosk-removal-deadline",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "美國明尼蘇達州",
+   "outlet": "Blockchainreporter",
+   "outletCode": "BCR",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-31",
+   "importance": 1,
+   "author": "",
+   "title": "明尼蘇達州虛擬通貨 ATM 禁令之機台移除及客戶款項返還期限於 2026 年 12 月 31 日屆至",
+   "shortTitle": "明州加密 ATM 移除與返還期限屆至",
+   "point": "12 月 31 日前須撤除機台並返還客戶款項；2027 年 1 月 17 日再廢止退款規定",
+   "titleOriginal": "Minnesota's Crypto ATM Ban: What Operators Still Owe by Dec. 31",
+   "caseRef": "Laws 2026, ch. 65（S.F. 3868）；Minn. Stat. § 53B.751",
+   "tldr": "明尼蘇達州今年立法全面禁止加密貨幣 ATM，8 月 1 日起不得營運。依法業者必須在 12 月 31 日前把機台從公共場所撤走，並把仍欠客戶的錢或虛擬通貨還給客戶，客戶可選擇領美元或轉入自己的錢包。",
+   "memo": "美國明尼蘇達州 2026 年 Session Laws 第 65 章（S.F. 3868，州長於 2026 年 5 月 5 日簽署）增訂 Minn. Stat. § 53B.751，自 2026 年 8 月 1 日起禁止設置、營運或提供虛擬通貨自助機台。業者應於 2026 年 12 月 31 日前將機台自公眾可見或可及之場所移除；僅經由機台交易之業者並應於同日前返還客戶款項或虛擬通貨，客戶得選擇以市價折付美元或轉入指定錢包（應於請求後 30 日內完成並於區塊鏈上記錄）。原新客戶 72 小時詐騙退款規定將於 2027 年 1 月 17 日廢止。依州商務廳通知，違者得依 Minn. Stat. § 45.027 等規定處以行政處分。",
+   "context": "明尼蘇達州 2024 年曾立法規範虛擬通貨自助機台（揭露、收據、新客戶每日 2,000 美元上限及 72 小時退款權），惟因詐騙案件持續，2026 年改採全面禁止。州商務廳於 2026 年 7 月向持照貨幣移轉業者發布立法更新通知。\n各州對加密 ATM 監理趨嚴，本站曾收錄 34 州與 Coinme 和解及澳洲 AUSTRAC 註銷 Cryptolink 登記等事件。",
+   "facts": [
+    "第 65 章於 2026 年 5 月 4 日送請州長，5 月 5 日簽署。",
+    "§ 53B.751 subd. 1(a)：自 2026 年 8 月 1 日起，任何人不得設置、營運、維護或提供虛擬通貨自助機台。",
+    "subd. 1(b)：業者應於 2026 年 12 月 31 日前將機台自公眾可見或可及之場所移除。",
+    "subd. 2：僅經由機台交易之業者應於 2026 年 12 月 31 日前返還客戶款項或虛擬通貨；客戶得選擇以市價折付美元，或轉入其指定之虛擬通貨錢包（請求後 30 日內完成），返還應於區塊鏈上記錄並保存證明供主管機關調閱。",
+    "subd. 3：業者若始終維持其他合法管道供客戶存取、移轉或贖回者，免負返還義務。",
+    "第 3 條：§ 53B.75 subds. 1、2、3、5 自 2026 年 8 月 1 日廢止；§ 53B.69 subds. 3b、3c 及 § 53B.75 subd. 4（新客戶詐騙退款）自 2027 年 1 月 17 日廢止。",
+    "州商務廳通知指出，無其他合法貨幣移轉業務之機台業者，其執照得於 2026 年 12 月 31 日自動終止，或於 NMLS 申報不續展或申請繳回。"
+   ],
+   "issues": [
+    "全面禁止加密 ATM 是否為防制詐騙之適當手段？與其他州採取交易上限、退款權等規範模式之比較。",
+    "第 65 章本身未設罰則，執行須依州商務廳一般監理權限，其實效如何？"
+   ],
+   "holding": "・自 2026 年 8 月 1 日起全面禁止虛擬通貨自助機台。\n・2026 年 12 月 31 日為機台移除及客戶款項返還之法定期限。\n・客戶得選擇美元或錢包轉入方式取回資產，業者須保存區塊鏈轉帳證明。\n・2027 年 1 月 17 日廢止原有新客戶詐騙退款等規定。",
+   "significance": "明尼蘇達州為少數全面禁止加密 ATM 之州，12 月 31 日期限屆至後，主管機關可據以要求業者提出返還證明並對未移除機台採取行政措施。應留意州商務廳之後續執法及其他州是否仿效。",
+   "editorNote": "本網頁助理 註：法條內容依明尼蘇達州修正法規辦公室（Revisor of Statutes）公布之第 65 章條文及州商務廳 2026 年 7 月通知核對；Blockchainreporter 報導為 AI 輔助撰寫並經編輯審閱，僅作為發布時點之來源。第 65 章本身未設罰則，行政處分依據取自州商務廳通知。",
+   "tags": [
+    "加密 ATM",
+    "洗錢防制",
+    "詐騙防制",
+    "明尼蘇達州",
+    "美國"
+   ],
+   "related": [
+    "2026-10-08-fin-coinme-multistate-settlement"
+   ],
+   "sources": [
+    {
+     "label": "明尼蘇達州 Laws 2026 第 65 章條文全文",
+     "url": "https://www.revisor.mn.gov/laws/2026/0/65/",
+     "official": true
+    },
+    {
+     "label": "明尼蘇達州商務廳 2026 年虛擬通貨立法更新通知（PDF）",
+     "url": "https://mn.gov/commerce-stat/money/money-services/notice_and_summary_-_2026_minnesota_virtual_currency_legislative_updates.pdf",
+     "official": true
+    },
+    {
+     "label": "Blockchainreporter 報導",
+     "url": "https://blockchainreporter.net/minnesota-crypto-atm-ban-dec-31",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T07:25:54+08:00"
   }
  ],
  "agenda": [
@@ -28209,6 +28393,16 @@
    "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230",
    "relatedId": "2026-12-30-fin-nydfs-final-stablecoin-regulation",
    "caseId": "genius-act-implementation"
+  },
+  {
+   "id": "2027-01-17-us-minnesota-kiosk-refund-repeal",
+   "date": "2027-01-17",
+   "court": "US",
+   "title": "明尼蘇達州廢止加密 ATM 新客戶詐騙退款規定（§ 53B.75 subd. 4）生效",
+   "note": "依 Laws 2026 第 65 章第 3 條(b)",
+   "url": "https://www.revisor.mn.gov/laws/2026/0/65/",
+   "relatedId": "2026-12-30-fin-minnesota-crypto-kiosk-removal-deadline",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -28353,7 +28547,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 已經國會兩院通過，待總統簽署。"
+   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 已經國會兩院通過，待總統簽署；麻州高等法院 12 月 22 日駁回 Kalshi 之駁回起訴聲請，州檢察總長八項請求續行。"
   },
   {
    "id": "kr-tokenised-securities",
