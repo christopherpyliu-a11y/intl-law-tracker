@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-30T07:27:06+08:00",
-  "lastRunLocal": "2026-12-30 07:27",
+  "lastRun": "2026-12-30T23:25:07+08:00",
+  "lastRunLocal": "2026-12-30 23:25",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：亞太與其他 1（政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 2（法規發布 1、司法案件 1）"
  },
  "items": [
   {
@@ -8408,7 +8408,8 @@
    "related": [
     "2026-11-03-fin-cma-sues-cftc-stock-perpetuals",
     "2026-11-03-fin-sdny-denies-stock-perps-emergency-relief",
-    "2026-11-10-fin-crypto-firms-amicus-cftc-stock-perps"
+    "2026-11-10-fin-crypto-firms-amicus-cftc-stock-perps",
+    "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals"
    ],
    "sources": [
     {
@@ -8480,7 +8481,8 @@
    "related": [
     "2026-11-03-fin-cftc-single-stock-perpetuals",
     "2026-11-03-fin-sdny-denies-stock-perps-emergency-relief",
-    "2026-11-10-fin-crypto-firms-amicus-cftc-stock-perps"
+    "2026-11-10-fin-crypto-firms-amicus-cftc-stock-perps",
+    "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals"
    ],
    "sources": [
     {
@@ -8684,7 +8686,8 @@
     "2026-11-03-fin-cma-sues-cftc-stock-perpetuals",
     "2026-11-03-fin-cftc-single-stock-perpetuals",
     "2026-11-10-fin-crypto-firms-amicus-cftc-stock-perps",
-    "2026-11-11-fin-sec-amicus-cftc-stock-perps"
+    "2026-11-11-fin-sec-amicus-cftc-stock-perps",
+    "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals"
    ],
    "sources": [
     {
@@ -11455,7 +11458,8 @@
    ],
    "related": [
     "2026-11-10-fin-crypto-firms-amicus-cftc-stock-perps",
-    "2026-11-03-fin-sdny-denies-stock-perps-emergency-relief"
+    "2026-11-03-fin-sdny-denies-stock-perps-emergency-relief",
+    "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals"
    ],
    "sources": [
     {
@@ -17494,7 +17498,8 @@
    ],
    "related": [
     "2026-12-01-fin-house-fsc-prudential-regulators-genius",
-    "2026-12-02-fin-fed-genius-proposal-comments-close"
+    "2026-12-02-fin-fed-genius-proposal-comments-close",
+    "2026-12-30-fin-nydfs-final-stablecoin-regulation"
    ],
    "sources": [
     {
@@ -24627,7 +24632,8 @@
     "2026-11-18-fin-senators-treasury-state-issuer-safe-harbor",
     "2026-12-10-fin-fdic-genius-act-final-rule",
     "2026-10-21-fin-occ-genius-act-final-rule",
-    "2026-12-22-fin-occ-genius-operational-backstop-review"
+    "2026-12-22-fin-occ-genius-operational-backstop-review",
+    "2026-12-30-fin-nydfs-final-stablecoin-regulation"
    ],
    "sources": [
     {
@@ -26678,6 +26684,169 @@
     }
    ],
    "addedAt": "2026-12-30T07:27:06+08:00"
+  },
+  {
+   "id": "2026-12-30-fin-nydfs-final-stablecoin-regulation",
+   "court": "US",
+   "kind": "法規發布",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國紐約州",
+   "outlet": "JBizNews",
+   "outletCode": "JBN",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-30",
+   "importance": 2,
+   "author": "",
+   "title": "紐約州金融服務署（NYDFS）定案穩定幣規則（23 NYCRR Part 202），與 GENIUS Act 同步於 2027 年 1 月 18 日生效",
+   "shortTitle": "紐約州定案穩定幣規則 Part 202",
+   "point": "2027 年 1 月 18 日生效，限制單一保管機構持有準備；既有發行人一年過渡",
+   "titleOriginal": "New York Adopts Stablecoin Rules That Take Effect Jan. 18",
+   "caseRef": "23 NYCRR Part 202",
+   "tldr": "紐約州金融服務署 12 月 30 日正式通過州的穩定幣規則，把 2022 年以來的行政指引變成正式法規，內容配合聯邦 GENIUS Act，並限制發行人把準備金集中放在同一家保管機構。新規 2027 年 1 月 18 日與聯邦法同日生效，已取得紐約執照的發行人原則上有一年時間調整；紐約也打算據此向聯邦申請認證，讓州內發行人可以留在州監理。",
+   "memo": "依 JBizNews、TokenPost 等 2026 年 12 月 30 日報導，美國紐約州金融服務署（NYDFS）於 2026 年 12 月 30 日通過穩定幣最終規則（23 NYCRR Part 202），以與聯邦《GENIUS Act》接軌，並將自 2027 年 1 月 18 日生效。規則保留既有準備、贖回及透明度標準，新增單一保管機構持有準備資產之上限、獨立稽核及涵蓋資訊安全、內部控制、關係人交易與第三方服務提供者之風險管理計畫；既有紐約持照發行人原則上享一年過渡期。NYDFS 並修正上架指引，准許已核准上架政策之業者自行認證符合 GENIUS Act 之支付穩定幣，且擬向聯邦申請州制度認證。",
+   "context": "NYDFS 自 2022 年 6 月以指引規範紐約州監理之美元穩定幣發行人（準備、贖回、證明報告等），2023 年 11 月 15 日另發布虛擬貨幣上架指引。聯邦《GENIUS Act》於 2027 年 1 月 18 日生效，發行量 100 億美元以下之州發行人得選擇留在州監理，但州制度須經聯邦認證與聯邦框架「實質相似」。\n財政部已於 2026 年 12 月 23 日定案州制度實質相似原則及既有州發行人最長 12 個月之過渡安全港；NYDFS 於 2026 年 6 月 9 日提出本規則之預先草案，7 月正式刊登提案。",
+   "facts": [
+    "依報導，NYDFS 於 2026 年 12 月 30 日（週三）宣布通過最終規則，生效日為 2027 年 1 月 18 日，與 GENIUS Act 同日。",
+    "依 ChainCatcher 報導，最終規則將於 2027 年 1 月 13 日刊登於紐約州公報。",
+    "依報導，既有紐約持照發行人原則上有一年完成全部合規；依 JBizNews 報導，洗錢防制與制裁遵循之認證期限則為 180 日。另有報導稱 NYDFS 將另行通知合規時程，各報導說法不一。",
+    "依報導，規則設有單一保管機構可持有準備資產之上限，惟報導均未載明比例。",
+    "依 JBizNews 報導，發行人須維持每一代幣至少 1 美元之合格準備資產，每月公布經會計師事務所檢查並經執行長及財務長認證之準備報告；贖回原則上於兩個營業日內完成。",
+    "NYDFS 同時修正上架指引：已有核准上架政策之業者得自行認證並上架由聯邦或州合格發行人或特定外國發行人發行之支付穩定幣，取代 2023 年 11 月 15 日之指引。"
+   ],
+   "issues": [
+    "州穩定幣規則能否通過聯邦「實質相似」審查，使紐約州發行人得續留州監理？",
+    "準備資產集中度上限及州法較嚴格之要求，對發行人營運與競爭力之影響？"
+   ],
+   "holding": "・準備與贖回：保留既有準備資產、贖回、透明度及禁止再質押標準；依報導，準備不足時須停止發行，持續逾 15 個營業日（得延長）須處分準備並免費贖回。\n・保管集中度：限制單一保管機構可持有之準備資產數額。\n・稽核與風險管理：強制獨立稽核；風險管理計畫須涵蓋資訊安全、內部控制、內部稽核、內部人與關係企業交易及第三方服務提供者。\n・適用範圍：依報導僅適用經 NYDFS 核准之發行人。\n・上架指引：已核准上架政策之業者得自行認證上架合格支付穩定幣。\n・過渡：既有持照發行人原則上一年過渡期。",
+   "significance": "紐約為美國最主要之州級穩定幣監理機關，Paxos 等既有發行人均受其監理；本規則定案後，紐約可據以向聯邦申請州制度認證，是 GENIUS Act 雙軌（聯邦／州）監理能否落實的關鍵測試。後續應留意州公報刊登之正式文本、保管集中度上限之具體比例，以及聯邦認證委員會受理州申請之時程。",
+   "editorNote": "本網頁助理 註：本則依 JBizNews、TokenPost 等二手報導撰寫；NYDFS 新聞稿及規則全文 PDF 雖經報導連結，本網頁助理未能開啟核對。各報導對代理署長名字（Kaitlin 或 Adrienne Asrow）、既有發行人過渡期及聯邦認證機關名稱說法不一，請以 NYDFS 正式文件為準。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "紐約州金融服務署",
+    "州監理",
+    "準備資產",
+    "美國"
+   ],
+   "related": [
+    "2026-11-30-fin-nydfs-fed-genius-state-return",
+    "2026-12-23-fin-treasury-state-similarity-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "NYDFS 新聞稿（2026 年 12 月 30 日）",
+     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230",
+     "official": true
+    },
+    {
+     "label": "23 NYCRR Part 202 最終規則全文（PDF）",
+     "url": "https://www.dfs.ny.gov/system/files/documents/2026/12/23-NYCRR-Part-202.pdf",
+     "official": true
+    },
+    {
+     "label": "JBizNews 報導",
+     "url": "https://jbiznews.com/new-york-dfs-final-stablecoin-rules/",
+     "official": false
+    },
+    {
+     "label": "TokenPost 報導（規則與上架指引）",
+     "url": "https://www.tokenpost.com/news/regulation/84199",
+     "official": false
+    },
+    {
+     "label": "FingerLakes1 報導",
+     "url": "https://www.fingerlakes1.com/2026/12/30/new-york-sets-new-limits-on-where-stablecoin-issuers-can-keep-reserves/",
+     "official": false
+    },
+    {
+     "label": "ChainCatcher 報導",
+     "url": "https://www.chaincatcher.com/en/article/2316364",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-30T23:25:07+08:00"
+  },
+  {
+   "id": "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-perpetual-futures-jurisdiction",
+   "jurisdiction": "美國",
+   "outlet": "The Block",
+   "outletCode": "TB",
+   "date": "2026-12-29",
+   "eventDate": "2026-12-29",
+   "importance": 3,
+   "author": "",
+   "title": "紐約南區聯邦地院核發初步禁制令，暫停 CFTC 對 Kalshi、Bitnomial、Coinbase 個股永續期貨之核准，認契約可能屬 SEC 管轄之以證券為基礎之交換",
+   "shortTitle": "法院叫停 CFTC 個股永續期貨核准",
+   "point": "12 月 29 日初步禁制令，認屬證券基礎交換；CFTC 須 7 日內遵行並將上訴",
+   "titleOriginal": "Judge halts CFTC approval of single-stock perpetual futures, says agency 'acted unlawfully'",
+   "caseRef": "",
+   "tldr": "CFTC 11 月讓 Kalshi、Bitnomial、Coinbase 推出沒有到期日的個股永續期貨，證券業團體提告。法官 12 月 29 日下令暫停這些核准：她認為這類契約比較像應由 SEC 管的「以證券為基礎之交換」，不是 CFTC 可管的期貨，而且 CFTC 改變向來立場卻沒有說明理由。CFTC 主席表示將上訴。",
+   "memo": "依 The Block、crypto.news 等 2026 年 12 月 29 日報導，美國紐約南區聯邦地方法院 Lorna G. Schofield 法官於同日在 Capital Markets Alliance Association 訴美國商品期貨交易委員會（CFTC）案核發初步禁制令，暫停 CFTC 於 2026 年 11 月 3 日對 KalshiEX、Bitnomial Exchange 及 Coinbase Derivatives 上市個股永續期貨之核准，並禁止 CFTC 及其主席採取使該核准生效之措施，被告應於 7 日內遵行，效力至本案判決或另經變更時止。法院認原告就該等契約無固定到期日及交割義務、應屬 SEC 管轄之以證券為基礎之交換，以及 CFTC 未說明改變向來立場而屬恣意之主張，具勝訴可能性。依報導，CFTC 主席 Michael Selig 表示將向第二巡迴上訴法院上訴。",
+   "context": "CFTC 主席 Selig 於 2026 年 11 月 3 日宣布個股永續期貨依 CFTC 規則視為已核准之證券期貨；同日由 Cboe、Citadel Securities、Healthy Markets Association 等支持之 Capital Markets Alliance 起訴請求撤銷，法院當日駁回緊急禁制令，但表示原告本案勝訴可能性高。其後 Coinbase、Kalshi 等業者及 SEC 先後提出法院之友書狀支持 CFTC。\n依《商品交易法》及 2000 年《商品期貨現代化法》，證券期貨由 CFTC 與 SEC 共同監理，以證券為基礎之交換則專屬 SEC 監理。",
+   "facts": [
+    "法院於 2026 年 12 月 29 日（週二）核發初步禁制令。",
+    "範圍：CFTC 11 月 3 日對 KalshiEX、Bitnomial Exchange、Coinbase Derivatives 個股永續期貨之核准。",
+    "依 crypto.news 引述裁定，被告應於裁定作成後 7 日內遵行（約 2027 年 1 月 5 日）。",
+    "依報導，裁定引述 Kalshi 11 月個股永續期貨名目成交額 107.5 億美元；Kalshi 上市契約由 4 檔增至 12 月 1 日之 103 檔，Bitnomial 12 月 7 日、Coinbase 12 月 15 日上市。",
+    "依報導，CFTC 主席 Selig 稱裁定誤解永續期貨之運作及《商品交易法》，將向第二巡迴上訴法院上訴。",
+    "依報導，裁定未說明既有未平倉部位如何處理。"
+   ],
+   "issues": [
+    "無固定到期日、以資金費率維持價格之個股永續契約，應定性為證券期貨或以證券為基礎之交換？",
+    "CFTC 以視為核准方式開放、未說明改變向來將永續衍生性商品視為交換之立場，是否違反《行政程序法》而屬恣意？",
+    "散戶高槓桿、強制平倉外溢及證券市場監視缺口，是否足以支持暫停核准之公共利益？"
+   ],
+   "holding": "・原告請求：暫停並撤銷 CFTC 對三家交易所個股永續期貨之核准。\n・裁定：核發初步禁制令，暫停核准並禁止 CFTC 及其主席採取使核准生效之措施；7 日內遵行，效力至本案判決或另經變更時止。\n・定性：契約無固定到期日、無交割義務，原告主張其屬以證券為基礎之交換、應由 SEC 管轄，具勝訴可能性；法院不採 CFTC 所稱交易人可藉平倉自選交割日之論點。\n・程序：CFTC 未充分說明何以偏離向來將永續衍生性商品視為交換之立場，可能屬恣意專斷。\n・公共利益：依報導，法院指出散戶以 2,000 美元依 Kalshi 保證金可取得約 1.3 萬美元曝險，強制平倉可能外溢至現貨與選擇權市場，且交易不在證券市場監視範圍內，認停止核准符合公共利益。",
+   "significance": "這是美國法院首度實質叫停 CFTC 擴張衍生性商品管轄的重要決定，直接影響 Kalshi、Coinbase 等平台的個股永續期貨，以及 ICE 與 Hyperliquid 技術合作之美國永續期貨場所規劃，也牽動 CFTC 與 SEC 的管轄分界。後續應留意 2027 年 1 月 5 日前業者如何處理既有部位、CFTC 向第二巡迴上訴法院上訴及聲請停止執行，以及 CME 對加密永續期貨之另案訴訟。",
+   "editorNote": "本網頁助理 註：本則依 The Block、crypto.news、Traders Magazine 等報導撰寫，裁定全文（CourtListener 卷宗第 110 號文件）本網頁助理未能開啟核對，案號亦未見報導載明。各報導對本裁定之稱呼不一（初步禁制令或暫停核准）。11 月 3 日駁回緊急禁制令之法官依報導為 Valerie Caproni，本次則為 Lorna G. Schofield，報導未說明承辦法官異動情形。",
+   "tags": [
+    "永續期貨",
+    "證券期貨",
+    "以證券為基礎之交換",
+    "行政程序法",
+    "衍生性商品",
+    "CFTC",
+    "SEC",
+    "Kalshi",
+    "美國"
+   ],
+   "related": [
+    "2026-11-03-fin-cma-sues-cftc-stock-perpetuals",
+    "2026-11-03-fin-sdny-denies-stock-perps-emergency-relief",
+    "2026-11-03-fin-cftc-single-stock-perpetuals",
+    "2026-11-11-fin-sec-amicus-cftc-stock-perps"
+   ],
+   "sources": [
+    {
+     "label": "初步禁制令裁定全文（CourtListener，PDF）",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+     "official": true
+    },
+    {
+     "label": "The Block 報導",
+     "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+     "official": false
+    },
+    {
+     "label": "crypto.news 報導",
+     "url": "https://crypto.news/single-stock-perpetuals-cftc-approval-halted/",
+     "official": false
+    },
+    {
+     "label": "Traders Magazine 報導",
+     "url": "https://www.tradersmagazine.com/featured_articles/court-blocks-cftc-approval-of-single-stock-perpetuals/",
+     "official": false
+    },
+    {
+     "label": "CCN 報導",
+     "url": "https://www.ccn.com/news/crypto/us-court-blocks-kalshi-coinbase-stock-perpetuals/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-30T23:25:07+08:00"
   }
  ],
  "agenda": [
@@ -28020,6 +28189,26 @@
    "url": "",
    "relatedId": "2026-12-28-fin-azerbaijan-crypto-asset-market-law",
    "caseId": "azerbaijan-crypto-asset-law"
+  },
+  {
+   "id": "2027-01-05-us-stock-perps-pi-compliance",
+   "date": "2027-01-05",
+   "court": "US",
+   "title": "CFTC 遵行個股永續期貨初步禁制令期限",
+   "note": "依報導為裁定作成（12 月 29 日）後 7 日；CFTC 擬上訴，期限可能因上訴審停止執行而變動",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+   "relatedId": "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals",
+   "caseId": "us-perpetual-futures-jurisdiction"
+  },
+  {
+   "id": "2027-01-18-us-nydfs-part-202-effective",
+   "date": "2027-01-18",
+   "court": "US",
+   "title": "紐約州穩定幣規則（23 NYCRR Part 202）生效",
+   "note": "與 GENIUS Act 同日生效；依報導 1 月 13 日刊登紐約州公報",
+   "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230",
+   "relatedId": "2026-12-30-fin-nydfs-final-stablecoin-regulation",
+   "caseId": "genius-act-implementation"
   }
  ],
  "cases": [
@@ -28032,7 +28221,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 18 日附條件核准社區銀行設立穩定幣發行子公司（CD #1401），12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 18 日附條件核准社區銀行設立穩定幣發行子公司（CD #1401），12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費；紐約州 NYDFS 12 月 30 日定案穩定幣規則（23 NYCRR Part 202），與 GENIUS Act 同於 2027 年 1 月 18 日生效。"
   },
   {
    "id": "us-crypto-market-structure",
@@ -28208,7 +28397,7 @@
    "nameOriginal": "US perpetual futures: CFTC approval and jurisdictional challenges",
    "caseRef": "",
    "summary": "CFTC 先允許加密資產永續期貨於其註冊交易所上市，再於 2026 年 11 月擴及個股永續期貨，CME 集團及傳統證券業者團體分別起訴，主張相關商品屬交換或以證券為基礎之交換。",
-   "status": "CFTC 11 月 3 日宣布個股永續期貨視為已核准之證券期貨，同日 Capital Markets Alliance 於紐約南區聯邦地院起訴，法院駁回暫時限制令但認原告本案勝訴可能性高；Coinbase、Kalshi 等六家業者及 SEC 先後以法院之友身分支持 CFTC（SEC 未表態商品定性），初步禁制令書狀已交換完畢、待法院裁定；SEC 須於 12 月 31 日前決定是否廢止相關交易所規則；CME 對加密永續期貨之訴訟仍在進行。"
+   "status": "紐約南區聯邦地院 2026 年 12 月 29 日核發初步禁制令，暫停 CFTC 對 Kalshi、Bitnomial、Coinbase 個股永續期貨之核准，認其可能屬 SEC 管轄之以證券為基礎之交換，CFTC 須 7 日內遵行並表示將上訴第二巡迴法院；CME 對加密永續期貨之訴訟仍在進行。"
   },
   {
    "id": "ng-cbn-virtual-asset-regime",
