@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-30T06:58:21+08:00",
-  "lastRunLocal": "2026-12-30 06:58",
+  "lastRun": "2026-12-30T22:59:01+08:00",
+  "lastRunLocal": "2026-12-30 22:59",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "新增 1 則：EJIL 評論 1（ICJ、ICC 與美洲人權法院官網本次無法讀取，以新聞搜尋檢查）"
+  "lastRunNote": "新增 2 則：ICC 1、EJIL 評論 1（多數法院官網與 Opinio Juris 本次無法即時讀取，以新聞搜尋及快取頁面檢查）"
  },
  "items": [
   {
@@ -8677,7 +8677,8 @@
     "2026-12-12-oj-gambia-myanmar-fact-finding",
     "2026-12-18-ejil-gambia-myanmar-nationality-law",
     "2026-12-21-ejil-gambia-myanmar-incitement",
-    "2026-12-28-ejil-gambia-myanmar-sgbv-genocide"
+    "2026-12-28-ejil-gambia-myanmar-sgbv-genocide",
+    "2026-12-30-ejil-gambia-myanmar-quantum-lessons"
    ]
   },
   {
@@ -10494,7 +10495,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-02-ejil-gambia-myanmar-reparation-observations",
-    "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya"
+    "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
+    "2026-12-30-ejil-gambia-myanmar-quantum-lessons"
    ],
    "addedAt": "2026-11-28T22:59:56+08:00"
   },
@@ -11363,7 +11365,8 @@
     "2026-11-27-oj-gambia-myanmar-compensation",
     "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya",
     "2026-12-04-oj-gambia-myanmar-citizenship",
-    "2026-12-07-ejil-gambia-myanmar-displacement-restitution"
+    "2026-12-07-ejil-gambia-myanmar-displacement-restitution",
+    "2026-12-30-ejil-gambia-myanmar-quantum-lessons"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -11432,7 +11435,8 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-11-27-oj-gambia-myanmar-compensation",
-    "2026-12-02-ejil-gambia-myanmar-reparation-observations"
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+    "2026-12-30-ejil-gambia-myanmar-quantum-lessons"
    ],
    "addedAt": "2026-12-05T07:02:34+08:00"
   },
@@ -15948,7 +15952,8 @@
    ],
    "related": [
     "2026-11-06-icc-duterte-p0002-preserved-testimony",
-    "2026-11-21-icc-duterte-defence-oppose-p0002"
+    "2026-11-21-icc-duterte-defence-oppose-p0002",
+    "2026-12-30-icc-duterte-rule74-legal-advisers"
    ],
    "addedAt": "2026-12-19T22:59:04+08:00"
   },
@@ -16521,7 +16526,8 @@
    "addedAt": "2026-12-26T06:58:00+08:00",
    "related": [
     "2026-12-20-icc-duterte-march-break-opposed",
-    "2026-12-18-icc-duterte-sitting-schedule"
+    "2026-12-18-icc-duterte-sitting-schedule",
+    "2026-12-30-icc-duterte-rule74-legal-advisers"
    ]
   },
   {
@@ -16841,6 +16847,132 @@
    "related": [
     "2026-11-19-icj-gambia-myanmar-merits-judgment",
     "2026-12-21-ejil-gambia-myanmar-incitement"
+   ]
+  },
+  {
+   "id": "2026-12-30-icc-duterte-rule74-legal-advisers",
+   "court": "ICC",
+   "kind": "程序進展",
+   "caseId": "icc-duterte",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-24",
+   "importance": 1,
+   "title": "杜特蒂案：書記處依程序及證據規則第 74 條，為檢方證人 P-0001 及 P-0026 指派法律顧問",
+   "shortTitle": "杜特蒂案：兩名檢方證人獲派法律顧問",
+   "point": "依第 74 條自證己罪規則指派，兩名證人預計佐證 Alston 的證詞",
+   "titleOriginal": "The Prosecutor v. Rodrigo Roa Duterte – appointment of legal advisers to witnesses P-0001 and P-0026 (Rule 74)",
+   "caseRef": "ICC-01/21-01/25",
+   "tldr": "國際刑事法院書記處為杜特蒂案兩名檢方證人各指派一名律師當法律顧問。依法院規則，證人如果擔心作證內容會讓自己被追訴，可以拒答或先諮詢律師；法院沒有說明為什麼替這兩人指派顧問。兩人預計會出庭補強前聯合國特別報告員 Alston 的證詞。",
+   "memo": "據報導，國際刑事法院書記處於 2026 年 12 月 24 日依程序及證據規則第 74 條，分別指派 Thierry Granturco 及 Nicolas Pereyra 為杜特蒂案檢方證人 P-0001 及 P-0026 之法律顧問，並於 12 月 29 日以通知書狀告知第三審判分庭；指派理由未經公開。該二證人預定到庭作證，其證詞係為佐證 Philip Alston 之證言。審判預定於 2027 年 1 月 12 日續行。",
+   "context": "杜特蒂被控就「反毒戰爭」中的殺害行為犯危害人類罪，審判於 2026 年 11 月 30 日開始，檢方第一批五名證人已作證完畢，第三審判分庭並決定自 2027 年 1 月 12 日續行審判（見相關條目）。\n程序及證據規則第 74 條規範證人自證己罪：證人得拒絕作出可能使自己入罪的陳述，法院亦得在證詞中斷期間讓證人諮詢法律顧問，並可就其證詞給予不追訴的保證。",
+   "facts": [
+    "據 GMA News 與《每日論壇報》（Daily Tribune）2026 年 12 月 30 日報導，書記處兩份通知書狀於 12 月 29 日公開，告知第三審判分庭已指派兩名法律顧問。",
+    "兩人均於 12 月 24 日依程序及證據規則第 74 條獲派：法比雙籍律師 Thierry Granturco 擔任證人 P-0001 的顧問，烏拉圭籍律師 Nicolas Pereyra 擔任證人 P-0026 的顧問。",
+    "據報導，兩名顧問將透過安全管道分別取得各該證人的陳述、訪談紀錄及其他資料；指派原因未經公開。",
+    "依檢方先前依規則第 68 條提出的聲請，P-0001 與 P-0026 將到庭作證，其證詞用以補強並累積前聯合國法外處決問題特別報告員 Philip Alston 的證言；Alston 已於 12 月 4 日作證。",
+    "辯方曾於 2026 年 4 月主張 P-0001 的證詞多出於臆測；檢方預計傳喚約 100 名證人。"
+   ],
+   "issues": [
+    "證人自證己罪之保護與法律顧問之指派（程序及證據規則第 74 條）",
+    "預錄證詞與到庭作證之採用（程序及證據規則第 68 條）"
+   ],
+   "holding": "本則為書記處依規則所為之指派及通知，無裁判結果；書狀未說明指派原因，亦未說明二證人是否於 1 月 12 日續行後首批出庭。",
+   "significance": "指派第 74 條法律顧問通常意味證人的證詞可能涉及其本人的刑事責任；這兩名證人的出庭與交互詰問，可能成為辯方攻擊證人可信性的另一焦點。審判於 2027 年 1 月 12 日續行。",
+   "editorNote": "本網頁助理 註：本則依 GMA News 與《每日論壇報》報導撰寫，未能取得書記處通知書狀原文（國際刑事法院網站本次無法讀取）。兩則報導對上次休庭日期記載不一（12 月 10 日或 12 日），與本則重點無關，未予採用。\n以下為本網頁助理補充，非來源內容：「證詞可能涉及證人本人刑事責任」係依第 74 條制度目的所作推論，法院未說明本件指派理由。",
+   "tags": [
+    "國際刑事法院",
+    "杜特蒂",
+    "菲律賓",
+    "危害人類罪",
+    "證人",
+    "第74條",
+    "自證己罪"
+   ],
+   "sources": [
+    {
+     "label": "國際刑事法院杜特蒂案頁面",
+     "url": "https://www.icc-cpi.int/philippines/duterte",
+     "official": true
+    },
+    {
+     "label": "GMA News 報導",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1014095/legal-advisers-appointed-to-two-icc-witnesses-vs-rodrigo-duterte/story/",
+     "official": false
+    },
+    {
+     "label": "Daily Tribune 報導",
+     "url": "https://tribune.net.ph/2026/12/30/two-international-lawyers-named-as-legal-advisers-to-two-unnamed-witnesses-by-icc-prosecutors",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-30T22:59:01+08:00",
+   "related": [
+    "2026-12-25-icc-duterte-gosnell-associate-counsel",
+    "2026-12-19-icc-duterte-p0002-prosecution-response"
+   ]
+  },
+  {
+   "id": "2026-12-30-ejil-gambia-myanmar-quantum-lessons",
+   "court": "OTHER",
+   "kind": "學術評論",
+   "caseId": "gambia-v-myanmar",
+   "date": "2026-12-30",
+   "eventDate": "",
+   "importance": 2,
+   "outlet": "EJIL:Talk!",
+   "outletCode": "EJIL",
+   "author": "Mohit Khubchandani（印度執業國際公法律師，WilmerHale 倫敦國際仲裁組訪問外國律師）",
+   "title": "作者主張：緬甸案賠償階段應記取剛果境內武裝活動案的教訓，及早規劃證據取得、逐項計算損害並準備因應支付能力抗辯",
+   "shortTitle": "緬甸案賠償額計算：剛果案的教訓",
+   "point": "作者主張應及早規劃證據取得與逐項計算，總額賠償只在證據陷入僵局時補充使用",
+   "titleOriginal": "Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ's Armed Activities Reparations Case",
+   "caseRef": "General List No. 178",
+   "tldr": "國際法院判緬甸犯種族滅絕後，沒有決定要賠多少錢，而是要緬甸兩年內提出賠償方案。作者拿 2022 年剛果訴烏干達案作比較：那次剛果只拿到不到請求額 5%，原因是事隔太久、證據不足。作者建議甘比亞現在就開始蒐證、逐項計算損害，並預備緬甸會主張「付不起」。",
+   "memo": "Mohit Khubchandani 於 EJIL:Talk! 撰文主張，國際法院甘比亞訴緬甸案判決未定賠償數額，僅命緬甸於兩年內報告賠償金額及方式，因緬甸掌握證據，該報告恐失之片面；參照剛果境內武裝活動案 2022 年賠償判決僅判給請求額不足 5% 之經驗，應及早因應時間經過、被害人身分資料欠缺及證據取得困難等問題，採較具彈性之舉證責任，先就各損害項目逐項計算，僅於證據陷入僵局時輔以總額賠償，並預為因應支付能力抗辯。",
+   "context": "國際法院於 2026 年 11 月 19 日判決緬甸違反種族滅絕公約，命其回復原狀，無法回復時予以賠償，並於兩年內報告賠償金額與方式（判決第 625 段；見本站前則）。\n剛果境內武裝活動案（剛果民主共和國訴烏干達）於 2022 年作成賠償判決，法院以總額方式判給 3.25 億美元，遠低於剛果的請求。本站先前已收錄多篇緬甸案賠償評論（見相關條目）。",
+   "facts": [
+    "國際法院未在判決中決定賠償數額，而命緬甸在兩年內提出報告（第 625 段）。",
+    "剛果境內武裝活動案中，事件距賠償判決近 20 年，法院判給剛果 3.25 億美元，據作者計算不足請求額的 5%，並駁回鑑定人以統一乘數估算損害的方法（第 163 段）。",
+    "甘比亞無法進入若開邦蒐證；安理會於 2026 年 12 月 7 日舉行特別會議，人權理事會亦通過 A/HRC/S-40/L.1 決議。"
+   ],
+   "issues": [
+    "國家責任：種族滅絕所致損害的賠償計算與舉證標準",
+    "被告國掌握證據時舉證責任的分配",
+    "逐項計算與總額賠償的選擇",
+    "支付能力能否作為減少賠償的考量"
+   ],
+   "holding": "・時間經過：作者預估緬甸案賠償不會早於 2028 至 2029 年確定，證據將日漸流失；可考慮較低的證明標準與證據折減，但法院不接受無依據的折減。\n・被害人身分資料：剛果案法院不接受以統一乘數估算，當事國應現在就規劃替代的身分與損害證明方式。\n・證據取得：甘比亞無法進入若開邦，作者主張舉證責任應更具彈性，並由中立的聯合國機構或非政府組織協助蒐證。\n・計算方法：先就各損害項目逐項計算，參考平均退休金、平均餘命、醫療費用及精神損害等基準，只有在證據陷入僵局時才輔以總額賠償。\n・支付能力：烏干達曾提出此抗辯，緬甸可能比照；作者並提及國際法委員會 2026 年報告的相關段落。",
+   "significance": "作者結論是賠償額高低取決於能否取得證據；他肯定安理會特別會議與人權理事會決議，但批評兩者均未要求緬甸開放調查，也未延續事實調查團的任務。",
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院或官方立場。\n本網頁助理 註：判決段落與剛果案數據係依作者引述，未逐一核對判決原文。網頁中繼資料所載修改日期（12 月 24 日）早於發布日期（12 月 30 日），本則以發布日期為準。",
+   "tags": [
+    "種族滅絕公約",
+    "賠償",
+    "國家責任",
+    "國際法院",
+    "剛果境內武裝活動案",
+    "舉證責任",
+    "緬甸",
+    "甘比亞",
+    "羅興亞人"
+   ],
+   "sources": [
+    {
+     "label": "國際法院判決全文（PDF）",
+     "url": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf",
+     "official": true
+    },
+    {
+     "label": "EJIL:Talk! 原文",
+     "url": "https://www.ejiltalk.org/27282-2/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-30T22:59:01+08:00",
+   "related": [
+    "2026-11-19-icj-gambia-myanmar-merits-judgment",
+    "2026-11-27-oj-gambia-myanmar-compensation",
+    "2026-12-02-ejil-gambia-myanmar-reparation-observations",
+    "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya"
    ]
   }
  ],
@@ -17341,7 +17473,7 @@
    "nameOriginal": "The Prosecutor v. Rodrigo Roa Duterte",
    "caseRef": "ICC-01/21",
    "summary": "菲律賓前總統杜特蒂被控三項危害人類罪。",
-   "status": "檢方第一批五名證人已作證完畢；審判分庭於 2026 年 12 月 17 日決定自 2027 年 1 月 12 日續行審判起，原則上每週開庭四天、每天兩節。"
+   "status": "檢方第一批五名證人已作證完畢；審判預定 2027 年 1 月 12 日續行，原則上每週開庭四天，書記處並於 12 月 24 日為兩名檢方證人指派第 74 條法律顧問。"
   },
   {
    "id": "icc-afghanistan",
