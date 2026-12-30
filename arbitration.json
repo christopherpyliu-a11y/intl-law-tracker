@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-30T22:56:03+08:00",
-  "lastRunLocal": "2026-12-30 22:56",
+  "lastRun": "2026-12-31T07:03:02+08:00",
+  "lastRunLocal": "2026-12-31 07:03",
   "coverageFrom": "2026-10-01",
-  "lastRunNote": "本次未新增：網頁讀取工具連續第十一次遭封鎖（權限請求無人回應），搜尋結果僅有標題，無法開啟來源查證，候選動態留待下次執行",
+  "lastRunNote": "新增 9 則：商務仲裁 6（實務評論 6）、投資仲裁 3（仲裁判斷 1、評論 2）；網頁讀取工具恢復，補收 12 月 23 日以來動態",
   "coverageNote": "收錄自：投資仲裁 2026-10-01、商務仲裁 2026-10-10"
  },
  "items": [
@@ -54,7 +54,8 @@
    ],
    "related": [
     "2026-12-17-arb-klgates-asia-treaty-protection",
-    "2026-12-20-arb-kab-hkaw-prc-hk-cross-border"
+    "2026-12-20-arb-kab-hkaw-prc-hk-cross-border",
+    "2026-12-28-arb-kab-hkaw-emergency-internationality"
    ],
    "sources": [
     {
@@ -984,7 +985,8 @@
    ],
    "related": [
     "2026-10-16-arb-uncitral-wg3-55th-session",
-    "2026-11-20-arb-unga-advisory-centre-statute"
+    "2026-11-20-arb-unga-advisory-centre-statute",
+    "2026-12-28-arb-dj-wg3-dispute-prevention-side-event"
    ],
    "sources": [
     {
@@ -2999,7 +3001,8 @@
    "author": "",
    "caseRef": "",
    "related": [
-    "2026-12-15-arb-icc-dispute-resolution-2026-review"
+    "2026-12-15-arb-icc-dispute-resolution-2026-review",
+    "2026-12-27-arb-kab-unidroit-foundations"
    ],
    "editorNote": "本網頁助理 註：通過日期、架構及後續時程依 ICC 與 UNIDROIT 公告。「主要內容」依 UNIDROIT 理事會文件 C.D. (109) 4 所載草案撰寫，其中穩定條款與爭端解決部分僅依該文件之摘要整理，未逐條核對附件全文；最終文字可能不同，應以正式版為準。",
    "importance": 3,
@@ -16422,7 +16425,8 @@
    ],
    "related": [
     "2026-12-19-arb-kab-hkaw-africa-asia",
-    "2026-11-12-arb-kab-crystal-optech-ea-power"
+    "2026-11-12-arb-kab-crystal-optech-ea-power",
+    "2026-12-28-arb-kab-hkaw-emergency-internationality"
    ],
    "sources": [
     {
@@ -16924,6 +16928,507 @@
     {
      "label": "EFE 報導（swissinfo 轉載，西班牙文）",
      "url": "https://www.swissinfo.ch/spa/atome-anuncia-que-solicitar%c3%a1-en-enero-arbitraje-contra-paraguay-si-no-llega-a-una-soluci%c3%b3n/92581130",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "trecsa-v-guatemala",
+   "jurisdiction": "瓜地馬拉",
+   "eventDate": "2026-12-23",
+   "importance": 2,
+   "author": "",
+   "caseRef": "ICSID Case No. ARB/20/48",
+   "facts": [
+    "Trecsa 承建 230 千伏輸電線路；Infobae 稱全長 783 公里，Prensa Libre 稱 866 公里。",
+    "申請人主張能源礦業部未承認因不可抗力、偶發事件及地役權取得問題所生之成本超支。",
+    "請求金額逾 4.22 億美元（約 32 億格查爾）；申請人於 2023 年曾稱 4.03 億美元。",
+    "瓜地馬拉檢察總署（PGN）與經濟部於 2026 年 12 月 23 日發布聯合聲明，宣布勝訴。"
+   ],
+   "issues": [
+    "地主國未補償公共工程成本超支，是否違反自由貿易協定投資章節之保護義務。",
+    "契約爭議與條約請求之區分。",
+    "仲裁費用之分擔。"
+   ],
+   "related": [],
+   "editorNote": "本網頁助理 註：本則依 Prensa Libre（2026 年 12 月 23 日）及 Infobae（12 月 24 日）報導撰寫，尚未取得仲裁判斷原文。判斷日期依 Prensa Libre 引述之 ICSID 紀錄；案號依 Infobae；費用精確金額依 Infobae。兩家媒體所載線路長度不一（783 公里與 866 公里）。仲裁庭是否認定違反條約義務，僅有申請人單方說法。\n以下為本網頁助理補充，非來源內容：撤銷期限係依 ICSID 公約第 52 條第 2 項推算。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-23-arb-trecsa-v-guatemala-award",
+   "court": "AWARD",
+   "field": "investment",
+   "kind": "仲裁判斷",
+   "outlet": "ICSID 案件（依新聞報導）",
+   "outletCode": "ICSID",
+   "date": "2026-12-23",
+   "title": "ICSID 仲裁庭駁回 Grupo Energía Bogotá 與 Trecsa 對瓜地馬拉逾 4.22 億美元之輸電工程求償，並命申請人負擔約 216 萬美元費用",
+   "shortTitle": "瓜地馬拉在 ICSID 勝訴，Trecsa 逾 4.2 億美元求償遭駁回",
+   "point": "輸電工程成本超支未獲補償的請求全數駁回，申請人須付國家約 216 萬美元費用",
+   "titleOriginal": "Grupo Energía Bogotá S.A. E.S.P. and Transportadora de Energía de Centroamérica S.A. v. Republic of Guatemala (ICSID Case No. ARB/20/48), Award",
+   "tldr": "哥倫比亞的波哥大能源集團與其瓜地馬拉子公司 Trecsa 承建輸電線路，主張因不可抗力與地役權問題造成成本暴增，政府卻不給補償，向 ICSID 求償逾 4.22 億美元。仲裁庭全部駁回，還要求申請人負擔瓜地馬拉約 216 萬美元的律師費與費用。",
+   "memo": "ICSID 仲裁庭於 2026 年 12 月 23 日就 Grupo Energía Bogotá 及 Transportadora de Energía de Centroamérica（Trecsa）訴瓜地馬拉案（ICSID Case No. ARB/20/48）作成仲裁判斷，駁回申請人依 2007 年哥倫比亞與瓜地馬拉、薩爾瓦多、宏都拉斯自由貿易協定投資章節，就輸電工程因不可抗力及地役權問題所生成本超支未獲補償所提逾 4.22 億美元之全部請求，並命申請人償付國家律師費及防禦費用 2,156,351.60 美元。",
+   "context": "瓜地馬拉於 2009 年 3 月辦理 PET-01-2009 輸電工程標案，由 Grupo Energía Bogotá 得標，並於 2010 年 2 月 8 日設立 Trecsa（Grupo Energía Bogotá 持股 90%、EDM 持股 10%），同年 2 月 22 日與能源礦業部簽訂授權契約，原契約金額約 1.1 億美元。\n申請人依 2007 年哥倫比亞與北三角國家（瓜地馬拉、薩爾瓦多、宏都拉斯）自由貿易協定第 12 章（投資）提付 ICSID 仲裁。第一件案件於 2020 年 11 月 3 日登記，第二件於 2021 年 12 月登記，二案於 2022 年 9 月合併，沿用第一件案號。",
+   "holding": "・依瓜地馬拉官方聲明及媒體報導，仲裁庭全部駁回申請人之請求。\n・仲裁庭命申請人償付瓜地馬拉律師費及防禦費用 2,156,351.60 美元（約 1,600 萬格查爾）。\n・Trecsa 對外表示，仲裁庭承認瓜地馬拉違反對其投資之國際義務，但未判給賠償；此為申請人之說法，報導未見仲裁庭原文佐證。",
+   "significance": "這是瓜地馬拉近年在投資仲裁中的重要勝訴，延續中美洲公共工程與特許案件中「契約爭議難以轉化為條約請求」的趨勢。Trecsa 表示正在評估法律措施；如聲請撤銷（annulment），依 ICSID 公約第 52 條應於判斷作成後 120 日內提出。",
+   "tags": [
+    "ICSID",
+    "瓜地馬拉",
+    "哥倫比亞",
+    "自由貿易協定",
+    "輸電工程",
+    "不可抗力",
+    "契約請求與條約請求",
+    "仲裁費用"
+   ],
+   "sources": [
+    {
+     "label": "Prensa Libre 報導（西班牙文）",
+     "url": "https://www.prensalibre.com/economia/guatemala-evita-pagar-mas-de-us422-millones-tras-fallo-en-arbitraje-internacional-con-trecsa-por-inversiones-para-transporte-de-energia/",
+     "official": false
+    },
+    {
+     "label": "Infobae 報導（西班牙文）",
+     "url": "https://www.infobae.com/guatemala/2026/12/24/guatemala-evita-el-pago-de-us422-millones-tras-ganar-arbitraje-internacional-por-proyecto-electrico/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "歐盟",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Boris Kasolowsky、Alexander Grimm、Isabel Lightbody（Freshfields）",
+   "caseRef": "",
+   "facts": [
+    "規則第 5、6 條規定與 UPC 直接聯繫及停止 UPC 程序。",
+    "第 36 條規定和解或合意判斷得確認為 UPC 裁判。",
+    "第 1、2(1) 條將範圍擴及 UPC 管轄以外之「相關爭議」。",
+    "第 48、49 條為 FRAND 規定及非拘束性 FRAND 指引，工作小組已成立。"
+   ],
+   "issues": [
+    "仲裁與專利法院程序之整合。",
+    "專利爭議中單方臨時措施之要件。",
+    "FRAND 授權費率爭議之仲裁。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-30-arb-kab-pmac-arbitration-rules",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-30",
+   "title": "統一專利法院附設專利調解仲裁中心（PMAC）仲裁規則上路，作者認為其與 UPC 的整合及 FRAND 專章使其成為跨境專利爭議的有力選項",
+   "shortTitle": "UPC 專利仲裁中心規則，有何特色？",
+   "point": "作者指出和解或合意判斷可轉為 UPC 裁判執行，並設 FRAND 專章與單方臨時措施",
+   "titleOriginal": "The PMAC Arbitration Rules: A New Chapter in European and International Patent Dispute Resolution",
+   "tldr": "歐洲統一專利法院（UPC）旗下的專利調解仲裁中心（PMAC）已在 2026 年正式運作。作者介紹它的仲裁規則：可與 UPC 程序互通、和解可轉成 UPC 裁判在各國執行，還有專門處理標準必要專利授權費（FRAND）的規定。",
+   "memo": "Boris Kasolowsky 等（Freshfields）於 Kluwer Arbitration Blog 撰文指出，統一專利法院專利調解仲裁中心（PMAC）仲裁規則於 2026 年 5 月公布、中心於同年 6 月啟用，其與 UPC 程序直接聯繫並得停止 UPC 訴訟，和解或合意判斷得經確認為 UPC 裁判而於各締約國執行；規則並設專家仲裁人名冊、緊急仲裁人、單方臨時措施、文件提出及 FRAND 專章，作者認為其為跨境專利爭議之有吸引力架構。",
+   "context": "統一專利法院（UPC）於 2023 年運作，PMAC 為其附設之調解與仲裁中心。UPC 行政委員會於 2026 年 4 月通過最終規則，5 月公布，2025 年草案曾收到近千則意見；中心於 2026 年 6 月啟用。",
+   "holding": "・作者說明 PMAC 與 UPC 的整合：程序互通、得停止 UPC 訴訟，和解或合意判斷可確認為 UPC 裁判，並可依布魯塞爾 Ibis 規則在其他歐盟國家執行。\n・範圍不限 UPC 管轄，可涵蓋相關爭議。\n・專利特色：仲裁人名冊要求五年經驗、緊急仲裁人（第 25 條）、單方臨時措施（第 24(4) 條，實體審查標準較草案嚴格）、參照 IBA 規則的文件提出（第 29 條）、拘束當事人的保密規定（第 47 條）。\n・第 7 節為 FRAND 規定，並將制定非拘束性指引。",
+   "significance": "作者結論是 PMAC 為跨境專利爭議提供有吸引力的架構。對處理標準必要專利授權的企業而言，PMAC 可成為與 UPC 訴訟並行或替代的選項。",
+   "tags": [
+    "PMAC",
+    "統一專利法院",
+    "專利爭議",
+    "FRAND",
+    "緊急仲裁人",
+    "臨時措施",
+    "仲裁規則",
+    "歐盟"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/the-pmac-arbitration-rules-a-new-chapter-in-european-and-international-patent-dispute-resolution/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "美國",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Christopher Daley",
+   "caseRef": "",
+   "facts": [
+    "Alvarado Macdonald v. Mercedes-Benz Group A.G., No. 26-cv-3058 (VM) (S.D.N.Y. Apr. 17, 2026)：法院准許向 Mercedes-Benz 之外部仲裁律師送達，即使律師表示事務所不能代收。",
+    "I.S.T. North America, LLC v. Trelleborg Pipe Seals Milford Inc., No. 25-CV-8349 (S.D.N.Y. Feb. 5, 2026)：法院准許經由美國律師對瑞典公司送達，並批評拖延送達以增加對方成本之作法。",
+    "作者引用 Smart Study Co. v. Shenzhenshixindajixieyouxiangongsi, 164 F.4th 164 (2d Cir. 2025)，說明對中國當事人送達可能延宕兩年、花費逾 5.3 萬美元。"
+   ],
+   "issues": [
+    "9 U.S.C. § 12 三個月送達期限與海牙送達公約之衝突。",
+    "FRCP 4(f)(3) 替代送達是否符合正當程序。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：作者所屬機構未見於可閱讀之頁面內容。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-29-arb-kab-vacatur-alternative-service",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-29",
+   "title": "美國聲請撤銷仲裁判斷須於三個月內送達，紐約南區法院多次准許向對造仲裁代理律師為替代送達",
+   "shortTitle": "撤銷判斷來不及送達？美法院准送達律師",
+   "point": "作者指出法院看重律師與客戶持續聯繫，而非律師是否有權代收送達",
+   "titleOriginal": "Petitions for Vacatur of an Arbitral Award: Navigating Ex Parte Petitions for Alternative Service Before U.S. Courts",
+   "tldr": "在美國想撤銷仲裁判斷，必須在三個月內把聲請通知送達對方，但對外國當事人走海牙公約送達往往來不及。作者介紹紐約法院近期准許改送達對方的仲裁律師，並建議被送達方乾脆接受送達、就實體爭辯。",
+   "memo": "Christopher Daley 於 Kluwer Arbitration Blog 撰文指出，美國《聯邦仲裁法》第 12 條要求撤銷仲裁判斷之聲請於三個月內送達，對外國當事人依海牙送達公約常難及時完成，聲請人遂依聯邦民事訴訟規則第 4(f)(3) 條請求替代送達；紐約南區法院於 2026 年 Alvarado Macdonald v. Mercedes-Benz 及 I.S.T. North America v. Trelleborg 二案准許向對造美國或仲裁代理律師送達，作者認為關鍵在律師與客戶之持續聯繫，並建議被送達方接受送達、就實體答辯。",
+   "context": "美國《聯邦仲裁法》（9 U.S.C. § 12）規定撤銷判斷之聲請通知，須於判斷作成或交付後三個月內送達。外國當事人依海牙送達公約送達常需時甚久，聯邦民事訴訟規則第 4(f)(3) 條允許法院命以其他方式送達。",
+   "holding": "・作者說明三個月期限使海牙送達常不可行，聲請人轉而請求單方替代送達。\n・紐約南區法院兩案均准許送達對造律師，法院著重律師與客戶間的持續溝通。\n・律師表示無權代收送達，不改變正當程序分析。\n・作者建議被送達方接受送達、直接就實體攻防。",
+   "significance": "對在美國撤銷或抗辯仲裁判斷的外國當事人（包括台灣企業）而言，委任的仲裁律師可能成為送達對象；拖延送達的策略在美國法院效果有限。",
+   "tags": [
+    "撤銷仲裁判斷",
+    "送達",
+    "美國",
+    "聯邦仲裁法",
+    "紐約南區聯邦地方法院",
+    "海牙送達公約"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/petitions-for-vacatur-of-an-arbitral-award-navigating-ex-parte-petitions-for-alternative-service-before-us-courts/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Ricardo Montalvo（Estudio Muñiz）",
+   "caseRef": "",
+   "facts": [
+    "Eco Oro Minerals Corp. v. Republic of Colombia（ICSID Case No. ARB/16/41）：請求約 6.96 億美元，仲裁庭於 2021 年 9 月 9 日駁回徵收主張，但多數認定違反加拿大－哥倫比亞自由貿易協定第 805 條；2024 年 7 月 15 日之損害賠償判斷因證據不足未判賠償。",
+    "Al-Bahloul v. Tajikistan（SCC Case No. 064/2008）：認定違反能源憲章條約第 10(1) 條後，終局判斷因損失未獲證明而未判賠償。"
+   ],
+   "issues": [
+    "損害賠償爭點應於程序何時處理。",
+    "責任認定與賠償舉證之銜接。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-28-arb-kab-quantum-roadmap",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-28",
+   "title": "仲裁中的損害賠償計算處理太晚，作者建議在首輪書狀後擬定「損害賠償路線圖」",
+   "shortTitle": "損害賠償爭點，應該更早整理",
+   "point": "作者主張首輪書狀後即列出各項金額爭點與財務影響，避免證據不足而一毛未得",
+   "titleOriginal": "Quantum Comes Too Late in Arbitration: A Modest Proposal with Potentially Significant Benefits",
+   "tldr": "仲裁庭常等到文件提出和專家報告都做得差不多，才真正處理賠償金額，但責任認定的結果往往會改變哪些金額問題重要。作者建議早期由雙方共同列出每個金額爭點、各自立場和影響金額，讓大家早點看清案件的經濟面。",
+   "memo": "Ricardo Montalvo（Estudio Muñiz）於 Kluwer Arbitration Blog 撰文主張，仲裁庭多於程序後段始處理損害賠償，惟責任認定常改變重要之金額爭點，建議於首輪實體書狀後由雙方共同擬定「損害賠償路線圖」，列明各重要金額爭點、雙方立場及其財務影響；作者並以 Eco Oro 訴哥倫比亞案仲裁庭認定違反條約卻因證據不足未判賠償，及 Al-Bahloul 訴塔吉克案為例，認為此為不預斷實體之程序管理工具。",
+   "context": "投資仲裁常先審責任、後審賠償，或雖合併審理但金額問題於後段始受重視，導致當事人與仲裁庭在責任認定後才發現賠償證據不足。",
+   "holding": "・作者指出金額問題常在文件提出與專家報告後期才被處理。\n・責任認定可能改變哪些金額爭點具決定性。\n・建議「損害賠償路線圖」：首輪書狀後共同列出爭點、立場與財務影響。\n・以 Eco Oro 與 Al-Bahloul 案說明認定違約卻無賠償的風險，並以假設的 1,000 萬美元案件說明各爭點影響差異。",
+   "significance": "作者結論是此一工具成本低，可提早揭示案件的經濟面而不預斷實體，有助和解評估與程序效率。",
+   "tags": [
+    "損害賠償",
+    "程序管理",
+    "ICSID",
+    "哥倫比亞",
+    "塔吉克",
+    "能源憲章條約",
+    "SCC"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/quantum-comes-too-late-in-arbitration-a-modest-proposal-with-potentially-significant-benefits/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "香港",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Kathryn Sanger（Herbert Smith Freehills Kramer）、Christopher Awodimila（HKIAC）",
+   "caseRef": "",
+   "facts": [
+    "緊急仲裁座談於 2026 年 10 月 20 日舉行，與談人包括 Peter Chow、Jocelyn Heng（HKIAC）、Catherine Mun、Aaron McDonald（HSFK）。",
+    "HKIAC 自 2013 年規則以來受理 60 件緊急仲裁人聲請，2026 年至 10 月中為 11 件，共指定 40 名緊急仲裁人。",
+    "ADR in Asia 座談於 10 月 22 日舉行，由 HKIAC 秘書長 Joanne Lau 主持；現場調查 57% 認為當事人國籍多元最能使仲裁國際化。",
+    "HKIAC 2024 年規則對獨任及主任仲裁人設有預設國籍要求，當事人常予放棄。"
+   ],
+   "issues": [
+    "緊急仲裁人決定之執行與急迫性要件。",
+    "仲裁人國籍要求與國際仲裁之多元性。"
+   ],
+   "related": [
+    "2026-12-19-arb-kab-hkaw-africa-asia",
+    "2026-12-20-arb-kab-hkaw-prc-hk-cross-border"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則合併 Kluwer Arbitration Blog 香港仲裁週系列 2026 年 12 月 27 日及 28 日兩篇紀要撰寫，二篇均已摘要；各項主張為與談人意見，統計數字未另行核對。同系列先前兩篇已另立條目，以相關條目連結。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-28-arb-kab-hkaw-emergency-internationality",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-28",
+   "title": "香港仲裁週紀要：亞洲緊急仲裁漸趨成熟，國際仲裁的「國際性」不應只看當事人國籍",
+   "shortTitle": "香港仲裁週：緊急仲裁與仲裁的國際性",
+   "point": "HKIAC 自 2013 年起受理 60 件緊急仲裁人聲請；與談人認為國際性不能只看國籍",
+   "titleOriginal": "Hong Kong Arbitration Week 2026: Emergency Arbitration in Asia: The Evolving Landscape; Hong Kong Arbitration Week 2026, ADR in Asia Conference: How International is International Arbitration?",
+   "tldr": "2026 年香港仲裁週的兩場座談紀要：一場談亞洲的緊急仲裁人制度，HKIAC 已處理 60 件聲請，與談人強調急迫性是核心；另一場討論國際仲裁到底有多「國際」，與談人認為不能只看當事人國籍，還要讓律師與仲裁人跨出本國區域。",
+   "memo": "Kathryn Sanger 及 Christopher Awodimila 於 Kluwer Arbitration Blog 撰文紀錄 2026 年香港仲裁週座談：HKIAC 自 2013 年規則以來受理 60 件緊急仲裁人聲請（2026 年至 10 月中 11 件），與談人以新加坡 CVG v CVH、DRI v DRH 及香港 GD v HY 等案說明執行風險，認為急迫性為核心要件；另一場座談認為國際仲裁之國際性不應僅以當事人國籍衡量，尚須拓展律師與仲裁人跨區域執業機會。",
+   "context": "香港仲裁週於 2026 年 10 月舉行，本站已收錄同系列前兩篇紀要（亞非投資爭端、兩岸暨香港跨境仲裁）。本則合併 12 月 27 日與 28 日刊出之兩篇。",
+   "holding": "・Sanger、Awodimila（12 月 27 日）：Mun 以 Symphony Partners 案 ICC 緊急決定、香港 GD v HY（欠缺有效仲裁協議而執行失敗）、新加坡 CVG v CVH（[2022] SGHC 249，被申請人無法陳述而執行失敗）說明風險，並提及 DRI v DRH（[2026] SGCA 26）；McDonald 強調急迫性是核心，量身承諾可協助被申請人抗辯；與談人結論為緊急仲裁在亞洲已趨成熟。\n・Awodimila（12 月 28 日）：與談人舉例說明國籍要求的實際運作，包括因案件與中國無關而拒絕中國籍主任仲裁人的請求；調查 40% 認為國籍只是因素之一，80% 會考慮地域多元的人選；結論是真正的國際性有賴律師與仲裁人跨出本國區域。",
+   "significance": "緊急仲裁座談對在亞洲申請緊急救濟的實務有參考價值：決定須針對正確當事人、給予對方陳述機會，才能避免執行失敗。",
+   "tags": [
+    "香港",
+    "HKIAC",
+    "緊急仲裁人",
+    "臨時措施",
+    "仲裁人國籍",
+    "多元性",
+    "新加坡",
+    "研討會紀要"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 紀要：亞洲緊急仲裁（12 月 27 日）",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/hong-kong-arbitration-week-2026-emergency-arbitration-in-asia-the-evolving-landscape/",
+     "official": false
+    },
+    {
+     "label": "Kluwer Arbitration Blog 紀要：國際仲裁有多國際（12 月 28 日）",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/hong-kong-arbitration-week-2026-adr-in-asia-conference-how-international-is-international-arbitration/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "",
+   "eventDate": "",
+   "importance": 1,
+   "author": "José Antonio Moreno Rodríguez（Altra Legal）",
+   "caseRef": "",
+   "facts": [
+    "René David 於 1929 年提出 290 頁比較法報告；UNIDROIT 於 1933 年 4 月設專家委員會。",
+    "1934 至 1937 年擬定 40 條草案，ICC 於 1937 年原則上贊同但有保留。",
+    "1949 至 1951 年之國家與私人契約公約草案，提供 PCA 或 ICC 仲裁選項。",
+    "UNIDROIT 與 FIDIC 工作小組於 2026 年 10 月 26 日至 28 日在羅馬首次開會。"
+   ],
+   "issues": [
+    "國際仲裁法制之歷史起源。"
+   ],
+   "related": [
+    "2026-12-14-arb-unidroit-icc-investment-contract-principles"
+   ],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-27-arb-kab-unidroit-foundations",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-27",
+   "title": "現代仲裁法的源頭在 1930 年代 UNIDROIT 草案，作者主張紐約公約與 ICSID 公約的敘事起點太晚",
+   "shortTitle": "現代仲裁法源自 UNIDROIT 羅馬草案？",
+   "point": "作者指出 1930 年代草案已有執行與限定撤銷事由設計，早於紐約公約",
+   "titleOriginal": "UNIDROIT and the Foundations of Modern Arbitration",
+   "tldr": "作者回顧國際統一私法協會（UNIDROIT）在 1920、30 年代做的仲裁法草案，認為紐約公約、UNCITRAL 示範法甚至 ICSID 公約的重要設計，其實都能追溯到這些羅馬草案，並介紹 UNIDROIT 近年在投資契約與工程契約上的新工作。",
+   "memo": "José Antonio Moreno Rodríguez（Altra Legal）於 Kluwer Arbitration Blog 撰文主張，UNIDROIT 於 1933 年設專家委員會、1934 至 1937 年擬定之 40 條仲裁法草案，其承認執行及限定撤銷事由之設計已預示 1958 年紐約公約，1949 至 1951 年國家與私人契約公約草案亦為投資人與國家仲裁之早期藍本；作者認為紐約公約、UNCITRAL 示範法及華盛頓公約均奠基於羅馬草案之選擇。",
+   "context": "UNIDROIT（國際統一私法協會）設於羅馬。近期與 ICC 合作制定國際投資契約原則與示範條款（本站已收錄），並與 FIDIC 成立工程契約工作小組。",
+   "holding": "・作者追溯 UNIDROIT 1920 至 30 年代的仲裁法草案。\n・草案的執行與限定撤銷事由設計，經 ICC 修訂案而影響 1958 年紐約公約。\n・1949 至 1951 年草案被視為 1965 年華盛頓公約之前的投資人與國家仲裁藍本。\n・介紹 UNIDROIT 與 ICC、FIDIC 的近期合作。",
+   "significance": "作者結論是現行主流敘事起點太晚；文章亦提示 UNIDROIT 在投資契約與工程契約規範上的持續角色。",
+   "tags": [
+    "UNIDROIT",
+    "紐約公約",
+    "ICSID 公約",
+    "UNCITRAL 示範法",
+    "仲裁史",
+    "FIDIC",
+    "ICC"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 評論文章",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/unidroit-and-the-foundations-of-modern-arbitration/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "美國",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Isabella Mejía Sierra、Joel Soon（哈佛法學院）",
+   "caseRef": "",
+   "facts": [
+    "卡達能源公司於 2026 年 3 月就多項長期 LNG 契約宣告不可抗力；波蘭 Orlen 終止其中一份供應契約。",
+    "美國 OFAC 於 2025 年 10 月 22 日將 Rosneft 及 Lukoil 列入制裁；Lukoil 隨後就伊拉克 West Qurna 2 宣告不可抗力。",
+    "委內瑞拉一般許可 50C 要求契約約定於美、英、法或新加坡解決爭議；執行受封鎖之委內瑞拉財產須取得 OFAC 特定許可（31 C.F.R. § 591.407）。",
+    "拉丁美洲投資人主要依賴契約與國內法（如阿根廷 RIGI 制度），條約為後盾。"
+   ],
+   "issues": [
+    "不可抗力與情事變更於不同準據法下之適用。",
+    "制裁對契約履行與仲裁判斷執行之影響。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，各項主張為與談人意見；作者所屬機構依頁面所示，僅 Soon 標示為哈佛法學院。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-26-arb-kab-nyaw-energy-contracts",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Kluwer Arbitration Blog",
+   "outletCode": "KAB",
+   "date": "2026-12-26",
+   "title": "紐約仲裁週紀要：伊朗戰爭、卡達不可抗力與對俄制裁衝擊能源契約，爭議勝負取決於契約條款",
+   "shortTitle": "能源爭議，勝負越來越看契約條款",
+   "point": "與談人指出不可抗力、準據法與制裁條款的意義，取決於談判時的設計",
+   "titleOriginal": "NYAW 2026: Energy Disputes and the Growing Weight of the Contract",
+   "tldr": "紐約仲裁週兩場座談討論：卡達能源公司宣告不可抗力、美國制裁俄國石油公司、委內瑞拉制裁許可等，讓長期能源契約承受壓力。與談人認為不可抗力條款怎麼解釋要看準據法，制裁與爭議解決條款也要在簽約時就想清楚。",
+   "memo": "Isabella Mejía Sierra 及 Joel Soon 於 Kluwer Arbitration Blog 撰文紀錄 2026 年紐約仲裁週座談，指出卡達能源公司於 2026 年 3 月就多項長期液化天然氣契約宣告不可抗力、美國於 2025 年 10 月 22 日將 Rosneft 及 Lukoil 列入制裁名單，均使能源契約承受壓力；與談人認為不可抗力條款之意義取決於準據法，部分大陸法系提供情事變更救濟，並強調準據法、不可抗力、制裁及條約架構條款應於談判時妥為設計。",
+   "context": "2026 年紐約仲裁週「From Geopolitics to Damages」及「From Vaca Muerta to the Gulf」兩場座談，討論地緣政治對能源契約的影響。",
+   "holding": "・不可抗力條款的意義取決於準據法；部分大陸法系提供紐約法與英國法所無的情事變更救濟。\n・制裁使履約與執行複雜化，委內瑞拉相關執行須取得 OFAC 許可。\n・拉丁美洲能源投資以契約與國內穩定制度為主，投資條約為補充。\n・作者結論：準據法、不可抗力、制裁與條約架構條款，應於談判時即予重視。",
+   "significance": "對承作能源與 LNG 長約的企業而言，地緣政治事件已實際觸發不可抗力與終止爭議，契約設計直接影響未來仲裁結果。",
+   "tags": [
+    "能源爭議",
+    "不可抗力",
+    "制裁",
+    "液化天然氣",
+    "卡達",
+    "俄羅斯",
+    "委內瑞拉",
+    "研討會紀要"
+   ],
+   "sources": [
+    {
+     "label": "Kluwer Arbitration Blog 紀要",
+     "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/nyaw-2026-energy-disputes-and-the-growing-weight-of-the-contract/",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "isds-reform-wg3",
+   "jurisdiction": "",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Yulia Levashova（Nyenrode 商學院）、Agata Zwolankiewicz（Addleshaw Goddard、KU Leuven）",
+   "caseRef": "",
+   "facts": [
+    "UNCITRAL 秘書 Anna Joubin-Bret 介紹 2025 年《國際投資爭端預防與緩解工具包》、2023 年調解指引草案及調解示範條款。",
+    "ICSID 資深法律顧問 Ella Rosenberg 指出約三分之一 ICSID 案件和解或撤回，ICSID 所知投資調解約 50 件，並提及 2022 年 ICSID 調解規則。",
+    "Zwolankiewicz 指出歐盟新投資協定調解條款較詳細，但歐盟認為加入新加坡調解公約價值有限。",
+    "Kamalia Mehtiyeva 教授討論草案條文第 10 條（A/CN.9/WG.III/WP.267）。"
+   ],
+   "issues": [
+    "投資爭端預防與調解之制度設計。",
+    "國家反請求之同意與關聯性要件。"
+   ],
+   "related": [
+    "2026-12-18-arb-itn-wg3-55th-session-outcome"
+   ],
+   "editorNote": "本則為學術評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，各項主張為與談人意見；第一作者為大學副教授，另一作者為執業律師兼博士研究生。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-28-arb-dj-wg3-dispute-prevention-side-event",
+   "court": "OTHER",
+   "field": "investment",
+   "kind": "學術評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-28",
+   "title": "UNCITRAL 第三工作組會外座談：投資調解使用不足，國家反請求或可嚇阻濫訴",
+   "shortTitle": "ISDS 改革座談：調解與國家反請求",
+   "point": "ICSID 所知投資調解約 50 件；與談人肯定提出請求即同意反請求的草案條文",
+   "titleOriginal": "Preventing Disputes Before They Arise: Institutional Initiatives and Cross-Cutting Issues in ISDS Reform – Side Event at the 55th Session of UNCITRAL Working Group III",
+   "tldr": "在 UNCITRAL 第三工作組第 55 屆會議期間舉行的會外座談，討論如何事先預防投資爭端。ICSID 代表指出投資調解遠少於仲裁；另有學者認為讓國家可以反請求，可能嚇阻濫訴，並肯定草案中「投資人提出仲裁即同意國家反請求」的設計。",
+   "memo": "Yulia Levashova 及 Agata Zwolankiewicz 於 Daily Jus 撰文紀錄 2026 年 10 月 14 日 UNCITRAL 第三工作組第 55 屆會議會外座談：UNCITRAL 秘書介紹 2025 年投資爭端預防工具包及調解指引，ICSID 代表指出約三分之一案件和解或撤回、所知投資調解約 50 件；與談人並肯定程序條款草案第 10 條第 2 項以提出請求視為同意國家反請求之設計，認為有助嚇阻濫訴。",
+   "context": "UNCITRAL 第三工作組正就 ISDS 程序改革條款進行審議，本站已收錄第 55 屆會議成果。本座談於 2026 年 10 月 14 日在維也納會議休會期間舉行。",
+   "holding": "・UNCITRAL 強調爭端預防工具與機構合作。\n・ICSID 指出投資調解使用不足，可於爭端任何階段、與仲裁並行使用。\n・歐盟條約調解條款日益詳細，但對新加坡調解公約持保留。\n・Mehtiyeva 稱反請求為被忽視的問題，肯定草案第 10 條第 2 項，但指出第 1 項(a)款之關聯性要求較窄。",
+   "significance": "作者結論是機構合作與調解和解的可執行性將促進調解使用；國家反請求的可能性亦可能影響投資人是否提起仲裁。",
+   "tags": [
+    "UNCITRAL",
+    "第三工作組",
+    "ISDS 改革",
+    "調解",
+    "爭端預防",
+    "反請求",
+    "ICSID",
+    "新加坡調解公約"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 研討會紀要",
+     "url": "https://dailyjus.com/news/2026/12/preventing-disputes-before-they-arise-institutional-initiatives-and-cross-cutting-issues-in-isds-reform-side-event-at-the-55th-session-of-uncitral-working-group-iii",
+     "official": false
+    }
+   ]
+  },
+  {
+   "caseId": "",
+   "jurisdiction": "瑞典",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Gustaf Jeppsson（SCC 仲裁院實習生）",
+   "caseRef": "",
+   "facts": [
+    "正當程序座談支持積極程序管理與及早作成第一號程序命令，而非修訂機構規則。",
+    "Max Bodin 報告指出依瑞典仲裁法第 23 條，被申請人之請求須在仲裁協議範圍內；第 29 條要求抵銷請求於同一判斷中裁決。",
+    "倫理座談引用瑞典律師公會 2026 年 10 月 1 日指引。",
+    "仲裁人公開言論座談引用 2024 年 IBA 利益衝突準則及 SCC 就政治意見迴避之實務。",
+    "透明度座談提及 ICC 2026 年 6 月 1 日之判斷公開（退出制）說明，判斷原則上於終局判斷兩年後不具名公開。"
+   ],
+   "issues": [
+    "正當程序與程序效率之平衡。",
+    "AI 對律師收費合理性之影響。",
+    "仲裁人公開言論與迴避。",
+    "仲裁判斷公開。"
+   ],
+   "related": [],
+   "editorNote": "本則為實務評論，內容代表作者個人見解，非法院、仲裁機構或官方立場。\n本網頁助理 註：本則為研討會紀要，各項主張為與談人意見；作者為 SCC 實習生（倫德大學法律系學生）。",
+   "addedAt": "2026-12-31T07:03:02+08:00",
+   "id": "2026-12-29-arb-dj-yas-arbitration-day",
+   "court": "OTHER",
+   "field": "commercial",
+   "kind": "實務評論",
+   "outlet": "Daily Jus",
+   "outletCode": "DJ",
+   "date": "2026-12-29",
+   "title": "瑞典青年仲裁人日紀要：正當程序不等於有求必應，AI 與收費、仲裁人公開言論及判斷公開成焦點",
+   "shortTitle": "瑞典仲裁研討：效率、倫理與信任",
+   "point": "與談人認為多數挑戰在善用既有權限，而非制定新規則",
+   "titleOriginal": "Flexibility in Practice: Efficiency, Ethics and Trust at YAS Arbitration Day 2026",
+   "tldr": "瑞典青年仲裁人協會年會討論多項實務問題：當事人有權被聽審，但不代表每個程序請求都要准；律師用 AI 省下時間，約定的固定費用也不因此不合理；仲裁人發表一般法律意見與對個案表態不同；仲裁判斷公開與實務說明各有利弊。",
+   "memo": "Gustaf Jeppsson 於 Daily Jus 撰文紀錄 2026 年 11 月 5 日瑞典青年仲裁人協會（YAS）年會，與談人認為正當程序不要求准許所有程序聲請、宜以積極程序管理因應；瑞典律師公會 2026 年 10 月 1 日指引認約定之非按時計費不因 AI 節省時間而當然不合理；仲裁人一般法律意見與就個案表態應予區分；並提及 ICC 2026 年 6 月 1 日判斷公開退出機制說明。",
+   "context": "YAS Arbitration Day 為瑞典青年仲裁人協會年度研討會，2026 年於 11 月 5 日在斯德哥爾摩舉行，設四場座談及一場抵銷專題報告。",
+   "holding": "・正當程序座談：陳述機會不等於准許所有聲請，宜及早管理程序。\n・抵銷專題：瑞典仲裁法第 23、29 條之適用。\n・倫理座談：AI 節省時間不使約定固定費用當然不合理。\n・公開言論座談：區分一般法律意見與對特定爭議表態。\n・透明度座談：比較公開判斷與實務說明。\n・作者結論：多數挑戰在於運用既有權限，替代收費與提高透明度在有防護措施下已屬可行。",
+   "significance": "SCC 為兩岸及歐亞交易常用的仲裁機構之一，研討內容反映北歐實務對 AI 收費與仲裁人言論的最新看法。",
+   "tags": [
+    "SCC",
+    "瑞典",
+    "正當程序",
+    "人工智慧",
+    "律師費",
+    "仲裁人迴避",
+    "仲裁判斷公開",
+    "ICC",
+    "研討會紀要"
+   ],
+   "sources": [
+    {
+     "label": "Daily Jus 研討會紀要",
+     "url": "https://dailyjus.com/news/2026/12/flexibility-in-practice-efficiency-ethics-and-trust-at-yas-arbitration-day-2026",
      "official": false
     }
    ]
@@ -18418,6 +18923,18 @@
    "caseRef": "",
    "summary": "英國 ATOME 就巴拉圭廢止其 Villeta 綠色肥料計畫優惠電價法令，擬依英國－巴拉圭投資協定提起 ICSID 仲裁。",
    "status": "公司宣布將於 2027 年 1 月中旬提出仲裁請求，尚未登錄。"
+  },
+  {
+   "id": "trecsa-v-guatemala",
+   "type": "案件",
+   "court": "AWARD",
+   "field": "investment",
+   "forum": "ICSID",
+   "name": "Trecsa 訴瓜地馬拉（輸電工程案）",
+   "nameOriginal": "Grupo Energía Bogotá S.A. E.S.P. and Transportadora de Energía de Centroamérica S.A. v. Republic of Guatemala",
+   "caseRef": "ICSID Case No. ARB/20/48",
+   "summary": "哥倫比亞波哥大能源集團及其子公司 Trecsa 依哥倫比亞與北三角國家自由貿易協定，就瓜地馬拉輸電工程成本超支未獲補償求償逾 4.22 億美元。",
+   "status": "仲裁庭於 2026 年 12 月 23 日駁回全部請求並命申請人負擔費用；Trecsa 表示正評估法律措施。"
   }
  ]
 }
