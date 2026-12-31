@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-31T07:13:44+08:00",
-  "lastRunLocal": "2026-12-31 07:13",
+  "lastRun": "2026-12-31T23:12:44+08:00",
+  "lastRunLocal": "2026-12-31 23:12",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：中國 1（事件 1）"
+  "lastRunNote": "新增 1 則：俄羅斯 1（事件 1）"
  },
  "items": [
   {
@@ -16206,6 +16206,67 @@
     }
    ],
    "addedAt": "2026-12-31T07:13:44+08:00"
+  },
+  {
+   "id": "2026-12-30-tnr-emelyanova-kazakhstan-extradition-france",
+   "court": "RU",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "哈薩克、法國",
+   "outlet": "Meduza（轉述 BBC 俄語台）",
+   "outletCode": "",
+   "date": "2026-12-30",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "BBC 俄語台：遭哈薩克核准引渡回俄羅斯的前納瓦尼團隊志工 Yulia Emelyanova 已離開哈薩克、抵達法國",
+   "shortTitle": "前納瓦尼志工免遭哈薩克引渡",
+   "point": "哈國年初核准俄方引渡、9 月拒絕庇護，據 BBC 報導她已獲釋並抵達法國",
+   "titleOriginal": "Russian activist Yulia Emelyanova is free and in France after Kazakhstan arrested her and approved her extradition to Russia, BBC reports",
+   "caseRef": "",
+   "tldr": "俄羅斯反對派人士納瓦尼在聖彼得堡競選辦公室的前志工 Yulia Emelyanova，2025 年轉機時在哈薩克阿拉木圖機場因俄方通緝被捕，哈薩克已核准引渡並拒絕她的庇護申請。依 BBC 俄語台報導，她已離開哈薩克、目前人在法國。",
+   "memo": "依 Meduza 2026 年 12 月 30 日轉述 BBC 俄語台報導，俄羅斯反對派人士納瓦尼聖彼得堡競選辦公室前志工 Yulia Emelyanova 因俄方以竊盜罪名通緝，於 2025 年 9 月在哈薩克阿拉木圖機場轉機時遭拘捕；哈薩克於 2026 年初核准俄羅斯之引渡請求，並於同年 9 月駁回其政治庇護申請。報導稱其已獲釋離開哈薩克並抵達法國，離境日期未載；當事人否認竊盜並稱案件係出於政治目的捏造，哈薩克當局未予評論。",
+   "context": "Emelyanova 曾在納瓦尼位於聖彼得堡的競選辦公室擔任志工。2022 年 7 月，一宗指控她竊取手機的刑事案件移送聖彼得堡法院後，她前往喬治亞。\n俄羅斯常透過獨立國協國家間的通緝資料庫與引渡協定，追捕流亡海外的反戰及反對派人士；哈薩克等中亞國家是俄國流亡者常見的轉機或居留地。",
+   "facts": [
+    "2022 年 7 月，聖彼得堡一宗指控 Emelyanova 竊取手機的刑事案件移送法院後，她前往喬治亞；她否認竊盜，稱案件係出於政治目的捏造。",
+    "2025 年 9 月，她在阿拉木圖機場轉機時，因列於俄羅斯通緝資料庫遭哈薩克拘捕。",
+    "2026 年初，哈薩克核准俄羅斯的正式引渡請求；同年 9 月哈薩克拒絕給予政治庇護，報導稱此後引渡已無正式障礙。",
+    "依 BBC 俄語台報導，她已離開哈薩克並抵達法國；報導未載離境日期與獲釋經過。",
+    "哈薩克當局未就其獲釋發表評論。",
+    "俄羅斯政治人物 Andrey Pivovarov 對 BBC 表示，此為「新年禮物」，並認為歐美多地的關注及多個協助海外俄國人的組織之努力促成其獲釋。"
+   ],
+   "issues": [
+    "以一般刑事罪名（竊盜）包裝的政治性通緝與引渡請求，第三國應如何審查其政治動機？",
+    "哈薩克在拒絕庇護、核准引渡後仍讓當事人離境，反映中亞國家在俄方引渡請求與國際壓力之間的處理方式。"
+   ],
+   "holding": "・俄方：以竊盜罪名將 Emelyanova 列入通緝並向哈薩克請求引渡。\n・哈薩克：2025 年 9 月拘捕，2026 年初核准引渡，9 月駁回庇護；對其獲釋未予評論。\n・結果：依 BBC 俄語台報導，她已離開哈薩克、目前人在法國。\n・當事人一方：否認犯罪，稱案件出於政治目的；支持者歸功於國際關注與協助團體。",
+   "significance": "本案顯示俄羅斯利用一般刑事罪名與跨國通緝追捕反對派人士的模式，以及國際關注對阻止引渡的作用。可留意哈薩克或俄方是否說明其離境經過，以及她在法國的保護身分。",
+   "editorNote": "本網頁助理 註：BBC 俄語台原文本次無法讀取，以上依 Meduza 英文版轉述整理；離境日期與釋放經過報導未載。",
+   "tags": [
+    "跨國鎮壓",
+    "俄羅斯",
+    "哈薩克",
+    "法國",
+    "引渡",
+    "通緝",
+    "納瓦尼",
+    "流亡者",
+    "庇護"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "Meduza 報導原文",
+     "url": "https://meduza.io/en/news/2026/12/30/russian-activist-yulia-emelyanova-is-free-and-in-france-after-kazakhstan-arrested-her-and-approved-her-extradition-to-russia-bbc-reports",
+     "official": false
+    },
+    {
+     "label": "BBC 俄語台報導",
+     "url": "https://www.bbc.com/russian/articles/cmp33y3ej8gdo",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T23:12:44+08:00"
   }
  ],
  "agenda": [
