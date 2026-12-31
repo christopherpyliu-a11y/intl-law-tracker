@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-31T07:25:54+08:00",
-  "lastRunLocal": "2026-12-31 07:25",
+  "lastRun": "2026-12-31T23:31:56+08:00",
+  "lastRunLocal": "2026-12-31 23:31",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 3 則：美國 2（司法案件 1、立法動態 1）、亞太與其他 1（南韓執法案件 1）"
+  "lastRunNote": "新增 3 則：美國 3（政策動態 1、執法案件 1、學術評論 1）"
  },
  "items": [
   {
@@ -296,7 +296,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-16-fin-sec-corpfin-onchain-lending-pools"
+    "2026-12-16-fin-sec-corpfin-onchain-lending-pools",
+    "2026-12-30-fin-finreg-blog-lending-pools-critique"
    ],
    "sources": [
     {
@@ -2021,7 +2022,8 @@
    ],
    "related": [
     "2026-12-08-fin-sec-abero-onchain-lending-remarks",
-    "2026-12-18-fin-skadden-onchain-lending-pools"
+    "2026-12-18-fin-skadden-onchain-lending-pools",
+    "2026-12-30-fin-finreg-blog-lending-pools-critique"
    ],
    "sources": [
     {
@@ -10032,7 +10034,8 @@
    "related": [
     "2026-10-02-fin-ofac-a7-a7a5-designation",
     "2026-11-06-fin-ofac-canadian-msb-iran-crypto",
-    "2026-12-04-fin-fincen-mexc-order-effective-date-extended"
+    "2026-12-04-fin-fincen-mexc-order-effective-date-extended",
+    "2026-12-30-fin-fincen-mexc-order-second-extension"
    ],
    "sources": [
     {
@@ -20457,7 +20460,8 @@
     "美國"
    ],
    "related": [
-    "2026-11-06-fin-fincen-mexc-section-9714-order"
+    "2026-11-06-fin-fincen-mexc-section-9714-order",
+    "2026-12-30-fin-fincen-mexc-order-second-extension"
    ],
    "sources": [
     {
@@ -22982,7 +22986,8 @@
     "2026-12-18-fin-arnold-porter-fdic-occ-genius-comparison",
     "2026-12-21-fin-occ-bridge-trust-bank-final",
     "2026-12-22-fin-occ-genius-operational-backstop-review",
-    "2026-12-18-fin-occ-ark-bank-stablecoin-subsidiary"
+    "2026-12-18-fin-occ-ark-bank-stablecoin-subsidiary",
+    "2026-12-31-fin-occ-genius-pending-applications"
    ],
    "sources": [
     {
@@ -24709,7 +24714,8 @@
    "related": [
     "2026-10-21-fin-occ-genius-act-final-rule",
     "2026-12-14-fin-occ-opens-genius-applications",
-    "2026-12-23-fin-treasury-state-similarity-final-rule"
+    "2026-12-23-fin-treasury-state-similarity-final-rule",
+    "2026-12-31-fin-occ-genius-pending-applications"
    ],
    "sources": [
     {
@@ -25717,7 +25723,8 @@
    ],
    "related": [
     "2026-12-14-fin-occ-opens-genius-applications",
-    "2026-10-27-fin-occ-community-banks-stablecoin-issuers"
+    "2026-10-27-fin-occ-community-banks-stablecoin-issuers",
+    "2026-12-31-fin-occ-genius-pending-applications"
    ],
    "sources": [
     {
@@ -27031,6 +27038,205 @@
     }
    ],
    "addedAt": "2026-12-31T07:25:54+08:00"
+  },
+  {
+   "id": "2026-12-31-fin-occ-genius-pending-applications",
+   "court": "OCC",
+   "kind": "政策動態",
+   "caseId": "genius-act-implementation",
+   "jurisdiction": "美國",
+   "outlet": "美國貨幣監理署（OCC）",
+   "outletCode": "OCC",
+   "date": "2026-12-31",
+   "eventDate": "",
+   "importance": 2,
+   "author": "",
+   "title": "OCC 公開 GENIUS Act 穩定幣發行人申請名單：SoFi、Paxos、Fidelity 等 7 件許可申請及豁免請求均待審",
+   "shortTitle": "OCC 公開 7 件穩定幣發行許可申請",
+   "point": "12 月 16 日至 28 日陸續收件，含 SoFi、Paxos、Fidelity，均待審",
+   "titleOriginal": "GENIUS Act – Payment Stablecoin Applications and Approvals; OCC Lists Seven Stablecoin Applicants, All Decisions Pending",
+   "caseRef": "12 CFR 15.30；Pub. L. No. 119-27",
+   "tldr": "美國 GENIUS Act 明年 1 月 18 日生效前，OCC 在官網列出已收到的 7 件穩定幣發行許可申請，包括 SoFi 銀行、Paxos、Fidelity 旗下信託銀行與 MoonPay 等，同時各自申請了過渡期豁免，目前全部還在審查中。",
+   "memo": "美國貨幣監理署（OCC）於其 GENIUS Act 專頁公開支付型穩定幣發行人申請及核准情形。依該頁所載，OCC 於 2026 年 12 月 16 日至 28 日間依 12 CFR 15.30 陸續收受 1Money USA、Anzens、Brale、SoFi Bank, N.A.、Paxos Trust Company, N.A.、MoonPay USA 及 Fidelity Digital Assets, N.A. 共 7 件許可申請，並同時收受各該業者（SoFi 部分以 SoFi Stablecoins LLC 名義）就 GENIUS Act 第 3 條(a)項之豁免請求，均列為審查中。OCC 應於收受實質完整申請後 120 日內作成決定，逾期視為核准；OCC 並表示擬於 2027 年 1 月 18 日法律生效前處理豁免請求。",
+   "context": "GENIUS Act 於 2025 年 7 月 18 日簽署（Pub. L. No. 119-27），2027 年 1 月 18 日生效，未經許可者不得在美國發行支付型穩定幣。OCC 於 2026 年 10 月 21 日發布施行最終規則（Bulletin 2026-50）及豁免與申請指引（Bulletin 2026-51），12 月 14 日宣布開始受理許可申請與豁免請求（NR 2026-115），並發布穩定幣發行人執照手冊（Bulletin 2026-64）。\n12 月 18 日 OCC 已附條件核准社區銀行設立穩定幣發行子公司，12 月 22 日表示將檢討 12 個月營運備援要求（Bulletin 2026-67）。",
+   "facts": [
+    "許可申請收件日：1Money USA（12 月 16 日）、Anzens（12 月 18 日）、Brale（12 月 21 日）、SoFi Bank, N.A. 與 Paxos Trust Company, N.A.（12 月 22 日）、MoonPay USA（12 月 23 日）、Fidelity Digital Assets, N.A.（12 月 28 日）。",
+    "七家業者均另提出豁免請求；SoFi 之豁免請求以 SoFi Stablecoins LLC 名義提出。",
+    "OCC 頁面所列申請及豁免請求均為「審查中」，尚無核准、駁回、退件或撤回。",
+    "OCC 應於收受實質完整申請後 120 日內作成決定，否則視為核准；公開之收件日不等於申請實質完整之日。",
+    "依 BSC News 報導，Ripple 之 RLUSD 發行人 Standard Custody & Trust Company 未列名於申請或豁免名單。"
+   ],
+   "issues": [
+    "業者以豁免請求維持 2027 年 1 月 18 日後之發行，豁免期間與條件如何界定？",
+    "120 日視為核准機制之起算點如何認定？",
+    "州許可發行人（如 RLUSD）選擇留在州監理或轉入聯邦監理之考量。"
+   ],
+   "holding": "・名單內容：7 件許可申請，申請類型均為「License」，收件日 12 月 16 日至 28 日。\n・豁免請求：7 件，均請求 GENIUS Act 第 3 條(a)項之有限豁免；OCC 預期豁免於申請核准時，或申請遭駁回或退回後 90 日屆滿。\n・審查期限：收受實質完整申請後 120 日內決定，逾期視為核准，除非經駁回。\n・申請方式：以電子郵件向 OCC 專用信箱提出，OCC 表示未來將提供其他提出方式。\n・現況：全部待審。",
+   "significance": "名單顯示銀行、信託銀行與非銀行支付業者已在法律生效前排隊申請，OCC 是否在 1 月 18 日前處理豁免請求，將決定這些業者生效後能否不中斷地發行。後續觀察首批核准時點、豁免條件，以及州許可發行人之選擇。",
+   "editorNote": "本網頁助理 註：OCC 申請表未載明更新日期，本則來源發布日期採 Coininsider 2026 年 12 月 31 日之報導日期；各申請之許可類型（新設機構或銀行子公司等）OCC 頁面未區分，本則未予推論。Coininsider 稱豁免期間最長可至 2027 年 1 月 18 日起 12 個月，本網頁助理未在 OCC 頁面找到相同文字，故未採為事實。",
+   "tags": [
+    "穩定幣",
+    "GENIUS Act",
+    "許可申請",
+    "OCC",
+    "SoFi",
+    "Paxos",
+    "Fidelity",
+    "美國"
+   ],
+   "related": [
+    "2026-12-14-fin-occ-opens-genius-applications",
+    "2026-12-22-fin-occ-genius-operational-backstop-review",
+    "2026-12-18-fin-occ-ark-bank-stablecoin-subsidiary"
+   ],
+   "sources": [
+    {
+     "label": "OCC GENIUS Act 專頁（申請及核准名單）",
+     "url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+     "official": true
+    },
+    {
+     "label": "Coininsider 報導",
+     "url": "https://www.coininsider.org/news/occ-seven-stablecoin-license-applicants-pending/",
+     "official": false
+    },
+    {
+     "label": "BSC News 報導（RLUSD 未列名）",
+     "url": "https://bsc.news/news/rlusd-missing-stablecoin-license-list",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T23:31:56+08:00"
+  },
+  {
+   "id": "2026-12-30-fin-fincen-mexc-order-second-extension",
+   "court": "TREAS",
+   "kind": "執法案件",
+   "caseId": "",
+   "jurisdiction": "美國",
+   "outlet": "美國金融犯罪執法網（FinCEN）",
+   "outletCode": "FinCEN",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-30",
+   "importance": 1,
+   "author": "",
+   "title": "FinCEN 再度延後 MEXC Global 資金移轉禁令生效日至 2027 年 2 月 8 日",
+   "shortTitle": "FinCEN 二度延後 MEXC 資金移轉禁令",
+   "point": "12 月 30 日修正命令，生效日由 2027 年 1 月 9 日延至 2 月 8 日",
+   "titleOriginal": "FinCEN Extends Effective Date of 9714 Order Prohibiting Certain Transmittals of Funds Involving MEXC Global",
+   "caseRef": "Section 9714 Order（MEXC Global）；原命令 FR Doc. 2026-22962",
+   "tldr": "美國財政部 FinCEN 原本認定加密交易所 MEXC 有重大洗錢疑慮，要求美國金融機構不得與它往來資金。這項禁令原定 1 月 9 日生效，FinCEN 12 月 30 日第二次把生效日往後延到 2 月 8 日，其他內容不變。",
+   "memo": "美國金融犯罪執法網（FinCEN）於 2026 年 12 月 30 日發布修正命令，將其依《打擊俄羅斯洗錢法》第 9714 條於 2026 年 11 月 6 日認定 MEXC Global 為主要洗錢疑慮外國金融機構並禁止受規範金融機構辦理涉及該機構之資金移轉之命令，生效日由前次 12 月修正所定之 2027 年 1 月 9 日再延至 2027 年 2 月 8 日。FinCEN 新聞稿未說明延後理由，依 Cryptonomist 報導，原命令其餘規定均維持不變。",
+   "context": "FinCEN 於 2026 年 11 月 6 日依《打擊俄羅斯洗錢法》第 9714 條，認定 MEXC Global 為主要洗錢疑慮之外國金融機構，命令於 11 月 10 日刊登聯邦公報，原定 12 月 10 日生效。12 月初 FinCEN 首度修正命令，將生效日延至 2027 年 1 月 9 日，並發布常見問答。",
+   "facts": [
+    "2026 年 12 月 30 日 FinCEN 發布新聞稿及修正命令。",
+    "新生效日為 2027 年 2 月 8 日；前次修正所定生效日為 2027 年 1 月 9 日。",
+    "依報導，此為第二次延後，每次延後 30 日。",
+    "依 Cryptonomist 報導，修正命令已送聯邦公報刊登。",
+    "依 SpendNode 引述報導，MEXC 執行長表示歡迎有更多時間審查及討論其合作方案。"
+   ],
+   "issues": [
+    "一再延後是否反映 FinCEN 與 MEXC 間就改善措施之協商？",
+    "第 9714 條命令是否可能在生效前撤銷或修正？"
+   ],
+   "holding": "・措施：禁止受規範金融機構辦理涉及 MEXC Global（含子公司及繼受者）之資金移轉。\n・修正內容：僅延後生效日至 2027 年 2 月 8 日。\n・其他規定：依報導維持不變。",
+   "significance": "美國金融機構及與 MEXC 往來之加密業者，須依新日期調整斷鏈與客戶通知安排；觀察 2 月 8 日前是否再延、撤銷或如期生效。",
+   "editorNote": "本網頁助理 註：本網頁助理讀取 FinCEN 新聞稿，前次生效日、每次延後 30 日及原命令其他規定不變等細節取自 Cryptonomist 與 SpendNode 報導；修正命令 PDF 未能開啟。Cryptonomist 稱前次修正命令日期為 12 月 8 日，與本站先前條目所載 12 月 4 日不一致，有待核對。",
+   "tags": [
+    "洗錢防制",
+    "加密資產",
+    "第 9714 條",
+    "FinCEN",
+    "MEXC",
+    "美國"
+   ],
+   "related": [
+    "2026-11-06-fin-fincen-mexc-section-9714-order",
+    "2026-12-04-fin-fincen-mexc-order-effective-date-extended"
+   ],
+   "sources": [
+    {
+     "label": "FinCEN 新聞稿",
+     "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-9714-order-prohibiting-certain-transmittals-funds-involving-mexc-global",
+     "official": true
+    },
+    {
+     "label": "FinCEN 修正命令全文（PDF）",
+     "url": "https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf",
+     "official": true
+    },
+    {
+     "label": "Cryptonomist 報導",
+     "url": "https://en.cryptonomist.ch/2026/12/31/mexc-transfer-ban/",
+     "official": false
+    },
+    {
+     "label": "SpendNode 報導",
+     "url": "https://www.spendnode.io/blog/fincen-delays-mexc-transfer-ban-again-sets-february-8-deadline/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T23:31:56+08:00"
+  },
+  {
+   "id": "2026-12-30-fin-finreg-blog-lending-pools-critique",
+   "court": "SEC",
+   "kind": "學術評論",
+   "caseId": "us-crypto-market-structure",
+   "jurisdiction": "美國",
+   "outlet": "The FinReg Blog（Duke Financial Economics Center）",
+   "outletCode": "FINREG",
+   "date": "2026-12-30",
+   "eventDate": "",
+   "importance": 1,
+   "author": "Lee Reiners（頁面署名；Duke Financial Economics Center FinReg Blog）",
+   "title": "Duke FinReg Blog 評論：SEC 公司財務部鏈上借貸池聲明違法且危險，應撤回或由國會推翻",
+   "shortTitle": "Duke 評論批 SEC 借貸池聲明違法",
+   "point": "認聲明違反 Howey 及上訴法院判決，主張「同一活動同一監理」",
+   "titleOriginal": "The SEC Division of Corporation Finance's Statement on Crypto Lending Pools Is Unlawful and Dangerous",
+   "caseRef": "",
+   "tldr": "SEC 幕僚 12 月中說部分自動運作的加密借貸池不算證券。杜克大學 FinReg Blog 的評論文章強烈反對，認為這違反最高法院的 Howey 標準，讓投資人失去證券法保護，主張應撤回，或由國會立法推翻。",
+   "memo": "杜克大學金融經濟中心 FinReg Blog 於 2026 年 12 月 30 日刊登評論，批評美國證券交易委員會（SEC）公司財務部 12 月 16 日《鏈上借貸池聲明》。文章認為，該聲明以部署後無人提供「必要經營努力」為由否定投資契約，與 SEC v. W.J. Howey Co. 及第五、第九、第十一巡迴上訴法院將購買前努力納入考量之判決相悖，使投資人喪失《1933 年證券法》及《1934 年證券交易法》之揭露與市場行為保護，並主張撤回聲明或由國會推翻，改採「同一活動、同一風險、同一監理結果」原則。",
+   "context": "SEC 公司財務部於 2026 年 12 月 16 日發布幕僚聲明，認為符合特定條件之鏈上借貸池（無需許可、無人得裁量實質影響報酬）之權益非屬證券。業界稱之為 DeFi 之重大進展，Skadden 等律所則指出時間鎖、行銷與私人訴訟等未決事項。",
+   "facts": [
+    "文章刊登於 2026 年 12 月 30 日。",
+    "文章引用 DefiLlama 資料：逾 7,500 個 DeFi 協定、總鎖倉約 600 億美元，其中逾 600 個借貸協定、約 400 億美元。",
+    "文章引用 SEC v. Barry（第九巡迴，2025）、SEC v. Mutual Benefits Corp.（第十一巡迴，2005）、Living Benefits Asset Mgmt. v. Kestrel Aircraft（第五巡迴，2019），並指其不採 SEC v. Life Partners（D.C. 巡迴，1996）。"
+   ],
+   "issues": [
+    "投資契約之「他人努力」是否包括部署前之開發與設計努力？",
+    "不可變更之智能合約是否足以排除證券法之保護需求？",
+    "幕僚聲明不具法律拘束力，對私人訴訟及法院之影響為何？"
+   ],
+   "holding": "・法律論點：聲明以部署後無必要經營努力為由排除投資契約，違反 Howey 及多數上訴法院就購買前努力之見解。\n・風險論點：投資人失去註冊、揭露及市場行為保護；不可變更之合約難以因應 AI 或量子運算等新威脅。\n・政策建議：禁止治理機制僵化、合約不可變更之 DeFi 應用公開銷售投資；可變更規則者須有可究責之自然人或法人；其他公開銷售應完全遵循證券法。\n・結論：聲明應撤回，或由國會推翻。",
+   "significance": "本文代表對 SEC 現行 DeFi 寬鬆路線的學界反對意見，可作為未來私人訴訟或國會監督（新國會）時的論據；觀察 SEC 是否就聲明作進一步說明或修正。",
+   "editorNote": "本則為評論，內容代表作者個人見解，非官方立場。\n本網頁助理 註：頁面署名為 Lee Reiners，但文末作者簡介之讀取結果另提及喬治華盛頓大學法學院榮譽教授 Arthur E. Wilmarth, Jr.，本網頁助理未能逐字核實，實際作者請以原文為準；文章後半之政策建議係依擷取摘要整理。",
+   "tags": [
+    "DeFi",
+    "借貸",
+    "證券定性",
+    "Howey 測試",
+    "加密資產",
+    "SEC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-16-fin-sec-corpfin-onchain-lending-pools",
+    "2026-12-18-fin-skadden-onchain-lending-pools"
+   ],
+   "sources": [
+    {
+     "label": "SEC 公司財務部聲明全文",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+     "official": true
+    },
+    {
+     "label": "The FinReg Blog 評論原文",
+     "url": "https://sites.duke.edu/thefinregblog/2026/12/30/the-sec-division-of-corporation-finances-statement-on-crypto-lending-pools-is-unlawful-and-dangerous/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T23:31:56+08:00"
   }
  ],
  "agenda": [
@@ -27845,16 +28051,6 @@
    "caseId": ""
   },
   {
-   "id": "2027-01-09-treas-mexc-order-effective",
-   "date": "2027-01-09",
-   "court": "TREAS",
-   "title": "FinCEN 對 MEXC Global 資金移轉禁令生效",
-   "note": "經 12 月 4 日修正延後；FinCEN 仍可能再調整。",
-   "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
-   "relatedId": "2026-12-04-fin-fincen-mexc-order-effective-date-extended",
-   "caseId": ""
-  },
-  {
    "id": "2027-09-30-occ-stablecoin-first-assessment",
    "date": "2027-09-30",
    "court": "OCC",
@@ -28403,6 +28599,16 @@
    "url": "https://www.revisor.mn.gov/laws/2026/0/65/",
    "relatedId": "2026-12-30-fin-minnesota-crypto-kiosk-removal-deadline",
    "caseId": ""
+  },
+  {
+   "id": "2027-02-08-treas-mexc-order-effective",
+   "date": "2027-02-08",
+   "court": "TREAS",
+   "title": "FinCEN 對 MEXC Global 資金移轉禁令生效（二度延後後）",
+   "note": "12 月 30 日修正命令所定；日期仍可能再變動",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-9714-order-prohibiting-certain-transmittals-funds-involving-mexc-global",
+   "relatedId": "2026-12-30-fin-fincen-mexc-order-second-extension",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -28415,7 +28621,7 @@
    "nameOriginal": "Implementation of the GENIUS Act (payment stablecoins)",
    "caseRef": "Pub. L. No. 119-27",
    "summary": "2025 年 7 月 18 日簽署的 GENIUS Act 建立聯邦支付型穩定幣制度，各聯邦監理機關與各州須訂定施行規則，發行量較小者可選擇州監理。",
-   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 18 日附條件核准社區銀行設立穩定幣發行子公司（CD #1401），12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費；紐約州 NYDFS 12 月 30 日定案穩定幣規則（23 NYCRR Part 202），與 GENIUS Act 同於 2027 年 1 月 18 日生效。"
+   "status": "OCC 10 月 21 日、FDIC 12 月 10 日先後通過最終規則，GENIUS Act 於 2027 年 1 月 18 日生效；財政部 12 月 23 日定案州制度「實質相似」原則，符合條件之州發行人享最長 12 個月安全港，認證受理日期待公告；OCC 自 12 月 14 日受理許可申請，12 月 18 日附條件核准社區銀行設立穩定幣發行子公司（CD #1401），12 月 22 日表示將檢討 12 個月營運備援要求；NCUA、聯準會規則仍待定案；2027 年 9 月 30 日首次收取穩定幣評費；紐約州 NYDFS 12 月 30 日定案穩定幣規則（23 NYCRR Part 202），與 GENIUS Act 同於 2027 年 1 月 18 日生效；OCC 公開名單顯示 12 月 16 日至 28 日已收受 SoFi、Paxos、Fidelity 等 7 件許可申請及豁免請求，均待審。"
   },
   {
    "id": "us-crypto-market-structure",
