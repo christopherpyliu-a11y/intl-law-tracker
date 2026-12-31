@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-31T06:56:25+08:00",
-  "lastRunLocal": "2026-12-31 06:56",
+  "lastRun": "2026-12-31T22:57:03+08:00",
+  "lastRunLocal": "2026-12-31 22:57",
   "coverageFrom": "2026-09-01",
-  "lastRunNote": "本次未發現新動態（各法院官網與兩部落格本次無法讀取，僅以新聞搜尋檢查）"
+  "lastRunNote": "新增 1 則：ICJ 1（各法院官網與兩部落格本次仍無法讀取，以新聞搜尋檢查）"
  },
  "items": [
   {
@@ -15753,7 +15753,10 @@
      "official": false
     }
    ],
-   "addedAt": "2026-12-19T07:01:53+08:00"
+   "addedAt": "2026-12-19T07:01:53+08:00",
+   "related": [
+    "2026-12-30-icj-guyana-venezuela-january-expected"
+   ]
   },
   {
    "id": "2026-12-18-icc-japan-asp-proposals-hrw",
@@ -16974,6 +16977,65 @@
     "2026-12-02-ejil-gambia-myanmar-reparation-observations",
     "2026-12-03-oj-gambia-myanmar-reparations-reach-rohingya"
    ]
+  },
+  {
+   "id": "2026-12-30-icj-guyana-venezuela-january-expected",
+   "court": "ICJ",
+   "kind": "程序進展",
+   "caseId": "guyana-v-venezuela",
+   "date": "2026-12-30",
+   "eventDate": "2026-12-29",
+   "importance": 1,
+   "title": "圭亞那檢察總長表示國際法院將於 2027 年 1 月就埃塞奎博領土案作成判決，法院仍未公布宣判日期",
+   "shortTitle": "圭亞那稱埃塞奎博案 1 月宣判",
+   "point": "檢察總長依所獲資訊預期 1 月判決，但法院尚未公告日期，依例會提前兩週通知",
+   "titleOriginal": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
+   "caseRef": "General List No. 171",
+   "tldr": "圭亞那的檢察總長說，依他們掌握的資訊，國際法院會在明年 1 月對圭亞那和委內瑞拉的埃塞奎博邊界案作出判決。不過法院本身還沒有公布宣判日，通常會在宣判前約兩週通知。",
+   "memo": "據 2026 年 12 月 30 日報導，圭亞那檢察總長 Anil Nandlall 於同年 12 月 29 日記者會表示，依其所獲資訊，國際法院將於 2027 年 1 月就 1899 年 10 月 3 日仲裁判斷（圭亞那訴委內瑞拉）案作成實體判決，並提及審理本案之部分法官即將屆退。惟法院迄未公布宣判日期；依圭亞那政府先前說明，法院將於公開宣判前約兩週通知。",
+   "context": "本案為圭亞那請求確認 1899 年劃定其與委內瑞拉疆界之仲裁判斷有效的訴訟，涉及埃塞奎博地區主權。實體言詞辯論已於 2026 年 5 月 4 日至 11 日舉行完畢。\n本站 12 月 13 日一則已記載圭亞那總統 Ali 預期 2027 年初宣判；本則為圭亞那政府進一步將預期時間指向 1 月。",
+   "facts": [
+    "Nandlall 於 12 月 29 日（週二）記者會表示，判決將於 1 月作成，這是圭亞那方面所掌握的資訊；並表示 1 月也可能是兩國得知宣判日期的時候。",
+    "Nandlall 提及審理本案的部分法官即將退休，作為判決時程的考量。",
+    "圭亞那政府資訊部門於 2026 年 5、6 月間曾表示，判決可能落在 2026 年 11 月至 2027 年 1 月之間，法院會在公開宣讀前約兩週通知。",
+    "截至 12 月 30 日，國際法院尚未公布宣判日期。"
+   ],
+   "issues": [
+    "1899 年 10 月 3 日仲裁判斷是否有效",
+    "圭亞那與委內瑞拉之間陸地疆界的確定"
+   ],
+   "holding": "本則為當事國對宣判時程的表態，法院尚未作成判決，也未公布宣判日期。",
+   "significance": "若法院依例提前兩週公告，最快將於 1 月中下旬宣判；委內瑞拉不承認法院管轄，判決後的履行仍是焦點。",
+   "editorNote": "本網頁助理 註：本則僅依二手報導撰寫，國際法院官網本次無法讀取；Antigua News 轉引 Demerara Waves 的記者會內容。兩則報導對埃塞奎博面積占圭亞那領土比例說法不一（約三分之二／近四分之三），本則不採用。「1 月宣判」為圭亞那政府的預期，非法院公告。\n以下為本網頁助理補充，非來源內容：「最快 1 月中下旬」係本網頁助理依兩週通知慣例推算。",
+   "tags": [
+    "國際法院",
+    "圭亞那",
+    "委內瑞拉",
+    "領土主權",
+    "仲裁判斷效力",
+    "埃塞奎博"
+   ],
+   "sources": [
+    {
+     "label": "國際法院本案案件頁面",
+     "url": "https://www.icj-cij.org/case/171",
+     "official": true
+    },
+    {
+     "label": "Antigua News 報導",
+     "url": "https://antigua.news/2026/12/30/guyana-essequibo-venezuela-icj-ruling-january-nandlall",
+     "official": false
+    },
+    {
+     "label": "The Rio Times 報導",
+     "url": "https://www.riotimesonline.com/guyana-expects-icj-border-ruling-venezuela-january/",
+     "official": false
+    }
+   ],
+   "addedAt": "2026-12-31T22:57:03+08:00",
+   "related": [
+    "2026-12-13-icj-guyana-venezuela-ruling-expected"
+   ]
   }
  ],
  "agenda": [
@@ -17359,9 +17421,9 @@
    "date": "",
    "court": "ICJ",
    "title": "圭亞那訴委內瑞拉（1899 年仲裁判斷案）：實體判決",
-   "note": "宣判日期尚未公布；圭亞那總統預期於 2027 年初。",
+   "note": "宣判日期尚未公布；圭亞那檢察總長 12 月 29 日表示預期於 2027 年 1 月，法院依例提前約兩週通知。",
    "url": "https://www.icj-cij.org/case/171",
-   "relatedId": "2026-12-13-icj-guyana-venezuela-ruling-expected",
+   "relatedId": "2026-12-30-icj-guyana-venezuela-january-expected",
    "caseId": "guyana-v-venezuela"
   },
   {
@@ -17737,7 +17799,7 @@
    "nameOriginal": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
    "caseRef": "General List No. 171",
    "summary": "圭亞那請求國際法院確認 1899 年劃定其與委內瑞拉疆界之仲裁判斷有效；委內瑞拉主張該判斷無效，爭議涉及埃塞奎博地區主權。",
-   "status": "實體言詞辯論已於 2026 年 5 月 11 日終結，法院評議中；圭亞那預期 2027 年初宣判，法院尚未公布日期。"
+   "status": "實體言詞辯論已於 2026 年 5 月 11 日終結，法院評議中；圭亞那檢察總長預期 2027 年 1 月宣判，法院尚未公布日期。"
   }
  ]
 }
