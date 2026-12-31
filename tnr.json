@@ -1,13 +1,141 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2026-12-31T23:12:44+08:00",
-  "lastRunLocal": "2026-12-31 23:12",
+  "lastRun": "2027-01-01T07:08:12+08:00",
+  "lastRunLocal": "2027-01-01 07:08",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 1 則：俄羅斯 1（事件 1）"
+  "lastRunNote": "新增 2 則：伊朗 2（事件 1、研究報告 1）"
  },
  "items": [
+  {
+   "id": "2026-12-31-tnr-iran-threatens-bereaved-families-children-abroad",
+   "court": "IR",
+   "kind": "事件",
+   "caseId": "",
+   "jurisdiction": "伊朗；海外（未具名國家）",
+   "outlet": "伊朗國際台（Iran International）",
+   "outletCode": "IIN",
+   "date": "2026-12-31",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "伊朗國際台引述消息來源稱，伊朗安全人員威脅殺害旅居海外的遇難抗議者家屬子孫，並拘押國內親屬，以阻止 1 月屠殺週年紀念",
+   "shortTitle": "伊朗據報威脅遇難者海外子孫",
+   "point": "消息來源稱安全人員揚言殺害海外子孫並拘押北部城鎮親屬，以阻週年悼念",
+   "titleOriginal": "Iran threatens to kill bereaved families' children abroad to stop memorials",
+   "caseRef": "",
+   "tldr": "2026 年 1 月伊朗鎮壓抗議造成大量死亡，週年將屆。伊朗國際台引述消息來源說，伊朗安全人員為了阻止遇難者家屬辦週年紀念，威脅要殺害這些家庭住在國外的子女和孫輩，並在北部一個城鎮拘押親屬。這是消息來源的說法，未見伊朗官方回應。",
+   "memo": "依伊朗國際台 2026 年 12 月 31 日報導，該台消息來源稱，伊朗安全人員為阻止 2026 年 1 月鎮壓抗議遇難者之一週年紀念活動，威脅殺害遇難者家屬旅居國外之子女及年幼孫輩，並於伊朗北部某城鎮拘押相關親屬。報導未載具體當事人、所在國家及人數，亦未見伊朗官方回應；上開內容屬消息來源之指控，未經獨立查證。",
+   "context": "2026 年 1 月 8 日至 9 日伊朗當局鎮壓全國抗議，依伊朗人權活動人士組織年度報告至少 7,068 人死亡，另有更高的未證實估計。週年前夕，多個媒體與人權團體報導當局對遇難者家屬加強監視、傳喚、逮捕，並計畫於 2027 年 1 月 8 日至 9 日關閉多地墓園。\n以國內親屬或海外家庭成員的人身安全作為施壓手段，是跨國鎮壓中「代理脅迫」的典型型態；本站先前亦收錄 BBC 指伊朗對其波斯語台員工國內家屬施壓等事件。",
+   "facts": [
+    "依伊朗國際台 12 月 31 日報導，消息來源稱伊朗安全人員威脅殺害遇難抗議者家屬旅居國外的子女及年幼孫輩。",
+    "同一報導稱，安全人員在伊朗北部一城鎮拘押遇難者親屬，目的在阻止一週年紀念活動。",
+    "報導另附遇害教師暨作家 Amir Sattari-Rad（於卡拉季遭槍殺）之母親在其墓前的照片。",
+    "依 Algemeiner 12 月 29 日報導，多個城市墓園據報將於 2027 年 1 月 8 日、9 日關閉，親屬被命令刪除貼文，部分遭傳喚或威脅逮捕。",
+    "報導未見伊朗官方對上述指控的回應。"
+   ],
+   "issues": [
+    "以威脅海外家庭成員生命作為壓制國內悼念的手段，是否構成跨國鎮壓，居住國應如何提供保護？",
+    "阻止遇難者家屬悼念、拘押親屬，與國際人權法上之集會、表意自由及受害者知悉真相權利之關係。"
+   ],
+   "holding": "・指控內容（消息來源經伊朗國際台）：安全人員威脅殺害遇難者家屬在海外的子女與年幼孫輩，並拘押北部城鎮親屬，以阻止週年紀念。\n・背景：週年前夕當局對家屬監視、傳喚、逮捕，並據報將於 1 月 8 日至 9 日關閉墓園。\n・伊朗政府：報導未見回應。",
+   "significance": "若屬實，顯示伊朗將對遇難者家屬的壓制延伸至海外家庭成員，屬以威脅人身安全為手段的跨國鎮壓。後續觀察 2027 年 1 月 8 日至 9 日週年前後是否有更多海外家屬遭威脅的具體案例，以及居住國警方或聯合國特別程序的回應。",
+   "editorNote": "本網頁助理 註：本網頁助理僅能讀取伊朗國際台該文標題、導言與圖說，未能讀取內文，故城鎮名稱、當事人、海外所在國家及人數均不詳；以上內容依導言撰寫，屬消息來源之指控，未經獨立查證。國內家屬遭受限制的背景另依 Algemeiner 12 月 29 日報導。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "家屬施壓",
+    "死亡威脅",
+    "抗議遇難者",
+    "週年紀念"
+   ],
+   "related": [],
+   "sources": [
+    {
+     "label": "伊朗國際台報導",
+     "url": "https://www.iranintl.com/en/202612317483",
+     "official": false
+    },
+    {
+     "label": "Algemeiner 報導（遇難者家屬受限背景）",
+     "url": "https://www.algemeiner.com/2026/12/29/denied-right-mourn-iran-targets-families-slain-protesters-ahead-crackdown-anniversary/",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-01T07:08:12+08:00"
+  },
+  {
+   "id": "2026-12-31-tnr-iiss-iran-external-operations-europe",
+   "court": "IR",
+   "kind": "研究報告",
+   "caseId": "",
+   "jurisdiction": "歐洲（英國、荷蘭、德國、法國、瑞典等）",
+   "outlet": "國際戰略研究所（IISS）；伊朗國際台、ThePrint 報導",
+   "outletCode": "IISS",
+   "date": "2026-12-31",
+   "eventDate": "",
+   "importance": 2,
+   "author": "Charlie Edwards、Tom Field、Georgie Green（國際戰略研究所）",
+   "title": "國際戰略研究所報告分析伊朗在歐洲的境外行動：2026 年相關陰謀與攻擊逾 30 起，主要目標由異議人士與記者轉向猶太社群",
+   "shortTitle": "IISS：伊朗在歐洲境外行動倍增",
+   "point": "2026 年逾 30 起、超過前兩年總和；2 月後 57% 鎖定猶太社群，此前半數針對異議者與記者",
+   "titleOriginal": "Iranian External Operations in Europe: Adaptation, Intimidation and an Outlook to 2027 (IISS); \"Iran-linked plots in Europe more than tripled in 2026\" (Iran International)",
+   "caseRef": "",
+   "tldr": "英國智庫國際戰略研究所分析 2022 年至 2026 年 9 月約 80 起與伊朗有關的歐洲事件，發現 2026 年數量暴增，手法變得更簡單（縱火、爆裂物），多透過當地罪犯執行。2026 年 2 月以前，有一半是針對異議人士和記者；之後主要目標變成猶太社群。伊朗國際台 12 月 31 日以此回顧全年。",
+   "memo": "依國際戰略研究所（IISS）研究報告《Iranian External Operations in Europe: Adaptation, Intimidation and an Outlook to 2027》（作者 Charlie Edwards 等，ThePrint 2026 年 11 月 29 日報導；伊朗國際台 12 月 31 日回顧引用），該所分析 2022 年 1 月至 2026 年 9 月歐洲約 80 起與伊朗相關之陰謀及攻擊，指 2026 年逾 30 起、超過前兩年總和；2026 年 2 月前約半數針對異議人士及記者，其後 57% 針對猶太社群，縱火及爆裂物比例由 17% 升至 60%，並多經由犯罪網絡招募當地人員執行，約 58% 事件有人被捕。報導未見伊朗回應。",
+   "context": "伊朗長期被指在歐洲對流亡異議人士、伊朗國際台及 BBC 波斯語台記者進行監視、威脅與暗殺陰謀，並透過瑞典 Foxtrot、Rumba 等犯罪網絡代理執行；本站已收錄英國伊朗國際台記者遭監視案、荷蘭哈倫刺殺伊朗作家未遂案、瑞典伊朗異議者遭槍擊案等。\n報告所稱 2026 年 2 月 28 日起之「Operation Epic Fury」為美國主導之對伊朗軍事行動，報告認為此後伊朗在歐洲的行動目標明顯轉向。",
+   "facts": [
+    "依 ThePrint 報導，報告分析 2022 年 1 月至 2026 年 9 月約 80 起事件，區分針對異議人士、記者與政治人物，以及針對猶太社群兩類行動。",
+    "2026 年 2 月以前，50% 事件針對異議人士與記者、21% 針對猶太社群、13% 針對以色列政府利益；2 月以後，57% 針對猶太社群、13% 針對個人。",
+    "縱火與簡易爆炸裝置占比由 17% 升至 60%；2026 年 3 月至 4 月共 24 起。",
+    "依國別（2022 年以來）：英國 35%、德國 12%、法國 10%、瑞典 9%、荷蘭 8%；2 月以後英國與荷蘭合占 70%，報告提醒可能部分反映兩國較常公開。",
+    "約 58% 事件有人被捕（俄羅斯相關事件約 25%），但多為當地受僱者而非幕後指揮者；部分執行者為未成年人或輕罪罪犯。",
+    "伊朗國際台 12 月 31 日依智庫資料稱，2026 年伊朗相關陰謀與攻擊逾 30 起，超過前兩年總和，英國與荷蘭受害最重。"
+   ],
+   "issues": [
+    "國家透過犯罪網絡、未成年人代理執行境外暴力，居住國如何追溯國家責任並起訴幕後指揮者？",
+    "跨國鎮壓與針對特定族群之恐怖攻擊交織時，居住國的法律定性（國家安全法、反恐法、外國干預罪）與保護措施如何區分？"
+   ],
+   "holding": "・規模：2022 年 1 月至 2026 年 9 月約 80 起；2026 年激增，3 月至 4 月高峰。\n・目標轉移：2 月前半數針對異議者與記者，2 月後以猶太社群為主（57%）。\n・手法：縱火、爆裂物占比升至 60%，多經犯罪網絡招募當地人員。\n・執法：約 58% 有人被捕，但多止於基層執行者。\n・展望：報告提出至 2027 年 12 月的三種情境。",
+   "significance": "此報告為目前少見的系統性量化分析，顯示伊朗境外行動雖轉向猶太社群，對流亡異議者與記者的威脅並未消失，且代理犯罪化使追究國家責任更困難。後續觀察英國、荷蘭等國對幕後指揮者的追訴，以及歐盟是否據此採取制裁或將革命衛隊列為恐怖組織等措施。",
+   "editorNote": "本網頁助理 註：IISS 報告 PDF 無法開啟，報告標題、作者與數據係依 ThePrint 2026 年 11 月 29 日報導，未經與原文核對；伊朗國際台 12 月 31 日全年回顧僅讀得導言（未具名智庫），其「逾 30 起」數字與 IISS 報告之關係由本網頁助理推斷。報告發表確切日期不詳，故裁判／事件日期留空。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "英國",
+    "荷蘭",
+    "德國",
+    "瑞典",
+    "暗殺陰謀",
+    "犯罪網絡代理",
+    "猶太社群",
+    "記者",
+    "研究報告"
+   ],
+   "related": [
+    "2026-12-21-tnr-haarlem-tahmasbi-verdict",
+    "2026-12-17-tnr-iran-intl-trial-sentencing"
+   ],
+   "sources": [
+    {
+     "label": "國際戰略研究所報告原文（PDF）",
+     "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/11/iran-research-paper/iiss_iranian-external-operations-in-europe_adaptation-intimidation-and-an-outlook-to-2027.pdf",
+     "official": false
+    },
+    {
+     "label": "ThePrint 報導",
+     "url": "https://theprint.in/world/dissidents-to-jewish-community-irans-european-attacks-triple-with-simpler-methods-think-tank-report/3112392/",
+     "official": false
+    },
+    {
+     "label": "伊朗國際台全年回顧報導",
+     "url": "https://www.iranintl.com/en/202612313104",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-01T07:08:12+08:00"
+  },
   {
    "id": "2026-12-27-tnr-taiwan-anti-infiltration-10-years",
    "court": "CN",
@@ -499,7 +627,8 @@
     "流亡作家"
    ],
    "related": [
-    "2026-11-12-tnr-haarlem-tahmasbi-plot-sentences"
+    "2026-11-12-tnr-haarlem-tahmasbi-plot-sentences",
+    "2026-12-31-tnr-iiss-iran-external-operations-europe"
    ],
    "sources": [
     {
@@ -14665,7 +14794,8 @@
    "related": [
     "2026-11-12-tnr-iran-intl-trial-verdict",
     "2026-10-06-tnr-london-iran-international-trial",
-    "2026-12-24-tnr-bbc-un-appeal-iran-persian-staff"
+    "2026-12-24-tnr-bbc-un-appeal-iran-persian-staff",
+    "2026-12-31-tnr-iiss-iran-external-operations-europe"
    ],
    "sources": [
     {
