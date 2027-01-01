@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2027-01-01T23:11:49+08:00",
-  "lastRunLocal": "2027-01-01 23:11",
+  "lastRun": "2027-01-02T07:14:03+08:00",
+  "lastRunLocal": "2027-01-02 07:14",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 1 則：伊朗 1（事件 1）"
  },
  "items": [
   {
@@ -393,7 +393,7 @@
    "id": "2026-12-23-tnr-turkey-ahvazi-refugee-deportation-iran",
    "court": "IR",
    "kind": "事件",
-   "caseId": "",
+   "caseId": "sawaedi-turkey-deportation",
    "jurisdiction": "土耳其",
    "outlet": "Shabtab News（轉載 IranWire）",
    "outletCode": "",
@@ -433,7 +433,9 @@
     "難民",
     "聯合國難民署"
    ],
-   "related": [],
+   "related": [
+    "2026-12-30-tnr-turkey-rejects-motashar-appeal"
+   ],
    "sources": [
     {
      "label": "Shabtab News 轉載 IranWire 報導",
@@ -16397,6 +16399,66 @@
     }
    ],
    "addedAt": "2026-12-31T23:12:44+08:00"
+  },
+  {
+   "id": "2026-12-30-tnr-turkey-rejects-motashar-appeal",
+   "court": "IR",
+   "kind": "事件",
+   "caseId": "sawaedi-turkey-deportation",
+   "jurisdiction": "土耳其",
+   "outlet": "The Yeshiva World",
+   "outletCode": "",
+   "date": "2026-12-30",
+   "eventDate": "",
+   "importance": 1,
+   "author": "",
+   "title": "報導稱土耳其法院駁回阿瓦士自由黨領導人 Hamid Motashar 對遣返伊朗之上訴，支持者警告其返伊恐遭處決",
+   "shortTitle": "土耳其駁回阿瓦士運動者遣返上訴",
+   "point": "支持者稱 Motashar 恐遭遣返處決，同黨在土成員據報亦面臨遣返",
+   "titleOriginal": "DEPORTATION FEARS: Pro-Israel Iranian Dissident Faces Return To Tehran After Turkish Court Rejects Appeal",
+   "caseRef": "",
+   "tldr": "伊朗阿瓦士阿拉伯裔政黨「阿瓦士自由黨」的領導人 Hamid Motashar（又名 Hamid Sawaedi Moudzadeh）在土耳其具難民身分，12 月初起被拘押待遣返。依猶太媒體 12 月 30 日報導，土耳其法院已駁回他對遣返的上訴，支持者擔心他被送回伊朗後會被處決。土耳其和伊朗官方都沒有回應。",
+   "memo": "依 The Yeshiva World 2026 年 12 月 30 日報導，土耳其法院駁回伊朗阿瓦士自由黨領導人 Hamid Motashar（又名 Hamid Sawaedi Moudzadeh）對遣返伊朗之上訴。該黨另一名領導人於以色列 Kan 電台受訪稱，Motashar 呼籲國際社會向土耳其施壓，主張遣返違反政治難民之保護，並請求以色列接收其家庭；黨方另稱在土其他阿瓦士流亡運動者亦面臨遣返。報導未載裁定日期，亦未見土耳其或伊朗政府回應。",
+   "context": "Motashar 即本站 2026 年 12 月 23 日所收錄、具聯合國難民署難民身分之阿瓦士運動者 Hamid Sawaedi Moudzadeh。依先前報導，其自 2017 年起於土耳其具難民身分，2026 年 12 月初與妻兒遭拘於安卡拉遣返中心，Karun 人權組織 12 月 14 日稱移民法院已裁定遣返。\n阿瓦士自由黨為主張世俗、阿瓦士地區獨立並倡議與以色列友好之流亡政黨；Motashar 曾以阿拉伯語公開譴責 2023 年 10 月 7 日哈瑪斯襲擊。",
+   "facts": [
+    "依 The Yeshiva World 2026 年 12 月 30 日報導，土耳其法院駁回 Motashar 對遣返伊朗之上訴。",
+    "報導所據為該黨一名未具名女性領導人於前一週接受以色列 Kan Reshet Bet 電台之訪問，她稱前一日曾與 Motashar 通話。",
+    "依該領導人轉述，Motashar 呼籲國際社會向土耳其施壓，主張遣返違反對政治難民之保護，並請求以色列新任總理及外交部長將其一家接往以色列。",
+    "黨方稱該名領導人、其家人及在土耳其之其他阿瓦士流亡運動者據報亦面臨即將遣返。",
+    "報導未載法院名稱、裁定日期或遣返日期，亦未引述土耳其或伊朗政府回應。"
+   ],
+   "issues": [
+    "土耳其將具聯合國難民身分之政治運動者遣返伊朗，是否違反不遣返原則及《禁止酷刑公約》第 3 條。",
+    "上訴遭駁回後，當事人是否仍得向歐洲人權法院聲請暫時措施，或由第三國安置。"
+   ],
+   "holding": "・土耳其法院：依報導駁回 Motashar 對遣返之上訴（裁定日期與理由未見報導）。\n・Motashar 及阿瓦士自由黨：稱返伊恐遭處決，呼籲國際施壓土耳其，並請以色列接收其一家。\n・土耳其、伊朗政府：報導未見回應。",
+   "significance": "上訴遭駁回後遣返程序可能隨時執行，若成真將是土耳其把具難民身分之伊朗少數民族異議者送回伊朗的又一案例。後續觀察是否執行遣返、是否有歐洲人權法院暫時措施或聯合國難民署、第三國介入，以及同黨其他成員的處境。",
+   "editorNote": "本網頁助理 註：本則僅依 The Yeshiva World 報導，該報導轉述以色列電台訪問，法院裁定本身未能取得、未經獨立查證，故 eventDate 留空。報導所稱「Hamid Motashar」與本站 12 月 23 日一則之 Hamid Sawaedi Moudzadeh（又名 Hamid Mutashar）均為阿瓦士自由黨領導人、在土耳其面臨遣返，本網頁助理據此認定為同一人。",
+   "tags": [
+    "跨國鎮壓",
+    "伊朗",
+    "土耳其",
+    "阿瓦士阿拉伯人",
+    "遣返",
+    "不遣返原則",
+    "難民"
+   ],
+   "related": [
+    "2026-12-23-tnr-turkey-ahvazi-refugee-deportation-iran"
+   ],
+   "sources": [
+    {
+     "label": "The Yeshiva World 報導",
+     "url": "https://www.theyeshivaworld.com/news/general/2643077/deportation-fears-pro-israel-iranian-dissident-faces-return-to-tehran-after-turkish-court-rejects-appeal.html",
+     "official": false
+    },
+    {
+     "label": "Shabtab News 轉載 IranWire 報導（12 月 23 日，拘留背景）",
+     "url": "https://english.shabtabnews.com/2026/12/23/iranian-un-recognized-refugee-in-turkey-faces-deportation-and-possible-execution-in-iran/",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-02T07:14:03+08:00"
   }
  ],
  "agenda": [
@@ -16619,6 +16681,16 @@
    "url": "https://peopledaily.digital/news/court-allows-cross-examination-of-dci-boss-amin-over-missing-tanzanian-activist",
    "relatedId": "2026-12-23-tnr-mwaipaya-amin-cross-examination",
    "caseId": "mwaipaya-kenya-abduction"
+  },
+  {
+   "id": "2027-01-15-multi-un-reprisals-report-inputs",
+   "date": "2027-01-15",
+   "court": "MULTI",
+   "title": "聯合國秘書長 2027 年報復行為報告徵集意見截止",
+   "note": "OHCHR 徵集 2026 年 5 月 1 日至 12 月 31 日期間因與聯合國合作遭恐嚇報復之個案與趨勢，報告改於 2027 年 6 月人權理事會第 65 屆會議提出（依 ISHR 12 月 7 日說明）",
+   "url": "https://ishr.ch/latest-updates/reprisals-submit-your-cases-to-the-un-secretary-generals-2027-report-by-15-january/",
+   "relatedId": "",
+   "caseId": ""
   }
  ],
  "archives": [],
@@ -17051,6 +17123,17 @@
    "caseRef": "",
    "summary": "流亡喬治亞的亞塞拜然記者 Afgan Sadigov 在歐洲人權法院禁止引渡後，於 2026 年 4 月遭喬治亞以行政違規驅逐回國，其後在亞塞拜然被以勒索罪追訴。",
    "status": "2026 年 12 月 25 日一審判處有期徒刑 8 年，辯護律師表示將上訴。"
+  },
+  {
+   "id": "sawaedi-turkey-deportation",
+   "type": "案件",
+   "court": "IR",
+   "forum": "土耳其移民法院",
+   "name": "阿瓦士運動者 Sawaedi 土耳其遣返案",
+   "nameOriginal": "Deportation of Hamid Sawaedi Moudzadeh (Hamid Motashar) from Turkey to Iran",
+   "caseRef": "",
+   "summary": "具聯合國難民身分之伊朗阿瓦士自由黨領導人 Hamid Sawaedi Moudzadeh（Hamid Motashar）與家人自 2026 年 12 月初遭拘於安卡拉遣返中心，土耳其移民法院裁定遣返伊朗，人權團體警告其返伊恐遭死刑。",
+   "status": "依 2026 年 12 月 30 日報導，土耳其法院已駁回其對遣返之上訴；遣返是否執行未獲證實，土耳其與伊朗政府均未公開回應。"
   }
  ]
 }
