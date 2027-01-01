@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2027-01-01T07:29:20+08:00",
-  "lastRunLocal": "2027-01-01 07:29",
+  "lastRun": "2027-01-01T23:29:06+08:00",
+  "lastRunLocal": "2027-01-01 23:29",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "本次未發現新動態"
+  "lastRunNote": "新增 2 則：亞太與其他 1（立法動態 1）、美國 1（政策動態 1）"
  },
  "items": [
   {
@@ -7361,7 +7361,8 @@
    ],
    "related": [
     "2026-11-05-fin-china-state-council-financial-report-rwa",
-    "2026-11-27-fin-china-distributed-digital-identity-rules"
+    "2026-11-27-fin-china-distributed-digital-identity-rules",
+    "2027-01-01-fin-china-pboc-law-digital-renminbi"
    ],
    "sources": [
     {
@@ -26826,7 +26827,8 @@
     "2026-11-03-fin-cma-sues-cftc-stock-perpetuals",
     "2026-11-03-fin-sdny-denies-stock-perps-emergency-relief",
     "2026-11-03-fin-cftc-single-stock-perpetuals",
-    "2026-11-11-fin-sec-amicus-cftc-stock-perps"
+    "2026-11-11-fin-sec-amicus-cftc-stock-perps",
+    "2027-01-01-fin-coinbase-perps-fixed-expiry-certification"
    ],
    "sources": [
     {
@@ -27237,6 +27239,143 @@
     }
    ],
    "addedAt": "2026-12-31T23:31:56+08:00"
+  },
+  {
+   "id": "2027-01-01-fin-china-pboc-law-digital-renminbi",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "",
+   "jurisdiction": "中國大陸",
+   "outlet": "新華社（經光明網轉載）",
+   "outletCode": "XINHUA",
+   "date": "2027-01-01",
+   "eventDate": "2026-12-31",
+   "importance": 3,
+   "author": "",
+   "title": "中國全國人大常委會通過修改《中國人民銀行法》，明確數位人民幣法律地位，2027 年 4 月 1 日施行",
+   "shortTitle": "中國修法明定數位人民幣法律地位",
+   "point": "12 月 31 日通過、主席令第 94 號公布，2027 年 4 月 1 日施行",
+   "titleOriginal": "中华人民共和国主席令（第九十四号）；全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定",
+   "caseRef": "主席令第九十四號",
+   "tldr": "中國立法機關 12 月 31 日修改央行法，首次在法律中明確數位人民幣（e-CNY）的法律地位，並寫明人民銀行負責金融科技工作、對系統重要性金融基礎設施實施總體審慎管理。新法 2027 年 4 月 1 日起施行。",
+   "memo": "中國第十四屆全國人民代表大會常務委員會第二十六次會議於 2026 年 12 月 31 日通過《關於修改〈中華人民共和國中國人民銀行法〉的決定》，同日以主席令第九十四號公布，自 2027 年 4 月 1 日起施行。依人民銀行說明，修正內容包括明確數位人民幣之法律地位、明定人民銀行依規定負責金融科技工作、健全貨幣政策與總體審慎政策雙支柱調控框架、對系統重要性金融基礎設施實施總體審慎管理，並加強貨幣、支付、徵信及洗錢防制監管與增訂域外適用及阻斷、反制措施。",
+   "context": "《中國人民銀行法》1995 年制定，2003 年曾修正，原規定人民幣為法定貨幣，但未明文涵蓋數位形式。人民銀行自 2019 年起試點數位人民幣，2026 年已將數位人民幣由現金（M0）定位轉為存款貨幣並升級系統（見相關項目）。\n人民銀行曾於 2020 年公布央行法修訂草案徵求意見稿，擬明定人民幣包括實物與數位形式並禁止發行代幣票券；本次通過之修法內容，依目前可得報導僅概述為「明確數位人民幣的法律地位」。",
+   "facts": [
+    "2026 年 12 月 31 日，第十四屆全國人大常委會第二十六次會議表決通過修改決定。",
+    "國家主席同日簽署主席令第九十四號公布，自 2027 年 4 月 1 日起施行。",
+    "依央視新聞及界面新聞轉述人民銀行說明，修法重點分為六方面：總體要求、雙支柱調控框架、總體審慎與金融穩定、金融市場與金融基礎設施管理、中央銀行基礎管理制度（含數位人民幣法律地位、金融科技、人民幣國際化）及監管有效性。",
+    "依報導，人民銀行經國務院決定得向特定金融機構及金融基礎設施營運主體提供特種貸款。"
+   ],
+   "issues": [
+    "數位人民幣在法律上之具體定位（法定貨幣形式、發行與兌換機制）及其對商業銀行與支付機構之影響？",
+    "修法是否及如何規範私人發行之穩定幣或代幣票券？",
+    "域外適用及阻斷、反制條款對跨境金融業務之影響？"
+   ],
+   "holding": "・數位人民幣：明確其法律地位（條號及文字待全文核對）。\n・金融科技：明定人民銀行依規定負責金融科技工作，並推進人民幣國際化。\n・雙支柱框架：健全貨幣政策與總體審慎政策，維護幣值穩定與金融穩定。\n・金融基礎設施：對具系統重要性之金融基礎設施實施總體審慎管理；強化對銀行間債券、貨幣、外匯、票據、黃金及相關衍生品市場之監管職責。\n・監管與罰則：加強貨幣、支付、徵信、洗錢防制監管，提高違法成本，依法取締非法金融活動，增訂域外適用及阻斷、反制措施。",
+   "significance": "中國成為以中央銀行法明文確認零售型 CBDC 法律地位的主要經濟體之一，為數位人民幣擴大使用與跨境應用提供法律基礎。後續應留意修正後條文全文、人民銀行配套規章，以及對穩定幣與虛擬貨幣之規範是否另有條文。",
+   "editorNote": "本網頁助理 註：本則依新華社主席令稿（光明網轉載）及央視新聞、界面新聞對人民銀行說明之報導撰寫；新華社決定全文頁面本網頁助理未能開啟，修正後條文全文、條號及是否涉及穩定幣或代幣票券之規定均未能核對。",
+   "tags": [
+    "CBDC",
+    "數位人民幣",
+    "中國人民銀行法",
+    "中國人民銀行",
+    "金融科技",
+    "中國大陸"
+   ],
+   "related": [
+    "2026-10-21-fin-pboc-ecny-dceps-smart-contract"
+   ],
+   "sources": [
+    {
+     "label": "光明網轉載新華社：主席令第九十四號",
+     "url": "https://politics.gmw.cn/2027-01/01/content_39186718.htm",
+     "official": false
+    },
+    {
+     "label": "新華網：修改中國人民銀行法之決定全文",
+     "url": "https://www.news.cn/politics/20261231/2aff5324a62e452ca1ad06298e314cce/c.html",
+     "official": false
+    },
+    {
+     "label": "新浪財經轉載央視新聞報導",
+     "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkharuu0659615.shtml",
+     "official": false
+    },
+    {
+     "label": "界面新聞報導（人民銀行說明）",
+     "url": "https://www.jiemian.com/article/15512704.html",
+     "official": false
+    },
+    {
+     "label": "Coin Insider 報導",
+     "url": "https://www.coininsider.org/news/china-digital-yuan-central-bank-law-april-2027/",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-01T23:29:06+08:00"
+  },
+  {
+   "id": "2027-01-01-fin-coinbase-perps-fixed-expiry-certification",
+   "court": "CFTC",
+   "kind": "政策動態",
+   "caseId": "us-perpetual-futures-jurisdiction",
+   "jurisdiction": "美國",
+   "outlet": "The Crypto Times",
+   "outletCode": "CTT",
+   "date": "2027-01-01",
+   "eventDate": "2026-12-31",
+   "importance": 1,
+   "author": "",
+   "title": "法院暫停個股永續期貨核准後，Coinbase Derivatives 向 CFTC 自行認證為 58 檔個股及 ETF 永續契約加設到期日",
+   "shortTitle": "Coinbase 為個股永續契約加設到期日",
+   "point": "12 月 31 日依 41.24(a) 自行認證 58 檔，到期日 2036 年 12 月",
+   "titleOriginal": "Coinbase Files New Rule After Court Blocks Equity Perpetual Trading",
+   "caseRef": "CDE Submission No. 2026-140；Capital Markets Alliance Association v. CFTC, No. 26 Civ. 9608 (S.D.N.Y.)",
+   "tldr": "紐約聯邦法院 12 月 29 日暫停 CFTC 對個股永續期貨的核准後，Coinbase 的期貨交易所依報導於 12 月 31 日向 CFTC 自行認證修改契約條款，替 56 檔個股及 2 檔 ETF 永續契約加上 2036 年的固定到期日。報導指出，修改後能否在禁制令有效期間恢復交易仍不明確。",
+   "memo": "依 The Crypto Times 2027 年 1 月 1 日報導，Coinbase Derivatives, LLC 於 2026 年 12 月 31 日依 CFTC Regulation 41.24(a) 提出自行認證（Submission No. 2026-140），修正 56 檔個股及 2 檔 ETF 永續契約條款，增設 2036 年 12 月第三個星期五之固定到期日並改稱「永續型契約」，以現金交割，仍由 Nodal Clear 結算，並稱無須另依《證券交易法》第 19(b)(7) 條向 SEC 申報，預定 2027 年 1 月 1 日生效。紐約南區聯邦地院已於 2026 年 12 月 29 日以初步禁制令暫停 CFTC 對相關契約之核准。",
+   "context": "CFTC 於 2026 年 11 月允許個股永續期貨依 Regulation 40.3 視為核准上市，證券業團體 Capital Markets Alliance Association 起訴主張該等契約屬 SEC 管轄之以證券為基礎之交換。紐約南區聯邦地院 12 月 29 日核發初步禁制令，暫停 CFTC 對 Coinbase Derivatives、KalshiEX 及 Bitnomial 之核准。",
+   "facts": [
+    "依報導，Coinbase Derivatives 於 2026 年 12 月 31 日提出 Submission No. 2026-140，依 CFTC Regulation 41.24(a) 自行認證契約條款修正，預定 2027 年 1 月 1 日生效。",
+    "修正涵蓋 58 檔契約：56 檔個股、2 檔 ETF（Invesco QQQ Trust、SPDR S&P 500 ETF）。",
+    "到期日定為 2036 年 12 月第三個星期五（12 月 19 日），最後交易日為前一交易日下午 3 時（美東），以標的主要上市交易所開盤價現金交割；結算機構仍為 Nodal Clear。",
+    "依報導，Coinbase 認證無須另依《證券交易法》第 19(b)(7) 條向 SEC 申報；Coinbase 於 X 表示對判決失望並期待 CFTC 上訴。"
+   ],
+   "issues": [
+    "為永續契約增設遠期到期日，能否使其改列證券期貨而脫離禁制令所稱「以證券為基礎之交換」範圍？",
+    "在初步禁制令有效期間，以自行認證方式修改契約條款是否構成規避法院命令？"
+   ],
+   "holding": "・契約修正：58 檔個股及 ETF 永續契約增設固定到期日（2036 年 12 月），改稱「永續型契約」。\n・程序：依 Regulation 41.24(a) 自行認證（證券期貨之規則修正），非請求 CFTC 核准。\n・交割與結算：到期以現金交割，結算機構不變。\n・報導指出，本次申報未解決相關契約於禁制令期間能否恢復交易之問題。",
+   "significance": "此舉顯示業者試圖以契約設計回應法院對「期貨或交換」之界定，後續應留意原告或法院對此修正之反應、CFTC 是否正式上訴第二巡迴法院及聲請停止執行，以及 CFTC 依禁制令須於 2027 年 1 月 5 日前完成遵行之情形。",
+   "editorNote": "本網頁助理 註：本則依 The Crypto Times 及 CryptoBriefing 報導撰寫；報導所附之 Coinbase 申報文件 PDF 本網頁助理未能開啟核對。關於 CFTC 是否已提出上訴，EconoTimes 報導稱 CFTC 已於 12 月 30 日（週三）提起上訴，惟 The Crypto Times 與 CryptoBriefing 僅稱 CFTC 表示將上訴，本網頁助理未能以法院卷宗核對。",
+   "tags": [
+    "永續期貨",
+    "證券期貨",
+    "CFTC",
+    "Coinbase",
+    "以證券為基礎之交換",
+    "美國"
+   ],
+   "related": [
+    "2026-12-29-fin-sdny-enjoins-cftc-stock-perpetuals"
+   ],
+   "sources": [
+    {
+     "label": "The Crypto Times 報導",
+     "url": "https://www.cryptotimes.io/2027/01/01/coinbase-files-new-rule-after-court-blocks-equity-perpetual-trading/",
+     "official": false
+    },
+    {
+     "label": "CryptoBriefing 報導",
+     "url": "https://cryptobriefing.com/coinbase-dated-security-futures-court-blocks-perpetuals/",
+     "official": false
+    },
+    {
+     "label": "EconoTimes 報導（CFTC 上訴）",
+     "url": "https://econotimes.com/CFTC-Appeals-in-Dispute-Over-Stock-Perpetual-Contract-Approvals-1791194",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-01T23:29:06+08:00"
   }
  ],
  "agenda": [
@@ -28609,6 +28748,16 @@
    "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-9714-order-prohibiting-certain-transmittals-funds-involving-mexc-global",
    "relatedId": "2026-12-30-fin-fincen-mexc-order-second-extension",
    "caseId": ""
+  },
+  {
+   "id": "2027-04-01-other-china-pboc-law-effective",
+   "date": "2027-04-01",
+   "court": "OTHER",
+   "title": "中國修正《中國人民銀行法》施行（明確數位人民幣法律地位）",
+   "note": "主席令第九十四號；北京時間",
+   "url": "https://politics.gmw.cn/2027-01/01/content_39186718.htm",
+   "relatedId": "2027-01-01-fin-china-pboc-law-digital-renminbi",
+   "caseId": ""
   }
  ],
  "cases": [
@@ -28797,7 +28946,7 @@
    "nameOriginal": "US perpetual futures: CFTC approval and jurisdictional challenges",
    "caseRef": "",
    "summary": "CFTC 先允許加密資產永續期貨於其註冊交易所上市，再於 2026 年 11 月擴及個股永續期貨，CME 集團及傳統證券業者團體分別起訴，主張相關商品屬交換或以證券為基礎之交換。",
-   "status": "紐約南區聯邦地院 2026 年 12 月 29 日核發初步禁制令，暫停 CFTC 對 Kalshi、Bitnomial、Coinbase 個股永續期貨之核准，認其可能屬 SEC 管轄之以證券為基礎之交換，CFTC 須 7 日內遵行並表示將上訴第二巡迴法院；CME 對加密永續期貨之訴訟仍在進行。"
+   "status": "紐約南區聯邦地院 2026 年 12 月 29 日核發初步禁制令，暫停 CFTC 對 Kalshi、Bitnomial、Coinbase 個股永續期貨之核准，CFTC 須於 2027 年 1 月 5 日前遵行，依報導已表示或已提出上訴；Coinbase 12 月 31 日另自行認證為相關契約增設 2036 年到期日；CME 對加密永續期貨之訴訟仍在進行。"
   },
   {
    "id": "ng-cbn-virtual-asset-regime",
