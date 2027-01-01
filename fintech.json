@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2027-01-01T23:29:06+08:00",
-  "lastRunLocal": "2027-01-01 23:29",
+  "lastRun": "2027-01-02T07:30:05+08:00",
+  "lastRunLocal": "2027-01-02 07:30",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：亞太與其他 1（立法動態 1）、美國 1（政策動態 1）"
+  "lastRunNote": "新增 2 則：美國 1（立法動態 1）、亞太與其他 1（立法動態 1）"
  },
  "items": [
   {
@@ -1480,7 +1480,8 @@
     "巴西"
    ],
    "related": [
-    "2026-10-29-fin-brazil-psav-authorisation-deadline"
+    "2026-10-29-fin-brazil-psav-authorisation-deadline",
+    "2027-01-01-fin-brazil-bcb-584-transfer-hold"
    ],
    "sources": [
     {
@@ -6950,7 +6951,8 @@
     "巴西"
    ],
    "related": [
-    "2026-12-17-fin-brazil-senate-asset-segregation-bill"
+    "2026-12-17-fin-brazil-senate-asset-segregation-bill",
+    "2027-01-01-fin-brazil-bcb-584-transfer-hold"
    ],
    "sources": [
     {
@@ -14495,7 +14497,8 @@
     "2026-11-20-fin-house-prediction-markets-whistleblower-bill",
     "2026-11-24-fin-ny-futures-act-event-contracts",
     "2026-12-16-fin-no-betting-on-patients-act",
-    "2026-12-21-fin-house-passes-death-bets-act"
+    "2026-12-21-fin-house-passes-death-bets-act",
+    "2026-12-31-fin-death-bets-act-signed"
    ],
    "sources": [
     {
@@ -19565,7 +19568,8 @@
     "2026-12-14-fin-24-states-sue-cftc-prediction-rule",
     "2026-12-17-fin-cftc-rsbix-matchbook-dcm",
     "2026-12-21-fin-house-passes-death-bets-act",
-    "2026-12-22-fin-cftc-sues-california"
+    "2026-12-22-fin-cftc-sues-california",
+    "2026-12-31-fin-death-bets-act-signed"
    ],
    "sources": [
     {
@@ -23903,7 +23907,8 @@
    ],
    "related": [
     "2026-11-20-fin-senate-passes-death-bets-act",
-    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule",
+    "2026-12-31-fin-death-bets-act-signed"
    ],
    "sources": [
     {
@@ -27376,6 +27381,162 @@
     }
    ],
    "addedAt": "2027-01-01T23:29:06+08:00"
+  },
+  {
+   "id": "2026-12-31-fin-death-bets-act-signed",
+   "court": "US",
+   "kind": "立法動態",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國",
+   "outlet": "Reason",
+   "outletCode": "REASON",
+   "date": "2026-12-31",
+   "eventDate": "2026-12-30",
+   "importance": 2,
+   "author": "",
+   "title": "美國總統簽署 DEATH BETS Act，受 CFTC 監理之預測市場不得上市涉及戰爭、恐怖攻擊、暗殺、美軍軍事行動及個人死亡之事件合約",
+   "shortTitle": "川普簽署 DEATH BETS Act",
+   "point": "依報導 12 月 30 日簽署，成為首部預測市場聯邦法；不及於境外平台",
+   "titleOriginal": "Trump Signs Bill Banning Death Bets on Prediction Markets. They Were Already Effectively Banned.",
+   "caseRef": "S. 4035（119th Congress）",
+   "tldr": "美國總統已簽署 DEATH BETS Act，往後在 CFTC 監理下的預測市場（例如 Kalshi、Polymarket 美國平台）不能讓人押注戰爭、恐怖攻擊、暗殺、美軍行動或某人死亡。依報導，這類合約先前多半已因 CFTC 規則或業者自律而未上市；法律只管美國註冊平台，管不到境外平台。",
+   "memo": "依 Cryptonews 2026 年 12 月 31 日及 Reason 同日報導，美國總統已簽署 DEATH BETS Act（S. 4035），Cryptonews 援引白宮聲明及提案人貼文指簽署日為 2026 年 12 月 30 日。該法修正《商品交易法》，要求 CFTC 禁止其註冊之交易所及平台上市涉及恐怖攻擊、暗殺、戰爭、美軍軍事行動或個人死亡之事件合約，並得擴及 CFTC 認定之類似活動；依報導，該法不適用於境外平台。該法案參議院於 2026 年 11 月 19 日、眾議院於 12 月 21 日先後以口頭表決通過。",
+   "context": "商品交易法第 5c(c) 條原授權 CFTC 得以違反公共利益為由，裁量禁止涉及恐怖攻擊、暗殺、戰爭、博弈等活動之事件合約（CFTC 規則 40.11）。CFTC 於 2026 年 12 月 4 日通過預測市場公共利益認定最終規則，改採個案審查，定於 2027 年 2 月 8 日生效。\nDEATH BETS Act 由參議員 Schiff 等於 2026 年 3 月提出，參議院 11 月 19 日、眾議院 12 月 21 日先後通過後送交總統。",
+   "facts": [
+    "依 Cryptonews 報導，總統於 2026 年 12 月 30 日（週三）簽署本法，該報導援引提案人 Schiff 同日貼文及白宮當日公布之簽署法案清單；Reason 則稱「週一」簽署，兩者不一致。",
+    "依 Cryptonews 報導，法案於 12 月 22 日送交總統。",
+    "依報導，本法適用於向 CFTC 註冊之交易所及平台，禁止涉及恐怖攻擊、暗殺、戰爭、美軍軍事行動及個人死亡之合約，並授權 CFTC 擴及其認為必要且適當之類似活動。",
+    "依 Reason 報導，本法不及於境外平台，Polymarket 國際平台不受拘束；依 Cryptonews 報導，Polymarket 表示無意限制其國際平台之相關交易。",
+    "依報導，Kalshi 已自行禁止本法涵蓋類型之合約。",
+    "報導均未提及公法編號、施行日或 CFTC 配套規則期限。"
+   ],
+   "issues": [
+    "本法將 CFTC 原有之裁量禁止改為法定義務，與 CFTC 12 月通過之個案公共利益審查規則如何調和？",
+    "本法僅規範 CFTC 註冊平台，對境外預測市場之規範缺口如何處理？",
+    "法定禁止特定事件合約，是否影響各州與 CFTC 就運動等其他事件合約之優先適用爭議？"
+   ],
+   "holding": "・修正《商品交易法》，CFTC 註冊之交易所及平台不得上市涉及恐怖攻擊、暗殺、戰爭或美軍軍事行動之事件合約（依報導）。\n・禁止上市以個人死亡為標的或可合理預期取決於個人死亡之合約（依報導）。\n・CFTC 得將禁止範圍擴及其認定為達成本法目的所必要且適當之類似活動（依 Reason 報導）。\n・適用範圍限於 CFTC 註冊平台，不及於境外平台（依報導）。",
+   "significance": "為美國第一部專門規範預測市場之聯邦法律，將部分事件合約類型由 CFTC 裁量禁止改為法定禁止。後續觀察 CFTC 是否修正其公共利益認定規則（2027 年 2 月 8 日生效）以配合本法、新國會民主黨是否進一步以國會審查法挑戰該規則，以及最高法院 1 月 8 日就三件預測市場調卷聲請之審議。",
+   "editorNote": "本網頁助理 註：簽署日依 Cryptonews 報導（援引白宮聲明及提案人貼文）定為 12 月 30 日；Reason 報導稱週一簽署，兩者不一致。congress.gov 法案頁面及 Politico 報導本網頁助理未能開啟，公法編號及施行日尚未確認。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "DEATH BETS Act",
+    "商品交易法",
+    "CFTC",
+    "美國"
+   ],
+   "related": [
+    "2026-12-21-fin-house-passes-death-bets-act",
+    "2026-11-20-fin-senate-passes-death-bets-act",
+    "2026-12-04-fin-cftc-event-contracts-public-interest-final-rule"
+   ],
+   "sources": [
+    {
+     "label": "S. 4035 法案全文（govinfo，提出版本）",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm",
+     "official": true
+    },
+    {
+     "label": "Reason 分析",
+     "url": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/",
+     "official": false
+    },
+    {
+     "label": "Cryptonews 報導",
+     "url": "https://cryptonews.com/news/trump-signs-death-bets-act-prediction-markets/",
+     "official": false
+    },
+    {
+     "label": "Gizmodo 報導",
+     "url": "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945",
+     "official": false
+    },
+    {
+     "label": "Engadget 報導",
+     "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-02T07:30:05+08:00"
+  },
+  {
+   "id": "2027-01-01-fin-brazil-bcb-584-transfer-hold",
+   "court": "OTHER",
+   "kind": "立法動態",
+   "caseId": "br-vasp-authorisation",
+   "jurisdiction": "巴西",
+   "outlet": "巴西中央銀行（BCB）",
+   "outletCode": "BCB",
+   "date": "2027-01-01",
+   "eventDate": "2027-01-01",
+   "importance": 2,
+   "author": "",
+   "title": "巴西中央銀行第 584 號決議施行，虛擬資產轉出至境外業者或自託管錢包逾 1 萬美元者，須於收款後 24 小時方得執行",
+   "shortTitle": "巴西加密轉出 24 小時留置規定施行",
+   "point": "1 月 1 日起，轉往境外業者或自託管錢包逾 1 萬美元須留置 24 小時",
+   "titleOriginal": "Resolução BCB nº 584, de 7 de agosto de 2026",
+   "caseRef": "Resolução BCB nº 584/2026（修正 Resolução BCB nº 142/2021）",
+   "tldr": "巴西自 2027 年 1 月 1 日起，要求加密業者、金融機構與支付機構，在客戶把加密資產（含穩定幣）轉到國外業者或自己保管的錢包、且單筆或當日合計超過 1 萬美元時，先留置 24 小時檢查是否涉及詐騙。業者可以有書面理由提早放行，也可以依風險對小額交易留置。",
+   "memo": "巴西中央銀行 2026 年 8 月 7 日發布第 584 號決議，修正防詐騙之第 142/2021 號決議，將適用範圍擴及虛擬資產服務商，並自 2027 年 1 月 1 日施行。依新增第 2-B 條，受規範機構對客戶轉出至境外虛擬資產業者或自託管錢包之指令，單筆或當日合計逾等值 1 萬美元者，須於收受入金後 24 小時始得執行，低於門檻者依內部風險政策亦應留置；留置屬預防性質，機構得以書面理由提前終止，並應通知客戶。依新增第 6-A 條，中央銀行得對違規機構延長期間、降低門檻或限制提前放行。穩定幣亦適用。",
+   "context": "巴西依第 14,478/2022 號法律建立虛擬資產服務商規範，中央銀行 2025 年 11 月發布第 519、520、521 號決議，自 2026 年 2 月 2 日實施許可制，既有業者第一階段申請期限為 2026 年 10 月 30 日。\n第 142/2021 號決議原為支付及金融機構防詐騙規範；第 584 號決議將其擴及虛擬資產服務，並適用於依第 520 號決議第 88 條第 2 項尚在過渡期間之業者。",
+   "facts": [
+    "第 584 號決議於 2026 年 8 月 7 日發布，中央銀行理事會 8 月 6 日核定，第 3 條規定自 2027 年 1 月 1 日施行。",
+    "適用對象：金融機構及其他經中央銀行許可之機構、虛擬資產服務商及支付機構。",
+    "留置條件：轉往境外虛擬資產業者或自託管錢包，單筆或客戶當日合計逾等值 1 萬美元；門檻以美元計。",
+    "24 小時自業者收到入金時起算；低於門檻之交易，依客戶、交易、交易對手及法域等風險標準亦應留置。",
+    "業者須通知客戶留置之預防性質及期間，提前放行須有書面理由並留存紀錄，供中央銀行調閱；並須每日記錄詐騙及詐騙未遂。",
+    "依報導，本規定不禁止轉往境外平台或自託管錢包。"
+   ],
+   "issues": [
+    "對自託管錢包轉出一律適用留置，與使用者自主保管權益及交易效率之平衡？",
+    "門檻以美元計且含當日累計，業者如何即時監控並避免客戶拆單？",
+    "中央銀行對個別機構加重措施之裁量標準為何？"
+   ],
+   "holding": "・新增第 2-B 條：對境外虛擬資產業者或自託管錢包之轉出，逾等值 1 萬美元（單筆或當日合計）者，須於收受入金 24 小時後始得執行。\n・依風險政策，低於門檻之交易亦應留置；留置屬預防性，不構成資產終局凍結。\n・業者得以有理由之決定提前終止留置，並應記錄其依據；留置期滿應放行或拒絕交易。\n・業者須通知客戶留置之性質與期間，並每日記錄詐騙案件。\n・新增第 6-A 條：中央銀行得對違規機構延長留置、降低門檻或限制提前放行。\n・穩定幣交易亦適用。",
+   "significance": "為巴西首度對虛擬資產轉出設定強制性防詐留置，直接影響轉往海外交易所及自託管錢包之大額轉帳。後續觀察業者執行情形、中央銀行是否對個別機構加重措施，以及客戶資產分離法案（PL 4.932/2023）總統批准期限（2027 年 1 月 11 日）。",
+   "editorNote": "本網頁助理 註：條文內容依 Migalhas 轉載之中央銀行決議全文及巴西政府新聞稿整理，本網頁助理未能直接開啟 bcb.gov.br 頁面；部分媒體稱「最長 24 小時」，惟條文規定收受入金 24 小時後始得執行，並容許有理由之提前放行。",
+   "tags": [
+    "加密資產",
+    "穩定幣",
+    "自託管錢包",
+    "詐騙防制",
+    "虛擬資產服務商",
+    "巴西中央銀行",
+    "巴西"
+   ],
+   "related": [
+    "2026-10-29-fin-brazil-psav-authorisation-deadline",
+    "2026-12-17-fin-brazil-senate-asset-segregation-bill"
+   ],
+   "sources": [
+    {
+     "label": "巴西中央銀行第 584 號決議全文（Migalhas 轉載，PDF）",
+     "url": "https://arq.migalhas.com.br/arquivos/2026/8/2A37512D467E47_ExibeNormativo.pdf",
+     "official": true
+    },
+    {
+     "label": "巴西政府新聞稿（Agência Gov）",
+     "url": "https://agenciagov.ebc.com.br/noticias/202608/bc-reforca-combate-a-fraudes-com-novas-regras-para-transferencias-de-ativos-virtuais",
+     "official": true
+    },
+    {
+     "label": "BSC News 分析",
+     "url": "https://bsc.news/news/brazil-crypto-transfer-24-hour-hold-january-1",
+     "official": false
+    },
+    {
+     "label": "Coininsider 報導",
+     "url": "https://www.coininsider.org/news/brazil-crypto-transfer-holds-fraud-prevention-rules/",
+     "official": false
+    },
+    {
+     "label": "ChainCatcher 報導",
+     "url": "https://www.chaincatcher.com/en/article/2316716",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-02T07:30:05+08:00"
   }
  ],
  "agenda": [
@@ -28401,11 +28562,11 @@
   },
   {
    "id": "tbd-other-brazil-segregation-bill-sanction",
-   "date": "",
+   "date": "2027-01-11",
    "court": "OTHER",
    "title": "巴西總統就客戶資產分離法案（PL 4.932/2023）批准或否決",
-   "note": "參議院已通過；日期未定",
-   "url": "",
+   "note": "巴西憲法第 66 條第 1 項之批准或否決期限（12 月 18 日送達總統府）；依參議院議事資訊",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166179",
    "relatedId": "2026-12-17-fin-brazil-senate-asset-segregation-bill",
    "caseId": "br-vasp-authorisation"
   },
@@ -28568,16 +28729,6 @@
    "url": "https://www.thailand-business-news.com/news/346023-thailand-moves-to-cap-usdt-transfers-under-draft-rules",
    "relatedId": "2026-12-16-fin-thai-stablecoin-cap-pending",
    "caseId": ""
-  },
-  {
-   "id": "tbd-us-death-bets-act-signature",
-   "date": "",
-   "court": "US",
-   "title": "總統就 DEATH BETS Act（S. 4035）簽署或否決",
-   "note": "兩院已於 2026 年 11 月、12 月 21 日先後通過；送達總統日期未見公布，簽署日待定",
-   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm",
-   "relatedId": "2026-12-21-fin-house-passes-death-bets-act",
-   "caseId": "us-prediction-markets-preemption"
   },
   {
    "id": "tbd-sec-reg-nms-611-rescission-effective",
@@ -28902,7 +29053,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 已經國會兩院通過，待總統簽署；麻州高等法院 12 月 22 日駁回 Kalshi 之駁回起訴聲請，州檢察總長八項請求續行。"
+   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 依報導已於 12 月 30 日經總統簽署；麻州高等法院 12 月 22 日駁回 Kalshi 之駁回起訴聲請，州檢察總長八項請求續行。"
   },
   {
    "id": "kr-tokenised-securities",
@@ -28924,7 +29075,7 @@
    "nameOriginal": "Brazil SPSAV authorisation regime (Law 14,478/2022; BCB Resolutions 519/520/521)",
    "caseRef": "",
    "summary": "巴西中央銀行依第 14,478/2022 號法律及 2025 年 11 月發布的決議，對虛擬資產服務商實施許可制，2026 年 2 月 2 日生效。",
-   "status": "既有業者第一階段申請期限已於 2026 年 10 月 30 日屆至，金融機構往來限制自 11 月 6 日施行；參議院 12 月 15 日通過客戶資產分離法案（PL 4.932/2023），送請總統批准。"
+   "status": "既有業者第一階段申請期限已於 2026 年 10 月 30 日屆至，金融機構往來限制自 11 月 6 日施行；虛擬資產轉出防詐留置規定（第 584 號決議）2027 年 1 月 1 日施行；客戶資產分離法案（PL 4.932/2023）12 月 18 日送請總統，批准期限 2027 年 1 月 11 日。"
   },
   {
    "id": "binance-2026-hack-response",
