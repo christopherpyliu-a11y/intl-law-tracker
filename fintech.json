@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "meta": {
-  "lastRun": "2027-01-02T07:30:05+08:00",
-  "lastRunLocal": "2027-01-02 07:30",
+  "lastRun": "2027-01-02T23:28:07+08:00",
+  "lastRunLocal": "2027-01-02 23:28",
   "coverageFrom": "2026-10-01",
   "coverageNote": "收錄自 2026-10-01",
-  "lastRunNote": "新增 2 則：美國 1（立法動態 1）、亞太與其他 1（立法動態 1）"
+  "lastRunNote": "新增 1 則：美國 1（司法案件 1）"
  },
  "items": [
   {
@@ -26970,7 +26970,8 @@
     "美國"
    ],
    "related": [
-    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction"
+    "2026-12-14-fin-mass-sjc-upholds-kalshi-injunction",
+    "2026-12-31-fin-washington-court-kalshi-contempt"
    ],
    "sources": [
     {
@@ -27537,6 +27538,72 @@
     }
    ],
    "addedAt": "2027-01-02T07:30:05+08:00"
+  },
+  {
+   "id": "2026-12-31-fin-washington-court-kalshi-contempt",
+   "court": "US",
+   "kind": "司法案件",
+   "caseId": "us-prediction-markets-preemption",
+   "jurisdiction": "美國華盛頓州",
+   "outlet": "GeekWire",
+   "outletCode": "GW",
+   "date": "2026-12-31",
+   "eventDate": "2026-12-23",
+   "importance": 2,
+   "author": "",
+   "title": "華盛頓州 King County 高等法院認定 Kalshi 經券商續向州內提供遭禁事件合約，構成藐視法庭，科 12 萬 5 千美元民事罰款及每日 12 萬美元罰金",
+   "shortTitle": "華州法院認定 Kalshi 藐視法庭",
+   "point": "科 12.5 萬美元罰款及每日 12 萬美元罰金（溯及 11 月 5 日），1 月 19 日前證明遵行可減半",
+   "titleOriginal": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
+   "caseRef": "",
+   "tldr": "華盛頓州法院今年 8 月已禁止 Kalshi 在州內提供運動、選舉等事件合約。法官認為 Kalshi 雖然封鎖了自家平台上的州內用戶，卻讓 14 家券商繼續把華盛頓客戶的單子送進來，等於變相違反禁令，因此判它藐視法庭並處罰金。Kalshi 表示會上訴。",
+   "memo": "依 GeekWire 2026 年 12 月 31 日報導，美國華盛頓州 King County 高等法院法官 John McHale 於 2026 年 12 月 23 日簽署命令，認定 KalshiEX LLC 經由 14 家券商中介，持續向州內客戶提供 8 月 12 日初步禁制令所禁止之運動、選舉、政治、娛樂等事件合約，構成藐視法庭。法院依州消費者保護法科處 125,000 美元民事罰款，並自 2026 年 11 月 5 日起按日科處 120,000 美元罰金；Kalshi 應於 2027 年 1 月 12 日前與州檢察總長辦公室會商，如於 1 月 19 日前證明已遵行，每日罰金得減半。Kalshi 表示將提起上訴。",
+   "context": "華盛頓州檢察總長 Nick Brown 於 2026 年 3 月起訴 Kalshi，主張其事件合約違反州賭博法及消費者保護法。King County 高等法院於 7 月認定 Kalshi 之業務可能違反州法，並於 8 月 12 日核發初步禁制令，禁止其向州內提供運動、選舉、政治、娛樂、文化、科技與科學及「提及」類合約，商品、氣候、經濟與金融類合約不受影響；9 月駁回 Kalshi 之再審議聲請。\n全國層面，多州以州賭博法對預測市場業者執法，CFTC 則主張聯邦專屬管轄，聯邦上訴法院見解分歧；美國最高法院將於 2027 年 1 月 8 日會議審議紐澤西州等三件調卷聲請。",
+   "facts": [
+    "依 GeekWire 報導，藐視法庭命令由 King County 高等法院法官 John McHale 於 12 月 23 日簽署，12 月 31 日見報。",
+    "依報導，Kalshi 就華盛頓州所採措施僅為將 8 月 12 日命令副本寄送券商；Kalshi 主張該 14 家券商為獨立之聯邦註冊業者，其中至少三家已在數州限制相關交易。",
+    "依報導，罰則為一次性民事罰款 125,000 美元（州消費者保護法就違反禁制令之上限），以及自 11 月 5 日起按日 120,000 美元之罰金；GeekWire 估算至 12 月 31 日已逾 680 萬美元。",
+    "依報導，Kalshi 須於 1 月 12 日前與州方律師會商停止經券商交易之方式，如於 1 月 19 日前證明已遵行，每日罰金可減半；州檢察總長辦公室並得請求償還訴訟費用。",
+    "依報導，Kalshi 法務長 Yaakov Roth 表示將上訴，並稱裁定後已通知券商勿再傳送華盛頓州客戶之委託。"
+   ],
+   "issues": [
+    "州法院對預測市場業者之禁制令，是否及於經獨立券商中介之交易？",
+    "交易所依其交易規則得向券商索取客戶所在地資訊，是否構成遵行禁制令之義務基礎？",
+    "州賭博法執法與 CFTC 專屬管轄主張之衝突，最高法院是否將受理並統一見解？"
+   ],
+   "holding": "・依報導，法院認定 Kalshi「利用券商作為中介，繼續從事命令所明確禁止之行為，即在華盛頓州提供非法賭博」。\n・依報導，法院指出 Kalshi 之交易規則使其得要求券商提供客戶所在地資訊並限制近用，故不得以券商獨立為由免責。\n・依報導，法院科處 125,000 美元民事罰款及自 11 月 5 日起每日 120,000 美元罰金，並設 1 月 12 日會商及 1 月 19 日證明遵行之期限。\n・依報導，Kalshi 主張其理解禁制令僅拘束其本身及其客戶，不及於其無法控制之第三人，並將上訴。",
+   "significance": "依州檢察總長說法，這是預測市場首次因違反執行州賭博法之法院命令而遭認定藐視法庭。裁定將券商中介路徑納入禁制令範圍，可能影響其他州對預測市場業者之執法方式。後續留意 1 月 12 日會商、1 月 19 日遵行期限、Kalshi 上訴，以及美國最高法院 1 月 8 日會議結果。",
+   "editorNote": "本網頁助理 註：本網頁助理未取得藐視法庭命令全文及州檢察總長新聞稿，內容取自 GeekWire 報導，並與 Covers 報導比對；報導未載案號。Covers 將罰則描述為違反地理封鎖要求之按日罰金。兩則報導所載 1 月 12 日、1 月 19 日未標明年份，依上下文應為 2027 年。",
+   "tags": [
+    "預測市場",
+    "事件合約",
+    "Kalshi",
+    "華盛頓州",
+    "州博彩法",
+    "藐視法庭",
+    "美國"
+   ],
+   "related": [
+    "2026-12-30-fin-mass-superior-court-denies-kalshi-dismissal"
+   ],
+   "sources": [
+    {
+     "label": "GeekWire 報導",
+     "url": "https://www.geekwire.com/2026/seattle-judge-holds-kalshi-in-contempt-over-betting-ban-imposes-120000-a-day-fine/",
+     "official": false
+    },
+    {
+     "label": "Covers 報導",
+     "url": "https://www.covers.com/industry/washington-state-judge-finds-kalshi-in-contempt-of-court-dec-31-2026",
+     "official": false
+    },
+    {
+     "label": "GeekWire 報導（8 月初步禁制令）",
+     "url": "https://www.geekwire.com/2026/kalshi-ordered-to-shut-down-sports-and-election-prediction-markets-in-washington-state-by-sept-2/",
+     "official": false
+    }
+   ],
+   "addedAt": "2027-01-02T23:28:07+08:00"
   }
  ],
  "agenda": [
@@ -28909,6 +28976,26 @@
    "url": "https://politics.gmw.cn/2027-01/01/content_39186718.htm",
    "relatedId": "2027-01-01-fin-china-pboc-law-digital-renminbi",
    "caseId": ""
+  },
+  {
+   "id": "2027-01-12-us-wa-kalshi-contempt-meet",
+   "date": "2027-01-12",
+   "court": "US",
+   "title": "華盛頓州訴 Kalshi 案：Kalshi 與州檢察總長辦公室會商停止經券商交易之期限",
+   "note": "依 GeekWire 報導；King County 高等法院藐視法庭命令所定",
+   "url": "https://www.geekwire.com/2026/seattle-judge-holds-kalshi-in-contempt-over-betting-ban-imposes-120000-a-day-fine/",
+   "relatedId": "2026-12-31-fin-washington-court-kalshi-contempt",
+   "caseId": "us-prediction-markets-preemption"
+  },
+  {
+   "id": "2027-01-19-us-wa-kalshi-contempt-compliance",
+   "date": "2027-01-19",
+   "court": "US",
+   "title": "華盛頓州訴 Kalshi 案：Kalshi 證明遵行禁制令之期限（每日罰金得減半）",
+   "note": "依 GeekWire、Covers 報導；Kalshi 表示將上訴，日程可能變動",
+   "url": "https://www.covers.com/industry/washington-state-judge-finds-kalshi-in-contempt-of-court-dec-31-2026",
+   "relatedId": "2026-12-31-fin-washington-court-kalshi-contempt",
+   "caseId": "us-prediction-markets-preemption"
   }
  ],
  "cases": [
@@ -29053,7 +29140,7 @@
    "nameOriginal": "US prediction markets: federal preemption v. state gambling laws",
    "caseRef": "",
    "summary": "預測市場業者於 CFTC 監理之交易所提供運動等事件合約，多州以違反州賭博法採取行動，CFTC 主張其專屬管轄並對州政府提告。",
-   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 依報導已於 12 月 30 日經總統簽署；麻州高等法院 12 月 22 日駁回 Kalshi 之駁回起訴聲請，州檢察總長八項請求續行。"
+   "status": "CFTC 事件合約公共利益認定最終規則（91 FR 80646）2027 年 2 月 8 日生效，24 州已起訴請求撤銷；最高法院將於 2027 年 1 月 8 日會議審議紐澤西州（No. 26-299）、Robinhood（No. 26-338）及 Crypto.com（No. 26-344）三件調卷聲請，Kalshi 內華達案（No. 26-770）答辯期限 1 月 19 日；第四、第六、第九巡迴與第三巡迴見解分歧，麻州最高法院維持對 Kalshi 之禁令；CFTC 12 月 21 日起訴加州，為其起訴之第 13 州；加州、紐約、內布拉斯加等州續對業者執法；DEATH BETS Act 依報導已於 12 月 30 日經總統簽署；麻州高等法院 12 月 22 日駁回 Kalshi 之駁回起訴聲請，州檢察總長八項請求續行；華盛頓州 King County 高等法院 12 月 23 日認定 Kalshi 經券商違反初步禁制令構成藐視法庭，科每日 12 萬美元罰金，Kalshi 表示將上訴。"
   },
   {
    "id": "kr-tokenised-securities",
